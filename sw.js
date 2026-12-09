@@ -6,12 +6,13 @@
 // El origen 4ng318i.github.io lo comparten todos los proyectos de Pages: por eso el caché
 // lleva su propio prefijo y solo se borran los suyos.
 const PREFIJO = 'toto1x2-';
-const VERSION = 1;
+const VERSION = 2;
 const CACHE = PREFIJO + 'v' + VERSION;
 const ARCHIVOS = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'js/app.js', 'datos.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
-  'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg'
+  'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg',
+  'capturas/jornada.png', 'capturas/aciertos.png'
 ];
 
 self.addEventListener('install', e => {
