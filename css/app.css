@@ -1,0 +1,215 @@
+/* Tema gris oscuro, el mismo del panel de escritorio (src/porcentajes_bundesliga/tema.py).
+   Pensado para un móvil en vertical: una columna, tarjetas y nada de tablas anchas. */
+:root {
+  --fondo: #31353a;
+  --fondo-alterno: #383d44;
+  --panel: #3f454d;
+  --borde: #4e555e;
+  --texto: #dde3ea;
+  --suave: #a7b0ba;
+  --acento: #6fa8d1;
+  --verde: #85bd84;
+  --ambar: #dcbd71;
+  --salmon: #d79585;
+  --aviso: #e0a95f;
+  --verde-suave: #394a3c;
+  --ambar-suave: #4a4536;
+  --salmon-suave: #4a3c37;
+  --resalte: #3d4a58;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  overflow-wrap: anywhere;   /* nombres largos: antes partir la palabra que salirse */
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: "Segoe UI", "Noto Sans", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+h1 { font-size: 1.05rem; margin: 0; font-weight: 600; }
+h2 { font-size: 0.95rem; margin: 1rem 0 0.4rem; color: var(--acento); }
+p { margin: 0; }
+.suave { color: var(--suave); font-size: 0.82rem; }
+
+/* ---------------------------------------------------------------- cabecera */
+
+.arriba {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--fondo);
+  border-bottom: 1px solid var(--borde);
+  padding: 0.55rem 0.7rem 0;
+}
+.marca { display: flex; align-items: center; gap: 0.55rem; }
+.marca img { border-radius: 7px; }
+
+.pestanas { display: flex; gap: 0.4rem; margin-top: 0.5rem; }
+.pestanas button {
+  flex: 1;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--suave);
+  font: inherit;
+  padding: 0.5rem 0.2rem;
+  cursor: pointer;
+}
+.pestanas button.activa { color: var(--texto); border-bottom-color: var(--acento); }
+
+main { padding: 0.6rem 0.7rem 1.2rem; }
+
+/* ---------------------------------------------------------------- filtros y avisos */
+
+.filtros { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.5rem; }
+.filtros button {
+  background: var(--panel);
+  color: var(--suave);
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+}
+.filtros button.activa { color: var(--texto); border-color: var(--acento); background: var(--resalte); }
+.filtros .suave { margin-left: auto; }
+
+details#avisos {
+  background: var(--fondo-alterno);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 0.4rem 0.6rem;
+  margin-bottom: 0.6rem;
+  color: var(--aviso);
+  font-size: 0.85rem;
+}
+details#avisos summary { cursor: pointer; }
+details#avisos ul { margin: 0.4rem 0 0.2rem; padding-left: 1.1rem; }
+
+/* ---------------------------------------------------------------- partidos */
+
+.lista { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.partido {
+  background: var(--fondo-alterno);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.partido > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.55rem 0.65rem;
+}
+.partido > summary::-webkit-details-marker { display: none; }
+
+.cabecera { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; font-size: 0.78rem; color: var(--suave); }
+.numero {
+  background: var(--resalte);
+  color: var(--texto);
+  border-radius: 6px;
+  padding: 0.05rem 0.4rem;
+  font-weight: 600;
+}
+.cabecera .fecha { margin-left: auto; }
+
+.equipos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem;
+  margin: 0.25rem 0 0.4rem;
+  font-weight: 600;
+}
+.equipos > * { min-width: 0; }
+.equipos .contra { color: var(--suave); font-weight: 400; }
+.equipos .marcador { margin-left: auto; color: var(--verde); font-weight: 600; }
+
+.barras { display: flex; gap: 0.3rem; }
+.barra {
+  flex: 1 1 0;
+  min-width: 0;
+  background: var(--panel);
+  border-radius: 7px;
+  padding: 0.28rem 0.3rem 0.32rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.barra.mejor { background: var(--resalte); }
+.barra .relleno { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--acento); }
+.barra b { display: block; font-size: 0.95rem; }
+.barra span { font-size: 0.7rem; color: var(--suave); }
+
+.propuesta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  border-radius: 8px;
+  padding: 0.25rem 0.45rem;
+}
+.propuesta.fijo { background: var(--verde-suave); color: var(--verde); }
+.propuesta.doble { background: var(--ambar-suave); color: var(--ambar); }
+.propuesta.triple { background: var(--salmon-suave); color: var(--salmon); }
+.propuesta .reparto { margin-left: auto; color: var(--texto); }
+.marcas { font-size: 0.8rem; color: var(--aviso); margin-top: 0.3rem; }
+
+/* ---------------------------------------------------------------- detalle */
+
+.detalle { border-top: 1px solid var(--borde); padding: 0.6rem 0.65rem 0.75rem; font-size: 0.85rem; }
+.detalle h3 { font-size: 0.85rem; margin: 0.6rem 0 0.25rem; color: var(--acento); }
+.detalle h3:first-child { margin-top: 0; }
+.dato { display: flex; gap: 0.5rem; padding: 0.12rem 0; }
+.dato .que { color: var(--suave); flex: 0 0 6.6rem; }
+.dato .valor { flex: 1 1 0; min-width: 0; }
+.equipo-detalle { margin-bottom: 0.5rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-top: 0.15rem; }
+.chip {
+  background: var(--panel);
+  border-radius: 6px;
+  padding: 0.08rem 0.35rem;
+  font-size: 0.78rem;
+  color: var(--suave);
+}
+.chip.baja { background: var(--salmon-suave); color: var(--salmon); }
+.chip.aviso { background: var(--ambar-suave); color: var(--aviso); }
+
+/* ---------------------------------------------------------------- aciertos */
+
+.resumen {
+  background: var(--fondo-alterno);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 0.55rem 0.65rem;
+}
+.resumen h3 { margin: 0 0 0.35rem; font-size: 0.9rem; color: var(--acento); }
+.cifras { display: flex; gap: 0.4rem; }
+.cifra { flex: 1; background: var(--panel); border-radius: 8px; padding: 0.3rem; text-align: center; }
+.cifra b { display: block; font-size: 0.95rem; }
+.cifra span { font-size: 0.7rem; color: var(--suave); }
+
+.linea {
+  background: var(--fondo-alterno);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 0.45rem 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.linea .quienes { flex: 1; min-width: 0; }
+.linea .quienes b { font-weight: 600; }
+.linea .resultado { text-align: right; font-size: 0.8rem; color: var(--suave); }
+.linea.acierta { border-left: 3px solid var(--verde); }
+.linea.falla { border-left: 3px solid var(--salmon); }
+
+.abajo { padding: 0.5rem 0.7rem 1rem; text-align: center; }

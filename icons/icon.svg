@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img"
+     aria-label="Porcentajes del Toto: balón y 1 X 2">
+  <!-- Fondo: el gris oscuro del panel (tema.FONDO). El balon y el 1 X 2 caben dentro del
+       circulo del 80 % (la zona segura de los iconos maskable): Android recorta sin comerse
+       nada. La version "any" ademas lleva las esquinas redondeadas. -->
+  <rect width="512" height="512" fill="#31353a"/>
+  <circle cx="256" cy="206" r="106" fill="#dde3ea"/>
+  <g fill="#31353a" stroke="#31353a" stroke-width="13" stroke-linecap="round">
+    <path d="M 256.0 168.0 L 292.1 194.3 L 278.3 236.7 L 233.7 236.7 L 219.9 194.3 Z" stroke="none"/>
+    <line x1="256.0" y1="168.0" x2="256.0" y2="100.0"/>
+    <line x1="292.1" y1="194.3" x2="356.8" y2="173.2"/>
+    <line x1="278.3" y1="236.7" x2="318.3" y2="291.8"/>
+    <line x1="233.7" y1="236.7" x2="193.7" y2="291.8"/>
+    <line x1="219.9" y1="194.3" x2="155.2" y2="173.2"/>
+  </g>
+  <g fill="#31353a" stroke="none">
+    <path d="M 274.4 101.6 L 303.0 141.3 L 349.6 156.2 Z"/>
+    <path d="M 361.0 191.2 L 332.1 230.7 L 332.3 279.6 Z"/>
+    <path d="M 302.5 301.3 L 256.0 286.0 L 209.5 301.3 Z"/>
+    <path d="M 179.7 279.6 L 179.9 230.7 L 151.0 191.2 Z"/>
+    <path d="M 162.4 156.2 L 209.0 141.3 L 237.6 101.6 Z"/>
+  </g>
+  <!-- 1 X 2, que es de lo que va la app: los colores del fijo, el doble y el acento -->
+  <g font-family="Segoe UI, Noto Sans, DejaVu Sans, sans-serif" font-weight="700"
+     font-size="92" text-anchor="middle">
+    <text x="152" y="404" fill="#85bd84">1</text>
+    <text x="256" y="404" fill="#dcbd71">X</text>
+    <text x="360" y="404" fill="#6fa8d1">2</text>
+  </g>
+</svg>

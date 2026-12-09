@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es" data-theme="oscuro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#31353a">
+<meta name="description" content="Los porcentajes de 1, X y 2 de la próxima jornada del Toto, calculados solo con resultados.">
+<title>Porcentajes del Toto</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="arriba">
+  <div class="marca">
+    <img src="icons/icon-192.png" alt="" width="28" height="28">
+    <div>
+      <h1>Porcentajes del Toto</h1>
+      <p id="cuando" class="suave">Cargando…</p>
+    </div>
+  </div>
+  <nav class="pestanas" role="tablist">
+    <button id="tab-jornada" role="tab" aria-selected="true" class="activa">🎫 Jornada</button>
+    <button id="tab-aciertos" role="tab" aria-selected="false">📊 Aciertos</button>
+  </nav>
+</header>
+
+<main>
+  <section id="jornada" role="tabpanel">
+    <div class="filtros">
+      <button id="solo-toto" class="activa">🎫 Solo Toto</button>
+      <button id="todos">📋 Todos</button>
+      <span id="cuenta" class="suave"></span>
+    </div>
+    <details id="avisos" hidden>
+      <summary>⚠ Avisos</summary>
+      <ul id="lista-avisos"></ul>
+    </details>
+    <div id="partidos" class="lista"></div>
+  </section>
+
+  <section id="aciertos" role="tabpanel" hidden>
+    <div id="resumenes" class="lista"></div>
+    <h2>Lo ya jugado</h2>
+    <div id="lineas" class="lista"></div>
+  </section>
+</main>
+
+<footer class="abajo suave">
+  <span id="pie"></span>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

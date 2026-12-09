@@ -1,0 +1,51 @@
+# Porcentajes del Toto — app del móvil
+
+Los porcentajes de **1, X y 2** de la próxima jornada del Toto, para mirarlos en el móvil.
+Es una web estática (HTML, CSS y JavaScript, sin dependencias) que se instala como app desde
+Chrome y funciona sin conexión con los últimos datos publicados.
+
+**Aquí no se calcula nada.** Todo lo pinta tal cual desde `datos.json`, que lo genera el panel
+de escritorio con su botón «📲 Publicar en el móvil». En `datos.json` solo va lo que se ve en
+la pantalla del panel: ni ficheros de trabajo, ni rutas, ni nada personal.
+
+## Instalarla en Android
+
+1. Abre la página en **Chrome**.
+2. Menú ⋮ → **Instalar aplicación** (o «Añadir a pantalla de inicio»).
+3. Se queda con su icono entre las demás apps y abre a pantalla completa.
+
+La primera vez necesita conexión. Luego guarda la última copia y abre igual sin red; cuando
+hay cobertura, busca datos nuevos sola y, si los hay, avisa para recargar.
+
+## Qué tiene
+
+* **🎫 Jornada** — los partidos con sus tres porcentajes, la propuesta (1, X, 2 o doble), el
+  reparto de la doble y los avisos de la jornada. Filtro **Solo Toto / Todos**.
+  Al tocar un partido se abre el detalle: en su sede y fuera, goles, puntos, forma, máximos
+  goleadores, bajas y el aviso de cansancio.
+* **📊 Aciertos** — cómo va el modelo esta temporada: favorito, fijos, dobles y triples, con
+  el resumen de todos los partidos y el de los del Toto, y las últimas jornadas ya jugadas.
+
+Arriba del todo, la fecha de los datos: hasta cuándo llega lo que estás mirando.
+
+## Qué hay en el repo
+
+| Fichero | Para qué |
+| --- | --- |
+| `index.html` | la página entera: cabecera, pestañas y listas |
+| `css/app.css` | el tema gris oscuro, pensado para pantalla de móvil |
+| `js/app.js` | lee `datos.json` y pinta; no hace cuentas |
+| `datos.json` | lo que se publica desde el PC (jornada + aciertos) |
+| `manifest.webmanifest` | nombre, colores e iconos para que se pueda instalar |
+| `sw.js` | el service worker: guarda la app para abrirla sin conexión |
+| `icons/` | el icono propio (balón y «1 X 2») en sus tamaños |
+| `.nojekyll` | que GitHub Pages sirva los ficheros tal cual |
+
+## Publicar datos nuevos
+
+En el panel de escritorio: **📲 Publicar en el móvil**. Escribe `datos.json` aquí y hace
+`commit` + `push`; GitHub Pages lo sirve en un minuto. El panel enseña abajo a la derecha
+cuándo fue la última publicación.
+
+Cuando cambie la forma de `datos.json` sube `version` (en el panel, `publicar.py`) y la
+`VERSION` de `sw.js`, para que el móvil tire la copia vieja.

@@ -1,0 +1,17 @@
+{
+  "name": "Porcentajes del Toto",
+  "short_name": "Toto 1X2",
+  "description": "Los porcentajes de 1, X y 2 de la próxima jornada, calculados solo con resultados.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#31353a",
+  "theme_color": "#31353a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
