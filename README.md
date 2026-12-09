@@ -10,9 +10,16 @@ la pantalla del panel: ni ficheros de trabajo, ni rutas, ni nada personal.
 
 ## Instalarla en Android
 
-1. Abre la página en **Chrome**.
+1. Escribe o pega la dirección **en la barra de Chrome**:
+   `https://4ng318i.github.io/porcentajes-toto-app/`
+   Si tocas el enlace desde WhatsApp, el correo o un buscador, Android puede llevarlo a la
+   app de GitHub o a Play Store: eso no es esta app. Tiene que abrirse dentro de Chrome.
 2. Menú ⋮ → **Instalar aplicación** (o «Añadir a pantalla de inicio»).
 3. Se queda con su icono entre las demás apps y abre a pantalla completa.
+
+El diálogo de instalación enseña el nombre «Porcentajes del Toto», el icono del balón y dos
+capturas de la app. Si en vez de eso sale una ficha de Play Store, el enlace se ha abierto
+fuera de Chrome.
 
 La primera vez necesita conexión. Luego guarda la última copia y abre igual sin red; cuando
 hay cobertura, busca datos nuevos sola y, si los hay, avisa para recargar.
