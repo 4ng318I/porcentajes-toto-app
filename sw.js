@@ -6,10 +6,11 @@
 // El origen 4ng318i.github.io lo comparten todos los proyectos de Pages: por eso el caché
 // lleva su propio prefijo y solo se borran los suyos.
 const PREFIJO = 'toto1x2-';
-const VERSION = 2;
+const VERSION = 3;
 const CACHE = PREFIJO + 'v' + VERSION;
 const ARCHIVOS = [
-  './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'js/app.js', 'datos.json',
+  './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'js/app.js', 'js/modelo.js',
+  'datos.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
   'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg',
   'capturas/jornada.png', 'capturas/aciertos.png'
@@ -38,10 +39,15 @@ self.addEventListener('fetch', e => {
   if (peticion.method !== 'GET') return;
   const esDatos = new URL(peticion.url).pathname.endsWith('datos.json');
 
+  // datos.json: SIEMPRE a la red y sin pasar por el cache del navegador, para que al
+  // recargar salga lo recien publicado. La copia guardada solo se usa si no hay conexion.
   if (esDatos) {
     e.respondWith(
-      fetch(peticion)
-        .then(r => { caches.open(CACHE).then(c => c.put(peticion, r.clone())); return r; })
+      fetch(new Request(peticion.url, { cache: 'no-store' }))
+        .then(r => {
+          if (r && r.ok) caches.open(CACHE).then(c => c.put(peticion, r.clone()));
+          return r;
+        })
         .catch(() => caches.match(peticion))
     );
     return;

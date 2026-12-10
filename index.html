@@ -13,6 +13,8 @@
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
+<div id="tirando" class="tirando" hidden></div>
+
 <header class="arriba">
   <div class="marca">
     <img src="icons/icon-192.png" alt="" width="28" height="28">
@@ -20,6 +22,7 @@
       <h1>Porcentajes del Toto</h1>
       <p id="cuando" class="suave">Cargando…</p>
     </div>
+    <button id="recargar" class="icono" title="Buscar datos nuevos">🔄</button>
   </div>
   <nav class="pestanas" role="tablist">
     <button id="tab-jornada" role="tab" aria-selected="true" class="activa">🎫 Jornada</button>
@@ -32,6 +35,7 @@
     <div class="filtros">
       <button id="solo-toto" class="activa">🎫 Solo Toto</button>
       <button id="todos">📋 Todos</button>
+      <button id="enviar-bajas" hidden>📤 Enviar bajas</button>
       <span id="cuenta" class="suave"></span>
     </div>
     <details id="avisos" hidden>
@@ -52,6 +56,22 @@
   <span id="pie"></span>
 </footer>
 
+<div id="aviso-flotante" class="aviso-flotante" hidden></div>
+
+<dialog id="dlg-bajas">
+  <h2 id="titulo-bajas">🩹 Bajas</h2>
+  <p class="suave">Marca los goleadores que no juegan. El porcentaje se rehace al momento,
+    con la misma cuenta que el panel del PC.</p>
+  <div id="cuerpo-bajas"></div>
+  <div id="efecto-bajas" class="efecto"></div>
+  <div class="botones-dialogo">
+    <button id="quitar-bajas">🗑 Quitar todas</button>
+    <button id="cerrar-bajas">Cerrar</button>
+    <button id="aplicar-bajas" class="principal">✔ Aplicar</button>
+  </div>
+</dialog>
+
+<script src="js/modelo.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

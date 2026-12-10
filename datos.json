@@ -1,6 +1,6 @@
 {
- "version": 1,
- "generado": "2026-12-09T21:30:27+00:00",
+ "version": 2,
+ "generado": "2026-12-10T18:50:37+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-12_2026-12-13",
  "titulo": "1. Bundesliga · jornada 13, 2. Bundesliga · jornada 15, 3. Liga · jornada 17, Premier League · jornada 15, Championship · jornada 22",
@@ -19,6 +19,34 @@
   "Premier League: 1 partido(s) salen del Spielplan porque la fuente aun no los publica: se calculan igual, pero la hora es la del boleto.",
   "LaLiga, Serie A, Ligue 1, Eredivisie: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
  ],
+ "modelo": {
+  "pesos": {
+   "A": 0.34,
+   "C": 0.3,
+   "D": 0.21,
+   "E": 0.15
+  },
+  "fuentes": [
+   "A",
+   "C",
+   "D",
+   "E"
+  ],
+  "bajas_activas": true,
+  "factor_sustitucion": 0.6,
+  "rho": 0.0,
+  "max_goles": 10,
+  "factores": [
+   1.00962,
+   1.086683,
+   0.9253
+  ],
+  "umbrales": {
+   "fijo_min_pct": 70.0,
+   "triple_max_favorito_pct": 42.0,
+   "triple_min_tercero_pct": 25.0
+  }
+ },
  "partidos": [
   {
    "n": 1,
@@ -183,6 +211,182 @@
       28.7
      ],
      "partidos": 108
+    }
+   },
+   "recalculo": {
+    "lam": [
+     2.002144,
+     1.044661
+    ],
+    "fuentes": {
+     "A": [
+      0.566035,
+      0.151515,
+      0.282449
+     ],
+     "D": [
+      0.568692,
+      0.183007,
+      0.248302
+     ],
+     "E": [
+      0.48486,
+      0.218519,
+      0.296622
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "F. Nmecha",
+       "goles": 6,
+       "parte": 0.3333,
+       "recientes": 4,
+       "parte_reciente": 0.5714
+      },
+      {
+       "nombre": "S. Guirassy",
+       "goles": 4,
+       "parte": 0.2222,
+       "recientes": 2,
+       "parte_reciente": 0.2857
+      },
+      {
+       "nombre": "Fabio Silva",
+       "goles": 3,
+       "parte": 0.1667,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "M. Beier",
+       "goles": 2,
+       "parte": 0.1111,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Daniel Svensson",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Giannis Konstantelias",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "N. Schlotterbeck",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "M. Gregoritsch",
+       "goles": 7,
+       "parte": 0.25,
+       "recientes": 3,
+       "parte_reciente": 0.2727
+      },
+      {
+       "nombre": "F. Rieder",
+       "goles": 3,
+       "parte": 0.1071,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "R. Fellhauer",
+       "goles": 3,
+       "parte": 0.1071,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Bah",
+       "goles": 2,
+       "parte": 0.0714,
+       "recientes": 2,
+       "parte_reciente": 0.1818
+      },
+      {
+       "nombre": "A. Kade",
+       "goles": 2,
+       "parte": 0.0714,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "Rodrigo Ribeiro",
+       "goles": 2,
+       "parte": 0.0714,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Simpson-Pusey",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "M. Wolf",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "Uchenna Ogundu",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "Y. Keitel",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "A. Ibrahimovic",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Alexis Claude-Maurice",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Calvin Brackelmann",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Han-Noah Massengo",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   },
@@ -350,6 +554,161 @@
      ],
      "partidos": 108
     }
+   },
+   "recalculo": {
+    "lam": [
+     2.611628,
+     0.898386
+    ],
+    "fuentes": {
+     "A": [
+      0.54537,
+      0.211111,
+      0.243519
+     ],
+     "D": [
+      0.550928,
+      0.191721,
+      0.257351
+     ],
+     "E": [
+      0.602679,
+      0.166667,
+      0.230655
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "E. Demirovic",
+       "goles": 5,
+       "parte": 0.2632,
+       "recientes": 2,
+       "parte_reciente": 0.2222
+      },
+      {
+       "nombre": "B. El Khannouss",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "G. Prömel",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "M. Mittelstädt",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "J. Vagnoman",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "D. Undav",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "Dženan Pejcinovic",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "J. Leweling",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "L. Jaquez",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "C. Führich",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Chabot",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "M. Aebischer",
+       "goles": 2,
+       "parte": 0.2,
+       "recientes": 2,
+       "parte_reciente": 0.5
+      },
+      {
+       "nombre": "J. Haberer",
+       "goles": 2,
+       "parte": 0.2,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "T. Skarke",
+       "goles": 2,
+       "parte": 0.2,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "A. Ilic",
+       "goles": 1,
+       "parte": 0.1,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "Emmanuel Latte Lath",
+       "goles": 1,
+       "parte": 0.1,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "L. Querfeld",
+       "goles": 1,
+       "parte": 0.1,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Livan Burcu",
+       "goles": 1,
+       "parte": 0.1,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -515,6 +874,175 @@
       28.7
      ],
      "partidos": 108
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.663541,
+     1.763311
+    ],
+    "fuentes": {
+     "A": [
+      0.495791,
+      0.237374,
+      0.266835
+     ],
+     "D": [
+      0.424516,
+      0.183007,
+      0.392477
+     ],
+     "E": [
+      0.428424,
+      0.185185,
+      0.38639
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "S. El Mala",
+       "goles": 5,
+       "parte": 0.3333,
+       "recientes": 3,
+       "parte_reciente": 0.375
+      },
+      {
+       "nombre": "M. Bülter",
+       "goles": 3,
+       "parte": 0.2,
+       "recientes": 3,
+       "parte_reciente": 0.375
+      },
+      {
+       "nombre": "Thijs Dallinga",
+       "goles": 2,
+       "parte": 0.1333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Moore",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "Malek El Mala",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "L. Maina",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "R. Ache",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Í. Jóhannesson",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "Romulo",
+       "goles": 6,
+       "parte": 0.1714,
+       "recientes": 3,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "C. Nkunku",
+       "goles": 6,
+       "parte": 0.1714,
+       "recientes": 2,
+       "parte_reciente": 0.1333
+      },
+      {
+       "nombre": "A. Nusa",
+       "goles": 5,
+       "parte": 0.1429,
+       "recientes": 2,
+       "parte_reciente": 0.1333
+      },
+      {
+       "nombre": "C. Baumgartner",
+       "goles": 3,
+       "parte": 0.0857,
+       "recientes": 2,
+       "parte_reciente": 0.1333
+      },
+      {
+       "nombre": "R. Reitz",
+       "goles": 3,
+       "parte": 0.0857,
+       "recientes": 2,
+       "parte_reciente": 0.1333
+      },
+      {
+       "nombre": "R. Baku",
+       "goles": 3,
+       "parte": 0.0857,
+       "recientes": 1,
+       "parte_reciente": 0.0667
+      },
+      {
+       "nombre": "T. Gomis",
+       "goles": 3,
+       "parte": 0.0857,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "E. Banzuzi",
+       "goles": 2,
+       "parte": 0.0571,
+       "recientes": 1,
+       "parte_reciente": 0.0667
+      },
+      {
+       "nombre": "B. Gruda",
+       "goles": 1,
+       "parte": 0.0286,
+       "recientes": 1,
+       "parte_reciente": 0.0667
+      },
+      {
+       "nombre": "D. Raum",
+       "goles": 1,
+       "parte": 0.0286,
+       "recientes": 1,
+       "parte_reciente": 0.0667
+      },
+      {
+       "nombre": "A. Maksimovic",
+       "goles": 1,
+       "parte": 0.0286,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "W. Orbán",
+       "goles": 1,
+       "parte": 0.0286,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   },
@@ -682,6 +1210,189 @@
      ],
      "partidos": 108
     }
+   },
+   "recalculo": {
+    "lam": [
+     2.085992,
+     1.237129
+    ],
+    "fuentes": {
+     "A": [
+      0.541246,
+      0.191919,
+      0.266835
+     ],
+     "D": [
+      0.469636,
+      0.20915,
+      0.321213
+     ],
+     "E": [
+      0.505073,
+      0.214815,
+      0.280112
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "S. Marino",
+       "goles": 5,
+       "parte": 0.3125,
+       "recientes": 3,
+       "parte_reciente": 0.3
+      },
+      {
+       "nombre": "S. Tigges",
+       "goles": 3,
+       "parte": 0.1875,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "D. Zeitler",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "Felix Götze",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "G. Vidovic",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "Jano ter Horst",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "M. Pieringer",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "R. Obermair",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "R. Philippe",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Santiago Castaneda",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "M. Krattenmacher",
+       "goles": 5,
+       "parte": 0.2273,
+       "recientes": 2,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Francis Onyeka",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 2,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Noel Futkeu",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 2,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Cole Campbell",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "F. Keidel",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "Lasse Günther",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "L. Petkov",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "N. Futkeu",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "D. Mokwa",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "David Mokwa Ntusu",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Frederik Schmahl",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Maximilian Rohr",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -848,6 +1559,133 @@
      ],
      "partidos": 108
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.904942,
+     1.834558
+    ],
+    "fuentes": {
+     "A": [
+      0.325126,
+      0.292424,
+      0.382449
+     ],
+     "D": [
+      0.383951,
+      0.16122,
+      0.454829
+     ],
+     "E": [
+      0.372963,
+      0.155556,
+      0.471481
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "J. Scally",
+       "goles": 4,
+       "parte": 0.25,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "W. Mohya",
+       "goles": 3,
+       "parte": 0.1875,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "F. Honorat",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 2,
+       "parte_reciente": 0.4
+      },
+      {
+       "nombre": "H. Bolin",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "S. Machino",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "K. Diks",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "F. Neuhaus",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Isac Lidberg",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "Younes Ebnoutalib",
+       "goles": 7,
+       "parte": 0.3889,
+       "recientes": 2,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "J. Burkardt",
+       "goles": 6,
+       "parte": 0.3333,
+       "recientes": 3,
+       "parte_reciente": 0.375
+      },
+      {
+       "nombre": "C. Uzun",
+       "goles": 2,
+       "parte": 0.1111,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "A. Knauff",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "F. Chaïbi",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "R. Onyedika",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      }
+     ]
+    }
    }
   },
   {
@@ -1013,6 +1851,154 @@
       28.7
      ],
      "partidos": 108
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.725279,
+     1.678988
+    ],
+    "fuentes": {
+     "A": [
+      0.329672,
+      0.201515,
+      0.468813
+     ],
+     "D": [
+      0.432306,
+      0.187364,
+      0.38033
+     ],
+     "E": [
+      0.415026,
+      0.177778,
+      0.407196
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "P. Tietz",
+       "goles": 8,
+       "parte": 0.3478,
+       "recientes": 3,
+       "parte_reciente": 0.4286
+      },
+      {
+       "nombre": "A. Caci",
+       "goles": 4,
+       "parte": 0.1739,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "B. Hollerbach",
+       "goles": 2,
+       "parte": 0.087,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "Lee Jae-sung",
+       "goles": 2,
+       "parte": 0.087,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "R. Königsdörffer",
+       "goles": 2,
+       "parte": 0.087,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "S. Becker",
+       "goles": 2,
+       "parte": 0.087,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Danny da Costa",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "E. Martel",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "P. Mwene",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "I. Matanovic",
+       "goles": 6,
+       "parte": 0.2727,
+       "recientes": 3,
+       "parte_reciente": 0.4286
+      },
+      {
+       "nombre": "Y. Suzuki",
+       "goles": 5,
+       "parte": 0.2273,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "M. Eggestein",
+       "goles": 4,
+       "parte": 0.1818,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "D. Scherhant",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Y. Engelhardt",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "C. Irie",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "V. Grifo",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "K. Goto",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   },
@@ -1189,6 +2175,189 @@
      ],
      "partidos": 108
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.165999,
+     1.977256
+    ],
+    "fuentes": {
+     "A": [
+      0.359428,
+      0.237374,
+      0.403199
+     ],
+     "D": [
+      0.39228,
+      0.165577,
+      0.442143
+     ],
+     "E": [
+      0.408211,
+      0.174074,
+      0.417715
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "A. Daghim",
+       "goles": 3,
+       "parte": 0.1875,
+       "recientes": 1,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "T. Lemperle",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 1,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "A. Hložek",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "A. Prass",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "B. Conté",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "F. Asllani",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "A. Kramaric",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "L. Avdullahu",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Moerstedt",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "O. Kabak",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "M. Olise",
+       "goles": 7,
+       "parte": 0.2333,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "H. Kane",
+       "goles": 4,
+       "parte": 0.1333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Luis Díaz",
+       "goles": 4,
+       "parte": 0.1333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "D. Upamecano",
+       "goles": 3,
+       "parte": 0.1,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Lennart Karl",
+       "goles": 2,
+       "parte": 0.0667,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "N. Brown",
+       "goles": 2,
+       "parte": 0.0667,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Aleksandar Pavlovic",
+       "goles": 2,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "I. Saibari",
+       "goles": 2,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Kimmich",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "K. Laimer",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "J. Musiala",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "S. Gnabry",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -1354,6 +2523,175 @@
       28.7
      ],
      "partidos": 108
+    }
+   },
+   "recalculo": {
+    "lam": [
+     2.273026,
+     1.698882
+    ],
+    "fuentes": {
+     "A": [
+      0.495791,
+      0.237374,
+      0.266835
+     ],
+     "D": [
+      0.447561,
+      0.196078,
+      0.35636
+     ],
+     "E": [
+      0.447937,
+      0.196296,
+      0.355766
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "N. Füllkrug",
+       "goles": 11,
+       "parte": 0.44,
+       "recientes": 3,
+       "parte_reciente": 0.3
+      },
+      {
+       "nombre": "E. Dinkçi",
+       "goles": 4,
+       "parte": 0.16,
+       "recientes": 3,
+       "parte_reciente": 0.3
+      },
+      {
+       "nombre": "J. Njinmah",
+       "goles": 2,
+       "parte": 0.08,
+       "recientes": 2,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "L. Reis",
+       "goles": 2,
+       "parte": 0.08,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Grüll",
+       "goles": 2,
+       "parte": 0.08,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Friedl",
+       "goles": 1,
+       "parte": 0.04,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "M.Schmetgens",
+       "goles": 1,
+       "parte": 0.04,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "D. Stalmach",
+       "goles": 1,
+       "parte": 0.04,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Weiser",
+       "goles": 1,
+       "parte": 0.04,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "P. Schick",
+       "goles": 13,
+       "parte": 0.4483,
+       "recientes": 7,
+       "parte_reciente": 0.5385
+      },
+      {
+       "nombre": "E. Fernández",
+       "goles": 3,
+       "parte": 0.1034,
+       "recientes": 2,
+       "parte_reciente": 0.1538
+      },
+      {
+       "nombre": "Ibrahim Maza",
+       "goles": 3,
+       "parte": 0.1034,
+       "recientes": 1,
+       "parte_reciente": 0.0769
+      },
+      {
+       "nombre": "A. Moreira",
+       "goles": 2,
+       "parte": 0.069,
+       "recientes": 2,
+       "parte_reciente": 0.1538
+      },
+      {
+       "nombre": "C. Kofane",
+       "goles": 2,
+       "parte": 0.069,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "A. Garcia",
+       "goles": 1,
+       "parte": 0.0345,
+       "recientes": 1,
+       "parte_reciente": 0.0769
+      },
+      {
+       "nombre": "Facundo Medina",
+       "goles": 1,
+       "parte": 0.0345,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Quansah",
+       "goles": 1,
+       "parte": 0.0345,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Diaby",
+       "goles": 1,
+       "parte": 0.0345,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Miguel Gutiérrez",
+       "goles": 1,
+       "parte": 0.0345,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "R. Andrich",
+       "goles": 1,
+       "parte": 0.0345,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   },
@@ -1521,6 +2859,175 @@
      ],
      "partidos": 126
     }
+   },
+   "recalculo": {
+    "lam": [
+     2.001855,
+     1.341728
+    ],
+    "fuentes": {
+     "A": [
+      0.517707,
+      0.239087,
+      0.243206
+     ],
+     "D": [
+      0.499177,
+      0.252715,
+      0.248108
+     ],
+     "E": [
+      0.572883,
+      0.209524,
+      0.217593
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "Ben Bobzien",
+       "goles": 3,
+       "parte": 0.1579,
+       "recientes": 2,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "N. Rapp",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "Patrice Covic",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "R. Wagner",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "Thomas Keller",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "V. Vermeij",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "J. Sterner",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Kaan Inanoglu",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "N. Hauptmann",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Niklas Hauptmann",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "S. Straudi",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "J. Butler",
+       "goles": 6,
+       "parte": 0.2857,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "Tolcay Cigerci",
+       "goles": 5,
+       "parte": 0.2381,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "Dmytro Bogdanov",
+       "goles": 3,
+       "parte": 0.1429,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "Lucas Copado",
+       "goles": 2,
+       "parte": 0.0952,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "C. Kinsombi",
+       "goles": 1,
+       "parte": 0.0476,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "Dominik Pelivan",
+       "goles": 1,
+       "parte": 0.0476,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "King Manu",
+       "goles": 1,
+       "parte": 0.0476,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Luca Erlein",
+       "goles": 1,
+       "parte": 0.0476,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Lukas Michelbrink",
+       "goles": 1,
+       "parte": 0.0476,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -1686,6 +3193,189 @@
       25.4
      ],
      "partidos": 126
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.722211,
+     1.141438
+    ],
+    "fuentes": {
+     "A": [
+      0.493386,
+      0.234127,
+      0.272487
+     ],
+     "D": [
+      0.491624,
+      0.25731,
+      0.251066
+     ],
+     "E": [
+      0.588376,
+      0.200794,
+      0.21083
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "P. Hofmann",
+       "goles": 5,
+       "parte": 0.3125,
+       "recientes": 4,
+       "parte_reciente": 0.4
+      },
+      {
+       "nombre": "C. Rasmussen",
+       "goles": 3,
+       "parte": 0.1875,
+       "recientes": 3,
+       "parte_reciente": 0.3
+      },
+      {
+       "nombre": "Koji Miyoshi",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "B. Taz",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "G. Holtmann",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "J.Steuckers",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "P. Hoffmann",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Sean Klaiber",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "T. Meyer",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "B. Zivzivadze",
+       "goles": 7,
+       "parte": 0.2917,
+       "recientes": 4,
+       "parte_reciente": 0.5
+      },
+      {
+       "nombre": "J. Schöppner",
+       "goles": 4,
+       "parte": 0.1667,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "P. Mainka",
+       "goles": 2,
+       "parte": 0.0833,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "O. Mhamdi",
+       "goles": 2,
+       "parte": 0.0833,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "A. Vogt",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "T. Siersleben",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "Friedrich Müller",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Föhrenbach",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Niehues",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Breunig",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Costly",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Pieringer",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "P. Hennrich",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   },
@@ -1855,6 +3545,161 @@
      ],
      "partidos": 126
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.412286,
+     1.826068
+    ],
+    "fuentes": {
+     "A": [
+      0.385131,
+      0.329996,
+      0.284873
+     ],
+     "D": [
+      0.424043,
+      0.215957,
+      0.36
+     ],
+     "E": [
+      0.439428,
+      0.226984,
+      0.333588
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "F. Klaus",
+       "goles": 7,
+       "parte": 0.4118,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Omar Sillah",
+       "goles": 3,
+       "parte": 0.1765,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "O. Pohlmann",
+       "goles": 2,
+       "parte": 0.1176,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Aaron Keller",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "D. Srbeny",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "F. Ademi",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Fousseny Doumbia",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Heuer",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "F. Reese",
+       "goles": 6,
+       "parte": 0.2069,
+       "recientes": 2,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "R. Glatzel",
+       "goles": 6,
+       "parte": 0.2069,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "M. Damar",
+       "goles": 4,
+       "parte": 0.1379,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "A. Bernhardsson",
+       "goles": 4,
+       "parte": 0.1379,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "A. Besio",
+       "goles": 2,
+       "parte": 0.069,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "H. Wahl",
+       "goles": 2,
+       "parte": 0.069,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Vinicius Souza",
+       "goles": 2,
+       "parte": 0.069,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Fraser Hornby",
+       "goles": 1,
+       "parte": 0.0345,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "K. Shiogai",
+       "goles": 1,
+       "parte": 0.0345,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "M. Svanberg",
+       "goles": 1,
+       "parte": 0.0345,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -2023,6 +3868,182 @@
      ],
      "partidos": 126
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.302339,
+     1.120622
+    ],
+    "fuentes": {
+     "A": [
+      0.368386,
+      0.359127,
+      0.272487
+     ],
+     "D": [
+      0.449346,
+      0.234336,
+      0.316319
+     ],
+     "E": [
+      0.445349,
+      0.231349,
+      0.323302
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "R. Meißner",
+       "goles": 4,
+       "parte": 0.2857,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "D. Kyereh",
+       "goles": 2,
+       "parte": 0.1429,
+       "recientes": 1,
+       "parte_reciente": 1.0
+      },
+      {
+       "nombre": "I. Badjie",
+       "goles": 2,
+       "parte": 0.1429,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "B. Jacobsen",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "D. Kopacz",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Daniel Kofi Kyereh",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Gómez",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "N. Wiemann",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "R. Fabinski",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "A. Ceesay",
+       "goles": 5,
+       "parte": 0.2941,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "M. Kaars",
+       "goles": 2,
+       "parte": 0.1176,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "A.Pyrka",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "D. Nemeth",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "E. Smith",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Niang",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "T. Ando",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "J. Chima Fujita",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "L. Ritzka",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Mathisen",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "T. Hara",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Taichi Hara",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -2163,6 +4184,33 @@
      ],
      "partidos": 140
     }
+   },
+   "recalculo": {
+    "lam": [
+     2.386174,
+     1.413509
+    ],
+    "fuentes": {
+     "A": [
+      0.573728,
+      0.172348,
+      0.253923
+     ],
+     "D": [
+      0.462626,
+      0.273684,
+      0.263689
+     ],
+     "E": [
+      0.429115,
+      0.295,
+      0.275885
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
+    }
    }
   },
   {
@@ -2302,6 +4350,33 @@
       29.4
      ],
      "partidos": 228
+    }
+   },
+   "recalculo": {
+    "lam": [
+     0.89971,
+     1.535998
+    ],
+    "fuentes": {
+     "A": [
+      0.299499,
+      0.238409,
+      0.462093
+     ],
+     "D": [
+      0.338575,
+      0.185794,
+      0.47563
+     ],
+     "E": [
+      0.321535,
+      0.173904,
+      0.504562
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
     }
    }
   },
@@ -2445,6 +4520,33 @@
      ],
      "partidos": 228
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.190233,
+     1.1979
+    ],
+    "fuentes": {
+     "A": [
+      0.299499,
+      0.309837,
+      0.390664
+     ],
+     "D": [
+      0.410016,
+      0.241533,
+      0.348451
+     ],
+     "E": [
+      0.52545,
+      0.218494,
+      0.256056
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
+    }
    }
   },
   {
@@ -2587,6 +4689,33 @@
      ],
      "partidos": 228
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.086247,
+     1.242581
+    ],
+    "fuentes": {
+     "A": [
+      0.335213,
+      0.309837,
+      0.35495
+     ],
+     "D": [
+      0.387748,
+      0.222953,
+      0.389299
+     ],
+     "E": [
+      0.542016,
+      0.209576,
+      0.248408
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
+    }
    }
   },
   {
@@ -2726,6 +4855,33 @@
       29.4
      ],
      "partidos": 228
+    }
+   },
+   "recalculo": {
+    "lam": [
+     2.498356,
+     0.955299
+    ],
+    "fuentes": {
+     "A": [
+      0.620927,
+      0.202694,
+      0.176378
+     ],
+     "D": [
+      0.573008,
+      0.193226,
+      0.233766
+     ],
+     "E": [
+      0.469345,
+      0.249708,
+      0.280948
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
     }
    }
   },
@@ -2893,6 +5049,217 @@
      ],
      "partidos": 126
     }
+   },
+   "recalculo": {
+    "lam": [
+     2.467444,
+     1.323536
+    ],
+    "fuentes": {
+     "A": [
+      0.506343,
+      0.204996,
+      0.28866
+     ],
+     "D": [
+      0.522167,
+      0.238931,
+      0.238902
+     ],
+     "E": [
+      0.60407,
+      0.192063,
+      0.203866
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "E. Iyoha",
+       "goles": 8,
+       "parte": 0.25,
+       "recientes": 2,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "M. Zukowski",
+       "goles": 7,
+       "parte": 0.2188,
+       "recientes": 2,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Anselmo García MacNulty",
+       "goles": 2,
+       "parte": 0.0625,
+       "recientes": 2,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "R. Simic",
+       "goles": 2,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.0833
+      },
+      {
+       "nombre": "A. Nollenberg",
+       "goles": 2,
+       "parte": 0.0625,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "B. Atik",
+       "goles": 1,
+       "parte": 0.0312,
+       "recientes": 1,
+       "parte_reciente": 0.0833
+      },
+      {
+       "nombre": "Chavez",
+       "goles": 1,
+       "parte": 0.0312,
+       "recientes": 1,
+       "parte_reciente": 0.0833
+      },
+      {
+       "nombre": "Felipe Chávez",
+       "goles": 1,
+       "parte": 0.0312,
+       "recientes": 1,
+       "parte_reciente": 0.0833
+      },
+      {
+       "nombre": "H. Bockhorn",
+       "goles": 1,
+       "parte": 0.0312,
+       "recientes": 1,
+       "parte_reciente": 0.0833
+      },
+      {
+       "nombre": "T. Müller",
+       "goles": 1,
+       "parte": 0.0312,
+       "recientes": 1,
+       "parte_reciente": 0.0833
+      },
+      {
+       "nombre": "Alexander Nollenberger",
+       "goles": 1,
+       "parte": 0.0312,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "F. Michel",
+       "goles": 1,
+       "parte": 0.0312,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "García MacNulty",
+       "goles": 1,
+       "parte": 0.0312,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Leon Mergner",
+       "goles": 1,
+       "parte": 0.0312,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "Mohamed Alì Zoma",
+       "goles": 7,
+       "parte": 0.25,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "P. Scobel",
+       "goles": 6,
+       "parte": 0.2143,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "J. Justvan",
+       "goles": 4,
+       "parte": 0.1429,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "Adam Markhiyev",
+       "goles": 3,
+       "parte": 0.1071,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "F. Otto",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "M. Costly",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "Marc Kornwachs Barjuan",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "S. Haugen",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "William Bøving",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "I. Masouras",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Styopa Mkrtchyan",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Tim Janisch",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -3059,6 +5426,175 @@
      ],
      "partidos": 126
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.244046,
+     0.88338
+    ],
+    "fuentes": {
+     "A": [
+      0.410053,
+      0.31746,
+      0.272487
+     ],
+     "D": [
+      0.449346,
+      0.234336,
+      0.316319
+     ],
+     "E": [
+      0.535025,
+      0.231349,
+      0.233626
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "Joel Grodowski",
+       "goles": 7,
+       "parte": 0.3889,
+       "recientes": 2,
+       "parte_reciente": 0.4
+      },
+      {
+       "nombre": "M. Wörl",
+       "goles": 2,
+       "parte": 0.1111,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Henri Koudossou",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Isaiah Young",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "M. Großer",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Benjamin Boakye",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Felix Hagmann",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Rochelt",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Jannik Rochelt",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Bauer",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Mehlem",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "Thierry Tazemeta",
+       "goles": 3,
+       "parte": 0.2,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Erencan Yardimci",
+       "goles": 3,
+       "parte": 0.2,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Paul Joly",
+       "goles": 2,
+       "parte": 0.1333,
+       "recientes": 2,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "Mário Sauer",
+       "goles": 2,
+       "parte": 0.1333,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "A. Murphy",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "M. Ritter",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "M. Berisha",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Miloš Lukovic",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Semih Sahin",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -3224,6 +5760,210 @@
       32.5
      ],
      "partidos": 160
+    }
+   },
+   "recalculo": {
+    "lam": [
+     2.584503,
+     1.00742
+    ],
+    "fuentes": {
+     "A": [
+      0.5625,
+      0.197115,
+      0.240385
+     ],
+     "D": [
+      0.598174,
+      0.151786,
+      0.25004
+     ],
+     "E": [
+      0.656452,
+      0.1275,
+      0.216048
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "D. Otto",
+       "goles": 10,
+       "parte": 0.2564,
+       "recientes": 5,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "L. Wolf",
+       "goles": 5,
+       "parte": 0.1282,
+       "recientes": 4,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "N. Castelle",
+       "goles": 5,
+       "parte": 0.1282,
+       "recientes": 2,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "T. Duman",
+       "goles": 3,
+       "parte": 0.0769,
+       "recientes": 1,
+       "parte_reciente": 0.05
+      },
+      {
+       "nombre": "N. Swider",
+       "goles": 2,
+       "parte": 0.0513,
+       "recientes": 2,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "P. Fallmann",
+       "goles": 2,
+       "parte": 0.0513,
+       "recientes": 2,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "K. Jakob",
+       "goles": 2,
+       "parte": 0.0513,
+       "recientes": 1,
+       "parte_reciente": 0.05
+      },
+      {
+       "nombre": "T. Kloss",
+       "goles": 2,
+       "parte": 0.0513,
+       "recientes": 1,
+       "parte_reciente": 0.05
+      },
+      {
+       "nombre": "Noah Maboulou",
+       "goles": 2,
+       "parte": 0.0513,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Amann",
+       "goles": 1,
+       "parte": 0.0256,
+       "recientes": 1,
+       "parte_reciente": 0.05
+      },
+      {
+       "nombre": "Tobias Eisenhuth",
+       "goles": 1,
+       "parte": 0.0256,
+       "recientes": 1,
+       "parte_reciente": 0.05
+      },
+      {
+       "nombre": "Alexander Prokopenko",
+       "goles": 1,
+       "parte": 0.0256,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Lucas Wolf",
+       "goles": 1,
+       "parte": 0.0256,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Niklas Castelle",
+       "goles": 1,
+       "parte": 0.0256,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "F. Gerezgiher",
+       "goles": 3,
+       "parte": 0.2,
+       "recientes": 3,
+       "parte_reciente": 0.4286
+      },
+      {
+       "nombre": "Eric Hottmann",
+       "goles": 2,
+       "parte": 0.1333,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "J. Hendrix",
+       "goles": 2,
+       "parte": 0.1333,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "Erik Wekesser",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "H. Anhari",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "A. Müller",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "A. Slimani",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "A.Müller",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Paulina",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Schleusener",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "T. Oberdorf",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   },
@@ -3403,6 +6143,119 @@
      ],
      "partidos": 108
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.443182,
+     0.773998
+    ],
+    "fuentes": {
+     "A": [
+      0.566035,
+      0.201515,
+      0.232449
+     ],
+     "D": [
+      0.568692,
+      0.183007,
+      0.248302
+     ],
+     "E": [
+      0.594897,
+      0.17037,
+      0.234733
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "M. Muheim",
+       "goles": 3,
+       "parte": 0.25,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "N. Capaldo",
+       "goles": 2,
+       "parte": 0.1667,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "T. Moffi",
+       "goles": 2,
+       "parte": 0.1667,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Poulsen, Yussuf",
+       "goles": 2,
+       "parte": 0.1667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "A. Grønbæk",
+       "goles": 1,
+       "parte": 0.0833,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Fábio Vieira",
+       "goles": 1,
+       "parte": 0.0833,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Shafiq Nandja",
+       "goles": 1,
+       "parte": 0.0833,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "A. Aouchiche",
+       "goles": 2,
+       "parte": 0.3333,
+       "recientes": 1,
+       "parte_reciente": 0.5
+      },
+      {
+       "nombre": "J. Adamu",
+       "goles": 1,
+       "parte": 0.1667,
+       "recientes": 1,
+       "parte_reciente": 0.5
+      },
+      {
+       "nombre": "K. Karaman",
+       "goles": 1,
+       "parte": 0.1667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Wöber",
+       "goles": 1,
+       "parte": 0.1667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "R. Gosens",
+       "goles": 1,
+       "parte": 0.1667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -3566,6 +6419,175 @@
       25.4
      ],
      "partidos": 126
+    }
+   },
+   "recalculo": {
+    "lam": [
+     3.006061,
+     0.613867
+    ],
+    "fuentes": {
+     "A": [
+      0.765512,
+      0.119048,
+      0.11544
+     ],
+     "D": [
+      0.670596,
+      0.156224,
+      0.17318
+     ],
+     "E": [
+      0.627986,
+      0.178968,
+      0.193045
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "J. Brekalo",
+       "goles": 8,
+       "parte": 0.2286,
+       "recientes": 3,
+       "parte_reciente": 0.1875
+      },
+      {
+       "nombre": "S. Grønning",
+       "goles": 5,
+       "parte": 0.1429,
+       "recientes": 4,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "Oluwaseun Victor Adewumi",
+       "goles": 5,
+       "parte": 0.1429,
+       "recientes": 2,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "Jón Dagur Thorsteinsson",
+       "goles": 4,
+       "parte": 0.1143,
+       "recientes": 1,
+       "parte_reciente": 0.0625
+      },
+      {
+       "nombre": "D. Zeefuik",
+       "goles": 3,
+       "parte": 0.0857,
+       "recientes": 2,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "P. Seguin",
+       "goles": 2,
+       "parte": 0.0571,
+       "recientes": 1,
+       "parte_reciente": 0.0625
+      },
+      {
+       "nombre": "Sebastian Grönning",
+       "goles": 2,
+       "parte": 0.0571,
+       "recientes": 1,
+       "parte_reciente": 0.0625
+      },
+      {
+       "nombre": "G. Nilsson",
+       "goles": 1,
+       "parte": 0.0286,
+       "recientes": 1,
+       "parte_reciente": 0.0625
+      },
+      {
+       "nombre": "O. Adewumi",
+       "goles": 1,
+       "parte": 0.0286,
+       "recientes": 1,
+       "parte_reciente": 0.0625
+      },
+      {
+       "nombre": "K. Sessa",
+       "goles": 1,
+       "parte": 0.0286,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Winkler",
+       "goles": 1,
+       "parte": 0.0286,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Mads Pedersen",
+       "goles": 1,
+       "parte": 0.0286,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Ruprecht",
+       "goles": 1,
+       "parte": 0.0286,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "A. Vukotic",
+       "goles": 3,
+       "parte": 0.2308,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "L.Kehl",
+       "goles": 2,
+       "parte": 0.1538,
+       "recientes": 2,
+       "parte_reciente": 0.4
+      },
+      {
+       "nombre": "M. Smit",
+       "goles": 2,
+       "parte": 0.1538,
+       "recientes": 2,
+       "parte_reciente": 0.4
+      },
+      {
+       "nombre": "Ho-jae Lee",
+       "goles": 2,
+       "parte": 0.1538,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Milan Smit",
+       "goles": 2,
+       "parte": 0.1538,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Noah Weißhaupt",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Y. Lührs",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   },
@@ -3733,6 +6755,168 @@
      ],
      "partidos": 126
     }
+   },
+   "recalculo": {
+    "lam": [
+     2.118441,
+     0.987958
+    ],
+    "fuentes": {
+     "A": [
+      0.47604,
+      0.329996,
+      0.193963
+     ],
+     "D": [
+      0.506785,
+      0.24812,
+      0.245095
+     ],
+     "E": [
+      0.512911,
+      0.244444,
+      0.242644
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "Y. Sturm",
+       "goles": 4,
+       "parte": 0.2222,
+       "recientes": 1,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "J. Urbich",
+       "goles": 4,
+       "parte": 0.2222,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Mehmet Can Aydin",
+       "goles": 2,
+       "parte": 0.1111,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Aaron Opoku",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "Robin Heusser",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "A. Opoku",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "F. Flick",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "K. Ehlers",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Max Marie",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Maximilian Entrup",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Samuele Di Benedetto",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "M. Wanitzek",
+       "goles": 3,
+       "parte": 0.2,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "Shio Fukuda",
+       "goles": 3,
+       "parte": 0.2,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "T. Civeja",
+       "goles": 2,
+       "parte": 0.1333,
+       "recientes": 2,
+       "parte_reciente": 0.5
+      },
+      {
+       "nombre": "Kevin Wiethaup",
+       "goles": 2,
+       "parte": 0.1333,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "M. Broschinski",
+       "goles": 2,
+       "parte": 0.1333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "C. Kobald",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Deniz Ofli",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "R. Pedrosa",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -3898,6 +7082,168 @@
       25.4
      ],
      "partidos": 126
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.450662,
+     0.962461
+    ],
+    "fuentes": {
+     "A": [
+      0.45172,
+      0.31746,
+      0.23082
+     ],
+     "D": [
+      0.455407,
+      0.238931,
+      0.305662
+     ],
+     "E": [
+      0.433411,
+      0.222619,
+      0.34397
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "Phil Harres",
+       "goles": 5,
+       "parte": 0.3333,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "J. Therkelsen",
+       "goles": 3,
+       "parte": 0.2,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "G. Balzi",
+       "goles": 2,
+       "parte": 0.1333,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Hiroki Sekine",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Lasse Rosenboom",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Adrián Kaprálik",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Giorgi Kvilitaia",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "P. Harres",
+       "goles": 1,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "S. Teitur Thórdarson",
+       "goles": 4,
+       "parte": 0.2222,
+       "recientes": 3,
+       "parte_reciente": 0.3
+      },
+      {
+       "nombre": "L. Gindorf",
+       "goles": 3,
+       "parte": 0.1667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Husseyn Chakroun",
+       "goles": 2,
+       "parte": 0.1111,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "M. Hartel",
+       "goles": 2,
+       "parte": 0.1111,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "Ime Okon",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "J. Hugonet",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "L.Weinkauf",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "Mustapha Bundu",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "W. Taibi",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "M. Neubauer",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Marcel Hartel",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   },
@@ -4065,6 +7411,168 @@
      ],
      "partidos": 160
     }
+   },
+   "recalculo": {
+    "lam": [
+     2.645384,
+     1.465657
+    ],
+    "fuentes": {
+     "A": [
+      0.524038,
+      0.158654,
+      0.317308
+     ],
+     "D": [
+      0.506134,
+      0.192262,
+      0.301604
+     ],
+     "E": [
+      0.470021,
+      0.208958,
+      0.321021
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "K. Brünker",
+       "goles": 6,
+       "parte": 0.25,
+       "recientes": 2,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "F. Pick",
+       "goles": 5,
+       "parte": 0.2083,
+       "recientes": 3,
+       "parte_reciente": 0.375
+      },
+      {
+       "nombre": "S. Voet",
+       "goles": 2,
+       "parte": 0.0833,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "A. Staff",
+       "goles": 2,
+       "parte": 0.0833,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "K. Owusu",
+       "goles": 2,
+       "parte": 0.0833,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "G. Gürpüz",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "M. Cvjetinovic",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "C. Kühlwetter",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Gürbüz",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Kai Brünker",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "L. Seung-Joon",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Mladen Cvjetinovic",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "Ivan Franjic",
+       "goles": 3,
+       "parte": 0.1875,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "Xaver Kiefersauer",
+       "goles": 3,
+       "parte": 0.1875,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "Tarsis Bonga",
+       "goles": 3,
+       "parte": 0.1875,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "T. Bonga",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 2,
+       "parte_reciente": 0.2857
+      },
+      {
+       "nombre": "Liam Omore",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "T. Kraus",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "E. Muteba",
+       "goles": 1,
+       "parte": 0.0625,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      }
+     ]
+    }
    }
   },
   {
@@ -4230,6 +7738,203 @@
       32.5
      ],
      "partidos": 160
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.507015,
+     1.29666
+    ],
+    "fuentes": {
+     "A": [
+      0.524038,
+      0.120192,
+      0.355769
+     ],
+     "D": [
+      0.451654,
+      0.205754,
+      0.342592
+     ],
+     "E": [
+      0.492877,
+      0.198333,
+      0.30879
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "M. Janssen",
+       "goles": 4,
+       "parte": 0.2105,
+       "recientes": 2,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "S. Telalovic",
+       "goles": 4,
+       "parte": 0.2105,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "D. Abiama",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 2,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "J. Hofmann",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 2,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "Janne Sietan",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "Jaka Potocnik",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "Ben Hüning",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Ríos-Alonso",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Jaka Cuber Potocnik",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "L. Brumme",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "L. Lobinger",
+       "goles": 9,
+       "parte": 0.3,
+       "recientes": 4,
+       "parte_reciente": 0.3636
+      },
+      {
+       "nombre": "D. Kother",
+       "goles": 5,
+       "parte": 0.1667,
+       "recientes": 4,
+       "parte_reciente": 0.3636
+      },
+      {
+       "nombre": "P. Remmert",
+       "goles": 3,
+       "parte": 0.1,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Schlicke",
+       "goles": 2,
+       "parte": 0.0667,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "F. Krüger",
+       "goles": 2,
+       "parte": 0.0667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Aljaž Casar",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "J. Bitter",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "C. Noß",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "C. Viet",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Conor Noss",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Florian Krüger",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Patrick Sussek",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Rasim Bulic",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "T. Fleckstein",
+       "goles": 1,
+       "parte": 0.0333,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   },
@@ -4397,6 +8102,203 @@
      ],
      "partidos": 160
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.991865,
+     1.29626
+    ],
+    "fuentes": {
+     "A": [
+      0.370192,
+      0.274038,
+      0.355769
+     ],
+     "D": [
+      0.469662,
+      0.209127,
+      0.321211
+     ],
+     "E": [
+      0.485209,
+      0.201875,
+      0.312916
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "L. Schleimer",
+       "goles": 3,
+       "parte": 0.1364,
+       "recientes": 2,
+       "parte_reciente": 0.2857
+      },
+      {
+       "nombre": "G. Fechner",
+       "goles": 3,
+       "parte": 0.1364,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Müller",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "R. Massimo",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "F. Hübner",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "R. Kalem",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "R. Paula",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Hübner",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "J. Janitzek",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "T. Gözüsirin",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "Fabian Greilinger",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Flotho",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Massimo",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "Tim van der Leij",
+       "goles": 6,
+       "parte": 0.2727,
+       "recientes": 4,
+       "parte_reciente": 0.4444
+      },
+      {
+       "nombre": "J. Malanga",
+       "goles": 3,
+       "parte": 0.1364,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "L. Penna",
+       "goles": 3,
+       "parte": 0.1364,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Alexander Groiß",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "Oliver Rölke",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "D. Zagadou",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "J. Diehl",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "N. Sessa",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1111
+      },
+      {
+       "nombre": "Daphina Redzepi",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Herwerth",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "O. Stange",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -4563,6 +8465,168 @@
      ],
      "partidos": 160
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.287516,
+     2.312481
+    ],
+    "fuentes": {
+     "A": [
+      0.447115,
+      0.197115,
+      0.355769
+     ],
+     "D": [
+      0.375021,
+      0.161905,
+      0.463075
+     ],
+     "E": [
+      0.300125,
+      0.123958,
+      0.575916
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "A. Guiddir",
+       "goles": 3,
+       "parte": 0.2308,
+       "recientes": 2,
+       "parte_reciente": 0.6667
+      },
+      {
+       "nombre": "K. Wriedt",
+       "goles": 2,
+       "parte": 0.1538,
+       "recientes": 1,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "J.Berger",
+       "goles": 2,
+       "parte": 0.1538,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Eric Voufack",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "F. Medina",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Jesse Tugbenyo",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "K. Okyere Wriedt",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "K. Schumacher",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Tauer",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "Yasin Zor",
+       "goles": 9,
+       "parte": 0.375,
+       "recientes": 3,
+       "parte_reciente": 0.4286
+      },
+      {
+       "nombre": "B. Makanda",
+       "goles": 3,
+       "parte": 0.125,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "K. Gjasula",
+       "goles": 3,
+       "parte": 0.125,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "J. Dedic",
+       "goles": 2,
+       "parte": 0.0833,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "T. Poller",
+       "goles": 2,
+       "parte": 0.0833,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Fields",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "Sean Dulic",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "Dedic",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "L.Stergiou",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Tristan Wagner",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -4728,6 +8792,210 @@
       32.5
      ],
      "partidos": 160
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.724886,
+     1.574692
+    ],
+    "fuentes": {
+     "A": [
+      0.447115,
+      0.274038,
+      0.278846
+     ],
+     "D": [
+      0.476868,
+      0.205754,
+      0.317378
+     ],
+     "E": [
+      0.40275,
+      0.177083,
+      0.420166
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "T. Boyd",
+       "goles": 5,
+       "parte": 0.2174,
+       "recientes": 2,
+       "parte_reciente": 0.4
+      },
+      {
+       "nombre": "J. Ulbricht",
+       "goles": 3,
+       "parte": 0.1304,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Gonçalo Gregório",
+       "goles": 2,
+       "parte": 0.087,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "L. Bierschenk",
+       "goles": 2,
+       "parte": 0.087,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "N. Muteba N'Tumba",
+       "goles": 2,
+       "parte": 0.087,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Thalhammer",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Noah Sarenren Bazee",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "J. Rieckmann",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Julian Ulbricht",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "O. Keumo",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "O. Ogbemudia",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Sébastien Thill",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Tobias Ulbricht",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "V. Thill",
+       "goles": 1,
+       "parte": 0.0435,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "L. Hermes",
+       "goles": 7,
+       "parte": 0.3182,
+       "recientes": 4,
+       "parte_reciente": 0.5714
+      },
+      {
+       "nombre": "Adrian Fein",
+       "goles": 3,
+       "parte": 0.1364,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Boujellab",
+       "goles": 3,
+       "parte": 0.1364,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Hermes",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "B. Bauer",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "L. Mühl",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "S. Stolze",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "D. Philipp",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Hingerl",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "O. Schönfelder",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "P. Hobsch",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   },
@@ -4897,6 +9165,168 @@
      ],
      "partidos": 160
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.384199,
+     1.368149
+    ],
+    "fuentes": {
+     "A": [
+      0.408654,
+      0.3125,
+      0.278846
+     ],
+     "D": [
+      0.451654,
+      0.205754,
+      0.342592
+     ],
+     "E": [
+      0.415255,
+      0.184167,
+      0.400578
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "Montell Ndikom",
+       "goles": 5,
+       "parte": 0.2632,
+       "recientes": 1,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "F. Higl",
+       "goles": 4,
+       "parte": 0.2105,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Schulz",
+       "goles": 3,
+       "parte": 0.1579,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "A. Tikvic",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 2,
+       "parte_reciente": 0.6667
+      },
+      {
+       "nombre": "C. Makridis",
+       "goles": 2,
+       "parte": 0.1053,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Mees",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "R. Johansson",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Zeller",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "T. Deters",
+       "goles": 3,
+       "parte": 0.1765,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "Stefan Rankic",
+       "goles": 3,
+       "parte": 0.1765,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Ehlers",
+       "goles": 2,
+       "parte": 0.1176,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "O. Schmitt",
+       "goles": 2,
+       "parte": 0.1176,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Goldenstein",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "K. Ghawilu",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "L. Sprekelmayer",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "Cyrill Akono",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "L. Prasse",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "N. Nadj",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Nikell Touglo",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -5062,6 +9492,182 @@
       32.5
      ],
      "partidos": 160
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.163168,
+     1.942946
+    ],
+    "fuentes": {
+     "A": [
+      0.425681,
+      0.165264,
+      0.409054
+     ],
+     "D": [
+      0.381293,
+      0.165278,
+      0.453429
+     ],
+     "E": [
+      0.336067,
+      0.141667,
+      0.522266
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "F. Eisele",
+       "goles": 3,
+       "parte": 0.2143,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Loris Maier",
+       "goles": 3,
+       "parte": 0.2143,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Luca Molinari",
+       "goles": 2,
+       "parte": 0.1429,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "L. Öztunali",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Lorch",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "M. Kunde",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Marius Uhl",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Fabian Eisele",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "T. Rossmann",
+       "goles": 1,
+       "parte": 0.0714,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "M. Schroers",
+       "goles": 10,
+       "parte": 0.3571,
+       "recientes": 7,
+       "parte_reciente": 0.6364
+      },
+      {
+       "nombre": "L. Scepanik",
+       "goles": 6,
+       "parte": 0.2143,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Louis Köster",
+       "goles": 3,
+       "parte": 0.1071,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "D. Leonard",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "G. Ermolaev",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "Joel Miguel Da Silva Kiala",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "K. Izekor",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 1,
+       "parte_reciente": 0.0909
+      },
+      {
+       "nombre": "D. Starodid",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "D. Wiebe",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "F. Ademi",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Loune",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "P. Bagalianis",
+       "goles": 1,
+       "parte": 0.0357,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   },
@@ -5229,6 +9835,154 @@
      ],
      "partidos": 160
     }
+   },
+   "recalculo": {
+    "lam": [
+     1.382667,
+     0.990849
+    ],
+    "fuentes": {
+     "A": [
+      0.485577,
+      0.197115,
+      0.317308
+     ],
+     "D": [
+      0.528547,
+      0.182143,
+      0.28931
+     ],
+     "E": [
+      0.477591,
+      0.205417,
+      0.316993
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "O. Ugondu",
+       "goles": 5,
+       "parte": 0.2941,
+       "recientes": 2,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "F. Carlsen",
+       "goles": 2,
+       "parte": 0.1176,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "D. Kaygin",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "K. Bennetts",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "S. Lorenz",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "D. Sekulovic",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "E. Gül",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Scholz",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "L. Lokotch",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Lokotsch",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Plath",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "V. Šapina",
+       "goles": 1,
+       "parte": 0.0588,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "R. Aigbekaen",
+       "goles": 6,
+       "parte": 0.6,
+       "recientes": 4,
+       "parte_reciente": 0.6667
+      },
+      {
+       "nombre": "S. Najar",
+       "goles": 1,
+       "parte": 0.1,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "T. Geerkens",
+       "goles": 1,
+       "parte": 0.1,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Hamadi Al Ghaddioui",
+       "goles": 1,
+       "parte": 0.1,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "T. Bornemann",
+       "goles": 1,
+       "parte": 0.1,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
+    }
    }
   },
   {
@@ -5394,6 +10148,203 @@
       32.5
      ],
      "partidos": 160
+    }
+   },
+   "recalculo": {
+    "lam": [
+     2.037909,
+     1.146076
+    ],
+    "fuentes": {
+     "A": [
+      0.464143,
+      0.325521,
+      0.210337
+     ],
+     "D": [
+      0.528547,
+      0.182143,
+      0.28931
+     ],
+     "E": [
+      0.572228,
+      0.162917,
+      0.264855
+     ]
+    },
+    "goleadores": {
+     "local": [
+      {
+       "nombre": "A. Voglsammer",
+       "goles": 5,
+       "parte": 0.2083,
+       "recientes": 2,
+       "parte_reciente": 0.25
+      },
+      {
+       "nombre": "K. Fatkic",
+       "goles": 4,
+       "parte": 0.1667,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "Bernie Lennemann",
+       "goles": 2,
+       "parte": 0.0833,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Dajaku",
+       "goles": 2,
+       "parte": 0.0833,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "F. Carstens",
+       "goles": 2,
+       "parte": 0.0833,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "D. Kopacz",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "F. Pfanne",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "Jonas Dirkner",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "L. Dajaku",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "Maximilian Krauß",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "Andreas Voglsammer",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Benno Dietze",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "L. Wallner",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Schuster",
+       "goles": 1,
+       "parte": 0.0417,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ],
+     "visitante": [
+      {
+       "nombre": "A. Leipold",
+       "goles": 2,
+       "parte": 0.1538,
+       "recientes": 1,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "A. Mesanovic",
+       "goles": 2,
+       "parte": 0.1538,
+       "recientes": 1,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "D. Waidner",
+       "goles": 2,
+       "parte": 0.1538,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "M. Kaube",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 1,
+       "parte_reciente": 0.3333
+      },
+      {
+       "nombre": "A. Farouk",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "F. Vogler",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "F. Wessig",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Janne Berner",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "T. Heike",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Tim Heike",
+       "goles": 1,
+       "parte": 0.0769,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      }
+     ]
     }
    }
   }

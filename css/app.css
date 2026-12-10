@@ -7,15 +7,17 @@
   --borde: #4e555e;
   --texto: #dde3ea;
   --suave: #a7b0ba;
-  --acento: #6fa8d1;
-  --verde: #85bd84;
-  --ambar: #dcbd71;
-  --salmon: #d79585;
-  --aviso: #e0a95f;
-  --verde-suave: #394a3c;
-  --ambar-suave: #4a4536;
-  --salmon-suave: #4a3c37;
-  --resalte: #3d4a58;
+  /* Colores vivos: en el movil, y con sol encima, los apagados del panel no se
+     distinguian. El verde y el rojo tienen que verse de un vistazo y de lejos. */
+  --acento: #58b6ff;
+  --verde: #4ddb7c;
+  --ambar: #ffc43d;
+  --salmon: #ff6b61;
+  --aviso: #ff9f33;
+  --verde-suave: #163a26;
+  --ambar-suave: #46360f;
+  --salmon-suave: #4a211e;
+  --resalte: #2f4a63;
 }
 
 * { box-sizing: border-box; }
@@ -157,9 +159,9 @@ details#avisos ul { margin: 0.4rem 0 0.2rem; padding-left: 1.1rem; }
   border-radius: 8px;
   padding: 0.25rem 0.45rem;
 }
-.propuesta.fijo { background: var(--verde-suave); color: var(--verde); }
-.propuesta.doble { background: var(--ambar-suave); color: var(--ambar); }
-.propuesta.triple { background: var(--salmon-suave); color: var(--salmon); }
+.propuesta.fijo { background: var(--verde-suave); color: var(--verde); border: 1px solid var(--verde); }
+.propuesta.doble { background: var(--ambar-suave); color: var(--ambar); border: 1px solid var(--ambar); }
+.propuesta.triple { background: var(--salmon-suave); color: var(--salmon); border: 1px solid var(--salmon); }
 .propuesta .reparto { margin-left: auto; color: var(--texto); }
 .marcas { font-size: 0.8rem; color: var(--aviso); margin-top: 0.3rem; }
 
@@ -209,7 +211,144 @@ details#avisos ul { margin: 0.4rem 0 0.2rem; padding-left: 1.1rem; }
 .linea .quienes { flex: 1; min-width: 0; }
 .linea .quienes b { font-weight: 600; }
 .linea .resultado { text-align: right; font-size: 0.8rem; color: var(--suave); }
-.linea.acierta { border-left: 3px solid var(--verde); }
-.linea.falla { border-left: 3px solid var(--salmon); }
+.linea.acierta { border-left: 5px solid var(--verde); }
+.linea.falla { border-left: 5px solid var(--salmon); }
+.linea.acierta .resultado div { color: var(--verde); font-weight: 700; }
+.linea.falla .resultado div { color: var(--salmon); font-weight: 700; }
 
 .abajo { padding: 0.5rem 0.7rem 1rem; text-align: center; }
+
+/* ---------------------------------------------------------------- recargar y avisos */
+
+.marca > div { flex: 1; min-width: 0; }
+
+button.icono {
+  background: var(--panel);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  font-size: 1rem;
+  padding: 0.3rem 0.5rem;
+  cursor: pointer;
+}
+button.icono:active { background: var(--resalte); }
+
+.tirando {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 20;
+  text-align: center;
+  font-size: 0.8rem;
+  padding: 0.3rem;
+  color: var(--texto);
+  background: var(--resalte);
+}
+
+.aviso-flotante {
+  position: fixed;
+  left: 50%;
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 30;
+  max-width: 92vw;
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 0.5rem 0.8rem;
+  font-size: 0.85rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------------------------------------------------------------- bajas en el móvil */
+
+.partido.con-bajas { border-color: var(--ambar); }
+.antes { font-size: 0.76rem; color: var(--suave); margin-top: 0.2rem; }
+.chip.baja { background: var(--ambar-suave); color: var(--ambar); }
+
+.boton-bajas {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  background: var(--ambar-suave);
+  color: var(--ambar);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 0.5rem;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+.boton-bajas:active { background: var(--resalte); }
+
+dialog#dlg-bajas {
+  width: min(94vw, 460px);
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--fondo-alterno);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  padding: 0.9rem;
+}
+dialog#dlg-bajas::backdrop { background: rgba(0, 0, 0, 0.6); }
+dialog#dlg-bajas h2 { margin: 0 0 0.3rem; font-size: 1rem; color: var(--texto); }
+
+.equipo-bajas { margin-top: 0.7rem; }
+.equipo-bajas h3 { margin: 0 0 0.3rem; font-size: 0.9rem; color: var(--acento); }
+
+.goleador {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.4rem;
+  border-bottom: 1px solid var(--borde);
+}
+.goleador input { width: 20px; height: 20px; accent-color: var(--ambar); }
+.goleador .quien { flex: 1; min-width: 0; }
+.goleador .cuanto { font-size: 0.78rem; color: var(--suave); white-space: nowrap; }
+
+.a-mano { display: flex; gap: 0.4rem; margin-top: 0.4rem; }
+.a-mano input {
+  background: var(--panel);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 0.4rem;
+  font-size: 0.85rem;
+  min-width: 0;
+}
+.a-mano .nombre-mano { flex: 1; }
+.a-mano .parte-mano { width: 92px; }
+
+/* El efecto y los botones se quedan pegados abajo: con muchos goleadores, la lista es
+   larga y lo que importa (como queda el partido) tiene que verse sin bajar. */
+.efecto {
+  position: sticky;
+  bottom: 3.1rem;
+  margin-top: 0.8rem;
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  font-size: 0.85rem;
+}
+.efecto .fuerte { color: var(--ambar); font-weight: 600; }
+
+.botones-dialogo {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+  padding: 0.4rem 0 0.1rem;
+  background: var(--fondo-alterno);
+}
+.botones-dialogo button {
+  flex: 1;
+  background: var(--panel);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 0.55rem 0.3rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.botones-dialogo .principal { background: var(--resalte); color: var(--acento); font-weight: 600; }

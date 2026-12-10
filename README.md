@@ -33,7 +33,29 @@ hay cobertura, busca datos nuevos sola y, si los hay, avisa para recargar.
 * **📊 Aciertos** — cómo va el modelo esta temporada: favorito, fijos, dobles y triples, con
   el resumen de todos los partidos y el de los del Toto, y las últimas jornadas ya jugadas.
 
-Arriba del todo, la fecha de los datos: hasta cuándo llega lo que estás mirando.
+Arriba del todo, la fecha de los datos: hasta cuándo llega lo que estás mirando. Al lado, el
+botón **🔄**, que va a buscar datos nuevos saltándose cualquier copia guardada; también vale
+tirar hacia abajo con el dedo.
+
+## 🩹 Bajas desde el móvil
+
+En el detalle de cada partido hay un botón **🩹 Bajas**. Salen los goleadores de los dos
+equipos con sus goles y su % de los goles del equipo; marcas los que no juegan y el porcentaje
+se rehace **al momento, en el móvil**. En las ligas que no traen goleadores se escribe el
+nombre y el % a mano.
+
+La cuenta es la misma que la del panel del PC, no una aproximación: los goles que marca el
+equipo se multiplican por `1 − % del jugador × factor de sustitución`, con eso se rehace la
+fuente C (Poisson de 0 a 10 marcadores, con la corrección de Dixon-Coles si está encendida),
+se mezcla con las demás fuentes por sus pesos, se aplica la recalibración por signo y se mira
+qué propuesta sale. Está comprobado contra el Python partido a partido
+(`herramientas/paridad_bajas.py` en el proyecto del panel).
+
+La tarjeta queda marcada con 🩹 y enseña los dos: cómo estaba y cómo queda. Las bajas se
+guardan en el móvil (por jornada; al publicar una jornada nueva se van solas).
+
+Con **📤 Enviar bajas** se comparte un texto con todo lo marcado, y en el panel del PC se mete
+con **📥 Importar bajas del móvil** (pegar y listo).
 
 ## Qué hay en el repo
 
@@ -41,8 +63,9 @@ Arriba del todo, la fecha de los datos: hasta cuándo llega lo que estás mirand
 | --- | --- |
 | `index.html` | la página entera: cabecera, pestañas y listas |
 | `css/app.css` | el tema gris oscuro, pensado para pantalla de móvil |
-| `js/app.js` | lee `datos.json` y pinta; no hace cuentas |
-| `datos.json` | lo que se publica desde el PC (jornada + aciertos) |
+| `js/app.js` | lee `datos.json` y pinta la app |
+| `js/modelo.js` | lo único que se calcula aquí: el efecto de las bajas |
+| `datos.json` | lo que se publica desde el PC (jornada, aciertos y los números del modelo) |
 | `manifest.webmanifest` | nombre, colores e iconos para que se pueda instalar |
 | `sw.js` | el service worker: guarda la app para abrirla sin conexión |
 | `icons/` | el icono propio (balón y «1 X 2») en sus tamaños |
