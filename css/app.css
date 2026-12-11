@@ -352,3 +352,16 @@ dialog#dlg-bajas h2 { margin: 0 0 0.3rem; font-size: 1rem; color: var(--texto); 
   cursor: pointer;
 }
 .botones-dialogo .principal { background: var(--resalte); color: var(--acento); font-weight: 600; }
+
+/* la casilla de ❓ duda, al lado de cada baja */
+.duda-caja {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.75rem;
+  color: var(--suave);
+  white-space: nowrap;
+}
+.duda-caja input { width: 17px; height: 17px; accent-color: var(--acento); }
+.goleador .quien .suave { font-size: 0.72rem; }
+.a-mano .duda-caja { padding: 0 0.2rem; }

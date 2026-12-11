@@ -66,7 +66,8 @@ function fechaDeLosDatos(iso) {
 
 function pintarTodo() {
   $('#cuando').textContent = `Datos del ${fechaDeLosDatos(DATOS.generado)} · ${DATOS.temporada}`;
-  $('#pie').textContent = `${DATOS.ligas.length} ligas · ${DATOS.titulo || ''}`;
+  $('#pie').textContent = `${DATOS.ligas.length} ligas · ${DATOS.titulo || ''}`
+    + (DATOS.lesionados_cuando ? ` · 🏥 bajas del ${fechaDeLosDatos(DATOS.lesionados_cuando)}` : '');
   pintarAvisos();
   pintarPartidos();
   pintarAciertos();
@@ -108,29 +109,44 @@ function guardarBajas() {
 
 const clavePartido = p => `${p.liga}|${p.local}|${p.visitante}`;
 
-function bajasDe(p) {
-  const suyas = BAJAS[clavePartido(p)];
-  if (!suyas) return null;
-  if (!(suyas.local || []).length && !(suyas.visitante || []).length) return null;
-  return suyas;
+// Las bajas que vienen del PC (lesionados y sancionados ya aplicados allí).
+function bajasDelPC(p) {
+  const b = (p.recalculo && p.recalculo.bajas) || {};
+  return { local: (b.local || []).slice(), visitante: (b.visitante || []).slice() };
 }
 
-// Los porcentajes con las bajas puestas, o null si ese partido no tiene ninguna.
+// ¿He tocado yo este partido? Entonces manda mi lista entera.
+function tocadoPorMi(p) {
+  return Object.prototype.hasOwnProperty.call(BAJAS, clavePartido(p));
+}
+
+// Las bajas que valen ahora mismo: las mías si he tocado algo, si no las del PC.
+function bajasDe(p) {
+  return tocadoPorMi(p) ? BAJAS[clavePartido(p)] : bajasDelPC(p);
+}
+
+const activas = lista => (lista || []).filter(b => !b.quitada);
+
+// Los porcentajes con MIS cambios. null = vale lo que ya calculó el PC.
 function recalculado(p) {
-  const suyas = bajasDe(p);
-  if (!suyas || !p.recalculo || !DATOS.modelo || !window.Modelo) return null;
+  if (!tocadoPorMi(p) || !p.recalculo || !DATOS.modelo || !window.Modelo) return null;
+  const mias = BAJAS[clavePartido(p)];
   try {
-    return window.Modelo.conBajas(p.recalculo, DATOS.modelo, suyas);
+    return window.Modelo.conBajas(p.recalculo, DATOS.modelo, {
+      local: activas(mias.local),
+      visitante: activas(mias.visitante)
+    });
   } catch (e) {
     return null;
   }
 }
 
 function hayAlgunaBaja() {
-  return Object.keys(BAJAS).some(k => {
-    const b = BAJAS[k];
-    return (b.local || []).length || (b.visitante || []).length;
-  });
+  return Object.keys(BAJAS).length > 0;
+}
+
+function comoSeLlama(b) {
+  return `${b.nombre}${b.duda ? ' (en duda)' : ''}`;
 }
 
 // ---------------------------------------------------------------- jornada
@@ -163,7 +179,7 @@ function tarjetaPartido(p) {
   const cabecera = crear('div', 'cabecera');
   if (p.n) cabecera.appendChild(crear('span', 'numero', p.n));
   cabecera.appendChild(crear('span', null, p.liga));
-  if (nuevo) cabecera.appendChild(crear('span', 'chip baja', '🩹 con mis bajas'));
+  if (nuevo) cabecera.appendChild(crear('span', 'chip baja', '✍ con mis bajas'));
   cabecera.appendChild(crear('span', 'fecha', p.fecha));
   resumen.appendChild(cabecera);
 
@@ -177,7 +193,7 @@ function tarjetaPartido(p) {
   resumen.appendChild(barras(pct, favorito));
   if (nuevo) {
     resumen.appendChild(crear('div', 'antes',
-      `sin bajas: ${p.pct.map(coma).join(' / ')} · ${p.propuesta}`));
+      `con las del PC: ${p.pct.map(coma).join(' / ')} · ${p.propuesta}`));
   }
 
   const propuesta = crear('div', `propuesta ${tipo}`);
@@ -250,21 +266,41 @@ function detallePartido(p, nuevo) {
   const caja = crear('div', 'detalle');
 
   if (p.recalculo && DATOS.modelo) {
-    const boton = crear('button', 'boton-bajas', '🩹 Bajas: marcar quién no juega');
+    const boton = crear('button', 'boton-bajas', '🩹 Bajas: quién no juega');
     boton.addEventListener('click', () => abrirBajas(p));
     caja.appendChild(boton);
+    const puestas = bajasDe(p);
+    const nombres = []
+      .concat(activas(puestas.local).map(b => `${p.local}: ${b.nombre}${b.duda ? ' ❓' : ''} (${pctTexto(b.parte)})`))
+      .concat(activas(puestas.visitante).map(b => `${p.visitante}: ${b.nombre}${b.duda ? ' ❓' : ''} (${pctTexto(b.parte)})`));
+    if (nombres.length) {
+      caja.appendChild(fila(tocadoPorMi(p) ? '✍ Mis bajas' : 'Bajas (del PC)', nombres.join(' · ')));
+    }
     if (nuevo) {
-      const mias = bajasDe(p);
-      const nombres = []
-        .concat((mias.local || []).map(b => `${p.local}: ${b.nombre} (${pctTexto(b.parte)})`))
-        .concat((mias.visitante || []).map(b => `${p.visitante}: ${b.nombre} (${pctTexto(b.parte)})`));
-      caja.appendChild(fila('Mis bajas', nombres.join(' · ')));
       caja.appendChild(fila('Con mis bajas',
         `${nuevo.pct.map(coma).join(' / ')} % · ${nuevo.propuesta.etiqueta}`));
       caja.appendChild(fila('Goles esperados ahora',
         `local ${nuevo.lam[0].toFixed(2)} · visitante ${nuevo.lam[1].toFixed(2)}`));
     }
   }
+
+  // los lesionados y sancionados que manda el PC: los que no marcan goles también salen,
+  // porque saberlo vale aunque no mueva ningún porcentaje
+  const les = p.lesionados || {};
+  [['local', p.local, '🏠'], ['visitante', p.visitante, '✈']].forEach(([lado, equipo, icono]) => {
+    const lista = les[lado] || [];
+    if (!lista.length) return;
+    caja.appendChild(crear('h3', null, `🏥 ${icono} ${equipo}`));
+    const chips = crear('div', 'chips');
+    lista.forEach(j => {
+      const partes = [j.duda ? '❓' : '🚑', j.nombre];
+      if (j.motivo) partes.push(`· ${j.motivo}`);
+      if (j.desde) partes.push(`· lleva ${j.desde}`);
+      if (j.cuenta) partes.push(`· ${pctTexto(j.parte)} de los goles`);
+      chips.appendChild(crear('span', 'chip' + (j.cuenta ? ' baja' : ''), partes.join(' ')));
+    });
+    caja.appendChild(chips);
+  });
 
   caja.appendChild(detalleEquipo(d.local, '🏠'));
   caja.appendChild(detalleEquipo(d.visitante, '✈'));
@@ -304,49 +340,81 @@ function pintarPartidos() {
 
 let PARTIDO_ABIERTO = null;
 
+function filaDeBaja(lado, datos, marcada, duda) {
+  const linea = crear('label', 'goleador');
+  const marca = crear('input');
+  marca.type = 'checkbox';
+  marca.className = 'no-juega';
+  marca.dataset.lado = lado;
+  marca.dataset.nombre = datos.nombre;
+  marca.dataset.parte = datos.parte;
+  marca.dataset.goles = datos.goles || 0;
+  if (datos.a_mano) marca.dataset.mano = '1';
+  if (datos.delPC) marca.dataset.pc = '1';
+  if (datos.motivo) marca.dataset.motivo = datos.motivo;
+  marca.checked = marcada;
+  marca.addEventListener('change', previsualizar);
+  linea.appendChild(marca);
+
+  const quien = crear('span', 'quien');
+  quien.appendChild(crear('b', null, datos.nombre));
+  const detalle = [];
+  if (datos.goles) detalle.push(`${datos.goles} ${datos.goles === 1 ? 'gol' : 'goles'}`);
+  detalle.push(pctTexto(datos.parte));
+  if (datos.motivo) detalle.push(datos.motivo);
+  if (datos.desde) detalle.push(`lleva ${datos.desde}`);
+  if (datos.a_mano) detalle.push('a mano');
+  quien.appendChild(crear('div', 'suave', detalle.join(' · ')));
+  linea.appendChild(quien);
+
+  // segura o en duda: la duda cuenta la mitad
+  const caja = crear('label', 'duda-caja');
+  const esDuda = crear('input');
+  esDuda.type = 'checkbox';
+  esDuda.className = 'es-duda';
+  esDuda.dataset.nombre = datos.nombre;
+  esDuda.dataset.lado = lado;
+  esDuda.checked = !!duda;
+  esDuda.addEventListener('change', previsualizar);
+  caja.appendChild(esDuda);
+  caja.appendChild(crear('span', null, '❓ duda'));
+  linea.appendChild(caja);
+  return linea;
+}
+
 function listaDeGoleadores(p, lado) {
   const equipo = lado === 'local' ? p.local : p.visitante;
   const goleadores = (p.recalculo.goleadores || {})[lado] || [];
-  const marcadas = (bajasDe(p) || {})[lado] || [];
+  const puestas = (bajasDe(p) || {})[lado] || [];
+  const puesta = nombre => puestas.find(b => b.nombre === nombre);
   const caja = crear('div', 'equipo-bajas');
   caja.appendChild(crear('h3', null, `${lado === 'local' ? '🏠' : '✈'} ${equipo}`));
 
-  if (!goleadores.length) {
+  if (!goleadores.length && !puestas.length) {
     caja.appendChild(crear('p', 'suave', 'Esta liga no trae goleadores: escribe el nombre y su % abajo.'));
   }
-  goleadores.forEach(g => {
-    const linea = crear('label', 'goleador');
-    const marca = crear('input');
-    marca.type = 'checkbox';
-    marca.dataset.lado = lado;
-    marca.dataset.nombre = g.nombre;
-    marca.dataset.parte = g.parte;
-    marca.dataset.goles = g.goles;
-    marca.checked = marcadas.some(b => b.nombre === g.nombre);
-    marca.addEventListener('change', previsualizar);
-    linea.appendChild(marca);
-    linea.appendChild(crear('span', 'quien', g.nombre));
-    linea.appendChild(crear('span', 'cuanto',
-      `${g.goles} ${g.goles === 1 ? 'gol' : 'goles'} · ${pctTexto(g.parte)}`));
-    caja.appendChild(linea);
-  });
 
-  // las que se escribieron a mano se enseñan ya marcadas, para poder quitarlas
-  marcadas.filter(b => b.a_mano).forEach(b => {
-    const linea = crear('label', 'goleador');
-    const marca = crear('input');
-    marca.type = 'checkbox';
-    marca.checked = true;
-    marca.dataset.lado = lado;
-    marca.dataset.nombre = b.nombre;
-    marca.dataset.parte = b.parte;
-    marca.dataset.goles = 0;
-    marca.dataset.mano = '1';
-    marca.addEventListener('change', previsualizar);
-    linea.appendChild(marca);
-    linea.appendChild(crear('span', 'quien', b.nombre));
-    linea.appendChild(crear('span', 'cuanto', `${pctTexto(b.parte)} · a mano`));
-    caja.appendChild(linea);
+  const yaPuestos = [];
+  goleadores.forEach(g => {
+    const b = puesta(g.nombre);
+    if (b) yaPuestos.push(g.nombre);
+    caja.appendChild(filaDeBaja(
+      lado,
+      { nombre: g.nombre, parte: (b && b.parte) || g.parte, goles: g.goles,
+        motivo: b && b.motivo, desde: b && b.desde, delPC: !!b },
+      !!b && !b.quitada,
+      !!(b && b.duda)
+    ));
+  });
+  // las que no están entre los goleadores de la lista (escritas a mano o del PC)
+  puestas.filter(b => yaPuestos.indexOf(b.nombre) < 0).forEach(b => {
+    caja.appendChild(filaDeBaja(
+      lado,
+      { nombre: b.nombre, parte: b.parte, goles: b.goles, motivo: b.motivo,
+        desde: b.desde, a_mano: b.a_mano, delPC: true },
+      !b.quitada,
+      !!b.duda
+    ));
   });
 
   const mano = crear('div', 'a-mano');
@@ -361,31 +429,58 @@ function listaDeGoleadores(p, lado) {
   parte.placeholder = '% goles';
   parte.className = 'parte-mano';
   parte.dataset.lado = lado;
+  const duda = crear('label', 'duda-caja');
+  const esDuda = crear('input');
+  esDuda.type = 'checkbox';
+  esDuda.className = 'duda-mano';
+  esDuda.dataset.lado = lado;
+  duda.appendChild(esDuda);
+  duda.appendChild(crear('span', null, '❓'));
   mano.appendChild(nombre);
   mano.appendChild(parte);
+  mano.appendChild(duda);
   caja.appendChild(mano);
   return caja;
 }
 
-// Lo que hay marcado ahora mismo en el diálogo.
+// Lo que hay marcado ahora mismo en el diálogo. Las del PC que desmarco salen como
+// `quitada`, para que el PC sepa que ese ya juega y no las vuelva a meter.
 function loMarcado() {
   const salida = { local: [], visitante: [] };
-  $('#cuerpo-bajas').querySelectorAll('input[type=checkbox]').forEach(marca => {
-    if (!marca.checked) return;
-    salida[marca.dataset.lado].push({
-      nombre: marca.dataset.nombre,
+  const cuerpo = $('#cuerpo-bajas');
+  const dudaDe = (lado, nombre) => {
+    const c = cuerpo.querySelector(
+      `.es-duda[data-lado="${lado}"][data-nombre="${CSS.escape(nombre)}"]`);
+    return !!(c && c.checked);
+  };
+  cuerpo.querySelectorAll('input.no-juega').forEach(marca => {
+    const lado = marca.dataset.lado;
+    const nombre = marca.dataset.nombre;
+    const base = {
+      nombre,
       parte: parseFloat(marca.dataset.parte) || 0,
       goles: parseInt(marca.dataset.goles, 10) || 0,
-      a_mano: marca.dataset.mano === '1'
-    });
+      a_mano: marca.dataset.mano === '1',
+      motivo: marca.dataset.motivo || '',
+      duda: dudaDe(lado, nombre)
+    };
+    if (marca.checked) {
+      salida[lado].push(base);
+    } else if (marca.dataset.pc === '1') {
+      salida[lado].push(Object.assign({}, base, { quitada: true, duda: false }));
+    }
   });
-  $('#cuerpo-bajas').querySelectorAll('.nombre-mano').forEach(campo => {
+  cuerpo.querySelectorAll('.nombre-mano').forEach(campo => {
     const lado = campo.dataset.lado;
     const nombre = (campo.value || '').trim();
     const caja = campo.parentElement.querySelector('.parte-mano');
+    const duda = campo.parentElement.querySelector('.duda-mano');
     const pct = parseFloat((caja.value || '').replace(',', '.'));
     if (!nombre || !(pct > 0)) return;
-    salida[lado].push({ nombre, parte: Math.min(pct / 100, 1), goles: 0, a_mano: true });
+    salida[lado].push({
+      nombre, parte: Math.min(pct / 100, 1), goles: 0, a_mano: true,
+      duda: !!(duda && duda.checked)
+    });
   });
   return salida;
 }
@@ -394,17 +489,18 @@ function previsualizar() {
   const p = PARTIDO_ABIERTO;
   if (!p) return;
   const marcadas = loMarcado();
-  const hay = marcadas.local.length || marcadas.visitante.length;
+  const puestas = { local: activas(marcadas.local), visitante: activas(marcadas.visitante) };
+  const hay = puestas.local.length || puestas.visitante.length;
   const caja = $('#efecto-bajas');
-  if (!hay) {
-    caja.textContent = `Sin bajas: ${p.pct.map(coma).join(' / ')} % · ${p.propuesta}`;
-    return;
-  }
-  const nuevo = window.Modelo.conBajas(p.recalculo, DATOS.modelo, marcadas);
+  const delPC = `Como está ahora: ${p.pct.map(coma).join(' / ')} % · ${p.propuesta}`;
   caja.textContent = '';
-  caja.appendChild(crear('div', 'suave', `Sin bajas: ${p.pct.map(coma).join(' / ')} % · ${p.propuesta}`));
+  caja.appendChild(crear('div', 'suave', delPC));
+  if (!hay) {
+    caja.appendChild(crear('div', 'fuerte', 'Sin ninguna baja: se recalcula al aplicar.'));
+  }
+  const nuevo = window.Modelo.conBajas(p.recalculo, DATOS.modelo, puestas);
   caja.appendChild(crear('div', 'fuerte',
-    `🩹 Con bajas: ${nuevo.pct.map(coma).join(' / ')} % · ${nuevo.propuesta.etiqueta}`));
+    `✍ Con estas: ${nuevo.pct.map(coma).join(' / ')} % · ${nuevo.propuesta.etiqueta}`));
   caja.appendChild(crear('div', 'suave',
     `Goles esperados: ${nuevo.lam[0].toFixed(2)} – ${nuevo.lam[1].toFixed(2)} ` +
     `(×${nuevo.factores[0].toFixed(2)} y ×${nuevo.factores[1].toFixed(2)})`));
@@ -434,16 +530,27 @@ function guardarDelDialogo() {
   const p = PARTIDO_ABIERTO;
   if (!p) return;
   const marcadas = loMarcado();
-  if (marcadas.local.length || marcadas.visitante.length) {
-    BAJAS[clavePartido(p)] = marcadas;
+  if (igualQueElPC(p, marcadas)) {
+    delete BAJAS[clavePartido(p)];      // no he cambiado nada: manda el PC
   } else {
-    delete BAJAS[clavePartido(p)];
+    BAJAS[clavePartido(p)] = marcadas;
   }
   guardarBajas();
   cerrarBajas();
   pintarPartidos();
 }
 
+// ¿Lo marcado es exactamente lo que mandó el PC?
+function igualQueElPC(p, marcadas) {
+  const firma = lista => activas(lista)
+    .map(b => `${b.nombre}|${(b.parte || 0).toFixed(4)}|${b.duda ? 1 : 0}`)
+    .sort().join(';');
+  const pc = bajasDelPC(p);
+  return firma(marcadas.local) === firma(pc.local)
+      && firma(marcadas.visitante) === firma(pc.visitante);
+}
+
+// Vuelve a lo que dice el PC (deshace mis cambios en este partido).
 function quitarDelDialogo() {
   const p = PARTIDO_ABIERTO;
   if (!p) return;
@@ -456,15 +563,20 @@ function quitarDelDialogo() {
 // ---------------------------------------------------------------- enviar las bajas al PC
 
 // Una línea por baja: liga | local | visitante | L o V | jugador | % de goles.
+// Solo van los partidos que he tocado yo: lo demás ya lo sabe el PC.
 function textoDeLasBajas() {
   const lineas = [`TOTO-BAJAS 1`, `jornada: ${DATOS.jornada || ''}`];
   (DATOS.partidos || []).forEach(p => {
-    const suyas = bajasDe(p);
-    if (!suyas) return;
-    (suyas.local || []).forEach(b =>
-      lineas.push(`${p.liga} | ${p.local} | ${p.visitante} | L | ${b.nombre} | ${(b.parte * 100).toFixed(2)}`));
-    (suyas.visitante || []).forEach(b =>
-      lineas.push(`${p.liga} | ${p.local} | ${p.visitante} | V | ${b.nombre} | ${(b.parte * 100).toFixed(2)}`));
+    if (!tocadoPorMi(p)) return;
+    const suyas = BAJAS[clavePartido(p)];
+    [['L', suyas.local], ['V', suyas.visitante]].forEach(([lado, lista]) => {
+      (lista || []).forEach(b => {
+        const estado = b.quitada ? ' | quitada' : (b.duda ? ' | duda' : '');
+        lineas.push(
+          `${p.liga} | ${p.local} | ${p.visitante} | ${lado} | ${b.nombre} | ` +
+          `${(b.parte * 100).toFixed(2)}${estado}`);
+      });
+    });
   });
   return lineas.join('\n');
 }

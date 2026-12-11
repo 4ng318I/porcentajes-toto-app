@@ -6,7 +6,7 @@
 // El origen 4ng318i.github.io lo comparten todos los proyectos de Pages: por eso el caché
 // lleva su propio prefijo y solo se borran los suyos.
 const PREFIJO = 'toto1x2-';
-const VERSION = 3;
+const VERSION = 4;
 const CACHE = PREFIJO + 'v' + VERSION;
 const ARCHIVOS = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'js/app.js', 'js/modelo.js',

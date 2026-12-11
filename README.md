@@ -51,8 +51,18 @@ se mezcla con las demás fuentes por sus pesos, se aplica la recalibración por 
 qué propuesta sale. Está comprobado contra el Python partido a partido
 (`herramientas/paridad_bajas.py` en el proyecto del panel).
 
-La tarjeta queda marcada con 🩹 y enseña los dos: cómo estaba y cómo queda. Las bajas se
-guardan en el móvil (por jornada; al publicar una jornada nueva se van solas).
+Las bajas que el PC ya ha puesto (los lesionados y sancionados que baja de ligainsider) **vienen
+marcadas**, con su motivo y cuánto llevan fuera. Desde aquí puedo:
+
+* **quitar** una que ya no aplica (el PC no la vuelve a meter cuando descargue otra vez);
+* **añadir** a mano otra que no salga;
+* pasar cualquiera de **segura a ❓ duda** y al revés — una duda cuenta la mitad.
+
+La tarjeta queda marcada con ✍ y enseña los dos: cómo lo dejó el PC y cómo queda con mis
+cambios. Se guardan en el móvil (por jornada; al publicar una jornada nueva se van solas).
+
+Más abajo, en el detalle, está la lista 🏥 entera de los dos equipos: también los lesionados
+que no marcan goles, que no cambian ningún porcentaje pero conviene saberlos.
 
 Con **📤 Enviar bajas** se comparte un texto con todo lo marcado, y en el panel del PC se mete
 con **📥 Importar bajas del móvil** (pegar y listo).

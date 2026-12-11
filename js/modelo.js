@@ -145,12 +145,16 @@ function proponer(t, umbrales) {
 }
 
 // Por cuánto se multiplican los goles de un equipo con esas bajas.
+// Una baja EN DUDA (tocado, entrenando aparte) pesa la mitad: el factor_duda del PC.
 function factorDeBajas(bajas, modelo) {
   if (!modelo.bajas_activas) return 1;
+  const duda = modelo.factor_duda === undefined ? 0.5 : modelo.factor_duda;
   let marca = 1;
   for (const b of bajas || []) {
+    if (b.quitada) continue;
     const parte = Math.min(Math.max(b.parte || 0, 0), 1);
-    marca *= Math.max(1 - parte * modelo.factor_sustitucion, 0);
+    const peso = b.duda ? duda : 1;
+    marca *= Math.max(1 - parte * modelo.factor_sustitucion * peso, 0);
   }
   return Math.max(marca, 0);
 }
