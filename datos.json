@@ -1,6 +1,6 @@
 {
- "version": 3,
- "generado": "2026-12-11T15:06:09+00:00",
+ "version": 4,
+ "generado": "2026-12-11T15:42:20+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-12_2026-12-13",
  "titulo": "1. Bundesliga · jornada 13, 2. Bundesliga · jornada 15, 3. Liga · jornada 17, Premier League · jornada 15, Championship · jornada 23, LaLiga · jornada 19, Serie A · jornada 15, Ligue 1 · jornada 14, Eredivisie · jornada 17",
@@ -32,6 +32,7 @@
   "bajas_activas": true,
   "factor_sustitucion": 0.6,
   "factor_duda": 0.5,
+  "duracion_activa": true,
   "rho": 0.0,
   "max_goles": 10,
   "factores": [
@@ -45,7 +46,7 @@
    "triple_min_tercero_pct": 25.0
   }
  },
- "lesionados_cuando": "2026-12-11T15:05:57+00:00",
+ "lesionados_cuando": "2026-12-11T15:11:04+00:00",
  "partidos": [
   {
    "n": 1,
@@ -59,9 +60,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    56.2,
-    20.5,
-    23.3
+    56.6,
+    20.3,
+    23.1
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -162,9 +163,9 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       58.1,
-       21.9,
-       20.0
+       59.4,
+       21.3,
+       19.2
       ]
      },
      {
@@ -187,7 +188,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.94,
+     "local": 2.0,
      "visitante": 1.04,
      "media": 1.71,
      "sin_bajas": [
@@ -202,9 +203,9 @@
     ],
     "recalibracion": {
      "antes": [
-      55.9,
-      18.8,
-      25.3
+      56.3,
+      18.7,
+      25.0
      ],
      "factores": [
       1.008,
@@ -396,6 +397,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 12,
+     "visitante": 12
+    },
     "bajas": {
      "local": [
       {
@@ -406,7 +411,10 @@
        "motivo": "lesión",
        "desde": "3 Monaten und 1 Woche",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "2026-09-05",
+       "partidos_sin": 11,
+       "partidos_equipo": 12
       }
      ],
      "visitante": []
@@ -614,7 +622,7 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       72.7,
+       72.9,
        16.0,
        11.2
       ]
@@ -639,7 +647,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.53,
+     "local": 2.54,
      "visitante": 0.9,
      "media": 1.71,
      "sin_bajas": [
@@ -827,6 +835,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 12,
+     "visitante": 12
+    },
     "bajas": {
      "local": [
       {
@@ -837,7 +849,10 @@
        "motivo": "lesión",
        "desde": "1 Woche und 3 Tagen",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "2026-12-01",
+       "partidos_sin": 1,
+       "partidos_equipo": 12
       }
      ],
      "visitante": []
@@ -952,9 +967,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    42.8,
-    23.6,
-    33.6
+    43.4,
+    23.5,
+    33.1
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -964,10 +979,10 @@
     "2"
    ],
    "reparto": [
-    56,
-    44
+    57,
+    43
    ],
-   "reparto_texto": "1 56 / 2 44",
+   "reparto_texto": "1 57 / 2 43",
    "forzada": false,
    "dudoso": false,
    "marcador": "",
@@ -1055,9 +1070,9 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       33.7,
-       22.9,
-       43.5
+       35.7,
+       22.7,
+       41.7
       ]
      },
      {
@@ -1080,7 +1095,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.53,
+     "local": 1.62,
      "visitante": 1.76,
      "media": 1.71,
      "sin_bajas": [
@@ -1095,9 +1110,9 @@
     ],
     "recalibracion": {
      "antes": [
-      42.3,
-      21.6,
-      36.1
+      42.9,
+      21.5,
+      35.6
      ],
      "factores": [
       1.008,
@@ -1282,6 +1297,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 12,
+     "visitante": 12
+    },
     "bajas": {
      "local": [
       {
@@ -1292,7 +1311,10 @@
        "motivo": "lesión",
        "desde": "2 Monaten und 1 Woche",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "2026-10-05",
+       "partidos_sin": 8,
+       "partidos_equipo": 12
       }
      ],
      "visitante": []
@@ -1419,7 +1441,7 @@
    "pct": [
     53.4,
     22.2,
-    24.4
+    24.5
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -1520,9 +1542,9 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       57.7,
+       57.5,
        20.9,
-       21.5
+       21.6
       ]
      },
      {
@@ -1546,7 +1568,7 @@
     ],
     "goles_esperados": {
      "local": 2.09,
-     "visitante": 1.2,
+     "visitante": 1.21,
      "media": 1.71,
      "sin_bajas": [
       2.09,
@@ -1761,6 +1783,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 12,
+     "visitante": 12
+    },
     "bajas": {
      "local": [],
      "visitante": [
@@ -1772,7 +1798,10 @@
        "motivo": "tocado",
        "desde": "1 Woche und 6 Tagen",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "2026-11-28",
+       "partidos_sin": 2,
+       "partidos_equipo": 12
       }
      ]
     }
@@ -2105,6 +2134,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 12,
+     "visitante": 12
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -2292,9 +2325,9 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       41.4,
+       41.3,
        22.9,
-       35.6
+       35.8
       ]
      },
      {
@@ -2318,7 +2351,7 @@
     ],
     "goles_esperados": {
      "local": 1.73,
-     "visitante": 1.59,
+     "visitante": 1.6,
      "media": 1.71,
      "sin_bajas": [
       1.73,
@@ -2334,7 +2367,7 @@
      "antes": [
       38.9,
       20.3,
-      40.7
+      40.8
      ],
      "factores": [
       1.008,
@@ -2498,6 +2531,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 12,
+     "visitante": 12
+    },
     "bajas": {
      "local": [],
      "visitante": [
@@ -2509,7 +2546,10 @@
        "motivo": "lesión",
        "desde": "1 Woche und 2 Tagen",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "2026-12-02",
+       "partidos_sin": 1,
+       "partidos_equipo": 12
       }
      ]
     }
@@ -2573,9 +2613,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    35.6,
-    24.0,
-    40.4
+    35.4,
+    23.9,
+    40.7
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -2683,9 +2723,9 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       27.9,
-       25.5,
-       46.6
+       27.4,
+       25.2,
+       47.4
       ]
      },
      {
@@ -2709,7 +2749,7 @@
     ],
     "goles_esperados": {
      "local": 1.12,
-     "visitante": 1.53,
+     "visitante": 1.56,
      "media": 1.71,
      "sin_bajas": [
       1.17,
@@ -2723,9 +2763,9 @@
     ],
     "recalibracion": {
      "antes": [
-      34.9,
-      21.8,
-      43.3
+      34.8,
+      21.7,
+      43.5
      ],
      "factores": [
       1.008,
@@ -2924,6 +2964,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 12,
+     "visitante": 12
+    },
     "bajas": {
      "local": [
       {
@@ -2934,7 +2978,10 @@
        "motivo": "sanción (roja)",
        "desde": "",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 12
       }
      ],
      "visitante": [
@@ -2946,7 +2993,10 @@
        "motivo": "",
        "desde": "",
        "fuente": "",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 0
       },
       {
        "nombre": "Joshua Kimmich",
@@ -2956,7 +3006,10 @@
        "motivo": "sanción (roja)",
        "desde": "",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 12
       },
       {
        "nombre": "Konrad Laimer",
@@ -2966,7 +3019,10 @@
        "motivo": "lesión",
        "desde": "1 Woche und 6 Tagen",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "2026-11-28",
+       "partidos_sin": 2,
+       "partidos_equipo": 12
       },
       {
        "nombre": "Jamal Musiala",
@@ -2976,7 +3032,10 @@
        "motivo": "Muskelfaserriss Oberschenkel",
        "desde": "2 Wochen und 2 Tagen",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "2026-11-25",
+       "partidos_sin": 2,
+       "partidos_equipo": 12
       },
       {
        "nombre": "Ismael Saibari",
@@ -2986,7 +3045,10 @@
        "motivo": "lesión",
        "desde": "1 Monat und 1 Woche",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "2026-11-04",
+       "partidos_sin": 4,
+       "partidos_equipo": 12
       },
       {
        "nombre": "Michael Olise",
@@ -2996,7 +3058,10 @@
        "motivo": "tocado",
        "desde": "3 Tagen",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "2026-12-08",
+       "partidos_sin": 0,
+       "partidos_equipo": 12
       }
      ]
     }
@@ -3246,7 +3311,7 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       51.3,
+       51.2,
        20.3,
        28.4
       ]
@@ -3272,7 +3337,7 @@
     ],
     "goles_esperados": {
      "local": 2.22,
-     "visitante": 1.63,
+     "visitante": 1.64,
      "media": 1.71,
      "sin_bajas": [
       2.27,
@@ -3286,7 +3351,7 @@
     ],
     "recalibracion": {
      "antes": [
-      48.4,
+      48.3,
       21.2,
       30.4
      ],
@@ -3473,6 +3538,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 12,
+     "visitante": 12
+    },
     "bajas": {
      "local": [
       {
@@ -3483,7 +3552,10 @@
        "motivo": "lesión",
        "desde": "6 Tagen",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "2026-12-05",
+       "partidos_sin": 1,
+       "partidos_equipo": 12
       }
      ],
      "visitante": [
@@ -3495,7 +3567,10 @@
        "motivo": "sanción (roja)",
        "desde": "",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 12
       },
       {
        "nombre": "Robert Andrich",
@@ -3505,7 +3580,10 @@
        "motivo": "Muskelverletzung Wade",
        "desde": "1 Woche und 5 Tagen",
        "fuente": "web",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "2026-11-29",
+       "partidos_sin": 2,
+       "partidos_equipo": 12
       }
      ]
     }
@@ -3960,6 +4038,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -3982,9 +4064,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    51.3,
+    51.9,
     25.4,
-    23.3
+    22.7
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -4065,7 +4147,10 @@
        "baja": false
       }
      ],
-     "bajas": [],
+     "bajas": [
+      "O. Mhamdi (2 goles, 8 % de los goles)",
+      "J. Föhrenbach (1 gol, 4 % de los goles)"
+     ],
      "aviso": "",
      "cansancio": ""
     },
@@ -4083,9 +4168,9 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       51.0,
+       52.9,
        23.8,
-       25.2
+       23.2
       ]
      },
      {
@@ -4109,16 +4194,23 @@
     ],
     "goles_esperados": {
      "local": 1.72,
-     "visitante": 1.14,
+     "visitante": 1.06,
      "media": 1.47,
-     "sin_bajas": null
+     "sin_bajas": [
+      1.72,
+      1.14
+     ]
     },
-    "sin_bajas": null,
+    "sin_bajas": [
+     51.3,
+     25.4,
+     23.3
+    ],
     "recalibracion": {
      "antes": [
-      51.2,
+      51.8,
       23.5,
-      25.3
+      24.7
      ],
      "factores": [
       1.008,
@@ -4317,9 +4409,40 @@
       }
      ]
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
-     "visitante": []
+     "visitante": [
+      {
+       "nombre": "O. Mhamdi",
+       "parte": 0.0833,
+       "goles": 2,
+       "duda": false,
+       "motivo": "",
+       "desde": "",
+       "fuente": "",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 0
+      },
+      {
+       "nombre": "J. Föhrenbach",
+       "parte": 0.0417,
+       "goles": 1,
+       "duda": false,
+       "motivo": "",
+       "desde": "",
+       "fuente": "",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 0
+      }
+     ]
     }
    },
    "lesionados": {
@@ -4339,9 +4462,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    37.9,
-    28.3,
-    33.8
+    39.4,
+    28.8,
+    31.8
    ],
    "favorito": "1",
    "tipo": "triple",
@@ -4352,11 +4475,11 @@
     "X"
    ],
    "reparto": [
-    38,
-    34,
-    28
+    39,
+    32,
+    29
    ],
-   "reparto_texto": "1 38 / 2 34 / X 28",
+   "reparto_texto": "1 39 / 2 32 / X 29",
    "forzada": false,
    "dudoso": false,
    "marcador": "",
@@ -4417,14 +4540,18 @@
       },
       {
        "texto": "R. Glatzel 6 (21 %)",
-       "baja": false
+       "baja": true
       },
       {
        "texto": "M. Damar 4 (14 %)",
        "baja": false
       }
      ],
-     "bajas": [],
+     "bajas": [
+      "R. Glatzel (6 goles, 21 % de los goles)",
+      "K. Shiogai (1 gol, 3 % de los goles)",
+      "M. Svanberg (1 gol, 3 % de los goles)"
+     ],
      "aviso": "",
      "cansancio": ""
     },
@@ -4442,9 +4569,9 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       29.9,
-       22.8,
-       47.4
+       35.1,
+       24.5,
+       40.4
       ]
      },
      {
@@ -4468,16 +4595,23 @@
     ],
     "goles_esperados": {
      "local": 1.41,
-     "visitante": 1.83,
+     "visitante": 1.53,
      "media": 1.47,
-     "sin_bajas": null
+     "sin_bajas": [
+      1.41,
+      1.83
+     ]
     },
-    "sin_bajas": null,
+    "sin_bajas": [
+     37.9,
+     28.3,
+     33.8
+    ],
     "recalibracion": {
      "antes": [
-      37.6,
-      26.0,
-      36.5
+      39.1,
+      26.5,
+      34.4
      ],
      "factores": [
       1.008,
@@ -4648,9 +4782,53 @@
       }
      ]
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
-     "visitante": []
+     "visitante": [
+      {
+       "nombre": "R. Glatzel",
+       "parte": 0.2069,
+       "goles": 6,
+       "duda": false,
+       "motivo": "",
+       "desde": "",
+       "fuente": "",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 0
+      },
+      {
+       "nombre": "K. Shiogai",
+       "parte": 0.0345,
+       "goles": 1,
+       "duda": false,
+       "motivo": "",
+       "desde": "",
+       "fuente": "",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 0
+      },
+      {
+       "nombre": "M. Svanberg",
+       "parte": 0.0345,
+       "goles": 1,
+       "duda": false,
+       "motivo": "",
+       "desde": "",
+       "fuente": "",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 0
+      }
+     ]
     }
    },
    "lesionados": {
@@ -4670,9 +4848,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    40.9,
-    31.2,
-    27.9
+    40.5,
+    31.3,
+    28.2
    ],
    "favorito": "1",
    "tipo": "triple",
@@ -4722,7 +4900,9 @@
        "baja": false
       }
      ],
-     "bajas": [],
+     "bajas": [
+      "R. Fabinski (1 gol, 7 % de los goles)"
+     ],
      "aviso": "",
      "cansancio": ""
     },
@@ -4773,9 +4953,9 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       40.7,
-       27.4,
-       31.9
+       39.2,
+       27.8,
+       33.0
       ]
      },
      {
@@ -4798,17 +4978,24 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.3,
+     "local": 1.25,
      "visitante": 1.12,
      "media": 1.47,
-     "sin_bajas": null
+     "sin_bajas": [
+      1.3,
+      1.12
+     ]
     },
-    "sin_bajas": null,
+    "sin_bajas": [
+     40.9,
+     31.2,
+     27.9
+    ],
     "recalibracion": {
      "antes": [
-      40.9,
-      28.8,
-      30.3
+      40.4,
+      28.9,
+      30.7
      ],
      "factores": [
       1.008,
@@ -5000,8 +5187,26 @@
       }
      ]
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
-     "local": [],
+     "local": [
+      {
+       "nombre": "R. Fabinski",
+       "parte": 0.0714,
+       "goles": 1,
+       "duda": false,
+       "motivo": "",
+       "desde": "",
+       "fuente": "",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 0
+      }
+     ],
      "visitante": []
     }
    },
@@ -5174,6 +5379,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -5560,6 +5769,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -5902,6 +6115,10 @@
        "parte_reciente": 0.0
       }
      ]
+    },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -6281,6 +6498,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 16,
+     "visitante": 16
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -6580,6 +6801,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 12,
+     "visitante": 12
+    },
     "bajas": {
      "local": [
       {
@@ -6590,7 +6815,10 @@
        "motivo": "",
        "desde": "",
        "fuente": "",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 0
       },
       {
        "nombre": "Poulsen, Yussuf",
@@ -6600,7 +6828,10 @@
        "motivo": "",
        "desde": "",
        "fuente": "",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 0
       }
      ],
      "visitante": [
@@ -6612,7 +6843,10 @@
        "motivo": "",
        "desde": "",
        "fuente": "",
-       "a_mano": false
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 0
       }
      ]
     }
@@ -6919,6 +7153,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -7096,6 +7334,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 13,
+     "visitante": 13
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -7270,6 +7512,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
     },
     "bajas": {
      "local": [],
@@ -7447,6 +7693,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
     },
     "bajas": {
      "local": [],
@@ -7789,6 +8039,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -8124,6 +8378,10 @@
        "parte_reciente": 0.0
       }
      ]
+    },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -8461,6 +8719,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -8636,6 +8898,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -8810,6 +9076,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
     },
     "bajas": {
      "local": [],
@@ -8987,6 +9257,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
     },
     "bajas": {
      "local": [],
@@ -9323,6 +9597,10 @@
        "parte_reciente": 0.1429
       }
      ]
+    },
+    "partidos": {
+     "local": 16,
+     "visitante": 16
     },
     "bajas": {
      "local": [],
@@ -9695,6 +9973,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 16,
+     "visitante": 16
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -10066,6 +10348,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 16,
+     "visitante": 16
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -10401,6 +10687,10 @@
        "parte_reciente": 0.0
       }
      ]
+    },
+    "partidos": {
+     "local": 16,
+     "visitante": 16
     },
     "bajas": {
      "local": [],
@@ -10780,6 +11070,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 16,
+     "visitante": 16
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -10957,6 +11251,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -11131,6 +11429,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -11307,6 +11609,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -11481,6 +11787,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
     },
     "bajas": {
      "local": [],
@@ -11657,6 +11967,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -11832,6 +12146,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -12006,6 +12324,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -12184,6 +12506,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -12360,6 +12686,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
     },
     "bajas": {
      "local": [],
@@ -12538,6 +12868,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -12714,6 +13048,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
     },
     "bajas": {
      "local": [],
@@ -12892,6 +13230,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -13067,6 +13409,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 15
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -13241,6 +13587,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
     },
     "bajas": {
      "local": [],
@@ -13580,6 +13930,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 16,
+     "visitante": 16
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -13754,6 +14108,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 13,
+     "visitante": 13
     },
     "bajas": {
      "local": [],
@@ -13930,6 +14288,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -14102,6 +14464,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
     },
     "bajas": {
      "local": [],
@@ -14278,6 +14644,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -14452,6 +14822,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 13,
+     "visitante": 13
     },
     "bajas": {
      "local": [],
@@ -14628,6 +15002,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -14802,6 +15180,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 13,
+     "visitante": 13
     },
     "bajas": {
      "local": [],
@@ -14978,6 +15360,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 13,
+     "visitante": 13
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -15153,6 +15539,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 13,
+     "visitante": 13
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -15327,6 +15717,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 14,
+     "visitante": 15
     },
     "bajas": {
      "local": [],
@@ -15505,6 +15899,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 15,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -15680,6 +16078,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -15854,6 +16256,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -16205,6 +16611,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 16,
+     "visitante": 16
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -16380,6 +16790,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -16554,6 +16968,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
     },
     "bajas": {
      "local": [],
@@ -16732,6 +17150,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 15,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -16906,6 +17328,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -17082,6 +17508,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -17256,6 +17686,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -17434,6 +17868,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 20,
+     "visitante": 20
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -17610,6 +18048,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -17788,6 +18230,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 13,
+     "visitante": 13
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -17964,6 +18410,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 15,
+     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -18287,6 +18737,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 16,
+     "visitante": 16
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -18462,6 +18916,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -18636,6 +19094,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 13,
+     "visitante": 13
     },
     "bajas": {
      "local": [],
@@ -18814,6 +19276,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -18989,6 +19455,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -19163,6 +19633,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
     },
     "bajas": {
      "local": [],
@@ -19535,6 +20009,10 @@
       }
      ]
     },
+    "partidos": {
+     "local": 16,
+     "visitante": 16
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -19709,6 +20187,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
     },
     "bajas": {
      "local": [],
@@ -19885,6 +20367,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -20059,6 +20545,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 13,
+     "visitante": 13
     },
     "bajas": {
      "local": [],
@@ -20235,6 +20725,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -20409,6 +20903,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
     },
     "bajas": {
      "local": [],
@@ -20585,6 +21083,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -20760,6 +21262,10 @@
      "local": [],
      "visitante": []
     },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -20934,6 +21440,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 14,
+     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -21111,6 +21621,10 @@
     "goleadores": {
      "local": [],
      "visitante": []
+    },
+    "partidos": {
+     "local": 15,
+     "visitante": 14
     },
     "bajas": {
      "local": [],

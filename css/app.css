@@ -365,3 +365,15 @@ dialog#dlg-bajas h2 { margin: 0 0 0.3rem; font-size: 1rem; color: var(--texto); 
 .duda-caja input { width: 17px; height: 17px; accent-color: var(--acento); }
 .goleador .quien .suave { font-size: 0.72rem; }
 .a-mano .duda-caja { padding: 0 0.2rem; }
+
+/* los partidos que el equipo lleva ya sin ese jugador */
+.goleador .sin-el {
+  width: 46px;
+  background: var(--panel);
+  color: var(--texto);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 0.2rem 0.25rem;
+  font-size: 0.78rem;
+  text-align: center;
+}

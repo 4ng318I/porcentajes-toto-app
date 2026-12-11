@@ -107,6 +107,29 @@ function guardarBajas() {
   }
 }
 
+const pctEfecto = x => `${(x * 100).toFixed(1).replace('.', ',').replace('-', '−')} %`;
+
+// «fuera desde 17/10 · 7 partidos sin él de 14 · efecto −5,5 % (completo sería −11 %)»
+function textoEfecto(b) {
+  const partes = [];
+  if (b.desde_fecha) {
+    const f = new Date(b.desde_fecha);
+    if (!isNaN(f)) {
+      partes.push(`fuera desde ${String(f.getDate()).padStart(2, '0')}/${String(f.getMonth() + 1).padStart(2, '0')}`);
+    }
+  }
+  if (b.partidos_sin && b.partidos_equipo) {
+    partes.push(`${b.partidos_sin} ${b.partidos_sin === 1 ? 'partido' : 'partidos'} sin él de ${b.partidos_equipo}`);
+  }
+  if (window.Modelo && DATOS.modelo) {
+    const e = window.Modelo.efectoDeBaja(b, DATOS.modelo);
+    partes.push(Math.abs(e.entero - e.aplicado) > 1e-9
+      ? `efecto ${pctEfecto(e.aplicado)} (completo sería ${pctEfecto(e.entero)})`
+      : `efecto ${pctEfecto(e.aplicado)}`);
+  }
+  return partes.join(' · ');
+}
+
 const clavePartido = p => `${p.liga}|${p.local}|${p.visitante}`;
 
 // Las bajas que vienen del PC (lesionados y sancionados ya aplicados allí).
@@ -275,6 +298,14 @@ function detallePartido(p, nuevo) {
       .concat(activas(puestas.visitante).map(b => `${p.visitante}: ${b.nombre}${b.duda ? ' ❓' : ''} (${pctTexto(b.parte)})`));
     if (nombres.length) {
       caja.appendChild(fila(tocadoPorMi(p) ? '✍ Mis bajas' : 'Bajas (del PC)', nombres.join(' · ')));
+      const detalles = crear('div', 'chips');
+      [['local', p.local], ['visitante', p.visitante]].forEach(([lado, equipo]) => {
+        activas(puestas[lado]).forEach(b => {
+          const texto = textoEfecto(b);
+          if (texto) detalles.appendChild(crear('span', 'chip baja', `${b.duda ? '❓' : '🩹'} ${b.nombre}: ${texto}`));
+        });
+      });
+      if (detalles.childNodes.length) caja.appendChild(detalles);
     }
     if (nuevo) {
       caja.appendChild(fila('Con mis bajas',
@@ -349,6 +380,9 @@ function filaDeBaja(lado, datos, marcada, duda) {
   marca.dataset.nombre = datos.nombre;
   marca.dataset.parte = datos.parte;
   marca.dataset.goles = datos.goles || 0;
+  marca.dataset.sin = datos.partidos_sin || 0;
+  marca.dataset.equipo = datos.partidos_equipo || 0;
+  if (datos.desde_fecha) marca.dataset.desde = datos.desde_fecha;
   if (datos.a_mano) marca.dataset.mano = '1';
   if (datos.delPC) marca.dataset.pc = '1';
   if (datos.motivo) marca.dataset.motivo = datos.motivo;
@@ -379,8 +413,23 @@ function filaDeBaja(lado, datos, marcada, duda) {
   caja.appendChild(esDuda);
   caja.appendChild(crear('span', null, '❓ duda'));
   linea.appendChild(caja);
+
+  // cuántos partidos lleva ya su equipo sin él: con eso el efecto baja
+  const sin = crear('input');
+  sin.type = 'number';
+  sin.min = '0';
+  sin.max = String(datos.partidos_equipo || 38);
+  sin.className = 'sin-el';
+  sin.title = 'Partidos que su equipo ya ha jugado sin él';
+  sin.dataset.lado = lado;
+  sin.dataset.nombre = datos.nombre;
+  sin.value = datos.partidos_sin || 0;
+  sin.addEventListener('input', previsualizar);
+  linea.appendChild(sin);
   return linea;
 }
+
+const partidosDe = (p, lado) => ((p.recalculo || {}).partidos || {})[lado] || 0;
 
 function listaDeGoleadores(p, lado) {
   const equipo = lado === 'local' ? p.local : p.visitante;
@@ -401,7 +450,9 @@ function listaDeGoleadores(p, lado) {
     caja.appendChild(filaDeBaja(
       lado,
       { nombre: g.nombre, parte: (b && b.parte) || g.parte, goles: g.goles,
-        motivo: b && b.motivo, desde: b && b.desde, delPC: !!b },
+        motivo: b && b.motivo, desde: b && b.desde, delPC: !!b,
+        desde_fecha: b && b.desde_fecha, partidos_sin: b && b.partidos_sin,
+        partidos_equipo: (b && b.partidos_equipo) || partidosDe(p, lado) },
       !!b && !b.quitada,
       !!(b && b.duda)
     ));
@@ -411,7 +462,9 @@ function listaDeGoleadores(p, lado) {
     caja.appendChild(filaDeBaja(
       lado,
       { nombre: b.nombre, parte: b.parte, goles: b.goles, motivo: b.motivo,
-        desde: b.desde, a_mano: b.a_mano, delPC: true },
+        desde: b.desde, a_mano: b.a_mano, delPC: true,
+        desde_fecha: b.desde_fecha, partidos_sin: b.partidos_sin,
+        partidos_equipo: b.partidos_equipo || partidosDe(p, lado) },
       !b.quitada,
       !!b.duda
     ));
@@ -453,6 +506,11 @@ function loMarcado() {
       `.es-duda[data-lado="${lado}"][data-nombre="${CSS.escape(nombre)}"]`);
     return !!(c && c.checked);
   };
+  const sinDe = (lado, nombre) => {
+    const c = cuerpo.querySelector(
+      `.sin-el[data-lado="${lado}"][data-nombre="${CSS.escape(nombre)}"]`);
+    return c ? c.value : 0;
+  };
   cuerpo.querySelectorAll('input.no-juega').forEach(marca => {
     const lado = marca.dataset.lado;
     const nombre = marca.dataset.nombre;
@@ -462,7 +520,10 @@ function loMarcado() {
       goles: parseInt(marca.dataset.goles, 10) || 0,
       a_mano: marca.dataset.mano === '1',
       motivo: marca.dataset.motivo || '',
-      duda: dudaDe(lado, nombre)
+      duda: dudaDe(lado, nombre),
+      desde_fecha: marca.dataset.desde || '',
+      partidos_sin: parseInt(sinDe(lado, nombre), 10) || 0,
+      partidos_equipo: parseInt(marca.dataset.equipo, 10) || 0
     };
     if (marca.checked) {
       salida[lado].push(base);

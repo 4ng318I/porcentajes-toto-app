@@ -144,6 +144,18 @@ function proponer(t, umbrales) {
   };
 }
 
+// Cuánto queda del efecto de una baja que lleva tiempo fuera: 1 − m/n, mínimo 0.
+// m son los partidos que el equipo ya ha jugado sin él y n los que lleva esta temporada.
+// Lo que el equipo hace sin él ya está dentro de sus números: descontarlo otra vez sería
+// contarlo dos veces. Misma cuenta que Config.factor_duracion en el PC.
+function factorDuracion(baja, modelo) {
+  if (!modelo.duracion_activa) return 1;
+  const m = baja.partidos_sin || 0;
+  const n = baja.partidos_equipo || 0;
+  if (m <= 0 || n <= 0) return 1;
+  return Math.max(0, 1 - m / n);
+}
+
 // Por cuánto se multiplican los goles de un equipo con esas bajas.
 // Una baja EN DUDA (tocado, entrenando aparte) pesa la mitad: el factor_duda del PC.
 function factorDeBajas(bajas, modelo) {
@@ -153,10 +165,18 @@ function factorDeBajas(bajas, modelo) {
   for (const b of bajas || []) {
     if (b.quitada) continue;
     const parte = Math.min(Math.max(b.parte || 0, 0), 1);
-    const peso = b.duda ? duda : 1;
+    const peso = (b.duda ? duda : 1) * factorDuracion(b, modelo);
     marca *= Math.max(1 - parte * modelo.factor_sustitucion * peso, 0);
   }
   return Math.max(marca, 0);
+}
+
+// El efecto de una baja suelta, para enseñarlo: el que se aplica y el completo.
+function efectoDeBaja(baja, modelo) {
+  const parte = Math.min(Math.max(baja.parte || 0, 0), 1);
+  const duda = modelo.factor_duda === undefined ? 0.5 : modelo.factor_duda;
+  const entero = -parte * modelo.factor_sustitucion * (baja.duda ? duda : 1);
+  return { aplicado: entero * factorDuracion(baja, modelo), entero };
 }
 
 /**
@@ -181,5 +201,8 @@ function conBajas(recalculo, modelo, bajas) {
   };
 }
 
-window.Modelo = { conBajas, fuenteC, combinar, conFactores, proponer, repartoEnteros, factorDeBajas };
+window.Modelo = {
+  conBajas, fuenteC, combinar, conFactores, proponer, repartoEnteros,
+  factorDeBajas, factorDuracion, efectoDeBaja
+};
 })();
