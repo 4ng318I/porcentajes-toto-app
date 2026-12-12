@@ -16,6 +16,7 @@ const coma = x => x.toFixed(1).replace('.', ',');
 const pctTexto = parte => `${Math.round(parte * 100)} %`;
 
 const SIGNOS = ['1', 'X', '2'];
+const HORAS_VIEJAS = 24;   // datos del PC más antiguos que esto: se avisa
 const GUARDADAS = 'toto1x2-bajas';
 let DATOS = null;
 let VISTA = 'toto';   // toto | todos
@@ -64,8 +65,35 @@ function fechaDeLosDatos(iso) {
   return `${dias[cuando.getDay()]} ${dd}/${mm} ${hh}:${mi}`;
 }
 
+// Cuántas horas hace que el PC bajó los datos. null si no se sabe.
+function horasDesde(iso) {
+  if (!iso) return null;
+  const cuando = new Date(iso);
+  if (isNaN(cuando)) return null;
+  return (Date.now() - cuando.getTime()) / 3600000;
+}
+
+// La línea de la cabecera: la fecha de los datos, la de la última actualización del PC
+// y, si eso fue hace más de un día, el aviso de que lo que se ve ya tiene tiempo.
+function textoDeLaFecha() {
+  let texto = `Datos del ${fechaDeLosDatos(DATOS.generado)} · ${DATOS.temporada}`;
+  if (DATOS.actualizado) {
+    texto += ` · PC ${fechaDeLosDatos(DATOS.actualizado)}`;
+  }
+  const horas = horasDesde(DATOS.actualizado);
+  if (horas !== null && horas > HORAS_VIEJAS) {
+    const dias = Math.floor(horas / 24);
+    texto += dias >= 2
+      ? ` · ⚠ datos de hace ${dias} días`
+      : ' · ⚠ datos de hace más de un día';
+  }
+  return texto;
+}
+
 function pintarTodo() {
-  $('#cuando').textContent = `Datos del ${fechaDeLosDatos(DATOS.generado)} · ${DATOS.temporada}`;
+  const horas = horasDesde(DATOS.actualizado);
+  $('#cuando').textContent = textoDeLaFecha();
+  $('#cuando').classList.toggle('viejos', horas !== null && horas > HORAS_VIEJAS);
   $('#pie').textContent = `${DATOS.ligas.length} ligas · ${DATOS.titulo || ''}`
     + (DATOS.lesionados_cuando ? ` · 🏥 bajas del ${fechaDeLosDatos(DATOS.lesionados_cuando)}` : '');
   pintarAvisos();

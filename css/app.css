@@ -37,6 +37,7 @@ h1 { font-size: 1.05rem; margin: 0; font-weight: 600; }
 h2 { font-size: 0.95rem; margin: 1rem 0 0.4rem; color: var(--acento); }
 p { margin: 0; }
 .suave { color: var(--suave); font-size: 0.82rem; }
+.suave.viejos { color: var(--aviso); }
 
 /* ---------------------------------------------------------------- cabecera */
 

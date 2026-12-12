@@ -33,9 +33,14 @@ hay cobertura, busca datos nuevos sola y, si los hay, avisa para recargar.
 * **📊 Aciertos** — cómo va el modelo esta temporada: favorito, fijos, dobles y triples, con
   el resumen de todos los partidos y el de los del Toto, y las últimas jornadas ya jugadas.
 
-Arriba del todo, la fecha de los datos: hasta cuándo llega lo que estás mirando. Al lado, el
-botón **🔄**, que va a buscar datos nuevos saltándose cualquier copia guardada; también vale
-tirar hacia abajo con el dedo.
+Arriba del todo, la fecha de los datos: hasta cuándo llega lo que estás mirando. Detrás va
+**· PC sáb 12/12 10:15**, que es cuándo el ordenador bajó los resultados por última vez (no
+cuándo se publicó esto). Si eso fue hace **más de un día**, la línea se pone ámbar y avisa:
+**⚠ datos de hace más de un día**. Entonces lo que ves puede no llevar los últimos resultados,
+aunque la publicación sea de hace un rato.
+
+Al lado, el botón **🔄**, que va a buscar datos nuevos saltándose cualquier copia guardada;
+también vale tirar hacia abajo con el dedo.
 
 ## 🩹 Bajas desde el móvil
 
