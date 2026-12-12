@@ -1,7 +1,7 @@
 {
  "version": 5,
- "generado": "2026-12-12T19:32:30+00:00",
- "actualizado": "2026-12-12T19:28:43+00:00",
+ "generado": "2026-12-12T20:36:59+00:00",
+ "actualizado": "2026-12-12T20:13:12+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-12_2026-12-13",
  "titulo": "1. Bundesliga · jornada 13, 2. Bundesliga · jornada 15, 3. Liga · jornada 17, Premier League · jornada 15, Championship · jornada 23, LaLiga · jornada 19, Serie A · jornada 15, Ligue 1 · jornada 14, Eredivisie · jornada 17",
@@ -37,9 +37,9 @@
   "rho": 0.0,
   "max_goles": 10,
   "factores": [
-   1.010025,
-   1.087712,
-   0.924015
+   1.0098,
+   1.088577,
+   0.923708
   ],
   "umbrales": {
    "fijo_min_pct": 70.0,
@@ -47,7 +47,7 @@
    "triple_min_tercero_pct": 25.0
   }
  },
- "lesionados_cuando": "2026-12-12T19:28:29+00:00",
+ "lesionados_cuando": "2026-12-12T20:13:02+00:00",
  "partidos": [
   {
    "n": 1,
@@ -61,9 +61,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    56.7,
-    20.3,
-    23.1
+    53.9,
+    21.5,
+    24.6
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -73,12 +73,12 @@
     "2"
    ],
    "reparto": [
-    71,
-    29
+    69,
+    31
    ],
-   "reparto_texto": "1 71 / 2 29",
+   "reparto_texto": "1 69 / 2 31",
    "forzada": false,
-   "dudoso": true,
+   "dudoso": false,
    "marcador": "4-2",
    "marca": "✔",
    "detalle": {
@@ -112,6 +112,7 @@
       }
      ],
      "bajas": [
+      "Felix Nmecha (7 goles, 33 % de los goles; sanción (amarillas))",
       "Giannis Konstantelias (1 gol, 5 % de los goles; lesión, lleva 3 Monaten und 1 Woche)"
      ],
      "aviso": "",
@@ -164,9 +165,9 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       59.4,
-       21.3,
-       19.3
+       50.1,
+       25.0,
+       24.9
       ]
      },
      {
@@ -189,7 +190,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.99,
+     "local": 1.59,
      "visitante": 1.04,
      "media": 1.71,
      "sin_bajas": [
@@ -200,17 +201,17 @@
     "sin_bajas": [
      56.7,
      20.2,
-     23.1
+     23.0
     ],
     "recalibracion": {
      "antes": [
-      56.3,
-      18.7,
-      25.1
+      53.5,
+      19.8,
+      26.7
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -405,6 +406,19 @@
     "bajas": {
      "local": [
       {
+       "nombre": "Felix Nmecha",
+       "parte": 0.3333,
+       "goles": 7,
+       "duda": false,
+       "motivo": "sanción (amarillas)",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 12
+      },
+      {
        "nombre": "Giannis Konstantelias",
        "parte": 0.0476,
        "goles": 1,
@@ -423,6 +437,16 @@
    },
    "lesionados": {
     "local": [
+     {
+      "nombre": "Felix Nmecha",
+      "motivo": "sanción (amarillas)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.3333,
+      "goles": 7,
+      "cuenta": true
+     },
      {
       "nombre": "Emre Can",
       "motivo": "Kreuzbandriss",
@@ -669,7 +693,7 @@
     "sin_bajas": [
      61.6,
      19.8,
-     18.7
+     18.6
     ],
     "recalibracion": {
      "antes": [
@@ -679,7 +703,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -1154,7 +1178,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -1625,7 +1649,7 @@
     },
     "sin_bajas": [
      53.3,
-     22.1,
+     22.2,
      24.6
     ],
     "recalibracion": {
@@ -1636,7 +1660,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -1898,13 +1922,13 @@
    "jornada": 13,
    "local": "Borussia Mönchengladbach",
    "visitante": "Eintracht Frankfurt",
-   "fecha": "sáb 12/12 18:30",
+   "fecha": "sáb 12/12",
    "fecha_iso": "2026-12-12T17:30+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
     37.6,
-    24.2,
+    24.3,
     38.2
    ],
    "favorito": "2",
@@ -1921,8 +1945,8 @@
    "reparto_texto": "2 50 / 1 50",
    "forzada": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "2-2",
+   "marca": "✔",
    "detalle": {
     "local": {
      "nombre": "Borussia Mönchengladbach",
@@ -1941,15 +1965,15 @@
      "forma": "2 pts, 5:10 · 0.40 por partido",
      "goleadores": [
       {
-       "texto": "J. Scally 4 (25 %)",
+       "texto": "W. Mohya 4 (22 %)",
        "baja": false
       },
       {
-       "texto": "W. Mohya 3 (19 %)",
+       "texto": "J. Scally 4 (22 %)",
        "baja": false
       },
       {
-       "texto": "F. Honorat 2 (12 %)",
+       "texto": "F. Honorat 2 (11 %)",
        "baja": false
       }
      ],
@@ -1974,15 +1998,15 @@
      "forma": "11 pts, 10:6 · 2.20 por partido",
      "goleadores": [
       {
-       "texto": "Younes Ebnoutalib 7 (39 %)",
+       "texto": "Younes Ebnoutalib 8 (40 %)",
        "baja": false
       },
       {
-       "texto": "J. Burkardt 6 (33 %)",
+       "texto": "J. Burkardt 6 (30 %)",
        "baja": false
       },
       {
-       "texto": "C. Uzun 2 (11 %)",
+       "texto": "C. Uzun 2 (10 %)",
        "baja": false
       }
      ],
@@ -2043,7 +2067,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -2081,58 +2105,65 @@
     "goleadores": {
      "local": [
       {
-       "nombre": "J. Scally",
+       "nombre": "W. Mohya",
        "goles": 4,
-       "parte": 0.25,
-       "recientes": 1,
-       "parte_reciente": 0.2
+       "parte": 0.2222,
+       "recientes": 2,
+       "parte_reciente": 0.2857
       },
       {
-       "nombre": "W. Mohya",
-       "goles": 3,
-       "parte": 0.1875,
+       "nombre": "J. Scally",
+       "goles": 4,
+       "parte": 0.2222,
        "recientes": 1,
-       "parte_reciente": 0.2
+       "parte_reciente": 0.1429
       },
       {
        "nombre": "F. Honorat",
        "goles": 2,
-       "parte": 0.125,
+       "parte": 0.1111,
        "recientes": 2,
-       "parte_reciente": 0.4
+       "parte_reciente": 0.2857
       },
       {
        "nombre": "H. Bolin",
        "goles": 2,
-       "parte": 0.125,
+       "parte": 0.1111,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "S. Machino",
        "goles": 2,
-       "parte": 0.125,
+       "parte": 0.1111,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "K. Diks",
        "goles": 1,
-       "parte": 0.0625,
+       "parte": 0.0556,
        "recientes": 1,
-       "parte_reciente": 0.2
+       "parte_reciente": 0.1429
+      },
+      {
+       "nombre": "Neuhaus",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.1429
       },
       {
        "nombre": "F. Neuhaus",
        "goles": 1,
-       "parte": 0.0625,
+       "parte": 0.0556,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Isac Lidberg",
        "goles": 1,
-       "parte": 0.0625,
+       "parte": 0.0556,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -2140,45 +2171,52 @@
      "visitante": [
       {
        "nombre": "Younes Ebnoutalib",
-       "goles": 7,
-       "parte": 0.3889,
+       "goles": 8,
+       "parte": 0.4,
        "recientes": 2,
        "parte_reciente": 0.25
       },
       {
        "nombre": "J. Burkardt",
        "goles": 6,
-       "parte": 0.3333,
+       "parte": 0.3,
        "recientes": 3,
        "parte_reciente": 0.375
       },
       {
        "nombre": "C. Uzun",
        "goles": 2,
-       "parte": 0.1111,
+       "parte": 0.1,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "A. Knauff",
        "goles": 1,
-       "parte": 0.0556,
+       "parte": 0.05,
        "recientes": 1,
        "parte_reciente": 0.125
       },
       {
        "nombre": "F. Chaïbi",
        "goles": 1,
-       "parte": 0.0556,
+       "parte": 0.05,
+       "recientes": 1,
+       "parte_reciente": 0.125
+      },
+      {
+       "nombre": "J. Maluze",
+       "goles": 1,
+       "parte": 0.05,
        "recientes": 1,
        "parte_reciente": 0.125
       },
       {
        "nombre": "R. Onyedika",
        "goles": 1,
-       "parte": 0.0556,
-       "recientes": 1,
-       "parte_reciente": 0.125
+       "parte": 0.05,
+       "recientes": 0,
+       "parte_reciente": 0.0
       }
      ]
     },
@@ -2270,7 +2308,7 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    39.7,
+    39.6,
     22.3,
     38.0
    ],
@@ -2408,7 +2446,7 @@
     },
     "sin_bajas": [
      39.2,
-     22.2,
+     22.3,
      38.6
     ],
     "recalibracion": {
@@ -2419,7 +2457,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -2817,7 +2855,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -3415,7 +3453,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -3915,7 +3953,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -4122,7 +4160,7 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    52.0,
+    51.9,
     25.4,
     22.6
    ],
@@ -4272,7 +4310,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -4520,7 +4558,7 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    39.5,
+    39.4,
     28.8,
     31.7
    ],
@@ -4673,7 +4711,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -4908,7 +4946,7 @@
    "pct": [
     40.5,
     31.3,
-    28.2
+    28.1
    ],
    "favorito": "1",
    "tipo": "triple",
@@ -5046,8 +5084,8 @@
     },
     "sin_bajas": [
      41.0,
-     31.1,
-     27.9
+     31.2,
+     27.8
     ],
     "recalibracion": {
      "antes": [
@@ -5057,7 +5095,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -5286,7 +5324,7 @@
    "toto": true,
    "pct": [
     53.6,
-    23.5,
+    23.6,
     22.8
    ],
    "favorito": "1",
@@ -5399,7 +5437,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -5465,7 +5503,7 @@
    "toto": false,
    "pct": [
     56.2,
-    22.0,
+    22.1,
     21.7
    ],
    "favorito": "1",
@@ -5604,7 +5642,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -6000,7 +6038,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -6368,7 +6406,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -6611,7 +6649,7 @@
    "toto": false,
    "pct": [
     53.8,
-    24.6,
+    24.7,
     21.6
    ],
    "favorito": "1",
@@ -6762,7 +6800,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -7097,726 +7135,6 @@
   },
   {
    "n": null,
-   "liga": "I1",
-   "liga_nombre": "Serie A",
-   "jornada": 15,
-   "local": "Udinese",
-   "visitante": "Frosinone",
-   "fecha": "vie 11/12 20:45",
-   "fecha_iso": "2026-12-11T19:45+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    34.6,
-    20.0,
-    45.4
-   ],
-   "favorito": "2",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 21",
-   "signos": [
-    "2",
-    "1"
-   ],
-   "reparto": [
-    57,
-    43
-   ],
-   "reparto_texto": "2 57 / 1 43",
-   "forzada": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Udinese",
-     "sede": "7 PJ · 1-1-5 · 5:14 · 4 pts (casa)",
-     "temporada": "14 PJ · 2-3-9 · 14:30 · 9 pts",
-     "goles": "14:30 (14 a favor, 30 en contra)",
-     "puntos": "9 pts (0.64 por partido)",
-     "ultimos": "7 PJ · 1-1-5 · 5:14 · 4 pts",
-     "racha": [
-      "D 0-4 ✈ Juventus",
-      "V 1-0 🏠 Fiorentina",
-      "E 1-1 ✈ Bologna",
-      "D 1-2 ✈ Venezia",
-      "D 2-5 🏠 Roma"
-     ],
-     "forma": "4 pts, 5:12 · 0.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Frosinone",
-     "sede": "6 PJ · 1-2-3 · 9:14 · 5 pts (fuera)",
-     "temporada": "14 PJ · 7-3-4 · 32:24 · 24 pts",
-     "goles": "32:24 (32 a favor, 24 en contra)",
-     "puntos": "24 pts (1.71 por partido)",
-     "ultimos": "6 PJ · 1-2-3 · 9:14 · 5 pts",
-     "racha": [
-      "E 4-4 🏠 Inter",
-      "V 3-0 🏠 Parma",
-      "D 1-5 ✈ Milan",
-      "D 0-1 ✈ Cagliari",
-      "V 2-0 🏠 Torino"
-     ],
-     "forma": "7 pts, 10:10 · 1.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 34,
-      "pct": [
-       39.0,
-       21.3,
-       39.7
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 30,
-      "pct": [
-       20.4,
-       18.8,
-       60.9
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 21,
-      "pct": [
-       37.9,
-       13.7,
-       48.4
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 15,
-      "pct": [
-       42.0,
-       15.5,
-       42.5
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.36,
-     "visitante": 2.42,
-     "media": 1.55,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": {
-     "antes": [
-      33.6,
-      18.1,
-      48.3
-     ],
-     "factores": [
-      1.01,
-      1.088,
-      0.924
-     ]
-    },
-    "base": {
-     "pct": [
-      48.6,
-      18.6,
-      32.9
-     ],
-     "partidos": 140
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.357951,
-     2.418762
-    ],
-    "fuentes": {
-     "A": [
-      0.38961,
-      0.213474,
-      0.396916
-     ],
-     "D": [
-      0.379375,
-      0.136842,
-      0.483783
-     ],
-     "E": [
-      0.420148,
-      0.154762,
-      0.425091
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 14,
-     "visitante": 14
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "F1",
-   "liga_nombre": "Ligue 1",
-   "jornada": 14,
-   "local": "Auxerre",
-   "visitante": "Toulouse",
-   "fecha": "vie 11/12 20:45",
-   "fecha_iso": "2026-12-11T19:45+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    34.9,
-    27.0,
-    38.1
-   ],
-   "favorito": "2",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 21X",
-   "signos": [
-    "2",
-    "1",
-    "X"
-   ],
-   "reparto": [
-    38,
-    35,
-    27
-   ],
-   "reparto_texto": "2 38 / 1 35 / X 27",
-   "forzada": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Auxerre",
-     "sede": "6 PJ · 2-1-3 · 5:8 · 7 pts (casa)",
-     "temporada": "13 PJ · 3-3-7 · 15:28 · 12 pts",
-     "goles": "15:28 (15 a favor, 28 en contra)",
-     "puntos": "12 pts (0.92 por partido)",
-     "ultimos": "6 PJ · 2-1-3 · 5:8 · 7 pts",
-     "racha": [
-      "E 1-1 ✈ Lille",
-      "D 0-2 🏠 Marseille",
-      "E 1-1 ✈ Monaco",
-      "D 0-1 🏠 Paris FC",
-      "D 1-5 ✈ Strasbourg"
-     ],
-     "forma": "2 pts, 3:10 · 0.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Toulouse",
-     "sede": "6 PJ · 1-4-1 · 10:9 · 7 pts (fuera)",
-     "temporada": "13 PJ · 4-5-4 · 19:19 · 17 pts",
-     "goles": "19:19 (19 a favor, 19 en contra)",
-     "puntos": "17 pts (1.31 por partido)",
-     "ultimos": "6 PJ · 1-4-1 · 10:9 · 7 pts",
-     "racha": [
-      "D 0-2 🏠 Paris SG",
-      "V 3-2 🏠 Rennes",
-      "E 1-1 ✈ Lens",
-      "V 3-1 🏠 Strasbourg",
-      "D 0-2 ✈ Marseille"
-     ],
-     "forma": "7 pts, 7:8 · 1.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 34,
-      "pct": [
-       33.8,
-       32.4,
-       33.7
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 30,
-      "pct": [
-       28.3,
-       23.0,
-       48.7
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 21,
-      "pct": [
-       41.3,
-       19.4,
-       39.3
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 15,
-      "pct": [
-       38.1,
-       17.5,
-       44.4
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.33,
-     "visitante": 1.8,
-     "media": 1.48,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": {
-     "antes": [
-      34.4,
-      24.6,
-      41.0
-     ],
-     "factores": [
-      1.01,
-      1.088,
-      0.924
-     ]
-    },
-    "base": {
-     "pct": [
-      44.4,
-      21.4,
-      34.2
-     ],
-     "partidos": 117
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.326381,
-     1.803348
-    ],
-    "fuentes": {
-     "A": [
-      0.338384,
-      0.324398,
-      0.337218
-     ],
-     "D": [
-      0.413439,
-      0.19389,
-      0.39267
-     ],
-     "E": [
-      0.381045,
-      0.174501,
-      0.444453
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 13,
-     "visitante": 13
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "SP1",
-   "liga_nombre": "LaLiga",
-   "jornada": 19,
-   "local": "Elche",
-   "visitante": "Sevilla",
-   "fecha": "vie 11/12 21:00",
-   "fecha_iso": "2026-12-11T20:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    29.4,
-    23.1,
-    47.5
-   ],
-   "favorito": "2",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 21",
-   "signos": [
-    "2",
-    "1"
-   ],
-   "reparto": [
-    62,
-    38
-   ],
-   "reparto_texto": "2 62 / 1 38",
-   "forzada": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Elche",
-     "sede": "7 PJ · 0-1-6 · 6:17 · 1 pts (casa)",
-     "temporada": "15 PJ · 2-5-8 · 17:26 · 11 pts",
-     "goles": "17:26 (17 a favor, 26 en contra)",
-     "puntos": "11 pts (0.73 por partido)",
-     "ultimos": "7 PJ · 0-1-6 · 6:17 · 1 pts",
-     "racha": [
-      "D 0-2 ✈ Osasuna",
-      "D 2-3 🏠 Ath Madrid",
-      "E 1-1 ✈ Levante",
-      "D 0-2 🏠 Betis",
-      "D 0-1 🏠 Valencia"
-     ],
-     "forma": "1 pts, 3:9 · 0.20 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Sevilla",
-     "sede": "7 PJ · 3-2-2 · 14:14 · 11 pts (fuera)",
-     "temporada": "15 PJ · 7-4-4 · 28:23 · 25 pts",
-     "goles": "28:23 (28 a favor, 23 en contra)",
-     "puntos": "25 pts (1.67 por partido)",
-     "ultimos": "7 PJ · 3-2-2 · 14:14 · 11 pts",
-     "racha": [
-      "V 6-1 🏠 Malaga",
-      "V 4-2 ✈ Sociedad",
-      "E 1-1 🏠 Betis",
-      "E 0-0 🏠 Alaves",
-      "D 1-3 ✈ Getafe"
-     ],
-     "forma": "8 pts, 12:7 · 1.60 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 34,
-      "pct": [
-       25.5,
-       22.6,
-       51.9
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 30,
-      "pct": [
-       26.8,
-       22.5,
-       50.7
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 21,
-      "pct": [
-       34.0,
-       18.6,
-       47.4
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 15,
-      "pct": [
-       31.6,
-       17.0,
-       51.3
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.32,
-     "visitante": 1.88,
-     "media": 1.49,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": {
-     "antes": [
-      28.6,
-      20.9,
-      50.5
-     ],
-     "factores": [
-      1.01,
-      1.088,
-      0.924
-     ]
-    },
-    "base": {
-     "pct": [
-      41.2,
-      24.3,
-      34.5
-     ],
-     "partidos": 148
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.315705,
-     1.879252
-    ],
-    "fuentes": {
-     "A": [
-      0.255068,
-      0.226351,
-      0.518581
-     ],
-     "D": [
-      0.33969,
-      0.186486,
-      0.473823
-     ],
-     "E": [
-      0.316334,
-      0.17027,
-      0.513395
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 15,
-     "visitante": 15
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "E1",
-   "liga_nombre": "Championship",
-   "jornada": 23,
-   "local": "Bolton",
-   "visitante": "Wrexham",
-   "fecha": "vie 11/12 21:00",
-   "fecha_iso": "2026-12-11T20:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    38.7,
-    29.5,
-    31.8
-   ],
-   "favorito": "1",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 12X",
-   "signos": [
-    "1",
-    "2",
-    "X"
-   ],
-   "reparto": [
-    39,
-    32,
-    29
-   ],
-   "reparto_texto": "1 39 / 2 32 / X 29",
-   "forzada": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Bolton",
-     "sede": "10 PJ · 3-1-6 · 14:20 · 10 pts (casa)",
-     "temporada": "20 PJ · 8-3-9 · 31:37 · 27 pts",
-     "goles": "31:37 (31 a favor, 37 en contra)",
-     "puntos": "27 pts (1.35 por partido)",
-     "ultimos": "10 PJ · 3-1-6 · 14:20 · 10 pts",
-     "racha": [
-      "V 2-1 ✈ Swansea",
-      "V 3-1 🏠 Blackburn",
-      "V 4-2 ✈ Birmingham",
-      "D 1-3 🏠 West Brom",
-      "E 1-1 🏠 Portsmouth"
-     ],
-     "forma": "10 pts, 11:8 · 2.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Wrexham",
-     "sede": "10 PJ · 2-5-3 · 8:13 · 11 pts (fuera)",
-     "temporada": "20 PJ · 7-8-5 · 24:22 · 29 pts",
-     "goles": "24:22 (24 a favor, 22 en contra)",
-     "puntos": "29 pts (1.45 por partido)",
-     "ultimos": "10 PJ · 2-5-3 · 8:13 · 11 pts",
-     "racha": [
-      "V 2-0 🏠 Charlton",
-      "E 1-1 ✈ Norwich",
-      "V 1-0 🏠 Portsmouth",
-      "E 1-1 ✈ Bristol City",
-      "V 1-0 ✈ Lincoln"
-     ],
-     "forma": "11 pts, 6:2 · 2.20 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 34,
-      "pct": [
-       34.3,
-       29.2,
-       36.5
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 30,
-      "pct": [
-       38.5,
-       25.5,
-       36.1
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 21,
-      "pct": [
-       42.2,
-       26.8,
-       31.0
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 15,
-      "pct": [
-       42.0,
-       26.6,
-       31.4
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.41,
-     "visitante": 1.35,
-     "media": 1.42,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": {
-     "antes": [
-      38.4,
-      27.2,
-      34.5
-     ],
-     "factores": [
-      1.01,
-      1.088,
-      0.924
-     ]
-    },
-    "base": {
-     "pct": [
-      42.9,
-      27.5,
-      29.6
-     ],
-     "partidos": 240
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.405883,
-     1.353204
-    ],
-    "fuentes": {
-     "A": [
-      0.343056,
-      0.291667,
-      0.365278
-     ],
-     "D": [
-      0.421947,
-      0.267667,
-      0.310386
-     ],
-     "E": [
-      0.420106,
-      0.265833,
-      0.31406
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 20,
-     "visitante": 20
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
    "liga": "BL2",
    "liga_nombre": "2. Bundesliga",
    "jornada": 15,
@@ -7965,7 +7283,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -8180,7 +7498,7 @@
    "toto": false,
    "pct": [
     53.4,
-    28.0,
+    28.1,
     18.6
    ],
    "favorito": "1",
@@ -8319,7 +7637,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -8673,7 +7991,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -8987,7 +8305,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -9166,7 +8484,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -9347,7 +8665,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -9552,7 +8870,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -9906,7 +9224,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -10149,7 +9467,7 @@
    "toto": false,
    "pct": [
     46.2,
-    25.2,
+    25.3,
     28.6
    ],
    "favorito": "1",
@@ -10288,7 +9606,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -10677,7 +9995,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -10886,7 +10204,7 @@
    "pct": [
     44.2,
     25.2,
-    30.6
+    30.5
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -11024,7 +10342,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -11266,7 +10584,7 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    36.3,
+    36.2,
     27.7,
     36.1
    ],
@@ -11382,7 +10700,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -11561,7 +10879,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -11740,7 +11058,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -11919,7 +11237,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -12098,7 +11416,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -12163,7 +11481,7 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    51.3,
+    51.2,
     27.7,
     21.0
    ],
@@ -12277,7 +11595,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -12456,7 +11774,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -12522,7 +11840,7 @@
    "toto": false,
    "pct": [
     41.7,
-    25.0,
+    25.1,
     33.2
    ],
    "favorito": "1",
@@ -12637,7 +11955,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -12818,7 +12136,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -12999,7 +12317,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -13180,7 +12498,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -13245,7 +12563,7 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    31.3,
+    31.2,
     33.6,
     35.2
    ],
@@ -13361,7 +12679,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -13540,7 +12858,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -13605,7 +12923,7 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    24.5,
+    24.4,
     27.5,
     48.1
    ],
@@ -13719,7 +13037,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -13786,7 +13104,7 @@
    "pct": [
     41.3,
     27.6,
-    31.2
+    31.1
    ],
    "favorito": "1",
    "tipo": "triple",
@@ -13926,7 +13244,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -14254,7 +13572,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -14433,7 +13751,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -14610,7 +13928,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -14789,7 +14107,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -14968,7 +14286,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -15034,7 +14352,7 @@
    "toto": false,
    "pct": [
     51.6,
-    21.8,
+    21.9,
     26.6
    ],
    "favorito": "1",
@@ -15147,7 +14465,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -15326,7 +14644,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -15505,7 +14823,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -15571,7 +14889,7 @@
    "toto": false,
    "pct": [
     33.5,
-    24.2,
+    24.3,
     42.2
    ],
    "favorito": "2",
@@ -15684,7 +15002,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -15863,7 +15181,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -16044,7 +15362,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -16223,7 +15541,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -16402,7 +15720,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -16469,7 +15787,7 @@
    "pct": [
     35.2,
     19.7,
-    45.1
+    45.0
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -16607,7 +15925,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -16935,7 +16253,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -17114,7 +16432,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -17295,7 +16613,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -17474,7 +16792,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -17653,7 +16971,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -17832,7 +17150,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -17898,7 +17216,7 @@
    "toto": false,
    "pct": [
     33.9,
-    26.5,
+    26.6,
     39.5
    ],
    "favorito": "2",
@@ -18013,7 +17331,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -18194,7 +17512,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -18260,7 +17578,7 @@
    "toto": false,
    "pct": [
     38.6,
-    28.1,
+    28.2,
     33.3
    ],
    "favorito": "1",
@@ -18375,7 +17693,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -18442,7 +17760,7 @@
    "pct": [
     33.3,
     28.0,
-    38.8
+    38.7
    ],
    "favorito": "2",
    "tipo": "triple",
@@ -18556,7 +17874,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -18622,7 +17940,7 @@
    "toto": false,
    "pct": [
     49.0,
-    23.6,
+    23.7,
     27.4
    ],
    "favorito": "1",
@@ -18761,7 +18079,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -19061,7 +18379,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -19240,7 +18558,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -19307,7 +18625,7 @@
    "pct": [
     39.2,
     28.3,
-    32.6
+    32.5
    ],
    "favorito": "1",
    "tipo": "triple",
@@ -19421,7 +18739,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -19600,7 +18918,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -19666,7 +18984,7 @@
    "toto": false,
    "pct": [
     53.2,
-    22.5,
+    22.6,
     24.2
    ],
    "favorito": "1",
@@ -19779,7 +19097,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -19984,7 +19302,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -20333,7 +19651,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -20512,7 +19830,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -20691,7 +20009,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -20758,7 +20076,7 @@
    "pct": [
     34.4,
     24.7,
-    41.0
+    40.9
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -20870,7 +20188,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -20937,7 +20255,7 @@
    "pct": [
     63.8,
     17.3,
-    18.9
+    18.8
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -21049,7 +20367,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -21114,7 +20432,7 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    52.0,
+    51.9,
     20.4,
     27.7
    ],
@@ -21228,7 +20546,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -21407,7 +20725,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -21586,7 +20904,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -21767,7 +21085,7 @@
      ],
      "factores": [
       1.01,
-      1.088,
+      1.089,
       0.924
      ]
     },
@@ -21827,11 +21145,11 @@
   "resumenes": [
    {
     "etiqueta": "Todos los partidos",
-    "n": 1334,
+    "n": 1335,
     "favorito": {
-     "propuestos": 1334,
+     "propuestos": 1335,
      "acertados": 633,
-     "pct": 47.5
+     "pct": 47.4
     },
     "fijos": {
      "propuestos": 13,
@@ -21840,22 +21158,22 @@
     },
     "dobles": {
      "propuestos": 928,
-     "acertados": 706,
-     "pct": 76.1
+     "acertados": 705,
+     "pct": 76.0
     },
     "triples": {
-     "propuestos": 393,
-     "acertados": 393,
+     "propuestos": 394,
+     "acertados": 394,
      "pct": 100.0
     }
    },
    {
     "etiqueta": "Solo los del Toto",
-    "n": 114,
+    "n": 115,
     "favorito": {
-     "propuestos": 114,
+     "propuestos": 115,
      "acertados": 62,
-     "pct": 54.4
+     "pct": 53.9
     },
     "fijos": {
      "propuestos": 0,
@@ -21863,9 +21181,9 @@
      "pct": 0.0
     },
     "dobles": {
-     "propuestos": 106,
+     "propuestos": 107,
      "acertados": 82,
-     "pct": 77.4
+     "pct": 76.6
     },
     "triples": {
      "propuestos": 8,
@@ -21876,6 +21194,25 @@
   ],
   "lineas": [
    {
+    "liga": "BL1",
+    "jornada": 13,
+    "fecha": "sáb 12/12",
+    "local": "Borussia Mönchengladbach",
+    "visitante": "Eintracht Frankfurt",
+    "pct": [
+     37.6,
+     24.3,
+     38.2
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 50 / 1 50",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": false,
+    "n": 5
+   },
+   {
     "liga": "BL3",
     "jornada": 17,
     "fecha": "sáb 12/12",
@@ -21884,7 +21221,7 @@
     "pct": [
      41.3,
      27.6,
-     31.2
+     31.1
     ],
     "tipo": "triple",
     "propuesta": "🎲 12X",
@@ -21903,7 +21240,7 @@
     "pct": [
      61.6,
      19.8,
-     18.7
+     18.6
     ],
     "tipo": "doble",
     "propuesta": "✌ 1X",
@@ -21921,7 +21258,7 @@
     "visitante": "SV 07 Elversberg",
     "pct": [
      53.3,
-     22.1,
+     22.2,
      24.6
     ],
     "tipo": "doble",
@@ -21941,7 +21278,7 @@
     "pct": [
      56.7,
      20.2,
-     23.1
+     23.0
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -21997,7 +21334,7 @@
     "visitante": "VfB Stuttgart II",
     "pct": [
      46.2,
-     25.2,
+     25.3,
      28.6
     ],
     "tipo": "doble",
@@ -22017,7 +21354,7 @@
     "pct": [
      44.2,
      25.2,
-     30.6
+     30.5
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -22111,7 +21448,7 @@
     "visitante": "Karlsruher SC",
     "pct": [
      53.4,
-     28.0,
+     28.1,
      18.6
     ],
     "tipo": "doble",
@@ -22187,7 +21524,7 @@
     "visitante": "1. FC Nürnberg",
     "pct": [
      56.2,
-     22.0,
+     22.1,
      21.7
     ],
     "tipo": "doble",
@@ -22207,7 +21544,7 @@
     "pct": [
      61.5,
      21.2,
-     17.3
+     17.2
     ],
     "tipo": "doble",
     "propuesta": "✌ 1X",
@@ -22339,7 +21676,7 @@
     "visitante": "Cardiff",
     "pct": [
      60.7,
-     23.2,
+     23.3,
      16.0
     ],
     "tipo": "doble",
@@ -22396,7 +21733,7 @@
     "visitante": "Sheffield United",
     "pct": [
      37.7,
-     27.5,
+     27.6,
      34.7
     ],
     "tipo": "triple",
@@ -22471,7 +21808,7 @@
     "local": "Venezia",
     "visitante": "Sassuolo",
     "pct": [
-     46.6,
+     46.5,
      20.9,
      32.5
     ],
@@ -22510,7 +21847,7 @@
     "visitante": "Parma",
     "pct": [
      70.3,
-     11.9,
+     12.0,
      17.8
     ],
     "tipo": "fijo",
@@ -22606,7 +21943,7 @@
     "pct": [
      47.8,
      21.3,
-     30.9
+     30.8
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -22624,7 +21961,7 @@
     "visitante": "Arsenal",
     "pct": [
      36.7,
-     30.3,
+     30.4,
      33.0
     ],
     "tipo": "triple",
@@ -22642,7 +21979,7 @@
     "local": "Rennes",
     "visitante": "Brest",
     "pct": [
-     39.5,
+     39.4,
      23.2,
      37.4
     ],
@@ -22680,9 +22017,9 @@
     "local": "Ath Bilbao",
     "visitante": "Real Madrid",
     "pct": [
-     34.0,
+     33.9,
      22.9,
-     43.2
+     43.1
     ],
     "tipo": "doble",
     "propuesta": "✌ 21",
@@ -22718,7 +22055,7 @@
     "local": "Lazio",
     "visitante": "Atalanta",
     "pct": [
-     64.1,
+     64.0,
      16.3,
      19.7
     ],
@@ -22777,7 +22114,7 @@
     "pct": [
      43.2,
      33.6,
-     23.2
+     23.1
     ],
     "tipo": "doble",
     "propuesta": "✌ 1X",
@@ -22851,7 +22188,7 @@
     "local": "Jahn Regensburg",
     "visitante": "Preußen Münster",
     "pct": [
-     53.2,
+     53.1,
      19.4,
      27.4
     ],
@@ -22871,7 +22208,7 @@
     "visitante": "1. FC Magdeburg",
     "pct": [
      49.1,
-     26.9,
+     27.0,
      23.9
     ],
     "tipo": "doble",
@@ -22927,7 +22264,7 @@
     "local": "Burnley",
     "visitante": "Preston",
     "pct": [
-     43.6,
+     43.5,
      30.7,
      25.7
     ],
@@ -22965,8 +22302,8 @@
     "local": "Heerenveen",
     "visitante": "Cambuur",
     "pct": [
-     41.2,
-     25.4,
+     41.1,
+     25.5,
      33.4
     ],
     "tipo": "triple",
@@ -23005,7 +22342,7 @@
     "pct": [
      36.5,
      29.6,
-     33.9
+     33.8
     ],
     "tipo": "triple",
     "propuesta": "🎲 12X",
@@ -23213,7 +22550,7 @@
     "visitante": "Sociedad",
     "pct": [
      47.0,
-     21.2,
+     21.3,
      31.7
     ],
     "tipo": "doble",
@@ -23365,7 +22702,7 @@
     "visitante": "Southampton",
     "pct": [
      44.4,
-     29.8,
+     29.9,
      25.8
     ],
     "tipo": "doble",
@@ -23421,8 +22758,8 @@
     "local": "Norwich",
     "visitante": "Wrexham",
     "pct": [
-     47.0,
-     27.2,
+     46.9,
+     27.3,
      25.8
     ],
     "tipo": "doble",
@@ -23611,7 +22948,7 @@
     "local": "1. FC Union Berlin",
     "visitante": "Hamburger SV",
     "pct": [
-     47.2,
+     47.1,
      25.2,
      27.7
     ],
@@ -23631,7 +22968,7 @@
     "visitante": "Como",
     "pct": [
      33.3,
-     16.0,
+     16.1,
      50.7
     ],
     "tipo": "doble",
@@ -23783,8 +23120,8 @@
     "visitante": "Derby",
     "pct": [
      64.9,
-     20.7,
-     14.4
+     20.8,
+     14.3
     ],
     "tipo": "doble",
     "propuesta": "✌ 1X",
@@ -23859,7 +23196,7 @@
     "visitante": "Holstein Kiel",
     "pct": [
      47.8,
-     25.3,
+     25.4,
      26.8
     ],
     "tipo": "doble",
@@ -23878,7 +23215,7 @@
     "visitante": "VfL Bochum",
     "pct": [
      55.0,
-     21.7,
+     21.8,
      23.2
     ],
     "tipo": "doble",
@@ -23917,7 +23254,7 @@
     "pct": [
      42.9,
      25.8,
-     31.3
+     31.2
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -24048,7 +23385,7 @@
     "local": "Energie Cottbus",
     "visitante": "VfL Osnabrück",
     "pct": [
-     45.7,
+     45.6,
      28.5,
      25.9
     ],
@@ -24068,7 +23405,7 @@
     "visitante": "Dynamo Dresden",
     "pct": [
      52.7,
-     28.8,
+     28.9,
      18.4
     ],
     "tipo": "doble",
@@ -24163,7 +23500,7 @@
     "visitante": "Brighton",
     "pct": [
      42.8,
-     25.2,
+     25.3,
      31.9
     ],
     "tipo": "doble",
@@ -24239,7 +23576,7 @@
     "visitante": "Nott'm Forest",
     "pct": [
      46.6,
-     32.5,
+     32.6,
      20.9
     ],
     "tipo": "doble",
@@ -24258,8 +23595,8 @@
     "visitante": "Crystal Palace",
     "pct": [
      56.0,
-     22.0,
-     22.0
+     22.1,
+     21.9
     ],
     "tipo": "doble",
     "propuesta": "✌ 1X",
@@ -24352,8 +23689,8 @@
     "local": "Lecce",
     "visitante": "Atalanta",
     "pct": [
-     39.6,
-     18.3,
+     39.5,
+     18.4,
      42.1
     ],
     "tipo": "doble",
@@ -24371,7 +23708,7 @@
     "local": "Sociedad",
     "visitante": "Sevilla",
     "pct": [
-     48.4,
+     48.3,
      25.4,
      26.3
     ],
@@ -24429,7 +23766,7 @@
     "visitante": "Twente",
     "pct": [
      20.9,
-     27.1,
+     27.2,
      52.0
     ],
     "tipo": "doble",
@@ -24448,7 +23785,7 @@
     "visitante": "Jahn Regensburg",
     "pct": [
      44.9,
-     24.2,
+     24.3,
      30.9
     ],
     "tipo": "doble",
@@ -24485,9 +23822,9 @@
     "local": "Celta",
     "visitante": "Villarreal",
     "pct": [
-     39.9,
+     39.8,
      30.7,
-     29.5
+     29.4
     ],
     "tipo": "triple",
     "propuesta": "🎲 1X2",
@@ -24561,7 +23898,7 @@
     "local": "Toulouse",
     "visitante": "Rennes",
     "pct": [
-     47.7,
+     47.6,
      23.2,
      29.1
     ],
@@ -24601,7 +23938,7 @@
     "pct": [
      51.7,
      20.8,
-     27.6
+     27.5
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -24639,7 +23976,7 @@
     "pct": [
      53.7,
      18.4,
-     28.0
+     27.9
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -24658,7 +23995,7 @@
     "pct": [
      36.8,
      29.4,
-     33.9
+     33.8
     ],
     "tipo": "triple",
     "propuesta": "🎲 12X",
@@ -24713,7 +24050,7 @@
     "local": "Brighton",
     "visitante": "Newcastle",
     "pct": [
-     59.1,
+     59.0,
      22.2,
      18.7
     ],
@@ -24829,7 +24166,7 @@
     "pct": [
      64.0,
      16.9,
-     19.2
+     19.1
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -24866,8 +24203,8 @@
     "visitante": "VfL Wolfsburg",
     "pct": [
      39.2,
-     27.3,
-     33.5
+     27.4,
+     33.4
     ],
     "tipo": "triple",
     "propuesta": "🎲 12X",
@@ -24942,7 +24279,7 @@
     "visitante": "Fiorentina",
     "pct": [
      42.0,
-     18.4,
+     18.5,
      39.5
     ],
     "tipo": "doble",
@@ -25018,7 +24355,7 @@
     "visitante": "Genoa",
     "pct": [
      60.9,
-     15.1,
+     15.2,
      24.0
     ],
     "tipo": "doble",
@@ -25056,7 +24393,7 @@
     "visitante": "Troyes",
     "pct": [
      52.4,
-     24.7,
+     24.8,
      22.9
     ],
     "tipo": "doble",
@@ -25076,7 +24413,7 @@
     "pct": [
      33.2,
      28.0,
-     38.8
+     38.7
     ],
     "tipo": "triple",
     "propuesta": "🎲 21X",
@@ -25341,7 +24678,7 @@
     "visitante": "Bristol City",
     "pct": [
      53.3,
-     26.3,
+     26.4,
      20.3
     ],
     "tipo": "doble",
@@ -25360,8 +24697,8 @@
     "visitante": "Sheffield United",
     "pct": [
      44.1,
-     28.6,
-     27.3
+     28.7,
+     27.2
     ],
     "tipo": "doble",
     "propuesta": "✌ 1X",
@@ -25436,7 +24773,7 @@
     "visitante": "Brentford",
     "pct": [
      31.5,
-     31.6,
+     31.7,
      36.9
     ],
     "tipo": "triple",
@@ -25530,7 +24867,7 @@
     "local": "1. FC Köln",
     "visitante": "SV 07 Elversberg",
     "pct": [
-     49.2,
+     49.1,
      24.9,
      25.9
     ],
@@ -25588,7 +24925,7 @@
     "visitante": "VfB Stuttgart II",
     "pct": [
      43.8,
-     20.6,
+     20.7,
      35.5
     ],
     "tipo": "doble",
@@ -25606,7 +24943,7 @@
     "local": "Rot-Weiss Essen",
     "visitante": "TSG 1899 Hoffenheim II",
     "pct": [
-     55.5,
+     55.4,
      19.4,
      25.1
     ],
@@ -25654,25 +24991,6 @@
     "marcador": "0-1",
     "signo": "2",
     "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "SP1",
-    "jornada": 17,
-    "fecha": "sáb 28/11",
-    "local": "Betis",
-    "visitante": "Vallecano",
-    "pct": [
-     59.9,
-     21.5,
-     18.6
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 1X",
-    "reparto": "1 74 / X 26",
-    "marcador": "0-1",
-    "signo": "2",
-    "acierta": false,
     "n": null
    }
   ]
