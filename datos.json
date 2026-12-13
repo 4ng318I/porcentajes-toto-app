@@ -1,7 +1,7 @@
 {
  "version": 5,
- "generado": "2026-12-12T20:36:59+00:00",
- "actualizado": "2026-12-12T20:13:12+00:00",
+ "generado": "2026-12-13T09:20:00+00:00",
+ "actualizado": "2026-12-13T09:19:51+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-12_2026-12-13",
  "titulo": "1. Bundesliga · jornada 13, 2. Bundesliga · jornada 15, 3. Liga · jornada 17, Premier League · jornada 15, Championship · jornada 23, LaLiga · jornada 19, Serie A · jornada 15, Ligue 1 · jornada 14, Eredivisie · jornada 17",
@@ -37,9 +37,9 @@
   "rho": 0.0,
   "max_goles": 10,
   "factores": [
-   1.0098,
-   1.088577,
-   0.923708
+   1.010083,
+   1.088291,
+   0.923525
   ],
   "umbrales": {
    "fijo_min_pct": 70.0,
@@ -47,7 +47,7 @@
    "triple_min_tercero_pct": 25.0
   }
  },
- "lesionados_cuando": "2026-12-12T20:13:02+00:00",
+ "lesionados_cuando": "2026-12-13T09:19:43+00:00",
  "partidos": [
   {
    "n": 1,
@@ -113,7 +113,7 @@
      ],
      "bajas": [
       "Felix Nmecha (7 goles, 33 % de los goles; sanción (amarillas))",
-      "Giannis Konstantelias (1 gol, 5 % de los goles; lesión, lleva 3 Monaten und 1 Woche)"
+      "Giannis Konstantelias (1 gol, 5 % de los goles; lesión, lleva 3 Monaten und 2 Wochen)"
      ],
      "aviso": "",
      "cansancio": "🥵 Champions League hace 3 días"
@@ -165,9 +165,9 @@
       "nombre": "C",
       "peso": 30,
       "pct": [
-       50.1,
+       50.2,
        25.0,
-       24.9
+       24.8
       ]
      },
      {
@@ -190,7 +190,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.59,
+     "local": 1.6,
      "visitante": 1.04,
      "media": 1.71,
      "sin_bajas": [
@@ -211,7 +211,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -424,11 +424,11 @@
        "goles": 1,
        "duda": false,
        "motivo": "lesión",
-       "desde": "3 Monaten und 1 Woche",
+       "desde": "3 Monaten und 2 Wochen",
        "fuente": "web",
        "a_mano": false,
-       "desde_fecha": "2026-09-06",
-       "partidos_sin": 10,
+       "desde_fecha": "2026-08-31",
+       "partidos_sin": 11,
        "partidos_equipo": 12
       }
      ],
@@ -461,7 +461,7 @@
       "nombre": "Gregor Kobel",
       "motivo": "Arthroskopie Knie",
       "estado": "fuera",
-      "desde": "2 Tagen",
+      "desde": "3 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -471,7 +471,7 @@
       "nombre": "Giannis Konstantelias",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Monaten und 1 Woche",
+      "desde": "3 Monaten und 2 Wochen",
       "duda": false,
       "parte": 0.0476,
       "goles": 1,
@@ -491,7 +491,7 @@
       "nombre": "Samuele Inácio",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Wochen und 5 Tagen",
+      "desde": "3 Wochen und 6 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -501,7 +501,7 @@
       "nombre": "Mussa Kaba",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Monaten und 2 Tagen",
+      "desde": "2 Monaten und 3 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -511,7 +511,7 @@
       "nombre": "Luca Reggiani",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 2 Tagen",
+      "desde": "1 Woche und 3 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -521,7 +521,7 @@
       "nombre": "Marcel Sabitzer",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "3 Tagen",
+      "desde": "4 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -703,7 +703,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -906,7 +906,7 @@
       "nombre": "Julian Chabot",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 4 Tagen",
+      "desde": "1 Woche und 5 Tagen",
       "duda": false,
       "parte": 0.0476,
       "goles": 1,
@@ -916,7 +916,7 @@
       "nombre": "Yanik Spalt",
       "motivo": "Muskelverletzung Hüftbeuger",
       "estado": "fuera",
-      "desde": "2 Wochen und 3 Tagen",
+      "desde": "2 Wochen und 4 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -926,7 +926,7 @@
       "nombre": "Dennis Seimen",
       "motivo": "Muskuläre Probleme",
       "estado": "duda",
-      "desde": "Heute",
+      "desde": "Gestern",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -958,7 +958,7 @@
       "nombre": "Andrik Markgraf",
       "motivo": "Kreuzbandriss",
       "estado": "fuera",
-      "desde": "5 Monaten und 3 Tagen",
+      "desde": "5 Monaten und 4 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -978,7 +978,7 @@
       "nombre": "Robert Skov",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Monat und 1 Woche",
+      "desde": "1 Monat und 2 Wochen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -998,7 +998,7 @@
       "nombre": "Josip Juranović",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Wochen und 4 Tagen",
+      "desde": "3 Wochen und 5 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -1008,7 +1008,7 @@
       "nombre": "Rani Khedira",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "3 Wochen",
+      "desde": "3 Wochen und 1 Tag",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -1178,7 +1178,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -1398,7 +1398,7 @@
       "nombre": "Alessio Castro-Montes",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen und 4 Tagen",
+      "desde": "2 Wochen und 5 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -1418,7 +1418,7 @@
       "nombre": "Ellyes Skhiri",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "2 Monaten und 1 Tag",
+      "desde": "2 Monaten und 2 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -1428,7 +1428,7 @@
       "nombre": "Joël Schmied",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Woche und 4 Tagen",
+      "desde": "1 Woche und 5 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -1438,7 +1438,7 @@
       "nombre": "Marvin Schwäbe",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "4 Tagen",
+      "desde": "5 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -1450,7 +1450,7 @@
       "nombre": "Nicolas Seiwald",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche",
+      "desde": "1 Woche und 1 Tag",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -1460,7 +1460,7 @@
       "nombre": "Assan Ouédraogo",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "2 Monaten und 4 Wochen",
+      "desde": "3 Monaten",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -1470,7 +1470,7 @@
       "nombre": "Marc Guiu",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "2 Monaten und 3 Wochen",
+      "desde": "2 Monaten und 4 Wochen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -1480,7 +1480,7 @@
       "nombre": "Castello Lukeba",
       "motivo": "Muskuläre Probleme",
       "estado": "duda",
-      "desde": "Gestern",
+      "desde": "2 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -1490,7 +1490,7 @@
       "nombre": "Maxime Estève",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "2 Wochen und 3 Tagen",
+      "desde": "2 Wochen und 4 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -1595,7 +1595,7 @@
       }
      ],
      "bajas": [
-      "Cole Campbell (2 goles, 8 % de los goles; tocado, en duda, lleva 2 Wochen)"
+      "Cole Campbell (2 goles, 8 % de los goles; tocado, en duda, lleva 2 Wochen und 1 Tag)"
      ],
      "aviso": "",
      "cansancio": ""
@@ -1660,7 +1660,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -1868,7 +1868,7 @@
        "goles": 2,
        "duda": true,
        "motivo": "tocado",
-       "desde": "2 Wochen",
+       "desde": "2 Wochen und 1 Tag",
        "fuente": "web",
        "a_mano": false,
        "desde_fecha": "2026-11-28",
@@ -1884,7 +1884,7 @@
       "nombre": "Laurin Curda",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 1 Tag",
+      "desde": "1 Woche und 2 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -1906,7 +1906,7 @@
       "nombre": "Cole Campbell",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "2 Wochen",
+      "desde": "2 Wochen und 1 Tag",
       "duda": true,
       "parte": 0.0769,
       "goles": 2,
@@ -1928,7 +1928,7 @@
    "toto": false,
    "pct": [
     37.6,
-    24.3,
+    24.2,
     38.2
    ],
    "favorito": "2",
@@ -2067,7 +2067,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -2126,6 +2126,13 @@
        "parte_reciente": 0.2857
       },
       {
+       "nombre": "F. Neuhaus",
+       "goles": 2,
+       "parte": 0.1111,
+       "recientes": 1,
+       "parte_reciente": 0.1429
+      },
+      {
        "nombre": "H. Bolin",
        "goles": 2,
        "parte": 0.1111,
@@ -2145,20 +2152,6 @@
        "parte": 0.0556,
        "recientes": 1,
        "parte_reciente": 0.1429
-      },
-      {
-       "nombre": "Neuhaus",
-       "goles": 1,
-       "parte": 0.0556,
-       "recientes": 1,
-       "parte_reciente": 0.1429
-      },
-      {
-       "nombre": "F. Neuhaus",
-       "goles": 1,
-       "parte": 0.0556,
-       "recientes": 0,
-       "parte_reciente": 0.0
       },
       {
        "nombre": "Isac Lidberg",
@@ -2245,7 +2238,7 @@
       "nombre": "Lukas Ullrich",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Monat und 6 Tagen",
+      "desde": "1 Monat und 1 Woche",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -2277,7 +2270,7 @@
       "nombre": "Robin Koch",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche",
+      "desde": "1 Woche und 1 Tag",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -2287,7 +2280,7 @@
       "nombre": "Oscar Højlund",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "1 Woche und 3 Tagen",
+      "desde": "1 Woche und 4 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -2308,7 +2301,7 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    39.6,
+    39.7,
     22.3,
     38.0
    ],
@@ -2446,7 +2439,7 @@
     },
     "sin_bajas": [
      39.2,
-     22.3,
+     22.2,
      38.6
     ],
     "recalibracion": {
@@ -2457,7 +2450,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -2646,7 +2639,7 @@
       "nombre": "Kacper Potulski",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen",
+      "desde": "2 Wochen und 1 Tag",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -2668,7 +2661,7 @@
       "nombre": "Florent Muslija",
       "motivo": "Kreuzbandriss",
       "estado": "fuera",
-      "desde": "8 Monaten und 1 Tag",
+      "desde": "8 Monaten und 2 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -2678,7 +2671,7 @@
       "nombre": "Derry Scherhant",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 3 Tagen",
+      "desde": "1 Woche und 4 Tagen",
       "duda": false,
       "parte": 0.0909,
       "goles": 2,
@@ -2787,10 +2780,10 @@
      "bajas": [
       "H. Kane (4 goles, 13 % de los goles)",
       "Joshua Kimmich (1 gol, 3 % de los goles; sanción (roja))",
-      "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen)",
-      "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 2 Wochen und 3 Tagen)",
+      "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen und 1 Tag)",
+      "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 2 Wochen und 4 Tagen)",
       "Ismael Saibari (2 goles, 7 % de los goles; lesión, lleva 1 Monat und 1 Woche)",
-      "Michael Olise (7 goles, 23 % de los goles; tocado, en duda, lleva 4 Tagen)"
+      "Michael Olise (7 goles, 23 % de los goles; tocado, en duda, lleva 5 Tagen)"
      ],
      "aviso": "",
      "cansancio": "🥵 Champions League hace 5 días"
@@ -2855,7 +2848,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -3103,7 +3096,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "lesión",
-       "desde": "2 Wochen",
+       "desde": "2 Wochen und 1 Tag",
        "fuente": "web",
        "a_mano": false,
        "desde_fecha": "2026-11-28",
@@ -3116,7 +3109,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "Muskelfaserriss Oberschenkel",
-       "desde": "2 Wochen und 3 Tagen",
+       "desde": "2 Wochen und 4 Tagen",
        "fuente": "web",
        "a_mano": false,
        "desde_fecha": "2026-11-25",
@@ -3132,7 +3125,7 @@
        "desde": "1 Monat und 1 Woche",
        "fuente": "web",
        "a_mano": false,
-       "desde_fecha": "2026-11-05",
+       "desde_fecha": "2026-11-06",
        "partidos_sin": 4,
        "partidos_equipo": 12
       },
@@ -3142,7 +3135,7 @@
        "goles": 7,
        "duda": true,
        "motivo": "tocado",
-       "desde": "4 Tagen",
+       "desde": "5 Tagen",
        "fuente": "web",
        "a_mano": false,
        "desde_fecha": "2026-12-08",
@@ -3168,7 +3161,7 @@
       "nombre": "Bernardo",
       "motivo": "Muskelverletzung Adduktoren",
       "estado": "fuera",
-      "desde": "3 Tagen",
+      "desde": "4 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -3188,7 +3181,7 @@
       "nombre": "Albian Hajdari",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Monat und 4 Wochen",
+      "desde": "2 Monaten",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -3220,7 +3213,7 @@
       "nombre": "Manuel Neuer",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Monat und 5 Tagen",
+      "desde": "1 Monat und 6 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -3230,7 +3223,7 @@
       "nombre": "Harry Kane",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Wochen und 1 Tag",
+      "desde": "3 Wochen und 2 Tagen",
       "duda": false,
       "parte": 0.1333,
       "goles": 4,
@@ -3240,7 +3233,7 @@
       "nombre": "Konrad Laimer",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen",
+      "desde": "2 Wochen und 1 Tag",
       "duda": false,
       "parte": 0.0333,
       "goles": 1,
@@ -3250,7 +3243,7 @@
       "nombre": "Jamal Musiala",
       "motivo": "Muskelfaserriss Oberschenkel",
       "estado": "fuera",
-      "desde": "2 Wochen und 3 Tagen",
+      "desde": "2 Wochen und 4 Tagen",
       "duda": false,
       "parte": 0.0333,
       "goles": 1,
@@ -3270,7 +3263,7 @@
       "nombre": "Michael Olise",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "4 Tagen",
+      "desde": "5 Tagen",
       "duda": true,
       "parte": 0.2333,
       "goles": 7,
@@ -3352,7 +3345,7 @@
       }
      ],
      "bajas": [
-      "Mitchell Weiser (1 gol, 4 % de los goles; lesión, lleva 1 Woche)"
+      "Mitchell Weiser (1 gol, 4 % de los goles; lesión, lleva 1 Woche und 1 Tag)"
      ],
      "aviso": "",
      "cansancio": ""
@@ -3388,7 +3381,7 @@
      ],
      "bajas": [
       "Facundo Medina (1 gol, 3 % de los goles; sanción (roja))",
-      "Robert Andrich (1 gol, 3 % de los goles; Muskelverletzung Wade, lleva 1 Woche und 6 Tagen)"
+      "Robert Andrich (1 gol, 3 % de los goles; Muskelverletzung Wade, lleva 2 Wochen)"
      ],
      "aviso": "",
      "cansancio": "🥵 Europa League hace 3 días"
@@ -3443,7 +3436,7 @@
     "sin_bajas": [
      48.7,
      23.0,
-     28.3
+     28.2
     ],
     "recalibracion": {
      "antes": [
@@ -3453,7 +3446,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -3646,7 +3639,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "lesión",
-       "desde": "1 Woche",
+       "desde": "1 Woche und 1 Tag",
        "fuente": "web",
        "a_mano": false,
        "desde_fecha": "2026-12-05",
@@ -3674,7 +3667,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "Muskelverletzung Wade",
-       "desde": "1 Woche und 6 Tagen",
+       "desde": "2 Wochen",
        "fuente": "web",
        "a_mano": false,
        "desde_fecha": "2026-11-29",
@@ -3690,7 +3683,7 @@
       "nombre": "Mitchell Weiser",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche",
+      "desde": "1 Woche und 1 Tag",
       "duda": false,
       "parte": 0.04,
       "goles": 1,
@@ -3700,7 +3693,7 @@
       "nombre": "Olivier Deman",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "Gestern",
+      "desde": "2 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -3710,7 +3703,7 @@
       "nombre": "Salim Musah",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Monaten und 1 Woche",
+      "desde": "2 Monaten und 2 Wochen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -3720,7 +3713,7 @@
       "nombre": "Moussa Ndiaye",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Monaten und 1 Tag",
+      "desde": "3 Monaten und 2 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -3730,7 +3723,7 @@
       "nombre": "Jens Stage",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Monaten und 1 Woche",
+      "desde": "3 Monaten und 2 Wochen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -3782,7 +3775,7 @@
       "nombre": "Robert Andrich",
       "motivo": "Muskelverletzung Wade",
       "estado": "fuera",
-      "desde": "1 Woche und 6 Tagen",
+      "desde": "2 Wochen",
       "duda": false,
       "parte": 0.0345,
       "goles": 1,
@@ -3792,7 +3785,7 @@
       "nombre": "Martin Terrier",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Monat und 3 Wochen",
+      "desde": "1 Monat und 4 Wochen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -3808,10 +3801,10 @@
    "jornada": 15,
    "local": "Dynamo Dresden",
    "visitante": "Energie Cottbus",
-   "fecha": "sáb 12/12 20:30",
+   "fecha": "sáb 12/12",
    "fecha_iso": "2026-12-12T19:30+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
     52.7,
     24.9,
@@ -3831,8 +3824,8 @@
    "reparto_texto": "1 68 / X 32",
    "forzada": false,
    "dudoso": true,
-   "marcador": "",
-   "marca": "",
+   "marcador": "3-0",
+   "marca": "✔",
    "detalle": {
     "local": {
      "nombre": "Dynamo Dresden",
@@ -3851,15 +3844,15 @@
      "forma": "8 pts, 8:5 · 1.60 por partido",
      "goleadores": [
       {
-       "texto": "Ben Bobzien 3 (16 %)",
+       "texto": "Ben Bobzien 3 (14 %)",
        "baja": false
       },
       {
-       "texto": "N. Rapp 2 (11 %)",
+       "texto": "Patrice Covic 3 (14 %)",
        "baja": false
       },
       {
-       "texto": "Patrice Covic 2 (11 %)",
+       "texto": "R. Wagner 2 (9 %)",
        "baja": false
       }
      ],
@@ -3953,7 +3946,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -3993,77 +3986,84 @@
       {
        "nombre": "Ben Bobzien",
        "goles": 3,
-       "parte": 0.1579,
+       "parte": 0.1364,
        "recientes": 2,
-       "parte_reciente": 0.25
-      },
-      {
-       "nombre": "N. Rapp",
-       "goles": 2,
-       "parte": 0.1053,
-       "recientes": 1,
-       "parte_reciente": 0.125
+       "parte_reciente": 0.2
       },
       {
        "nombre": "Patrice Covic",
-       "goles": 2,
-       "parte": 0.1053,
-       "recientes": 1,
-       "parte_reciente": 0.125
+       "goles": 3,
+       "parte": 0.1364,
+       "recientes": 2,
+       "parte_reciente": 0.2
       },
       {
        "nombre": "R. Wagner",
        "goles": 2,
-       "parte": 0.1053,
+       "parte": 0.0909,
        "recientes": 1,
-       "parte_reciente": 0.125
+       "parte_reciente": 0.1
+      },
+      {
+       "nombre": "S. Straudi",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 1,
+       "parte_reciente": 0.1
       },
       {
        "nombre": "Thomas Keller",
        "goles": 2,
-       "parte": 0.1053,
+       "parte": 0.0909,
        "recientes": 1,
-       "parte_reciente": 0.125
+       "parte_reciente": 0.1
       },
       {
        "nombre": "V. Vermeij",
        "goles": 2,
-       "parte": 0.1053,
+       "parte": 0.0909,
        "recientes": 1,
-       "parte_reciente": 0.125
+       "parte_reciente": 0.1
       },
       {
        "nombre": "J. Sterner",
        "goles": 2,
-       "parte": 0.1053,
+       "parte": 0.0909,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
+       "nombre": "N. Rapp",
+       "goles": 2,
+       "parte": 0.0909,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Lemmer",
+       "goles": 1,
+       "parte": 0.0455,
+       "recientes": 1,
+       "parte_reciente": 0.1
+      },
+      {
        "nombre": "Kaan Inanoglu",
        "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0455,
        "recientes": 1,
-       "parte_reciente": 0.125
+       "parte_reciente": 0.1
       },
       {
        "nombre": "N. Hauptmann",
        "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0455,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Niklas Hauptmann",
        "goles": 1,
-       "parte": 0.0526,
-       "recientes": 0,
-       "parte_reciente": 0.0
-      },
-      {
-       "nombre": "S. Straudi",
-       "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0455,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -4074,21 +4074,21 @@
        "goles": 6,
        "parte": 0.2857,
        "recientes": 1,
-       "parte_reciente": 0.25
+       "parte_reciente": 0.3333
       },
       {
        "nombre": "Tolcay Cigerci",
        "goles": 5,
        "parte": 0.2381,
-       "recientes": 1,
-       "parte_reciente": 0.25
+       "recientes": 0,
+       "parte_reciente": 0.0
       },
       {
        "nombre": "Dmytro Bogdanov",
        "goles": 3,
        "parte": 0.1429,
        "recientes": 1,
-       "parte_reciente": 0.25
+       "parte_reciente": 0.3333
       },
       {
        "nombre": "Lucas Copado",
@@ -4102,7 +4102,7 @@
        "goles": 1,
        "parte": 0.0476,
        "recientes": 1,
-       "parte_reciente": 0.25
+       "parte_reciente": 0.3333
       },
       {
        "nombre": "Dominik Pelivan",
@@ -4160,7 +4160,7 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    51.9,
+    52.0,
     25.4,
     22.6
    ],
@@ -4310,7 +4310,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -4558,7 +4558,7 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    39.4,
+    39.5,
     28.8,
     31.7
    ],
@@ -4711,7 +4711,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -5095,7 +5095,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -5437,7 +5437,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -5503,7 +5503,7 @@
    "toto": false,
    "pct": [
     56.2,
-    22.1,
+    22.0,
     21.7
    ],
    "favorito": "1",
@@ -5642,7 +5642,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -6038,7 +6038,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -6406,7 +6406,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -6649,7 +6649,7 @@
    "toto": false,
    "pct": [
     53.8,
-    24.7,
+    24.6,
     21.6
    ],
    "favorito": "1",
@@ -6800,7 +6800,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -7002,7 +7002,7 @@
       "nombre": "Warmed Omari",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "4 Tagen",
+      "desde": "5 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -7012,7 +7012,7 @@
       "nombre": "Nicolai Remberg",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Monaten und 2 Tagen",
+      "desde": "2 Monaten und 3 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -7022,7 +7022,7 @@
       "nombre": "Yussuf Poulsen",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Monat",
+      "desde": "1 Monat und 1 Tag",
       "duda": true,
       "parte": 0.1538,
       "goles": 2,
@@ -7032,7 +7032,7 @@
       "nombre": "Miro Muheim",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "2 Wochen und 6 Tagen",
+      "desde": "3 Wochen",
       "duda": true,
       "parte": 0.2308,
       "goles": 3,
@@ -7052,7 +7052,7 @@
       "nombre": "Immanuel Pherai",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "4 Tagen",
+      "desde": "5 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -7064,7 +7064,7 @@
       "nombre": "Junior Dina Ebimbe",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen",
+      "desde": "2 Wochen und 1 Tag",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -7104,7 +7104,7 @@
       "nombre": "Bryan Lasme",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "2 Wochen und 5 Tagen",
+      "desde": "2 Wochen und 6 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -7114,7 +7114,7 @@
       "nombre": "Luca Vozar",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Wochen und 5 Tagen",
+      "desde": "3 Wochen und 6 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -7124,7 +7124,7 @@
       "nombre": "Satoshi Tanaka",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "6 Tagen",
+      "desde": "1 Woche",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -7283,7 +7283,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -7637,7 +7637,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -7991,7 +7991,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -8305,7 +8305,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -8484,7 +8484,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -8665,7 +8665,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -8870,7 +8870,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -9224,7 +9224,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -9468,7 +9468,7 @@
    "pct": [
     46.2,
     25.3,
-    28.6
+    28.5
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -9606,7 +9606,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -9995,7 +9995,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -10342,7 +10342,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -10584,9 +10584,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    36.2,
+    36.3,
     27.7,
-    36.1
+    36.0
    ],
    "favorito": "1",
    "tipo": "triple",
@@ -10700,7 +10700,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -10767,7 +10767,7 @@
    "pct": [
     52.1,
     20.9,
-    27.0
+    26.9
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -10879,7 +10879,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -11058,7 +11058,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -11237,7 +11237,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -11416,7 +11416,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -11481,7 +11481,7 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    51.2,
+    51.3,
     27.7,
     21.0
    ],
@@ -11595,7 +11595,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -11774,7 +11774,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -11840,7 +11840,7 @@
    "toto": false,
    "pct": [
     41.7,
-    25.1,
+    25.0,
     33.2
    ],
    "favorito": "1",
@@ -11955,7 +11955,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -12136,7 +12136,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -12317,7 +12317,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -12498,7 +12498,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -12563,7 +12563,7 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    31.2,
+    31.3,
     33.6,
     35.2
    ],
@@ -12679,7 +12679,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -12858,7 +12858,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -12923,7 +12923,7 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    24.4,
+    24.5,
     27.5,
     48.1
    ],
@@ -13037,7 +13037,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -13244,7 +13244,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -13460,7 +13460,7 @@
    "pct": [
     51.9,
     21.0,
-    27.1
+    27.0
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -13572,7 +13572,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -13649,10 +13649,10 @@
     "2"
    ],
    "reparto": [
-    62,
-    38
+    63,
+    37
    ],
-   "reparto_texto": "1 62 / 2 38",
+   "reparto_texto": "1 63 / 2 37",
    "forzada": false,
    "dudoso": false,
    "marcador": "",
@@ -13751,7 +13751,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -13928,7 +13928,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -14107,7 +14107,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -14286,7 +14286,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -14352,7 +14352,7 @@
    "toto": false,
    "pct": [
     51.6,
-    21.9,
+    21.8,
     26.6
    ],
    "favorito": "1",
@@ -14465,7 +14465,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -14644,7 +14644,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -14823,7 +14823,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -15002,7 +15002,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -15181,7 +15181,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -15362,7 +15362,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -15541,7 +15541,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -15720,7 +15720,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -15925,7 +15925,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -16253,7 +16253,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -16432,7 +16432,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -16613,7 +16613,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -16792,7 +16792,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -16971,7 +16971,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -17150,7 +17150,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -17331,7 +17331,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -17512,7 +17512,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -17579,7 +17579,7 @@
    "pct": [
     38.6,
     28.2,
-    33.3
+    33.2
    ],
    "favorito": "1",
    "tipo": "triple",
@@ -17693,7 +17693,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -17874,7 +17874,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -17940,7 +17940,7 @@
    "toto": false,
    "pct": [
     49.0,
-    23.7,
+    23.6,
     27.4
    ],
    "favorito": "1",
@@ -18079,7 +18079,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -18379,7 +18379,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -18558,7 +18558,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -18739,7 +18739,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -18918,7 +18918,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -18984,7 +18984,7 @@
    "toto": false,
    "pct": [
     53.2,
-    22.6,
+    22.5,
     24.2
    ],
    "favorito": "1",
@@ -19097,7 +19097,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -19302,7 +19302,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -19651,7 +19651,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -19830,7 +19830,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -20009,7 +20009,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -20188,7 +20188,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -20367,7 +20367,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -20432,7 +20432,7 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    51.9,
+    52.0,
     20.4,
     27.7
    ],
@@ -20546,7 +20546,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -20613,7 +20613,7 @@
    "pct": [
     62.4,
     18.1,
-    19.6
+    19.5
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -20725,7 +20725,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -20792,7 +20792,7 @@
    "pct": [
     40.8,
     36.6,
-    22.7
+    22.6
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -20904,7 +20904,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -21085,7 +21085,7 @@
      ],
      "factores": [
       1.01,
-      1.089,
+      1.088,
       0.924
      ]
     },
@@ -21145,11 +21145,11 @@
   "resumenes": [
    {
     "etiqueta": "Todos los partidos",
-    "n": 1335,
+    "n": 1336,
     "favorito": {
-     "propuestos": 1335,
-     "acertados": 633,
-     "pct": 47.4
+     "propuestos": 1336,
+     "acertados": 634,
+     "pct": 47.5
     },
     "fijos": {
      "propuestos": 13,
@@ -21157,8 +21157,8 @@
      "pct": 38.5
     },
     "dobles": {
-     "propuestos": 928,
-     "acertados": 705,
+     "propuestos": 929,
+     "acertados": 706,
      "pct": 76.0
     },
     "triples": {
@@ -21169,11 +21169,11 @@
    },
    {
     "etiqueta": "Solo los del Toto",
-    "n": 115,
+    "n": 116,
     "favorito": {
-     "propuestos": 115,
-     "acertados": 62,
-     "pct": 53.9
+     "propuestos": 116,
+     "acertados": 63,
+     "pct": 54.3
     },
     "fijos": {
      "propuestos": 0,
@@ -21181,9 +21181,9 @@
      "pct": 0.0
     },
     "dobles": {
-     "propuestos": 107,
-     "acertados": 82,
-     "pct": 76.6
+     "propuestos": 108,
+     "acertados": 83,
+     "pct": 76.9
     },
     "triples": {
      "propuestos": 8,
@@ -21194,6 +21194,25 @@
   ],
   "lineas": [
    {
+    "liga": "BL2",
+    "jornada": 15,
+    "fecha": "sáb 12/12",
+    "local": "Dynamo Dresden",
+    "visitante": "Energie Cottbus",
+    "pct": [
+     52.7,
+     24.9,
+     22.4
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 68 / X 32",
+    "marcador": "3-0",
+    "signo": "1",
+    "acierta": true,
+    "n": 9
+   },
+   {
     "liga": "BL1",
     "jornada": 13,
     "fecha": "sáb 12/12",
@@ -21201,7 +21220,7 @@
     "visitante": "Eintracht Frankfurt",
     "pct": [
      37.6,
-     24.3,
+     24.2,
      38.2
     ],
     "tipo": "doble",
@@ -21335,7 +21354,7 @@
     "pct": [
      46.2,
      25.3,
-     28.6
+     28.5
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -21524,7 +21543,7 @@
     "visitante": "1. FC Nürnberg",
     "pct": [
      56.2,
-     22.1,
+     22.0,
      21.7
     ],
     "tipo": "doble",
@@ -21808,7 +21827,7 @@
     "local": "Venezia",
     "visitante": "Sassuolo",
     "pct": [
-     46.5,
+     46.6,
      20.9,
      32.5
     ],
@@ -21924,7 +21943,7 @@
     "pct": [
      57.1,
      20.7,
-     22.3
+     22.2
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -21961,8 +21980,8 @@
     "visitante": "Arsenal",
     "pct": [
      36.7,
-     30.4,
-     33.0
+     30.3,
+     32.9
     ],
     "tipo": "triple",
     "propuesta": "🎲 12X",
@@ -21979,7 +21998,7 @@
     "local": "Rennes",
     "visitante": "Brest",
     "pct": [
-     39.4,
+     39.5,
      23.2,
      37.4
     ],
@@ -22000,7 +22019,7 @@
     "pct": [
      46.4,
      23.0,
-     30.6
+     30.5
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -22017,7 +22036,7 @@
     "local": "Ath Bilbao",
     "visitante": "Real Madrid",
     "pct": [
-     33.9,
+     34.0,
      22.9,
      43.1
     ],
@@ -22055,13 +22074,13 @@
     "local": "Lazio",
     "visitante": "Atalanta",
     "pct": [
-     64.0,
+     64.1,
      16.3,
      19.7
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
-    "reparto": "1 76 / 2 24",
+    "reparto": "1 77 / 2 23",
     "marcador": "2-2",
     "signo": "X",
     "acierta": false,
@@ -22188,7 +22207,7 @@
     "local": "Jahn Regensburg",
     "visitante": "Preußen Münster",
     "pct": [
-     53.1,
+     53.2,
      19.4,
      27.4
     ],
@@ -22208,7 +22227,7 @@
     "visitante": "1. FC Magdeburg",
     "pct": [
      49.1,
-     27.0,
+     26.9,
      23.9
     ],
     "tipo": "doble",
@@ -22264,7 +22283,7 @@
     "local": "Burnley",
     "visitante": "Preston",
     "pct": [
-     43.5,
+     43.6,
      30.7,
      25.7
     ],
@@ -22302,8 +22321,8 @@
     "local": "Heerenveen",
     "visitante": "Cambuur",
     "pct": [
-     41.1,
-     25.5,
+     41.2,
+     25.4,
      33.4
     ],
     "tipo": "triple",
@@ -22323,7 +22342,7 @@
     "pct": [
      64.7,
      20.3,
-     15.1
+     15.0
     ],
     "tipo": "doble",
     "propuesta": "✌ 1X",
@@ -22361,7 +22380,7 @@
     "pct": [
      47.8,
      26.1,
-     26.1
+     26.0
     ],
     "tipo": "doble",
     "propuesta": "✌ 1X",
@@ -22403,7 +22422,7 @@
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
-    "reparto": "1 57 / 2 43",
+    "reparto": "1 58 / 2 42",
     "marcador": "0-2",
     "signo": "2",
     "acierta": true,
@@ -22456,7 +22475,7 @@
     "pct": [
      63.0,
      17.9,
-     19.2
+     19.1
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -22549,8 +22568,8 @@
     "local": "Villarreal",
     "visitante": "Sociedad",
     "pct": [
-     47.0,
-     21.3,
+     47.1,
+     21.2,
      31.7
     ],
     "tipo": "doble",
@@ -22684,7 +22703,7 @@
     "pct": [
      41.8,
      28.3,
-     29.9
+     29.8
     ],
     "tipo": "triple",
     "propuesta": "🎲 12X",
@@ -22702,8 +22721,8 @@
     "visitante": "Southampton",
     "pct": [
      44.4,
-     29.9,
-     25.8
+     29.8,
+     25.7
     ],
     "tipo": "doble",
     "propuesta": "✌ 1X",
@@ -22758,8 +22777,8 @@
     "local": "Norwich",
     "visitante": "Wrexham",
     "pct": [
-     46.9,
-     27.3,
+     47.0,
+     27.2,
      25.8
     ],
     "tipo": "doble",
@@ -22798,7 +22817,7 @@
     "pct": [
      50.4,
      26.8,
-     22.9
+     22.8
     ],
     "tipo": "doble",
     "propuesta": "✌ 1X",
@@ -22948,7 +22967,7 @@
     "local": "1. FC Union Berlin",
     "visitante": "Hamburger SV",
     "pct": [
-     47.1,
+     47.2,
      25.2,
      27.7
     ],
@@ -23196,7 +23215,7 @@
     "visitante": "Holstein Kiel",
     "pct": [
      47.8,
-     25.4,
+     25.3,
      26.8
     ],
     "tipo": "doble",
@@ -23215,7 +23234,7 @@
     "visitante": "VfL Bochum",
     "pct": [
      55.0,
-     21.8,
+     21.7,
      23.2
     ],
     "tipo": "doble",
@@ -23385,7 +23404,7 @@
     "local": "Energie Cottbus",
     "visitante": "VfL Osnabrück",
     "pct": [
-     45.6,
+     45.7,
      28.5,
      25.9
     ],
@@ -23405,7 +23424,7 @@
     "visitante": "Dynamo Dresden",
     "pct": [
      52.7,
-     28.9,
+     28.8,
      18.4
     ],
     "tipo": "doble",
@@ -23486,7 +23505,7 @@
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
-    "reparto": "1 57 / 2 43",
+    "reparto": "1 58 / 2 42",
     "marcador": "1-1",
     "signo": "X",
     "acierta": false,
@@ -23500,7 +23519,7 @@
     "visitante": "Brighton",
     "pct": [
      42.8,
-     25.3,
+     25.2,
      31.9
     ],
     "tipo": "doble",
@@ -23689,7 +23708,7 @@
     "local": "Lecce",
     "visitante": "Atalanta",
     "pct": [
-     39.5,
+     39.6,
      18.4,
      42.1
     ],
@@ -23708,7 +23727,7 @@
     "local": "Sociedad",
     "visitante": "Sevilla",
     "pct": [
-     48.3,
+     48.4,
      25.4,
      26.3
     ],
@@ -23785,8 +23804,8 @@
     "visitante": "Jahn Regensburg",
     "pct": [
      44.9,
-     24.3,
-     30.9
+     24.2,
+     30.8
     ],
     "tipo": "doble",
     "propuesta": "✌ 12",
@@ -23822,7 +23841,7 @@
     "local": "Celta",
     "visitante": "Villarreal",
     "pct": [
-     39.8,
+     39.9,
      30.7,
      29.4
     ],
@@ -23898,7 +23917,7 @@
     "local": "Toulouse",
     "visitante": "Rennes",
     "pct": [
-     47.6,
+     47.7,
      23.2,
      29.1
     ],
@@ -24014,7 +24033,7 @@
     "pct": [
      37.7,
      28.4,
-     34.0
+     33.9
     ],
     "tipo": "triple",
     "propuesta": "🎲 12X",
@@ -24050,7 +24069,7 @@
     "local": "Brighton",
     "visitante": "Newcastle",
     "pct": [
-     59.0,
+     59.1,
      22.2,
      18.7
     ],
@@ -24071,7 +24090,7 @@
     "pct": [
      35.4,
      18.3,
-     46.4
+     46.3
     ],
     "tipo": "doble",
     "propuesta": "✌ 21",
@@ -24393,8 +24412,8 @@
     "visitante": "Troyes",
     "pct": [
      52.4,
-     24.8,
-     22.9
+     24.7,
+     22.8
     ],
     "tipo": "doble",
     "propuesta": "✌ 1X",
@@ -24867,7 +24886,7 @@
     "local": "1. FC Köln",
     "visitante": "SV 07 Elversberg",
     "pct": [
-     49.1,
+     49.2,
      24.9,
      25.9
     ],
@@ -24943,7 +24962,7 @@
     "local": "Rot-Weiss Essen",
     "visitante": "TSG 1899 Hoffenheim II",
     "pct": [
-     55.4,
+     55.5,
      19.4,
      25.1
     ],
@@ -24962,7 +24981,7 @@
     "local": "Preußen Münster",
     "visitante": "SC Verl",
     "pct": [
-     49.2,
+     49.3,
      24.9,
      25.9
     ],
@@ -24972,25 +24991,6 @@
     "marcador": "0-0",
     "signo": "X",
     "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "BL3",
-    "jornada": 15,
-    "fecha": "sáb 28/11",
-    "local": "1. FC Saarbrücken",
-    "visitante": "Alemannia Aachen",
-    "pct": [
-     48.6,
-     19.3,
-     32.0
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 60 / 2 40",
-    "marcador": "0-1",
-    "signo": "2",
-    "acierta": true,
     "n": null
    }
   ]
