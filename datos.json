@@ -1,6 +1,6 @@
 {
  "version": 6,
- "generado": "2026-12-13T20:54:25+00:00",
+ "generado": "2026-12-13T20:54:48+00:00",
  "actualizado": "2026-12-13T20:54:13+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-12_2026-12-13",
@@ -3125,6 +3125,16 @@
      },
      "lesionados": {
       "local": [
+       {
+        "nombre": "Wouter Burger",
+        "motivo": "sanción (amarillas)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
        {
         "nombre": "Ozan Kabak",
         "motivo": "sanción (roja)",
@@ -20430,6 +20440,16 @@
       ],
       "visitante": [
        {
+        "nombre": "Wouter Burger",
+        "motivo": "sanción (amarillas)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
         "nombre": "Ozan Kabak",
         "motivo": "sanción (roja)",
         "estado": "fuera",
@@ -24439,6 +24459,16 @@
        }
       ],
       "visitante": [
+       {
+        "nombre": "Wouter Burger",
+        "motivo": "sanción (amarillas)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
        {
         "nombre": "Ozan Kabak",
         "motivo": "sanción (roja)",
@@ -37335,7 +37365,7 @@
    "triple_min_tercero_pct": 25.0
   }
  },
- "lesionados_cuando": "2026-12-13T20:54:01+00:00",
+ "lesionados_cuando": "2026-12-13T20:54:34+00:00",
  "partidos": [
   {
    "n": 1,
@@ -40449,6 +40479,16 @@
    },
    "lesionados": {
     "local": [
+     {
+      "nombre": "Wouter Burger",
+      "motivo": "sanción (amarillas)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
      {
       "nombre": "Ozan Kabak",
       "motivo": "sanción (roja)",
@@ -57753,6 +57793,16 @@
      }
     ],
     "visitante": [
+     {
+      "nombre": "Wouter Burger",
+      "motivo": "sanción (amarillas)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
      {
       "nombre": "Ozan Kabak",
       "motivo": "sanción (roja)",
