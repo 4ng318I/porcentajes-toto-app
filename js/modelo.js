@@ -127,9 +127,17 @@ function tipoPropuesto(t, umbrales) {
   return 'doble';
 }
 
-function proponer(t, umbrales) {
-  const tipo = tipoPropuesto(t, umbrales);
-  const signos = orden(t).slice(0, VIAS[tipo]);
+// signosForzados: los que elegi a mano en el PC (p. ej. ['1','X']). Si vienen, mandan ellos
+// y el tipo sale de cuantos sean; el reparto usa los % de ESOS signos.
+function proponer(t, umbrales, signosForzados) {
+  let tipo, signos;
+  if (signosForzados && signosForzados.length) {
+    signos = orden(t).filter(s => signosForzados.indexOf(s) !== -1);
+    tipo = ['fijo', 'doble', 'triple'][signos.length - 1];
+  } else {
+    tipo = tipoPropuesto(t, umbrales);
+    signos = orden(t).slice(0, VIAS[tipo]);
+  }
   const reparto = tipo === 'fijo'
     ? [100]
     : repartoEnteros(signos.map(s => t[SIGNOS.indexOf(s)]));
@@ -184,7 +192,7 @@ function efectoDeBaja(baja, modelo) {
  * `bajas` = { local: [{nombre, parte}], visitante: [...] }.
  * Devuelve tantos por ciento (0..100), como el panel.
  */
-function conBajas(recalculo, modelo, bajas) {
+function conBajas(recalculo, modelo, bajas, signosForzados) {
   const marcaL = factorDeBajas(bajas && bajas.local, modelo);
   const marcaV = factorDeBajas(bajas && bajas.visitante, modelo);
   const lamL = recalculo.lam[0] * marcaL;
@@ -197,7 +205,7 @@ function conBajas(recalculo, modelo, bajas) {
     pct: t.map(x => x * 100),
     lam: [lamL, lamV],
     factores: [marcaL, marcaV],
-    propuesta: proponer(t, modelo.umbrales)
+    propuesta: proponer(t, modelo.umbrales, signosForzados)
   };
 }
 

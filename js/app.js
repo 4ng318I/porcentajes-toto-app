@@ -186,7 +186,7 @@ function recalculado(p) {
     return window.Modelo.conBajas(p.recalculo, DATOS.modelo, {
       local: activas(mias.local),
       visitante: activas(mias.visitante)
-    });
+    }, p.forzada ? p.signos : null);
   } catch (e) {
     return null;
   }
@@ -249,6 +249,11 @@ function tarjetaPartido(p) {
 
   const propuesta = crear('div', `propuesta ${tipo}`);
   propuesta.appendChild(crear('span', null, etiqueta));
+  if (p.forzada) {
+    const mia = crear('span', 'mia', '\u270d');
+    mia.title = 'Esta propuesta la cambiaste tu en el PC: no es la que dice el modelo.';
+    propuesta.appendChild(mia);
+  }
   propuesta.appendChild(crear('span', 'reparto', reparto));
   resumen.appendChild(propuesta);
 
