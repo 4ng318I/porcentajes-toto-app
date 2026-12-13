@@ -381,3 +381,8 @@ dialog#dlg-bajas h2 { margin: 0 0 0.3rem; font-size: 1rem; color: var(--texto); 
 
 /* La propuesta que cambie yo a mano en el PC */
 .propuesta .mia { margin-left: .35rem; opacity: .85; }
+
+/* El selector de boleto: los mismos botones que los filtros, pero en su propia fila. */
+.boletos {
+  margin-bottom: .4rem;
+}

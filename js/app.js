@@ -18,9 +18,53 @@ const pctTexto = parte => `${Math.round(parte * 100)} %`;
 const SIGNOS = ['1', 'X', '2'];
 const HORAS_VIEJAS = 24;   // datos del PC más antiguos que esto: se avisa
 const GUARDADAS = 'toto1x2-bajas';
+const BOLETO_ELEGIDO = 'toto1x2-boleto';
 let DATOS = null;
 let VISTA = 'toto';   // toto | todos
+let BOLETO = 'actual';   // actual | siguiente: qué boleto se está viendo
+try { BOLETO = localStorage.getItem('toto1x2-boleto') || 'actual'; } catch (e) { /* privado */ }
 let BAJAS = {};       // { clave del partido: { local: [...], visitante: [...] } }
+
+// ---------------------------------------------------------------- qué boleto se ve
+
+// Desde la versión 6, datos.json trae los dos boletos. Con datos de antes solo viene uno, y
+// se arma aquí con lo que había suelto para que la app siga funcionando igual.
+function boletos() {
+  if (DATOS && Array.isArray(DATOS.boletos) && DATOS.boletos.length) return DATOS.boletos;
+  if (!DATOS) return [];
+  return [{
+    clave: 'actual', nombre: '🎫 Toto actual', jornada: DATOS.jornada || '',
+    titulo: DATOS.titulo || '', avisos: DATOS.avisos || [], partidos: DATOS.partidos || []
+  }];
+}
+
+function boleto() {
+  const todos = boletos();
+  return todos.find(b => b.clave === BOLETO) || todos[0] || {
+    clave: 'actual', nombre: '🎫 Toto actual', jornada: '', titulo: '', avisos: [], partidos: []
+  };
+}
+
+function elegirBoleto(clave) {
+  if (clave === BOLETO) return;
+  BOLETO = clave;
+  try { localStorage.setItem(BOLETO_ELEGIDO, clave); } catch (e) { /* modo privado */ }
+  BAJAS = leerBajas();          // cada boleto tiene las suyas, guardadas por su jornada
+  pintarTodo();
+}
+
+function pintarSelectorBoletos() {
+  const caja = $('#boletos');
+  const todos = boletos();
+  caja.hidden = todos.length < 2;
+  caja.textContent = '';
+  if (todos.length < 2) return;
+  todos.forEach(b => {
+    const boton = crear('button', b.clave === BOLETO ? 'activa' : null, b.nombre);
+    boton.addEventListener('click', () => elegirBoleto(b.clave));
+    caja.appendChild(boton);
+  });
+}
 
 // ---------------------------------------------------------------- cargar
 
@@ -40,6 +84,7 @@ async function cargar(forzar) {
     $('#cuando').textContent = 'Sin conexión y sin datos guardados';
     return;
   }
+  if (!boletos().some(b => b.clave === BOLETO)) BOLETO = 'actual';
   BAJAS = leerBajas();
   pintarTodo();
   if (forzar) avisar(`Datos del ${fechaDeLosDatos(DATOS.generado)}`);
@@ -94,7 +139,8 @@ function pintarTodo() {
   const horas = horasDesde(DATOS.actualizado);
   $('#cuando').textContent = textoDeLaFecha();
   $('#cuando').classList.toggle('viejos', horas !== null && horas > HORAS_VIEJAS);
-  $('#pie').textContent = `${DATOS.ligas.length} ligas · ${DATOS.titulo || ''}`
+  pintarSelectorBoletos();
+  $('#pie').textContent = `${DATOS.ligas.length} ligas · ${boleto().titulo || ''}`
     + (DATOS.lesionados_cuando ? ` · 🏥 bajas del ${fechaDeLosDatos(DATOS.lesionados_cuando)}` : '');
   pintarAvisos();
   pintarPartidos();
@@ -102,7 +148,7 @@ function pintarTodo() {
 }
 
 function pintarAvisos() {
-  const avisos = DATOS.avisos || [];
+  const avisos = boleto().avisos || [];
   const caja = $('#avisos');
   caja.hidden = avisos.length === 0;
   const lista = $('#lista-avisos');
@@ -113,23 +159,31 @@ function pintarAvisos() {
 
 // ---------------------------------------------------------------- bajas guardadas
 
-// Se guardan por jornada: al publicar una jornada nueva, las de la anterior se van solas.
-function leerBajas() {
+// Se guardan por jornada, una caja por boleto: lo que marcas en el de la semana que viene no
+// se mezcla con lo de hoy, y cuando ese boleto deja de publicarse sus bajas se van solas.
+function cajaDeBajas() {
   try {
     const crudo = JSON.parse(localStorage.getItem(GUARDADAS) || '{}');
-    const jornada = (DATOS && DATOS.jornada) || '';
-    return (crudo && crudo.jornada === jornada && crudo.partidos) ? crudo.partidos : {};
-  } catch (e) {
-    return {};
-  }
+    if (crudo && crudo.jornadas) return crudo.jornadas;
+    // formato viejo: { jornada, partidos }. Se trae tal cual, que no se pierda nada.
+    if (crudo && crudo.jornada) return { [crudo.jornada]: crudo.partidos || {} };
+  } catch (e) { /* ilegible: se empieza de cero */ }
+  return {};
+}
+
+function leerBajas() {
+  const jornada = boleto().jornada || '';
+  return cajaDeBajas()[jornada] || {};
 }
 
 function guardarBajas() {
   try {
-    localStorage.setItem(GUARDADAS, JSON.stringify({
-      jornada: (DATOS && DATOS.jornada) || '',
-      partidos: BAJAS
-    }));
+    const jornadas = cajaDeBajas();
+    jornadas[boleto().jornada || ''] = BAJAS;
+    // solo se guardan las jornadas que siguen publicadas, para no ir acumulando
+    const vivas = new Set(boletos().map(b => b.jornada || ''));
+    Object.keys(jornadas).forEach(j => { if (!vivas.has(j)) delete jornadas[j]; });
+    localStorage.setItem(GUARDADAS, JSON.stringify({ jornadas }));
   } catch (e) {
     // sin sitio o en modo privado: se queda solo en esta sesión, y no pasa nada
   }
@@ -390,7 +444,7 @@ function detallePartido(p, nuevo) {
 }
 
 function pintarPartidos() {
-  const todos = DATOS.partidos || [];
+  const todos = boleto().partidos || [];
   const lista = VISTA === 'toto' ? todos.filter(p => p.n) : todos;
   const caja = $('#partidos');
   caja.textContent = '';
@@ -659,8 +713,8 @@ function quitarDelDialogo() {
 // Una línea por baja: liga | local | visitante | L o V | jugador | % de goles.
 // Solo van los partidos que he tocado yo: lo demás ya lo sabe el PC.
 function textoDeLasBajas() {
-  const lineas = [`TOTO-BAJAS 1`, `jornada: ${DATOS.jornada || ''}`];
-  (DATOS.partidos || []).forEach(p => {
+  const lineas = [`TOTO-BAJAS 1`, `jornada: ${boleto().jornada || ''}`];
+  (boleto().partidos || []).forEach(p => {
     if (!tocadoPorMi(p)) return;
     const suyas = BAJAS[clavePartido(p)];
     [['L', suyas.local], ['V', suyas.visitante]].forEach(([lado, lista]) => {
