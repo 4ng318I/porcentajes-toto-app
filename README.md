@@ -56,6 +56,29 @@ se mezcla con las demás fuentes por sus pesos, se aplica la recalibración por 
 qué propuesta sale. Está comprobado contra el Python partido a partido
 (`herramientas/paridad_bajas.py` en el proyecto del panel).
 
+### Igual que el PC (14-12-2026)
+
+Todos los números salen de `datos.json` (`modelo`), no están escritos en el código: si se
+cambian en el `config.json` del PC, el móvil los coge al publicar.
+
+* **Propuesta:** fijo desde el 65 %, **ningún fijo antes de la jornada 6** (sale doble),
+  triple si el más probable no llega al 42 % y el tercero llega al 23 %.
+* **Pesos** A 10 · C 60 · D 30 · E 0 (un peso 0 no cuenta); recalibración apagada.
+* **Bajas:** una lesión **sin fecha cuenta la mitad**; una sanción, entera; la casilla
+  **🆕** (recién caída) la cuenta entera; entre todas, un equipo pierde como mucho el
+  **35 %** de sus goles. La duda sigue contando la mitad.
+* **💡X:** solo la regla del favorito (≥ 50 % con doble 12 → favorito + X), desde la
+  jornada 6. Sale debajo de la propuesta y el porqué en el detalle. **No cambia la
+  propuesta.** Al marcar bajas se rehace, igual que el aviso ⚠ doble dudoso.
+* Una propuesta cambiada a mano en el PC se respeta igual que allí (los signos elegidos o
+  solo el tipo).
+* 📤 Enviar bajas manda también `nueva` y `sancion` en el 7.º campo, para que el PC las
+  cuente enteras.
+
+Comprobado el 14-12-2026 con `paridad_bajas.py` (node): 3.936 comprobaciones, 0 fallos;
+diferencia máxima con el Python 0,00003 puntos (0,05 contra el `datos.json` publicado, que va
+redondeado a 0,1).
+
 Las bajas que el PC ya ha puesto (los lesionados y sancionados que baja de ligainsider) **vienen
 marcadas**, con su motivo y cuánto llevan fuera. Desde aquí puedo:
 
@@ -79,7 +102,7 @@ con **📥 Importar bajas del móvil** (pegar y listo).
 | `index.html` | la página entera: cabecera, pestañas y listas |
 | `css/app.css` | el tema gris oscuro, pensado para pantalla de móvil |
 | `js/app.js` | lee `datos.json` y pinta la app |
-| `js/modelo.js` | lo único que se calcula aquí: el efecto de las bajas |
+| `js/modelo.js` | lo único que se calcula aquí: el efecto de las bajas, la propuesta y la 💡X |
 | `datos.json` | lo que se publica desde el PC (jornada, aciertos y los números del modelo) |
 | `manifest.webmanifest` | nombre, colores e iconos para que se pueda instalar |
 | `sw.js` | el service worker: guarda la app para abrirla sin conexión |

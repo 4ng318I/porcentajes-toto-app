@@ -1,14 +1,18 @@
 // El trocito de modelo que el móvil necesita para rehacer la cuenta cuando marco una baja.
 //
-// Es la MISMA fórmula que el panel del PC (src/porcentajes_bundesliga/modelo.py), traducida
-// tal cual. Aquí no se inventa nada: los goles esperados, los pesos, el rho de Dixon-Coles,
-// los factores de recalibración y los umbrales llegan ya calculados en datos.json.
+// Es la MISMA fórmula que el panel del PC (src/porcentajes_bundesliga/modelo.py, bajas.py y
+// empates.py), traducida tal cual. Aquí no se inventa nada: los goles esperados, los pesos,
+// el rho de Dixon-Coles, los factores de recalibración, los umbrales, lo que pesan las bajas
+// y las reglas de la 💡X llegan ya en datos.json (`modelo`). Nada de eso está escrito aquí.
 //
-//   1. una baja multiplica los goles que marca su equipo por (1 − su % × factor_sustitucion)
-//   2. con los goles esperados nuevos se rehace la fuente C (Poisson 0..max_goles)
-//   3. se mezcla con las demás fuentes por sus pesos
-//   4. se aplica la recalibración por signo
-//   5. y se mira qué propuesta sale con los umbrales
+//   1. una baja multiplica los goles que marca su equipo por (1 − su % × factor_sustitucion),
+//      con la duda a la mitad, el tiempo que lleva fuera y la lesión sin fecha a peso_sin_fecha
+//   2. entre todas las bajas de un equipo nunca se quita más de tope_bajas
+//   3. con los goles esperados nuevos se rehace la fuente C (Poisson 0..max_goles)
+//   4. se mezcla con las demás fuentes por sus pesos (un peso 0 no cuenta)
+//   5. se aplica la recalibración por signo y, si está encendida, la X por igualdad
+//   6. se mira qué propuesta sale con los umbrales (sin fijos antes de fijos_desde_jornada)
+//   7. y qué sugerencias 💡X se cumplen con esos porcentajes
 //
 // Lo que encaja un equipo no se toca: una baja de goleador solo le quita goles a su equipo.
 
@@ -19,6 +23,9 @@
 
 const SIGNOS = ['1', 'X', '2'];
 const VIAS = { fijo: 1, doble: 2, triple: 3 };
+const TIPOS = ['fijo', 'doble', 'triple'];
+// Lo mismo que Baja.es_sancion en el PC: una sanción siempre es de ahora y cuenta entera.
+const SANCION = ['sanci', 'sperre', 'gesperrt', 'karte'];
 
 function factorial(n) {
   let r = 1;
@@ -61,9 +68,14 @@ function fuenteC(lamL, lamV, maxGoles, rho) {
   return normalizar([p1, pX, p2]);
 }
 
-function combinar(fuentes, pesos) {
+// Mezcla las fuentes por sus pesos (los de datos.json). Un peso 0 no entra y el resto se
+// reparte dividiendo por la suma de los pesos que sí cuentan.
+// `ordenFuentes` (modelo.fuentes) es el orden en que las suma el PC.
+function combinar(fuentes, pesos, ordenFuentes) {
   let p1 = 0, pX = 0, p2 = 0, total = 0;
-  for (const clave of Object.keys(fuentes)) {
+  const claves = (ordenFuentes || []).filter(c => fuentes[c])
+    .concat(Object.keys(fuentes).filter(c => (ordenFuentes || []).indexOf(c) === -1));
+  for (const clave of claves) {
     const peso = pesos[clave] || 0;
     if (peso <= 0) continue;
     const t = fuentes[clave];
@@ -82,6 +94,17 @@ function conFactores(t, factores) {
     Math.max(t[1] * factores[1], 0),
     Math.max(t[2] * factores[2], 0)
   ]);
+}
+
+// La X por igualdad (Davidson), igual que empates.x_por_igualdad. Solo se usa si
+// modelo.empates.x_por_igualdad está encendida; hoy está apagada.
+function xPorIgualdad(t, nu) {
+  const p1 = t[0], p2 = t[2];
+  if (p1 + p2 <= 0 || !(nu > 0)) return t;
+  const s = Math.sqrt(p1 * p2);
+  const px = nu * s / (p1 + p2 + nu * s);
+  const resto = (1 - px) / (p1 + p2);
+  return [p1 * resto, px, p2 * resto];
 }
 
 // Los signos de más a menos probable; a igualdad, el orden 1, X, 2.
@@ -116,11 +139,20 @@ function repartoEnteros(valores) {
   return enteros;
 }
 
-function tipoPropuesto(t, umbrales) {
+// fijo, doble o triple según los umbrales. Antes de umbrales.fijos_desde_jornada no hay
+// fijos: lo que sería fijo sale doble (sin jornada no se aplica ese corte, como en el PC).
+function tipoPropuesto(t, umbrales, jornada) {
   const o = orden(t);
   const favorito = t[SIGNOS.indexOf(o[0])] * 100;
   const tercero = t[SIGNOS.indexOf(o[2])] * 100;
-  if (favorito >= umbrales.fijo_min_pct) return 'fijo';
+  if (favorito >= umbrales.fijo_min_pct) {
+    const desde = umbrales.fijos_desde_jornada;
+    if (jornada !== undefined && jornada !== null && desde !== undefined && desde !== null
+        && jornada < desde) {
+      return 'doble';
+    }
+    return 'fijo';
+  }
   if (favorito < umbrales.triple_max_favorito_pct && tercero >= umbrales.triple_min_tercero_pct) {
     return 'triple';
   }
@@ -129,16 +161,20 @@ function tipoPropuesto(t, umbrales) {
 
 // signosForzados: los que elegi a mano en el PC (p. ej. ['1','X']). Si vienen, mandan ellos
 // y el tipo sale de cuantos sean; el reparto usa los % de ESOS signos.
-function proponer(t, umbrales, signosForzados) {
+// opciones.tipoForzado: en el PC solo cambie el tipo (doble, triple): los signos son los más
+// probables con los % de ahora. opciones.jornada: para el corte de los fijos.
+function proponer(t, umbrales, signosForzados, opciones) {
+  const op = opciones || {};
   let tipo, signos;
   if (signosForzados && signosForzados.length) {
     signos = orden(t).filter(s => signosForzados.indexOf(s) !== -1);
-    tipo = ['fijo', 'doble', 'triple'][signos.length - 1];
+    tipo = TIPOS[signos.length - 1];
   } else {
-    tipo = tipoPropuesto(t, umbrales);
+    tipo = (op.tipoForzado && VIAS[op.tipoForzado]) ? op.tipoForzado
+      : tipoPropuesto(t, umbrales, op.jornada);
     signos = orden(t).slice(0, VIAS[tipo]);
   }
-  const reparto = tipo === 'fijo'
+  const reparto = signos.length === 1
     ? [100]
     : repartoEnteros(signos.map(s => t[SIGNOS.indexOf(s)]));
   const emoji = { fijo: '📌', doble: '✌', triple: '🎲' }[tipo];
@@ -152,65 +188,179 @@ function proponer(t, umbrales, signosForzados) {
   };
 }
 
+// ---------------------------------------------------------------- bajas
+
+function esSancion(baja) {
+  const motivo = String(baja.motivo || '').toLowerCase();
+  return SANCION.some(x => motivo.indexOf(x) !== -1);
+}
+
+// Si se sabe desde cuándo falta: con fecha, con partidos contados, por sanción o porque la
+// marqué 🆕 «recién caída» (en el PC, la casilla 🆕 le pone la fecha de hoy).
+function sabeCuanto(baja) {
+  return !!baja.desde_fecha || (baja.partidos_sin || 0) > 0 || esSancion(baja) || !!baja.nueva;
+}
+
 // Cuánto queda del efecto de una baja que lleva tiempo fuera: 1 − m/n, mínimo 0.
 // m son los partidos que el equipo ya ha jugado sin él y n los que lleva esta temporada.
 // Lo que el equipo hace sin él ya está dentro de sus números: descontarlo otra vez sería
-// contarlo dos veces. Misma cuenta que Config.factor_duracion en el PC.
+// contarlo dos veces. Si no se sabe desde cuándo falta (lesión sin fecha), vale
+// peso_sin_fecha (0,5). Misma cuenta que Config.factor_duracion en el PC.
 function factorDuracion(baja, modelo) {
   if (!modelo.duracion_activa) return 1;
+  if (!sabeCuanto(baja)) {
+    const peso = modelo.peso_sin_fecha === undefined ? 1 : modelo.peso_sin_fecha;
+    return Math.min(Math.max(peso, 0), 1);
+  }
   const m = baja.partidos_sin || 0;
   const n = baja.partidos_equipo || 0;
   if (m <= 0 || n <= 0) return 1;
   return Math.max(0, 1 - m / n);
 }
 
+function pesoDuda(baja, modelo) {
+  if (!baja.duda) return 1;
+  return modelo.factor_duda === undefined ? 0.5 : modelo.factor_duda;
+}
+
+// El efecto de una baja suelta (tanto por uno, negativo): el que se aplica y el completo.
+function efectoDeBaja(baja, modelo) {
+  if (modelo.bajas_activas === false) return { aplicado: 0, entero: 0 };
+  const parte = Math.min(Math.max(baja.parte || 0, 0), 1);
+  const entero = -parte * modelo.factor_sustitucion * pesoDuda(baja, modelo);
+  return { aplicado: entero * factorDuracion(baja, modelo), entero };
+}
+
+// Lo más que se le puede quitar a un equipo entre todas sus bajas (tope_bajas, 0,35).
+function suelo(modelo) {
+  const tope = modelo.tope_bajas === undefined ? 1 : Math.max(modelo.tope_bajas, 0);
+  return Math.max(1 - tope, 0);
+}
+
 // Por cuánto se multiplican los goles de un equipo con esas bajas.
-// Una baja EN DUDA (tocado, entrenando aparte) pesa la mitad: el factor_duda del PC.
 function factorDeBajas(bajas, modelo) {
   if (!modelo.bajas_activas) return 1;
-  const duda = modelo.factor_duda === undefined ? 0.5 : modelo.factor_duda;
   let marca = 1;
   for (const b of bajas || []) {
     if (b.quitada) continue;
-    const parte = Math.min(Math.max(b.parte || 0, 0), 1);
-    const peso = (b.duda ? duda : 1) * factorDuracion(b, modelo);
-    marca *= Math.max(1 - parte * modelo.factor_sustitucion * peso, 0);
+    marca *= Math.max(1 + efectoDeBaja(b, modelo).aplicado, 0);
   }
-  return Math.max(marca, 0);
+  return Math.max(marca, suelo(modelo), 0);
 }
 
-// El efecto de una baja suelta, para enseñarlo: el que se aplica y el completo.
-function efectoDeBaja(baja, modelo) {
-  const parte = Math.min(Math.max(baja.parte || 0, 0), 1);
-  const duda = modelo.factor_duda === undefined ? 0.5 : modelo.factor_duda;
-  const entero = -parte * modelo.factor_sustitucion * (baja.duda ? duda : 1);
-  return { aplicado: entero * factorDuracion(baja, modelo), entero };
+// ---------------------------------------------------------------- 💡X (empates.sugerencias)
+
+// Como el {x:.0f} de Python: redondeo al par en los empates exactos.
+function entero0(x) {
+  const abajo = Math.floor(x);
+  const resto = x - abajo;
+  if (resto > 0.5) return String(abajo + 1);
+  if (resto < 0.5) return String(abajo);
+  return String(abajo % 2 === 0 ? abajo : abajo + 1);
+}
+
+// Como el {x:g} de Python para los umbrales (50.0 -> «50», 52.5 -> «52.5»).
+const g = x => String(Number(x));
+
+/**
+ * Las sugerencias de X que se cumplen con estos porcentajes (solo avisan: la propuesta no
+ * cambia). Es empates.sugerencias del PC: solo desde aj.desde_jornada y solo si la propuesta
+ * del modelo no lleva X. «arriba» depende de la tabla, que las bajas no cambian: se mantiene
+ * la del PC (`delPC`) mientras se cumpla lo demás.
+ */
+function sugerenciasX(t, signosModelo, jornada, aj, delPC) {
+  if (!aj || !aj.sugerencias) return [];
+  if (jornada !== undefined && jornada !== null && jornada < aj.desde_jornada) return [];
+  if (signosModelo.indexOf('X') !== -1) return [];
+  const reglas = aj.reglas || [];
+  const medido = aj.medido || {};
+  const p1 = t[0] * 100, p2 = t[2] * 100;
+  const fav = p1 >= p2 ? '1' : '2';
+  const pctFav = p1 >= p2 ? p1 : p2;
+  const conX = signosModelo.concat(['X']);
+  const salida = [];
+  const es12 = signosModelo.length === 2 && signosModelo.indexOf('1') !== -1
+    && signosModelo.indexOf('2') !== -1;
+  if (reglas.indexOf('fav_x') !== -1 && es12 && pctFav >= aj.fav_x_min_pct) {
+    salida.push({
+      clave: 'fav_x',
+      signos: [fav, 'X'],
+      texto: `Favorito claro (${entero0(pctFav)} %): mejor ${fav}X que 12`,
+      ayuda: `El favorito tiene el ${entero0(pctFav)} % (≥ ${g(aj.fav_x_min_pct)} %). Con un `
+        + `favorito así, ${medido.fav_x || ''}: sale más el empate que la sorpresa. `
+        + `Cambiar el 12 por ${fav}X no cuesta ninguna casilla: se gana un acierto `
+        + 'cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 '
+        + 'aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª '
+        + 'Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10).'
+    });
+  }
+  if (reglas.indexOf('igualado') !== -1 && Math.abs(p1 - p2) < aj.igualado_max_dif) {
+    salida.push({
+      clave: 'igualado',
+      signos: conX,
+      texto: `Partido igualado (${entero0(Math.abs(p1 - p2))} pt entre 1 y 2): añadir X`,
+      ayuda: `El 1 (${entero0(p1)} %) y el 2 (${entero0(p2)} %) están a menos de `
+        + `${g(aj.igualado_max_dif)} puntos. En estos partidos, ${medido.igualado || ''}. `
+        + 'Cuesta un signo más (el doble pasa a triple): si solo tienes presupuesto para '
+        + '1 o 2 triples, ponlos en los partidos más igualados.'
+    });
+  }
+  if (reglas.indexOf('arriba') !== -1) {
+    const suya = (delPC || []).find(s => s.clave === 'arriba');
+    if (suya) salida.push(Object.assign({}, suya, { signos: conX }));
+  }
+  return salida;
+}
+
+// El aviso ⚠ doble dudoso (vista.aviso_dudoso del PC): en un doble, el 2.º y el 3.er signo a
+// menos de aviso_dudoso_puntos. Es solo un aviso. undefined si datos.json no trae el margen.
+function dudoso(t, propuesta, margen) {
+  if (margen === undefined || margen === null) return undefined;
+  const o = orden(t);
+  const diferencia = t[SIGNOS.indexOf(o[1])] * 100 - t[SIGNOS.indexOf(o[2])] * 100;
+  return propuesta.tipo === 'doble' && diferencia < margen;
 }
 
 /**
  * Los porcentajes del partido con esas bajas.
- * `bajas` = { local: [{nombre, parte}], visitante: [...] }.
- * Devuelve tantos por ciento (0..100), como el panel.
+ * `bajas` = { local: [{nombre, parte, duda, motivo, desde_fecha, partidos_sin,
+ *             partidos_equipo, nueva}], visitante: [...] }.
+ * `info` = { jornada, liga, tipoForzado, sugerencias (las 💡X que trae el PC) }.
+ * Devuelve tantos por ciento (0..100), como el panel, la propuesta, las 💡X y el aviso de
+ * doble dudoso.
  */
-function conBajas(recalculo, modelo, bajas, signosForzados) {
+function conBajas(recalculo, modelo, bajas, signosForzados, info) {
+  const datos = info || {};
   const marcaL = factorDeBajas(bajas && bajas.local, modelo);
   const marcaV = factorDeBajas(bajas && bajas.visitante, modelo);
   const lamL = recalculo.lam[0] * marcaL;
   const lamV = recalculo.lam[1] * marcaV;
   const fuentes = Object.assign({}, recalculo.fuentes);
   fuentes.C = fuenteC(lamL, lamV, modelo.max_goles, modelo.rho);
-  const crudos = combinar(fuentes, modelo.pesos);
-  const t = conFactores(crudos, modelo.factores);
+  const crudos = combinar(fuentes, modelo.pesos, modelo.fuentes);
+  let t = conFactores(crudos, modelo.factores);
+  const empates = modelo.empates || {};
+  if (empates.x_por_igualdad && datos.liga && empates.nu) {
+    const liga = Object.keys(empates.nu).find(k => k.toLowerCase() === String(datos.liga).toLowerCase());
+    if (liga) t = xPorIgualdad(t, empates.nu[liga]);
+  }
+  const delModelo = proponer(t, modelo.umbrales, null, { jornada: datos.jornada });
+  const forzada = (signosForzados && signosForzados.length) || datos.tipoForzado;
+  const propuesta = forzada
+    ? proponer(t, modelo.umbrales, signosForzados, { jornada: datos.jornada, tipoForzado: datos.tipoForzado })
+    : delModelo;
   return {
     pct: t.map(x => x * 100),
     lam: [lamL, lamV],
     factores: [marcaL, marcaV],
-    propuesta: proponer(t, modelo.umbrales, signosForzados)
+    propuesta,
+    dudoso: dudoso(t, propuesta, modelo.aviso_dudoso_puntos),
+    sugerencias: sugerenciasX(t, delModelo.signos, datos.jornada, modelo.empates, datos.sugerencias)
   };
 }
 
 window.Modelo = {
-  conBajas, fuenteC, combinar, conFactores, proponer, repartoEnteros,
-  factorDeBajas, factorDuracion, efectoDeBaja
+  conBajas, fuenteC, combinar, conFactores, xPorIgualdad, proponer, repartoEnteros,
+  factorDeBajas, factorDuracion, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX
 };
 })();

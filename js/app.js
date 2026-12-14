@@ -2,7 +2,9 @@
 // "📲 Publicar en el móvil".
 //
 // Lo único que se calcula aquí es el efecto de las bajas: marco los goleadores que no juegan
-// y modelo.js rehace la cuenta con la misma fórmula que el PC. Todo lo demás llega hecho.
+// y modelo.js rehace la cuenta con la misma fórmula que el PC (porcentajes, propuesta y 💡X).
+// Los números (pesos, umbrales, lo que pesan las bajas, reglas de la X) salen de
+// datos.json → modelo: aquí no hay ninguno escrito. Todo lo demás llega hecho.
 'use strict';
 
 const $ = sel => document.querySelector(sel);
@@ -200,6 +202,10 @@ function textoEfecto(b) {
       partes.push(`fuera desde ${String(f.getDate()).padStart(2, '0')}/${String(f.getMonth() + 1).padStart(2, '0')}`);
     }
   }
+  if (window.Modelo && DATOS.modelo && !partes.length && DATOS.modelo.duracion_activa) {
+    if (!window.Modelo.sabeCuanto(b)) partes.push(`sin fecha: cuenta ${pesoSinFechaTexto()}`);
+    else if (b.nueva) partes.push('🆕 recién caída: cuenta entera');
+  }
   if (b.partidos_sin && b.partidos_equipo) {
     partes.push(`${b.partidos_sin} ${b.partidos_sin === 1 ? 'partido' : 'partidos'} sin él de ${b.partidos_equipo}`);
   }
@@ -210,6 +216,14 @@ function textoEfecto(b) {
       : `efecto ${pctEfecto(e.aplicado)}`);
   }
   return partes.join(' · ');
+}
+
+// «la mitad» con peso_sin_fecha 0,5 (como dice el PC); si no, el porcentaje.
+function pesoSinFechaTexto() {
+  const peso = DATOS.modelo.peso_sin_fecha === undefined ? 1 : DATOS.modelo.peso_sin_fecha;
+  if (Math.abs(peso - 0.5) < 1e-9) return 'la mitad';
+  if (peso >= 1) return 'entera';
+  return `el ${Math.round(peso * 100)} %`;
 }
 
 const clavePartido = p => `${p.liga}|${p.local}|${p.visitante}`;
@@ -232,18 +246,46 @@ function bajasDe(p) {
 
 const activas = lista => (lista || []).filter(b => !b.quitada);
 
+// Lo que modelo.js necesita saber del partido para hacer lo mismo que el PC: la jornada (sin
+// fijos ni 💡X antes de tiempo), la liga, la 💡X que ya trae y si la propuesta la cambié a
+// mano en el PC (con los signos elegidos, o solo el tipo: como modelo.respetando).
+function forzadosDe(p) {
+  return p.forzada && p.signos_a_mano !== false ? p.signos : null;
+}
+
+function infoDe(p) {
+  return {
+    jornada: p.jornada,
+    liga: p.liga,
+    tipoForzado: p.forzada && p.signos_a_mano === false ? p.tipo : null,
+    sugerencias: p.sugerencias_x || []
+  };
+}
+
+function calcularCon(p, bajas) {
+  return window.Modelo.conBajas(p.recalculo, DATOS.modelo, {
+    local: activas(bajas.local),
+    visitante: activas(bajas.visitante)
+  }, forzadosDe(p), infoDe(p));
+}
+
 // Los porcentajes con MIS cambios. null = vale lo que ya calculó el PC.
 function recalculado(p) {
   if (!tocadoPorMi(p) || !p.recalculo || !DATOS.modelo || !window.Modelo) return null;
-  const mias = BAJAS[clavePartido(p)];
   try {
-    return window.Modelo.conBajas(p.recalculo, DATOS.modelo, {
-      local: activas(mias.local),
-      visitante: activas(mias.visitante)
-    }, p.forzada ? p.signos : null);
+    return calcularCon(p, BAJAS[clavePartido(p)]);
   } catch (e) {
     return null;
   }
+}
+
+// Las 💡X que valen ahora: las rehechas con mis bajas o, si no he tocado nada, las del PC.
+function sugerenciasDe(p, nuevo) {
+  return nuevo ? (nuevo.sugerencias || []) : (p.sugerencias_x || []);
+}
+
+function lineaSugerencia(s) {
+  return `💡${s.signos.join('')} · ${s.texto}`;
 }
 
 function hayAlgunaBaja() {
@@ -251,7 +293,7 @@ function hayAlgunaBaja() {
 }
 
 function comoSeLlama(b) {
-  return `${b.nombre}${b.duda ? ' (en duda)' : ''}`;
+  return `${b.nombre}${b.duda ? ' (en duda)' : ''}${b.nueva ? ' 🆕' : ''}`;
 }
 
 // ---------------------------------------------------------------- jornada
@@ -311,8 +353,12 @@ function tarjetaPartido(p) {
   propuesta.appendChild(crear('span', 'reparto', reparto));
   resumen.appendChild(propuesta);
 
+  // 💡X: solo un aviso, la propuesta no cambia (el porqué está en el detalle)
+  sugerenciasDe(p, nuevo).forEach(s => resumen.appendChild(crear('div', 'sugerencia', lineaSugerencia(s))));
+
   const marcas = [];
-  if (p.dudoso) marcas.push('⚠ doble dudoso');
+  const esDudoso = nuevo && nuevo.dudoso !== undefined ? nuevo.dudoso : p.dudoso;
+  if (esDudoso) marcas.push('⚠ doble dudoso');
   if (p.del_boleto) marcas.push('📋 fecha del boleto');
   (p.detalle.local.bajas || []).forEach(b => marcas.push(`🩹 ${p.local}: ${b}`));
   (p.detalle.visitante.bajas || []).forEach(b => marcas.push(`🩹 ${p.visitante}: ${b}`));
@@ -375,14 +421,23 @@ function detallePartido(p, nuevo) {
   const d = p.detalle;
   const caja = crear('div', 'detalle');
 
+  const sugerencias = sugerenciasDe(p, nuevo);
+  if (sugerencias.length) {
+    const ayuda = crear('div', 'ayuda-sugerencia');
+    ayuda.appendChild(crear('h3', null,
+      `💡 Sugerencia de X (no cambia la propuesta)${nuevo ? ' · con mis bajas' : ''}`));
+    sugerencias.forEach(s => ayuda.appendChild(crear('p', null, `• ${s.texto}. ${s.ayuda || ''}`)));
+    caja.appendChild(ayuda);
+  }
+
   if (p.recalculo && DATOS.modelo) {
     const boton = crear('button', 'boton-bajas', '🩹 Bajas: quién no juega');
     boton.addEventListener('click', () => abrirBajas(p));
     caja.appendChild(boton);
     const puestas = bajasDe(p);
     const nombres = []
-      .concat(activas(puestas.local).map(b => `${p.local}: ${b.nombre}${b.duda ? ' ❓' : ''} (${pctTexto(b.parte)})`))
-      .concat(activas(puestas.visitante).map(b => `${p.visitante}: ${b.nombre}${b.duda ? ' ❓' : ''} (${pctTexto(b.parte)})`));
+      .concat(activas(puestas.local).map(b => `${p.local}: ${b.nombre}${b.duda ? ' ❓' : ''}${b.nueva ? ' 🆕' : ''} (${pctTexto(b.parte)})`))
+      .concat(activas(puestas.visitante).map(b => `${p.visitante}: ${b.nombre}${b.duda ? ' ❓' : ''}${b.nueva ? ' 🆕' : ''} (${pctTexto(b.parte)})`));
     if (nombres.length) {
       caja.appendChild(fila(tocadoPorMi(p) ? '✍ Mis bajas' : 'Bajas (del PC)', nombres.join(' · ')));
       const detalles = crear('div', 'chips');
@@ -458,7 +513,7 @@ function pintarPartidos() {
 
 let PARTIDO_ABIERTO = null;
 
-function filaDeBaja(lado, datos, marcada, duda) {
+function filaDeBaja(lado, datos, marcada, duda, nueva) {
   const linea = crear('label', 'goleador');
   const marca = crear('input');
   marca.type = 'checkbox';
@@ -501,6 +556,10 @@ function filaDeBaja(lado, datos, marcada, duda) {
   caja.appendChild(crear('span', null, '❓ duda'));
   linea.appendChild(caja);
 
+  // 🆕 recién caída o sancionada: cuenta entera. Sin esto, una lesión sin fecha cuenta
+  // peso_sin_fecha (la mitad), como en el PC.
+  linea.appendChild(casillaNueva(lado, datos.nombre, nueva, 'es-nueva'));
+
   // cuántos partidos lleva ya su equipo sin él: con eso el efecto baja
   const sin = crear('input');
   sin.type = 'number';
@@ -514,6 +573,22 @@ function filaDeBaja(lado, datos, marcada, duda) {
   sin.addEventListener('input', previsualizar);
   linea.appendChild(sin);
   return linea;
+}
+
+function casillaNueva(lado, nombre, marcada, clase) {
+  const caja = crear('label', 'duda-caja');
+  caja.title = 'Recién caída o sancionada: cuenta entera. Una lesión sin fecha cuenta '
+    + (DATOS && DATOS.modelo ? pesoSinFechaTexto() : 'la mitad') + '.';
+  const casilla = crear('input');
+  casilla.type = 'checkbox';
+  casilla.className = clase;
+  casilla.dataset.lado = lado;
+  if (nombre !== undefined) casilla.dataset.nombre = nombre;
+  casilla.checked = !!marcada;
+  casilla.addEventListener('change', previsualizar);
+  caja.appendChild(casilla);
+  caja.appendChild(crear('span', null, '🆕'));
+  return caja;
 }
 
 const partidosDe = (p, lado) => ((p.recalculo || {}).partidos || {})[lado] || 0;
@@ -541,7 +616,8 @@ function listaDeGoleadores(p, lado) {
         desde_fecha: b && b.desde_fecha, partidos_sin: b && b.partidos_sin,
         partidos_equipo: (b && b.partidos_equipo) || partidosDe(p, lado) },
       !!b && !b.quitada,
-      !!(b && b.duda)
+      !!(b && b.duda),
+      !!(b && b.nueva)
     ));
   });
   // las que no están entre los goleadores de la lista (escritas a mano o del PC)
@@ -553,7 +629,8 @@ function listaDeGoleadores(p, lado) {
         desde_fecha: b.desde_fecha, partidos_sin: b.partidos_sin,
         partidos_equipo: b.partidos_equipo || partidosDe(p, lado) },
       !b.quitada,
-      !!b.duda
+      !!b.duda,
+      !!b.nueva
     ));
   });
 
@@ -579,6 +656,7 @@ function listaDeGoleadores(p, lado) {
   mano.appendChild(nombre);
   mano.appendChild(parte);
   mano.appendChild(duda);
+  mano.appendChild(casillaNueva(lado, undefined, false, 'nueva-mano'));
   caja.appendChild(mano);
   return caja;
 }
@@ -591,6 +669,11 @@ function loMarcado() {
   const dudaDe = (lado, nombre) => {
     const c = cuerpo.querySelector(
       `.es-duda[data-lado="${lado}"][data-nombre="${CSS.escape(nombre)}"]`);
+    return !!(c && c.checked);
+  };
+  const nuevaDe = (lado, nombre) => {
+    const c = cuerpo.querySelector(
+      `.es-nueva[data-lado="${lado}"][data-nombre="${CSS.escape(nombre)}"]`);
     return !!(c && c.checked);
   };
   const sinDe = (lado, nombre) => {
@@ -608,6 +691,7 @@ function loMarcado() {
       a_mano: marca.dataset.mano === '1',
       motivo: marca.dataset.motivo || '',
       duda: dudaDe(lado, nombre),
+      nueva: nuevaDe(lado, nombre),
       desde_fecha: marca.dataset.desde || '',
       partidos_sin: parseInt(sinDe(lado, nombre), 10) || 0,
       partidos_equipo: parseInt(marca.dataset.equipo, 10) || 0
@@ -615,7 +699,7 @@ function loMarcado() {
     if (marca.checked) {
       salida[lado].push(base);
     } else if (marca.dataset.pc === '1') {
-      salida[lado].push(Object.assign({}, base, { quitada: true, duda: false }));
+      salida[lado].push(Object.assign({}, base, { quitada: true, duda: false, nueva: false }));
     }
   });
   cuerpo.querySelectorAll('.nombre-mano').forEach(campo => {
@@ -623,11 +707,13 @@ function loMarcado() {
     const nombre = (campo.value || '').trim();
     const caja = campo.parentElement.querySelector('.parte-mano');
     const duda = campo.parentElement.querySelector('.duda-mano');
+    const nueva = campo.parentElement.querySelector('.nueva-mano');
     const pct = parseFloat((caja.value || '').replace(',', '.'));
     if (!nombre || !(pct > 0)) return;
     salida[lado].push({
       nombre, parte: Math.min(pct / 100, 1), goles: 0, a_mano: true,
-      duda: !!(duda && duda.checked)
+      duda: !!(duda && duda.checked),
+      nueva: !!(nueva && nueva.checked)
     });
   });
   return salida;
@@ -646,9 +732,10 @@ function previsualizar() {
   if (!hay) {
     caja.appendChild(crear('div', 'fuerte', 'Sin ninguna baja: se recalcula al aplicar.'));
   }
-  const nuevo = window.Modelo.conBajas(p.recalculo, DATOS.modelo, puestas);
+  const nuevo = calcularCon(p, puestas);
   caja.appendChild(crear('div', 'fuerte',
     `✍ Con estas: ${nuevo.pct.map(coma).join(' / ')} % · ${nuevo.propuesta.etiqueta}`));
+  (nuevo.sugerencias || []).forEach(s => caja.appendChild(crear('div', 'sugerencia', lineaSugerencia(s))));
   caja.appendChild(crear('div', 'suave',
     `Goles esperados: ${nuevo.lam[0].toFixed(2)} – ${nuevo.lam[1].toFixed(2)} ` +
     `(×${nuevo.factores[0].toFixed(2)} y ×${nuevo.factores[1].toFixed(2)})`));
@@ -691,7 +778,8 @@ function guardarDelDialogo() {
 // ¿Lo marcado es exactamente lo que mandó el PC?
 function igualQueElPC(p, marcadas) {
   const firma = lista => activas(lista)
-    .map(b => `${b.nombre}|${(b.parte || 0).toFixed(4)}|${b.duda ? 1 : 0}`)
+    .map(b => `${b.nombre}|${(b.parte || 0).toFixed(4)}|${b.duda ? 1 : 0}|${b.nueva ? 1 : 0}`
+      + `|${b.partidos_sin || 0}`)
     .sort().join(';');
   const pc = bajasDelPC(p);
   return firma(marcadas.local) === firma(pc.local)
@@ -710,7 +798,9 @@ function quitarDelDialogo() {
 
 // ---------------------------------------------------------------- enviar las bajas al PC
 
-// Una línea por baja: liga | local | visitante | L o V | jugador | % de goles.
+// Una línea por baja: liga | local | visitante | L o V | jugador | % de goles [| estado].
+// El 7.º campo (importar_bajas.py del PC): «quitada», «duda», «nueva» (🆕, cuenta entera) y
+// «sancion» (una sanción también cuenta entera), separados por espacios.
 // Solo van los partidos que he tocado yo: lo demás ya lo sabe el PC.
 function textoDeLasBajas() {
   const lineas = [`TOTO-BAJAS 1`, `jornada: ${boleto().jornada || ''}`];
@@ -719,7 +809,12 @@ function textoDeLasBajas() {
     const suyas = BAJAS[clavePartido(p)];
     [['L', suyas.local], ['V', suyas.visitante]].forEach(([lado, lista]) => {
       (lista || []).forEach(b => {
-        const estado = b.quitada ? ' | quitada' : (b.duda ? ' | duda' : '');
+        const marcas = b.quitada ? ['quitada'] : [
+          b.duda ? 'duda' : '',
+          b.nueva ? 'nueva' : '',
+          window.Modelo && window.Modelo.esSancion(b) ? 'sancion' : ''
+        ].filter(Boolean);
+        const estado = marcas.length ? ` | ${marcas.join(' ')}` : '';
         lineas.push(
           `${p.liga} | ${p.local} | ${p.visitante} | ${lado} | ${b.nombre} | ` +
           `${(b.parte * 100).toFixed(2)}${estado}`);
