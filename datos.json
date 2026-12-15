@@ -1,18 +1,19 @@
 {
  "version": 6,
- "generado": "2026-12-14T19:32:05+00:00",
- "actualizado": "2026-12-14T19:31:55+00:00",
+ "generado": "2026-12-15T18:19:20+00:00",
+ "actualizado": "2026-12-15T18:19:05+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
- "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 15, LaLiga · jornada 20, Serie A · jornada 15, Ligue 1 · jornada 14",
+ "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 16",
  "boletos": [
   {
    "clave": "actual",
    "nombre": "🎫 Toto actual",
    "jornada": "2026-12-19_2026-12-20",
-   "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 15, LaLiga · jornada 20, Serie A · jornada 15, Ligue 1 · jornada 14",
+   "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 16",
    "avisos": [
-    "Championship, Eredivisie: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
+    "Premier League: 1 partido(s) salen del Spielplan porque la fuente aun no los publica: se calculan igual, pero la hora es la del boleto.",
+    "Championship, LaLiga, Serie A, Ligue 1, Eredivisie: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
    ],
    "partidos": [
     {
@@ -370,7 +371,7 @@
          "desde": "3 Monaten und 2 Wochen",
          "fuente": "web",
          "a_mano": false,
-         "desde_fecha": "2026-09-01",
+         "desde_fecha": "2026-09-02",
          "partidos_sin": 12,
          "partidos_equipo": 13
         }
@@ -384,7 +385,7 @@
         "nombre": "Nicolas Seiwald",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Woche und 2 Tagen",
+        "desde": "1 Woche und 3 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -394,7 +395,7 @@
         "nombre": "Assan Ouédraogo",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Monaten und 1 Tag",
+        "desde": "3 Monaten und 2 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -404,7 +405,7 @@
         "nombre": "Marc Guiu",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "2 Monaten und 4 Wochen",
+        "desde": "3 Monaten",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -436,7 +437,7 @@
         "nombre": "Gregor Kobel",
         "motivo": "Arthroskopie Knie",
         "estado": "fuera",
-        "desde": "4 Tagen",
+        "desde": "5 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -456,7 +457,7 @@
         "nombre": "Samuele Inácio",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "4 Wochen",
+        "desde": "4 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -466,7 +467,7 @@
         "nombre": "Mussa Kaba",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Monaten und 4 Tagen",
+        "desde": "2 Monaten und 5 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -476,7 +477,7 @@
         "nombre": "Luca Reggiani",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Woche und 4 Tagen",
+        "desde": "1 Woche und 5 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -884,7 +885,7 @@
         "nombre": "Robert Andrich",
         "motivo": "Muskelverletzung Wade",
         "estado": "fuera",
-        "desde": "2 Wochen und 1 Tag",
+        "desde": "2 Wochen und 2 Tagen",
         "duda": false,
         "parte": 0.0312,
         "goles": 1,
@@ -896,7 +897,7 @@
         "nombre": "Robin Koch",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Woche und 2 Tagen",
+        "desde": "1 Woche und 3 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -1282,7 +1283,7 @@
         "nombre": "Steve Mounié",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "4 Monaten und 1 Woche",
+        "desde": "4 Monaten und 2 Wochen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -1294,7 +1295,7 @@
         "nombre": "Laurin Curda",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Woche und 3 Tagen",
+        "desde": "1 Woche und 4 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -1640,7 +1641,7 @@
          "desde": "2 Monaten und 1 Woche",
          "fuente": "web",
          "a_mano": false,
-         "desde_fecha": "2026-10-08",
+         "desde_fecha": "2026-10-09",
          "partidos_sin": 9,
          "partidos_equipo": 13
         }
@@ -1654,7 +1655,7 @@
         "nombre": "Kacper Potulski",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 2 Tagen",
+        "desde": "2 Wochen und 3 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -1676,7 +1677,7 @@
         "nombre": "Alessio Castro-Montes",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 6 Tagen",
+        "desde": "3 Wochen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -1696,7 +1697,7 @@
         "nombre": "Marvin Schwäbe",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "6 Tagen",
+        "desde": "1 Woche",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -1706,7 +1707,7 @@
         "nombre": "Ellyes Skhiri",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "2 Monaten und 3 Tagen",
+        "desde": "2 Monaten und 4 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -1716,7 +1717,7 @@
         "nombre": "Joël Schmied",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Woche und 6 Tagen",
+        "desde": "2 Wochen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -2098,7 +2099,7 @@
         "nombre": "Warmed Omari",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "6 Tagen",
+        "desde": "1 Woche",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -2108,7 +2109,7 @@
         "nombre": "Nicolai Remberg",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Monaten und 4 Tagen",
+        "desde": "2 Monaten und 5 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -2118,21 +2119,11 @@
         "nombre": "Miro Muheim",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Wochen und 1 Tag",
+        "desde": "3 Wochen und 2 Tagen",
         "duda": true,
         "parte": 0.2308,
         "goles": 3,
         "cuenta": true
-       },
-       {
-        "nombre": "Bilal Nadir",
-        "motivo": "entrenando aparte",
-        "estado": "duda",
-        "desde": "1 Monat und 2 Wochen",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
        }
       ]
      }
@@ -2525,7 +2516,7 @@
         "nombre": "Florent Muslija",
         "motivo": "Kreuzbandriss",
         "estado": "fuera",
-        "desde": "8 Monaten und 3 Tagen",
+        "desde": "8 Monaten und 4 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -2535,7 +2526,7 @@
         "nombre": "Derry Scherhant",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Woche und 5 Tagen",
+        "desde": "1 Woche und 6 Tagen",
         "duda": false,
         "parte": 0.0769,
         "goles": 2,
@@ -2547,7 +2538,7 @@
         "nombre": "Julian Chabot",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Woche und 6 Tagen",
+        "desde": "2 Wochen",
         "duda": false,
         "parte": 0.0476,
         "goles": 1,
@@ -2557,7 +2548,7 @@
         "nombre": "Yanik Spalt",
         "motivo": "Muskelverletzung Hüftbeuger",
         "estado": "fuera",
-        "desde": "2 Wochen und 5 Tagen",
+        "desde": "2 Wochen und 6 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -2941,7 +2932,7 @@
         "nombre": "Andrik Markgraf",
         "motivo": "Kreuzbandriss",
         "estado": "fuera",
-        "desde": "5 Monaten und 5 Tagen",
+        "desde": "5 Monaten und 6 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -2951,7 +2942,7 @@
         "nombre": "Felix Uduokhai",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Monat und 2 Wochen",
+        "desde": "1 Monat und 3 Wochen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -2981,7 +2972,7 @@
         "nombre": "Josip Juranović",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Wochen und 6 Tagen",
+        "desde": "4 Wochen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -3013,7 +3004,7 @@
         "nombre": "Bernardo",
         "motivo": "Muskelverletzung Adduktoren",
         "estado": "fuera",
-        "desde": "5 Tagen",
+        "desde": "6 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -3033,7 +3024,7 @@
         "nombre": "Albian Hajdari",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Monaten und 1 Tag",
+        "desde": "2 Monaten und 2 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -3043,7 +3034,7 @@
         "nombre": "Nathan De Cat",
         "motivo": "Außenmeniskusverletzung",
         "estado": "fuera",
-        "desde": "1 Monat und 3 Wochen",
+        "desde": "1 Monat und 4 Wochen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -3168,7 +3159,7 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         43.4,
+         43.3,
          24.7,
          31.9
         ]
@@ -3364,8 +3355,8 @@
          "desde": "1 Monat und 3 Wochen",
          "fuente": "web",
          "a_mano": false,
-         "desde_fecha": "2026-10-24",
-         "partidos_sin": 7,
+         "desde_fecha": "2026-10-25",
+         "partidos_sin": 6,
          "partidos_equipo": 13
         }
        ],
@@ -3379,7 +3370,7 @@
         "nombre": "Junior Dina Ebimbe",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 2 Tagen",
+        "desde": "2 Wochen und 3 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -3409,7 +3400,7 @@
         "nombre": "Bryan Lasme",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Wochen",
+        "desde": "3 Wochen und 1 Tag",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -4852,7 +4843,7 @@
      "n": 13,
      "liga": "E0",
      "liga_nombre": "Premier League",
-     "jornada": 15,
+     "jornada": 16,
      "local": "Liverpool",
      "visitante": "Tottenham",
      "fecha": "sáb 19/12",
@@ -4860,9 +4851,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      44.6,
-      27.8,
-      27.6
+      45.7,
+      28.3,
+      26.0
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -4884,19 +4875,19 @@
      "detalle": {
       "local": {
        "nombre": "Liverpool",
-       "sede": "7 PJ · 3-2-2 · 10:7 · 11 pts (casa)",
-       "temporada": "14 PJ · 7-4-3 · 21:15 · 25 pts",
+       "sede": "8 PJ · 3-3-2 · 10:7 · 12 pts (casa)",
+       "temporada": "15 PJ · 7-5-3 · 21:15 · 26 pts",
        "goles": "21:15 (21 a favor, 15 en contra)",
-       "puntos": "25 pts (1.79 por partido)",
-       "ultimos": "7 PJ · 3-2-2 · 10:7 · 11 pts",
+       "puntos": "26 pts (1.73 por partido)",
+       "ultimos": "8 PJ · 3-3-2 · 10:7 · 12 pts",
        "racha": [
+        "E 0-0 🏠 Leeds",
         "D 0-3 ✈ Chelsea",
         "V 2-1 🏠 Sunderland",
         "E 1-1 ✈ Everton",
-        "V 4-0 🏠 Man United",
-        "V 3-1 ✈ Crystal Palace"
+        "V 4-0 🏠 Man United"
        ],
-       "forma": "10 pts, 10:6 · 2.00 por partido",
+       "forma": "8 pts, 7:5 · 1.60 por partido",
        "goleadores": [],
        "bajas": [],
        "aviso": "",
@@ -4904,525 +4895,17 @@
       },
       "visitante": {
        "nombre": "Tottenham",
-       "sede": "6 PJ · 2-2-2 · 5:5 · 8 pts (fuera)",
-       "temporada": "14 PJ · 5-5-4 · 16:13 · 20 pts",
-       "goles": "16:13 (16 a favor, 13 en contra)",
-       "puntos": "20 pts (1.43 por partido)",
-       "ultimos": "6 PJ · 2-2-2 · 5:5 · 8 pts",
+       "sede": "7 PJ · 2-2-3 · 5:7 · 8 pts (fuera)",
+       "temporada": "15 PJ · 5-5-5 · 16:15 · 20 pts",
+       "goles": "16:15 (16 a favor, 15 en contra)",
+       "puntos": "20 pts (1.33 por partido)",
+       "ultimos": "7 PJ · 2-2-3 · 5:7 · 8 pts",
        "racha": [
+        "D 0-2 ✈ Hull",
         "E 1-1 🏠 Arsenal",
         "E 1-1 🏠 Fulham",
         "V 2-0 ✈ Sunderland",
-        "V 2-0 🏠 Ipswich",
-        "D 0-1 ✈ Leeds"
-       ],
-       "forma": "8 pts, 6:3 · 1.60 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         40.4,
-         29.2,
-         30.4
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         43.9,
-         29.2,
-         26.9
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         47.3,
-         24.6,
-         28.1
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         45.5,
-         25.6,
-         28.9
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.23,
-       "visitante": 0.89,
-       "media": 1.4,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.2,
-        27.0,
-        29.8
-       ],
-       "partidos": 140
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.228247,
-       0.892467
-      ],
-      "fuentes": {
-       "A": [
-        0.403963,
-        0.291843,
-        0.304194
-       ],
-       "D": [
-        0.472729,
-        0.246288,
-        0.280983
-       ],
-       "E": [
-        0.454882,
-        0.256471,
-        0.288647
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 14,
-       "visitante": 14
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
-     "liga": "I1",
-     "liga_nombre": "Serie A",
-     "jornada": 15,
-     "local": "Napoli",
-     "visitante": "Milan",
-     "fecha": "dom 13/12 20:45",
-     "fecha_iso": "2026-12-13T19:45+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      32.7,
-      24.0,
-      43.3
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 21",
-     "signos": [
-      "2",
-      "1"
-     ],
-     "reparto": [
-      57,
-      43
-     ],
-     "reparto_texto": "2 57 / 1 43",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Napoli",
-       "sede": "7 PJ · 3-2-2 · 10:7 · 11 pts (casa)",
-       "temporada": "14 PJ · 5-4-5 · 19:15 · 19 pts",
-       "goles": "19:15 (19 a favor, 15 en contra)",
-       "puntos": "19 pts (1.36 por partido)",
-       "ultimos": "7 PJ · 3-2-2 · 10:7 · 11 pts",
-       "racha": [
-        "D 0-1 🏠 Lecce",
-        "E 0-0 ✈ Sassuolo",
-        "V 1-0 🏠 Torino",
-        "E 1-1 🏠 Lazio",
-        "D 0-2 ✈ Juventus"
-       ],
-       "forma": "5 pts, 2:4 · 1.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Milan",
-       "sede": "7 PJ · 4-3-0 · 11:6 · 15 pts (fuera)",
-       "temporada": "14 PJ · 10-3-1 · 30:14 · 33 pts",
-       "goles": "30:14 (30 a favor, 14 en contra)",
-       "puntos": "33 pts (2.36 por partido)",
-       "ultimos": "7 PJ · 4-3-0 · 11:6 · 15 pts",
-       "racha": [
-        "V 1-0 🏠 Parma",
-        "V 1-0 ✈ Cagliari",
-        "V 5-1 🏠 Frosinone",
-        "V 2-1 ✈ Genoa",
-        "V 3-1 🏠 Inter"
-       ],
-       "forma": "15 pts, 12:3 · 3.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         31.3,
-         30.6,
-         38.1
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         30.9,
-         26.2,
-         42.9
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         36.7,
-         17.6,
-         45.7
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         32.5,
-         15.2,
-         52.3
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.17,
-       "visitante": 1.43,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        45.2,
-        23.4,
-        31.4
-       ],
-       "partidos": 140
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.168872,
-       1.42561
-      ],
-      "fuentes": {
-       "A": [
-        0.313401,
-        0.305669,
-        0.38093
-       ],
-       "D": [
-        0.366642,
-        0.176229,
-        0.457129
-       ],
-       "E": [
-        0.32526,
-        0.151844,
-        0.522896
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 14,
-       "visitante": 14
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
-     "liga": "F1",
-     "liga_nombre": "Ligue 1",
-     "jornada": 14,
-     "local": "Lyon",
-     "visitante": "Marseille",
-     "fecha": "dom 13/12 20:45",
-     "fecha_iso": "2026-12-13T19:45+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      42.1,
-      23.8,
-      34.2
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 12",
-     "signos": [
-      "1",
-      "2"
-     ],
-     "reparto": [
-      55,
-      45
-     ],
-     "reparto_texto": "1 55 / 2 45",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Lyon",
-       "sede": "6 PJ · 4-1-1 · 13:6 · 13 pts (casa)",
-       "temporada": "13 PJ · 7-2-4 · 19:13 · 23 pts",
-       "goles": "19:13 (19 a favor, 13 en contra)",
-       "puntos": "23 pts (1.77 por partido)",
-       "ultimos": "6 PJ · 4-1-1 · 13:6 · 13 pts",
-       "racha": [
-        "V 2-1 ✈ Troyes",
-        "D 1-3 🏠 Monaco",
-        "V 1-0 ✈ Lille",
-        "D 0-2 ✈ Brest",
-        "V 2-0 🏠 Angers"
-       ],
-       "forma": "9 pts, 6:6 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Marseille",
-       "sede": "6 PJ · 4-0-2 · 11:6 · 12 pts (fuera)",
-       "temporada": "13 PJ · 8-0-5 · 27:17 · 24 pts",
-       "goles": "27:17 (27 a favor, 17 en contra)",
-       "puntos": "24 pts (1.85 por partido)",
-       "ultimos": "6 PJ · 4-0-2 · 11:6 · 12 pts",
-       "racha": [
-        "V 1-0 🏠 Nice",
-        "V 2-0 ✈ Auxerre",
-        "D 2-3 🏠 Le Mans",
-        "V 2-1 ✈ Lens",
-        "V 2-0 🏠 Toulouse"
-       ],
-       "forma": "12 pts, 9:4 · 2.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         47.2,
-         15.6,
-         37.1
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         40.6,
-         25.0,
-         34.4
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         43.3,
-         24.0,
-         32.7
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         39.7,
-         21.2,
-         39.2
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.49,
-       "visitante": 1.35,
-       "media": 1.43,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.9,
-        24.4,
-        31.7
-       ],
-       "partidos": 117
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.486983,
-       1.349568
-      ],
-      "fuentes": {
-       "A": [
-        0.472151,
-        0.156406,
-        0.371443
-       ],
-       "D": [
-        0.433182,
-        0.239572,
-        0.327245
-       ],
-       "E": [
-        0.396606,
-        0.211547,
-        0.391848
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 13,
-       "visitante": 13
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
-     "liga": "SP1",
-     "liga_nombre": "LaLiga",
-     "jornada": 20,
-     "local": "Real Madrid",
-     "visitante": "Osasuna",
-     "fecha": "dom 13/12 21:00",
-     "fecha_iso": "2026-12-13T20:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      69.2,
-      15.8,
-      14.9
-     ],
-     "favorito": "1",
-     "tipo": "fijo",
-     "propuesta": "📌 Fijo 1",
-     "signos": [
-      "1"
-     ],
-     "reparto": [
-      100
-     ],
-     "reparto_texto": "100 %",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Real Madrid",
-       "sede": "7 PJ · 6-0-1 · 20:6 · 18 pts (casa)",
-       "temporada": "16 PJ · 12-1-3 · 39:14 · 37 pts",
-       "goles": "39:14 (39 a favor, 14 en contra)",
-       "puntos": "37 pts (2.31 por partido)",
-       "ultimos": "7 PJ · 6-0-1 · 20:6 · 18 pts",
-       "racha": [
-        "E 1-1 ✈ Ath Bilbao",
-        "V 4-0 ✈ Sociedad",
-        "D 1-2 🏠 Alaves",
-        "V 2-1 🏠 Celta",
-        "V 3-0 ✈ Valencia"
-       ],
-       "forma": "10 pts, 11:4 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": "🥵 Champions League hace 4 días"
-      },
-      "visitante": {
-       "nombre": "Osasuna",
-       "sede": "7 PJ · 1-1-5 · 8:20 · 4 pts (fuera)",
-       "temporada": "15 PJ · 5-4-6 · 16:24 · 19 pts",
-       "goles": "16:24 (16 a favor, 24 en contra)",
-       "puntos": "19 pts (1.27 por partido)",
-       "ultimos": "7 PJ · 1-1-5 · 8:20 · 4 pts",
-       "racha": [
-        "V 2-0 🏠 Elche",
-        "E 1-1 ✈ Valencia",
-        "V 1-0 🏠 Malaga",
-        "E 1-1 🏠 Ath Bilbao",
-        "D 1-2 ✈ La Coruna"
+        "V 2-0 🏠 Ipswich"
        ],
        "forma": "8 pts, 6:4 · 1.60 por partido",
        "goleadores": [],
@@ -5435,606 +4918,76 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         63.7,
-         14.7,
-         21.6
+         41.3,
+         30.7,
+         28.0
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         76.8,
-         14.7,
-         8.5
+         45.5,
+         29.8,
+         24.7
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         56.0,
-         18.5,
-         25.5
+         47.8,
+         24.4,
+         27.8
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         48.5,
-         22.2,
-         29.3
+         43.1,
+         27.1,
+         29.8
         ]
        }
       ],
       "goles_esperados": {
-       "local": 2.57,
-       "visitante": 0.74,
-       "media": 1.45,
+       "local": 1.21,
+       "visitante": 0.81,
+       "media": 1.41,
        "sin_bajas": null
       },
       "sin_bajas": null,
       "recalibracion": null,
       "base": {
        "pct": [
-        42.9,
-        25.2,
-        31.9
+        43.1,
+        27.1,
+        29.8
        ],
-       "partidos": 152
+       "partidos": 150
       }
      },
      "recalculo": {
       "lam": [
-       2.573291,
-       0.742673
+       1.210179,
+       0.809492
       ],
       "fuentes": {
        "A": [
-        0.637123,
-        0.146558,
-        0.216318
+        0.413062,
+        0.307146,
+        0.279792
        ],
        "D": [
-        0.559566,
-        0.184983,
-        0.255451
+        0.477939,
+        0.243573,
+        0.278488
        ],
        "E": [
-        0.484635,
-        0.22237,
-        0.292994
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 15
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
-     "liga": "I1",
-     "liga_nombre": "Serie A",
-     "jornada": 15,
-     "local": "Atalanta",
-     "visitante": "Genoa",
-     "fecha": "lun 14/12 18:30",
-     "fecha_iso": "2026-12-14T17:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      50.8,
-      21.7,
-      27.5
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 12",
-     "signos": [
-      "1",
-      "2"
-     ],
-     "reparto": [
-      65,
-      35
-     ],
-     "reparto_texto": "1 65 / 2 35",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Atalanta",
-       "sede": "7 PJ · 3-2-2 · 15:15 · 11 pts (casa)",
-       "temporada": "14 PJ · 5-4-5 · 25:27 · 19 pts",
-       "goles": "25:27 (25 a favor, 27 en contra)",
-       "puntos": "19 pts (1.36 por partido)",
-       "ultimos": "7 PJ · 3-2-2 · 15:15 · 11 pts",
-       "racha": [
-        "E 2-2 ✈ Lazio",
-        "V 2-1 ✈ Lecce",
-        "E 4-4 🏠 Inter",
-        "V 1-0 ✈ Monza",
-        "D 0-3 🏠 Parma"
-       ],
-       "forma": "8 pts, 9:10 · 1.60 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Genoa",
-       "sede": "6 PJ · 2-0-4 · 5:10 · 6 pts (fuera)",
-       "temporada": "14 PJ · 5-2-7 · 15:22 · 17 pts",
-       "goles": "15:22 (15 a favor, 22 en contra)",
-       "puntos": "17 pts (1.21 por partido)",
-       "ultimos": "6 PJ · 2-0-4 · 5:10 · 6 pts",
-       "racha": [
-        "E 2-2 🏠 Torino",
-        "D 0-4 ✈ Inter",
-        "V 2-0 ✈ Sassuolo",
-        "D 1-2 🏠 Milan",
-        "V 2-1 ✈ Lecce"
-       ],
-       "forma": "7 pts, 7:9 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         50.4,
-         18.5,
-         31.1
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         52.9,
-         21.8,
-         25.3
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         46.8,
-         22.5,
-         30.6
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         46.7,
-         22.6,
-         30.7
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.98,
-       "visitante": 1.31,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        45.2,
-        23.4,
-        31.4
-       ],
-       "partidos": 140
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.97574,
-       1.310869
-      ],
-      "fuentes": {
-       "A": [
-        0.503783,
-        0.185093,
-        0.311124
-       ],
-       "D": [
-        0.468142,
-        0.225409,
-        0.306449
-       ],
-       "E": [
-        0.467337,
-        0.225819,
-        0.306844
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 14,
-       "visitante": 14
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [
-      {
-       "clave": "fav_x",
-       "signos": [
-        "1",
-        "X"
-       ],
-       "texto": "Favorito claro (51 %): mejor 1X que 12",
-       "ayuda": "El favorito tiene el 51 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
-      }
-     ],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
-     "liga": "I1",
-     "liga_nombre": "Serie A",
-     "jornada": 15,
-     "local": "Juventus",
-     "visitante": "Monza",
-     "fecha": "lun 14/12 20:45",
-     "fecha_iso": "2026-12-14T19:45+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      61.0,
-      18.9,
-      20.1
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 12",
-     "signos": [
-      "1",
-      "2"
-     ],
-     "reparto": [
-      75,
-      25
-     ],
-     "reparto_texto": "1 75 / 2 25",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Juventus",
-       "sede": "7 PJ · 5-1-1 · 15:4 · 16 pts (casa)",
-       "temporada": "14 PJ · 7-3-4 · 23:15 · 24 pts",
-       "goles": "23:15 (23 a favor, 15 en contra)",
-       "puntos": "24 pts (1.71 por partido)",
-       "ultimos": "7 PJ · 5-1-1 · 15:4 · 16 pts",
-       "racha": [
-        "V 4-0 🏠 Udinese",
-        "D 0-3 ✈ Como",
-        "V 4-0 🏠 Venezia",
-        "E 2-2 ✈ Fiorentina",
-        "V 2-0 🏠 Napoli"
-       ],
-       "forma": "10 pts, 12:5 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Monza",
-       "sede": "7 PJ · 0-1-6 · 8:20 · 1 pts (fuera)",
-       "temporada": "14 PJ · 4-1-9 · 22:29 · 13 pts",
-       "goles": "22:29 (22 a favor, 29 en contra)",
-       "puntos": "13 pts (0.93 por partido)",
-       "ultimos": "7 PJ · 0-1-6 · 8:20 · 1 pts",
-       "racha": [
-        "V 2-0 🏠 Como",
-        "D 0-4 ✈ Roma",
-        "V 3-0 🏠 Fiorentina",
-        "D 0-1 🏠 Atalanta",
-        "D 1-2 ✈ Bologna"
-       ],
-       "forma": "6 pts, 6:7 · 1.20 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         64.7,
-         18.1,
-         17.3
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         63.7,
-         19.0,
-         17.3
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         54.3,
-         18.9,
-         26.9
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         54.6,
-         18.7,
-         26.7
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 2.3,
-       "visitante": 1.12,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        45.2,
-        23.4,
-        31.4
-       ],
-       "partidos": 140
-      }
-     },
-     "recalculo": {
-      "lam": [
-       2.296471,
-       1.119633
-      ],
-      "fuentes": {
-       "A": [
-        0.646734,
-        0.180669,
-        0.172597
-       ],
-       "D": [
-        0.542968,
-        0.188524,
-        0.268508
-       ],
-       "E": [
-        0.546405,
-        0.186885,
-        0.266711
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 14,
-       "visitante": 14
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [
-      {
-       "clave": "fav_x",
-       "signos": [
-        "1",
-        "X"
-       ],
-       "texto": "Favorito claro (61 %): mejor 1X que 12",
-       "ayuda": "El favorito tiene el 61 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
-      }
-     ],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
-     "liga": "SP1",
-     "liga_nombre": "LaLiga",
-     "jornada": 20,
-     "local": "Espanol",
-     "visitante": "Celta",
-     "fecha": "lun 14/12 21:00",
-     "fecha_iso": "2026-12-14T20:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      43.5,
-      30.0,
-      26.5
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      59,
-      41
-     ],
-     "reparto_texto": "1 59 / X 41",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Espanol",
-       "sede": "7 PJ · 1-3-3 · 6:7 · 6 pts (casa)",
-       "temporada": "15 PJ · 4-5-6 · 16:16 · 17 pts",
-       "goles": "16:16 (16 a favor, 16 en contra)",
-       "puntos": "17 pts (1.13 por partido)",
-       "ultimos": "7 PJ · 1-3-3 · 6:7 · 6 pts",
-       "racha": [
-        "E 2-2 ✈ Alaves",
-        "E 0-0 🏠 Getafe",
-        "V 1-0 ✈ Ath Bilbao",
-        "E 0-0 🏠 La Coruna",
-        "V 1-0 ✈ Villarreal"
-       ],
-       "forma": "9 pts, 4:2 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Celta",
-       "sede": "7 PJ · 0-4-3 · 3:10 · 4 pts (fuera)",
-       "temporada": "15 PJ · 2-7-6 · 13:18 · 13 pts",
-       "goles": "13:18 (13 a favor, 18 en contra)",
-       "puntos": "13 pts (0.87 por partido)",
-       "ultimos": "7 PJ · 0-4-3 · 3:10 · 4 pts",
-       "racha": [
-        "D 1-4 ✈ Barcelona",
-        "D 1-2 🏠 Villarreal",
-        "D 1-2 ✈ Real Madrid",
-        "E 0-0 🏠 Levante",
-        "D 0-3 ✈ Vallecano"
-       ],
-       "forma": "1 pts, 3:11 · 0.20 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         34.5,
-         39.7,
-         25.8
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         43.7,
-         31.7,
-         24.6
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         46.0,
-         23.5,
-         30.5
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         57.8,
-         17.6,
-         24.6
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.1,
-       "visitante": 0.74,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        42.9,
-        25.2,
-        31.9
-       ],
-       "partidos": 152
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.097553,
-       0.743114
-      ],
-      "fuentes": {
-       "A": [
-        0.345457,
-        0.396558,
-        0.257985
-       ],
-       "D": [
-        0.460475,
-        0.234957,
-        0.304568
-       ],
-       "E": [
-        0.577818,
-        0.176218,
-        0.245964
+        0.431003,
+        0.270637,
+        0.29836
        ]
       },
       "goleadores": {
@@ -6044,176 +4997,6 @@
       "partidos": {
        "local": 15,
        "visitante": 15
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
-     "liga": "E0",
-     "liga_nombre": "Premier League",
-     "jornada": 15,
-     "local": "Hull",
-     "visitante": "Tottenham",
-     "fecha": "lun 14/12 21:00",
-     "fecha_iso": "2026-12-14T20:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      42.2,
-      30.4,
-      27.4
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      58,
-      42
-     ],
-     "reparto_texto": "1 58 / X 42",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Hull",
-       "sede": "7 PJ · 2-5-0 · 10:6 · 11 pts (casa)",
-       "temporada": "14 PJ · 5-6-3 · 19:14 · 21 pts",
-       "goles": "19:14 (19 a favor, 14 en contra)",
-       "puntos": "21 pts (1.50 por partido)",
-       "ultimos": "7 PJ · 2-5-0 · 10:6 · 11 pts",
-       "racha": [
-        "V 2-0 ✈ Bournemouth",
-        "E 1-1 🏠 Nott'm Forest",
-        "V 3-2 ✈ Crystal Palace",
-        "V 2-0 🏠 Brighton",
-        "D 0-1 ✈ Arsenal"
-       ],
-       "forma": "10 pts, 8:4 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Tottenham",
-       "sede": "6 PJ · 2-2-2 · 5:5 · 8 pts (fuera)",
-       "temporada": "14 PJ · 5-5-4 · 16:13 · 20 pts",
-       "goles": "16:13 (16 a favor, 13 en contra)",
-       "puntos": "20 pts (1.43 por partido)",
-       "ultimos": "6 PJ · 2-2-2 · 5:5 · 8 pts",
-       "racha": [
-        "E 1-1 🏠 Arsenal",
-        "E 1-1 🏠 Fulham",
-        "V 2-0 ✈ Sunderland",
-        "V 2-0 🏠 Ipswich",
-        "D 0-1 ✈ Leeds"
-       ],
-       "forma": "8 pts, 6:3 · 1.60 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         36.2,
-         41.7,
-         22.1
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         42.3,
-         30.5,
-         27.2
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         44.0,
-         26.5,
-         29.5
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         45.5,
-         25.6,
-         28.9
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.14,
-       "visitante": 0.85,
-       "media": 1.4,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.2,
-        27.0,
-        29.8
-       ],
-       "partidos": 140
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.140518,
-       0.851902
-      ],
-      "fuentes": {
-       "A": [
-        0.362297,
-        0.416843,
-        0.22086
-       ],
-       "D": [
-        0.439776,
-        0.265233,
-        0.294991
-       ],
-       "E": [
-        0.454882,
-        0.256471,
-        0.288647
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 14,
-       "visitante": 14
       },
       "bajas": {
        "local": [],
@@ -7354,10 +6137,10 @@
        ],
        "bajas": [
         "Joshua Kimmich (1 gol, 3 % de los goles; sanción (roja))",
-        "Harry Kane (4 goles, 14 % de los goles; lesión, lleva 3 Wochen und 3 Tagen)",
-        "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen und 2 Tagen)",
-        "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 2 Wochen und 5 Tagen)",
-        "Ismael Saibari (2 goles, 8 % de los goles; lesión, lleva 1 Monat und 1 Woche)"
+        "Harry Kane (4 goles, 14 % de los goles; lesión, lleva 3 Wochen und 4 Tagen)",
+        "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen und 3 Tagen)",
+        "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 2 Wochen und 6 Tagen)",
+        "Ismael Saibari (2 goles, 8 % de los goles; lesión, lleva 1 Monat und 2 Wochen)"
        ],
        "aviso": "",
        "cansancio": ""
@@ -7393,7 +6176,7 @@
        ],
        "bajas": [
         "Marco Friedl (1 gol, 4 % de los goles; sanción (doble amarilla))",
-        "Mitchell Weiser (1 gol, 4 % de los goles; lesión, lleva 1 Woche und 2 Tagen)"
+        "Mitchell Weiser (1 gol, 4 % de los goles; lesión, lleva 1 Woche und 3 Tagen)"
        ],
        "aviso": "",
        "cansancio": ""
@@ -7660,7 +6443,7 @@
          "goles": 4,
          "duda": false,
          "motivo": "lesión",
-         "desde": "3 Wochen und 3 Tagen",
+         "desde": "3 Wochen und 4 Tagen",
          "fuente": "web",
          "a_mano": false,
          "desde_fecha": "2026-11-20",
@@ -7673,7 +6456,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "lesión",
-         "desde": "2 Wochen und 2 Tagen",
+         "desde": "2 Wochen und 3 Tagen",
          "fuente": "web",
          "a_mano": false,
          "desde_fecha": "2026-11-28",
@@ -7686,7 +6469,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "Muskelfaserriss Oberschenkel",
-         "desde": "2 Wochen und 5 Tagen",
+         "desde": "2 Wochen und 6 Tagen",
          "fuente": "web",
          "a_mano": false,
          "desde_fecha": "2026-11-25",
@@ -7699,10 +6482,10 @@
          "goles": 2,
          "duda": false,
          "motivo": "lesión",
-         "desde": "1 Monat und 1 Woche",
+         "desde": "1 Monat und 2 Wochen",
          "fuente": "web",
          "a_mano": false,
-         "desde_fecha": "2026-11-07",
+         "desde_fecha": "2026-11-01",
          "partidos_sin": 5,
          "partidos_equipo": 13
         }
@@ -7727,7 +6510,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "lesión",
-         "desde": "1 Woche und 2 Tagen",
+         "desde": "1 Woche und 3 Tagen",
          "fuente": "web",
          "a_mano": false,
          "desde_fecha": "2026-12-05",
@@ -7764,7 +6547,7 @@
         "nombre": "Harry Kane",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Wochen und 3 Tagen",
+        "desde": "3 Wochen und 4 Tagen",
         "duda": false,
         "parte": 0.129,
         "goles": 4,
@@ -7774,7 +6557,7 @@
         "nombre": "Konrad Laimer",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 2 Tagen",
+        "desde": "2 Wochen und 3 Tagen",
         "duda": false,
         "parte": 0.0323,
         "goles": 1,
@@ -7784,7 +6567,7 @@
         "nombre": "Jamal Musiala",
         "motivo": "Muskelfaserriss Oberschenkel",
         "estado": "fuera",
-        "desde": "2 Wochen und 5 Tagen",
+        "desde": "2 Wochen und 6 Tagen",
         "duda": false,
         "parte": 0.0323,
         "goles": 1,
@@ -7794,7 +6577,7 @@
         "nombre": "Ismael Saibari",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Monat und 1 Woche",
+        "desde": "1 Monat und 2 Wochen",
         "duda": false,
         "parte": 0.0645,
         "goles": 2,
@@ -7816,7 +6599,7 @@
         "nombre": "Mitchell Weiser",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Woche und 2 Tagen",
+        "desde": "1 Woche und 3 Tagen",
         "duda": false,
         "parte": 0.04,
         "goles": 1,
@@ -7826,7 +6609,7 @@
         "nombre": "Olivier Deman",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Tagen",
+        "desde": "4 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -7846,7 +6629,7 @@
         "nombre": "Moussa Ndiaye",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Monaten und 3 Tagen",
+        "desde": "3 Monaten und 4 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -7886,7 +6669,7 @@
         "nombre": "Youri Regeer",
         "motivo": "tocado",
         "estado": "duda",
-        "desde": "Gestern",
+        "desde": "2 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -12219,7 +11002,8 @@
   "Eredivisie"
  ],
  "avisos": [
-  "Championship, Eredivisie: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
+  "Premier League: 1 partido(s) salen del Spielplan porque la fuente aun no los publica: se calculan igual, pero la hora es la del boleto.",
+  "Championship, LaLiga, Serie A, Ligue 1, Eredivisie: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
  ],
  "modelo": {
   "pesos": {
@@ -12273,16 +11057,16 @@
     "bl1": 0.591437,
     "bl2": 0.785659,
     "bl3": 0.54911,
-    "E0": 0.884673,
-    "E1": 0.787632,
-    "SP1": 0.685923,
-    "I1": 0.501235,
-    "F1": 0.577924,
-    "N1": 0.781345
+    "E0": 0.884898,
+    "E1": 0.784259,
+    "SP1": 0.767826,
+    "I1": 0.523595,
+    "F1": 0.553814,
+    "N1": 0.752857
    }
   }
  },
- "lesionados_cuando": "2026-12-14T19:31:45+00:00",
+ "lesionados_cuando": "2026-12-15T18:18:57+00:00",
  "partidos": [
   {
    "n": 1,
@@ -12639,7 +11423,7 @@
        "desde": "3 Monaten und 2 Wochen",
        "fuente": "web",
        "a_mano": false,
-       "desde_fecha": "2026-09-01",
+       "desde_fecha": "2026-09-02",
        "partidos_sin": 12,
        "partidos_equipo": 13
       }
@@ -12653,7 +11437,7 @@
       "nombre": "Nicolas Seiwald",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 2 Tagen",
+      "desde": "1 Woche und 3 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -12663,7 +11447,7 @@
       "nombre": "Assan Ouédraogo",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Monaten und 1 Tag",
+      "desde": "3 Monaten und 2 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -12673,7 +11457,7 @@
       "nombre": "Marc Guiu",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "2 Monaten und 4 Wochen",
+      "desde": "3 Monaten",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -12705,7 +11489,7 @@
       "nombre": "Gregor Kobel",
       "motivo": "Arthroskopie Knie",
       "estado": "fuera",
-      "desde": "4 Tagen",
+      "desde": "5 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -12725,7 +11509,7 @@
       "nombre": "Samuele Inácio",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "4 Wochen",
+      "desde": "4 Wochen und 1 Tag",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -12735,7 +11519,7 @@
       "nombre": "Mussa Kaba",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Monaten und 4 Tagen",
+      "desde": "2 Monaten und 5 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -12745,7 +11529,7 @@
       "nombre": "Luca Reggiani",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 4 Tagen",
+      "desde": "1 Woche und 5 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -13153,7 +11937,7 @@
       "nombre": "Robert Andrich",
       "motivo": "Muskelverletzung Wade",
       "estado": "fuera",
-      "desde": "2 Wochen und 1 Tag",
+      "desde": "2 Wochen und 2 Tagen",
       "duda": false,
       "parte": 0.0312,
       "goles": 1,
@@ -13165,7 +11949,7 @@
       "nombre": "Robin Koch",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 2 Tagen",
+      "desde": "1 Woche und 3 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -13551,7 +12335,7 @@
       "nombre": "Steve Mounié",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "4 Monaten und 1 Woche",
+      "desde": "4 Monaten und 2 Wochen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -13563,7 +12347,7 @@
       "nombre": "Laurin Curda",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 3 Tagen",
+      "desde": "1 Woche und 4 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -13909,7 +12693,7 @@
        "desde": "2 Monaten und 1 Woche",
        "fuente": "web",
        "a_mano": false,
-       "desde_fecha": "2026-10-08",
+       "desde_fecha": "2026-10-09",
        "partidos_sin": 9,
        "partidos_equipo": 13
       }
@@ -13923,7 +12707,7 @@
       "nombre": "Kacper Potulski",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen und 2 Tagen",
+      "desde": "2 Wochen und 3 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -13945,7 +12729,7 @@
       "nombre": "Alessio Castro-Montes",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen und 6 Tagen",
+      "desde": "3 Wochen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -13965,7 +12749,7 @@
       "nombre": "Marvin Schwäbe",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "6 Tagen",
+      "desde": "1 Woche",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -13975,7 +12759,7 @@
       "nombre": "Ellyes Skhiri",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "2 Monaten und 3 Tagen",
+      "desde": "2 Monaten und 4 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -13985,7 +12769,7 @@
       "nombre": "Joël Schmied",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Woche und 6 Tagen",
+      "desde": "2 Wochen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -14367,7 +13151,7 @@
       "nombre": "Warmed Omari",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "6 Tagen",
+      "desde": "1 Woche",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -14377,7 +13161,7 @@
       "nombre": "Nicolai Remberg",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Monaten und 4 Tagen",
+      "desde": "2 Monaten und 5 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -14387,21 +13171,11 @@
       "nombre": "Miro Muheim",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Wochen und 1 Tag",
+      "desde": "3 Wochen und 2 Tagen",
       "duda": true,
       "parte": 0.2308,
       "goles": 3,
       "cuenta": true
-     },
-     {
-      "nombre": "Bilal Nadir",
-      "motivo": "entrenando aparte",
-      "estado": "duda",
-      "desde": "1 Monat und 2 Wochen",
-      "duda": true,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
      }
     ]
    }
@@ -14794,7 +13568,7 @@
       "nombre": "Florent Muslija",
       "motivo": "Kreuzbandriss",
       "estado": "fuera",
-      "desde": "8 Monaten und 3 Tagen",
+      "desde": "8 Monaten und 4 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -14804,7 +13578,7 @@
       "nombre": "Derry Scherhant",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 5 Tagen",
+      "desde": "1 Woche und 6 Tagen",
       "duda": false,
       "parte": 0.0769,
       "goles": 2,
@@ -14816,7 +13590,7 @@
       "nombre": "Julian Chabot",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 6 Tagen",
+      "desde": "2 Wochen",
       "duda": false,
       "parte": 0.0476,
       "goles": 1,
@@ -14826,7 +13600,7 @@
       "nombre": "Yanik Spalt",
       "motivo": "Muskelverletzung Hüftbeuger",
       "estado": "fuera",
-      "desde": "2 Wochen und 5 Tagen",
+      "desde": "2 Wochen und 6 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -15210,7 +13984,7 @@
       "nombre": "Andrik Markgraf",
       "motivo": "Kreuzbandriss",
       "estado": "fuera",
-      "desde": "5 Monaten und 5 Tagen",
+      "desde": "5 Monaten und 6 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -15220,7 +13994,7 @@
       "nombre": "Felix Uduokhai",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Monat und 2 Wochen",
+      "desde": "1 Monat und 3 Wochen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -15250,7 +14024,7 @@
       "nombre": "Josip Juranović",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Wochen und 6 Tagen",
+      "desde": "4 Wochen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -15282,7 +14056,7 @@
       "nombre": "Bernardo",
       "motivo": "Muskelverletzung Adduktoren",
       "estado": "fuera",
-      "desde": "5 Tagen",
+      "desde": "6 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -15302,7 +14076,7 @@
       "nombre": "Albian Hajdari",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Monaten und 1 Tag",
+      "desde": "2 Monaten und 2 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -15312,7 +14086,7 @@
       "nombre": "Nathan De Cat",
       "motivo": "Außenmeniskusverletzung",
       "estado": "fuera",
-      "desde": "1 Monat und 3 Wochen",
+      "desde": "1 Monat und 4 Wochen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -15437,7 +14211,7 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       43.4,
+       43.3,
        24.7,
        31.9
       ]
@@ -15633,8 +14407,8 @@
        "desde": "1 Monat und 3 Wochen",
        "fuente": "web",
        "a_mano": false,
-       "desde_fecha": "2026-10-24",
-       "partidos_sin": 7,
+       "desde_fecha": "2026-10-25",
+       "partidos_sin": 6,
        "partidos_equipo": 13
       }
      ],
@@ -15648,7 +14422,7 @@
       "nombre": "Junior Dina Ebimbe",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen und 2 Tagen",
+      "desde": "2 Wochen und 3 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -15678,7 +14452,7 @@
       "nombre": "Bryan Lasme",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Wochen",
+      "desde": "3 Wochen und 1 Tag",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -17121,7 +15895,7 @@
    "n": 13,
    "liga": "E0",
    "liga_nombre": "Premier League",
-   "jornada": 15,
+   "jornada": 16,
    "local": "Liverpool",
    "visitante": "Tottenham",
    "fecha": "sáb 19/12",
@@ -17129,9 +15903,9 @@
    "del_boleto": true,
    "toto": true,
    "pct": [
-    44.6,
-    27.8,
-    27.6
+    45.7,
+    28.3,
+    26.0
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -17153,19 +15927,19 @@
    "detalle": {
     "local": {
      "nombre": "Liverpool",
-     "sede": "7 PJ · 3-2-2 · 10:7 · 11 pts (casa)",
-     "temporada": "14 PJ · 7-4-3 · 21:15 · 25 pts",
+     "sede": "8 PJ · 3-3-2 · 10:7 · 12 pts (casa)",
+     "temporada": "15 PJ · 7-5-3 · 21:15 · 26 pts",
      "goles": "21:15 (21 a favor, 15 en contra)",
-     "puntos": "25 pts (1.79 por partido)",
-     "ultimos": "7 PJ · 3-2-2 · 10:7 · 11 pts",
+     "puntos": "26 pts (1.73 por partido)",
+     "ultimos": "8 PJ · 3-3-2 · 10:7 · 12 pts",
      "racha": [
+      "E 0-0 🏠 Leeds",
       "D 0-3 ✈ Chelsea",
       "V 2-1 🏠 Sunderland",
       "E 1-1 ✈ Everton",
-      "V 4-0 🏠 Man United",
-      "V 3-1 ✈ Crystal Palace"
+      "V 4-0 🏠 Man United"
      ],
-     "forma": "10 pts, 10:6 · 2.00 por partido",
+     "forma": "8 pts, 7:5 · 1.60 por partido",
      "goleadores": [],
      "bajas": [],
      "aviso": "",
@@ -17173,525 +15947,17 @@
     },
     "visitante": {
      "nombre": "Tottenham",
-     "sede": "6 PJ · 2-2-2 · 5:5 · 8 pts (fuera)",
-     "temporada": "14 PJ · 5-5-4 · 16:13 · 20 pts",
-     "goles": "16:13 (16 a favor, 13 en contra)",
-     "puntos": "20 pts (1.43 por partido)",
-     "ultimos": "6 PJ · 2-2-2 · 5:5 · 8 pts",
+     "sede": "7 PJ · 2-2-3 · 5:7 · 8 pts (fuera)",
+     "temporada": "15 PJ · 5-5-5 · 16:15 · 20 pts",
+     "goles": "16:15 (16 a favor, 15 en contra)",
+     "puntos": "20 pts (1.33 por partido)",
+     "ultimos": "7 PJ · 2-2-3 · 5:7 · 8 pts",
      "racha": [
+      "D 0-2 ✈ Hull",
       "E 1-1 🏠 Arsenal",
       "E 1-1 🏠 Fulham",
       "V 2-0 ✈ Sunderland",
-      "V 2-0 🏠 Ipswich",
-      "D 0-1 ✈ Leeds"
-     ],
-     "forma": "8 pts, 6:3 · 1.60 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       40.4,
-       29.2,
-       30.4
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       43.9,
-       29.2,
-       26.9
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       47.3,
-       24.6,
-       28.1
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       45.5,
-       25.6,
-       28.9
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.23,
-     "visitante": 0.89,
-     "media": 1.4,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.2,
-      27.0,
-      29.8
-     ],
-     "partidos": 140
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.228247,
-     0.892467
-    ],
-    "fuentes": {
-     "A": [
-      0.403963,
-      0.291843,
-      0.304194
-     ],
-     "D": [
-      0.472729,
-      0.246288,
-      0.280983
-     ],
-     "E": [
-      0.454882,
-      0.256471,
-      0.288647
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 14,
-     "visitante": 14
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "I1",
-   "liga_nombre": "Serie A",
-   "jornada": 15,
-   "local": "Napoli",
-   "visitante": "Milan",
-   "fecha": "dom 13/12 20:45",
-   "fecha_iso": "2026-12-13T19:45+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    32.7,
-    24.0,
-    43.3
-   ],
-   "favorito": "2",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 21",
-   "signos": [
-    "2",
-    "1"
-   ],
-   "reparto": [
-    57,
-    43
-   ],
-   "reparto_texto": "2 57 / 1 43",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Napoli",
-     "sede": "7 PJ · 3-2-2 · 10:7 · 11 pts (casa)",
-     "temporada": "14 PJ · 5-4-5 · 19:15 · 19 pts",
-     "goles": "19:15 (19 a favor, 15 en contra)",
-     "puntos": "19 pts (1.36 por partido)",
-     "ultimos": "7 PJ · 3-2-2 · 10:7 · 11 pts",
-     "racha": [
-      "D 0-1 🏠 Lecce",
-      "E 0-0 ✈ Sassuolo",
-      "V 1-0 🏠 Torino",
-      "E 1-1 🏠 Lazio",
-      "D 0-2 ✈ Juventus"
-     ],
-     "forma": "5 pts, 2:4 · 1.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Milan",
-     "sede": "7 PJ · 4-3-0 · 11:6 · 15 pts (fuera)",
-     "temporada": "14 PJ · 10-3-1 · 30:14 · 33 pts",
-     "goles": "30:14 (30 a favor, 14 en contra)",
-     "puntos": "33 pts (2.36 por partido)",
-     "ultimos": "7 PJ · 4-3-0 · 11:6 · 15 pts",
-     "racha": [
-      "V 1-0 🏠 Parma",
-      "V 1-0 ✈ Cagliari",
-      "V 5-1 🏠 Frosinone",
-      "V 2-1 ✈ Genoa",
-      "V 3-1 🏠 Inter"
-     ],
-     "forma": "15 pts, 12:3 · 3.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       31.3,
-       30.6,
-       38.1
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       30.9,
-       26.2,
-       42.9
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       36.7,
-       17.6,
-       45.7
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       32.5,
-       15.2,
-       52.3
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.17,
-     "visitante": 1.43,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      45.2,
-      23.4,
-      31.4
-     ],
-     "partidos": 140
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.168872,
-     1.42561
-    ],
-    "fuentes": {
-     "A": [
-      0.313401,
-      0.305669,
-      0.38093
-     ],
-     "D": [
-      0.366642,
-      0.176229,
-      0.457129
-     ],
-     "E": [
-      0.32526,
-      0.151844,
-      0.522896
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 14,
-     "visitante": 14
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "F1",
-   "liga_nombre": "Ligue 1",
-   "jornada": 14,
-   "local": "Lyon",
-   "visitante": "Marseille",
-   "fecha": "dom 13/12 20:45",
-   "fecha_iso": "2026-12-13T19:45+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    42.1,
-    23.8,
-    34.2
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 12",
-   "signos": [
-    "1",
-    "2"
-   ],
-   "reparto": [
-    55,
-    45
-   ],
-   "reparto_texto": "1 55 / 2 45",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Lyon",
-     "sede": "6 PJ · 4-1-1 · 13:6 · 13 pts (casa)",
-     "temporada": "13 PJ · 7-2-4 · 19:13 · 23 pts",
-     "goles": "19:13 (19 a favor, 13 en contra)",
-     "puntos": "23 pts (1.77 por partido)",
-     "ultimos": "6 PJ · 4-1-1 · 13:6 · 13 pts",
-     "racha": [
-      "V 2-1 ✈ Troyes",
-      "D 1-3 🏠 Monaco",
-      "V 1-0 ✈ Lille",
-      "D 0-2 ✈ Brest",
-      "V 2-0 🏠 Angers"
-     ],
-     "forma": "9 pts, 6:6 · 1.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Marseille",
-     "sede": "6 PJ · 4-0-2 · 11:6 · 12 pts (fuera)",
-     "temporada": "13 PJ · 8-0-5 · 27:17 · 24 pts",
-     "goles": "27:17 (27 a favor, 17 en contra)",
-     "puntos": "24 pts (1.85 por partido)",
-     "ultimos": "6 PJ · 4-0-2 · 11:6 · 12 pts",
-     "racha": [
-      "V 1-0 🏠 Nice",
-      "V 2-0 ✈ Auxerre",
-      "D 2-3 🏠 Le Mans",
-      "V 2-1 ✈ Lens",
-      "V 2-0 🏠 Toulouse"
-     ],
-     "forma": "12 pts, 9:4 · 2.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       47.2,
-       15.6,
-       37.1
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       40.6,
-       25.0,
-       34.4
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       43.3,
-       24.0,
-       32.7
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       39.7,
-       21.2,
-       39.2
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.49,
-     "visitante": 1.35,
-     "media": 1.43,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.9,
-      24.4,
-      31.7
-     ],
-     "partidos": 117
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.486983,
-     1.349568
-    ],
-    "fuentes": {
-     "A": [
-      0.472151,
-      0.156406,
-      0.371443
-     ],
-     "D": [
-      0.433182,
-      0.239572,
-      0.327245
-     ],
-     "E": [
-      0.396606,
-      0.211547,
-      0.391848
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 13,
-     "visitante": 13
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "SP1",
-   "liga_nombre": "LaLiga",
-   "jornada": 20,
-   "local": "Real Madrid",
-   "visitante": "Osasuna",
-   "fecha": "dom 13/12 21:00",
-   "fecha_iso": "2026-12-13T20:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    69.2,
-    15.8,
-    14.9
-   ],
-   "favorito": "1",
-   "tipo": "fijo",
-   "propuesta": "📌 Fijo 1",
-   "signos": [
-    "1"
-   ],
-   "reparto": [
-    100
-   ],
-   "reparto_texto": "100 %",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Real Madrid",
-     "sede": "7 PJ · 6-0-1 · 20:6 · 18 pts (casa)",
-     "temporada": "16 PJ · 12-1-3 · 39:14 · 37 pts",
-     "goles": "39:14 (39 a favor, 14 en contra)",
-     "puntos": "37 pts (2.31 por partido)",
-     "ultimos": "7 PJ · 6-0-1 · 20:6 · 18 pts",
-     "racha": [
-      "E 1-1 ✈ Ath Bilbao",
-      "V 4-0 ✈ Sociedad",
-      "D 1-2 🏠 Alaves",
-      "V 2-1 🏠 Celta",
-      "V 3-0 ✈ Valencia"
-     ],
-     "forma": "10 pts, 11:4 · 2.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": "🥵 Champions League hace 4 días"
-    },
-    "visitante": {
-     "nombre": "Osasuna",
-     "sede": "7 PJ · 1-1-5 · 8:20 · 4 pts (fuera)",
-     "temporada": "15 PJ · 5-4-6 · 16:24 · 19 pts",
-     "goles": "16:24 (16 a favor, 24 en contra)",
-     "puntos": "19 pts (1.27 por partido)",
-     "ultimos": "7 PJ · 1-1-5 · 8:20 · 4 pts",
-     "racha": [
-      "V 2-0 🏠 Elche",
-      "E 1-1 ✈ Valencia",
-      "V 1-0 🏠 Malaga",
-      "E 1-1 🏠 Ath Bilbao",
-      "D 1-2 ✈ La Coruna"
+      "V 2-0 🏠 Ipswich"
      ],
      "forma": "8 pts, 6:4 · 1.60 por partido",
      "goleadores": [],
@@ -17704,606 +15970,76 @@
       "nombre": "A",
       "peso": 10,
       "pct": [
-       63.7,
-       14.7,
-       21.6
+       41.3,
+       30.7,
+       28.0
       ]
      },
      {
       "nombre": "C",
       "peso": 60,
       "pct": [
-       76.8,
-       14.7,
-       8.5
+       45.5,
+       29.8,
+       24.7
       ]
      },
      {
       "nombre": "D",
       "peso": 30,
       "pct": [
-       56.0,
-       18.5,
-       25.5
+       47.8,
+       24.4,
+       27.8
       ]
      },
      {
       "nombre": "E",
       "peso": 0,
       "pct": [
-       48.5,
-       22.2,
-       29.3
+       43.1,
+       27.1,
+       29.8
       ]
      }
     ],
     "goles_esperados": {
-     "local": 2.57,
-     "visitante": 0.74,
-     "media": 1.45,
+     "local": 1.21,
+     "visitante": 0.81,
+     "media": 1.41,
      "sin_bajas": null
     },
     "sin_bajas": null,
     "recalibracion": null,
     "base": {
      "pct": [
-      42.9,
-      25.2,
-      31.9
+      43.1,
+      27.1,
+      29.8
      ],
-     "partidos": 152
+     "partidos": 150
     }
    },
    "recalculo": {
     "lam": [
-     2.573291,
-     0.742673
+     1.210179,
+     0.809492
     ],
     "fuentes": {
      "A": [
-      0.637123,
-      0.146558,
-      0.216318
+      0.413062,
+      0.307146,
+      0.279792
      ],
      "D": [
-      0.559566,
-      0.184983,
-      0.255451
+      0.477939,
+      0.243573,
+      0.278488
      ],
      "E": [
-      0.484635,
-      0.22237,
-      0.292994
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 16,
-     "visitante": 15
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "I1",
-   "liga_nombre": "Serie A",
-   "jornada": 15,
-   "local": "Atalanta",
-   "visitante": "Genoa",
-   "fecha": "lun 14/12 18:30",
-   "fecha_iso": "2026-12-14T17:30+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    50.8,
-    21.7,
-    27.5
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 12",
-   "signos": [
-    "1",
-    "2"
-   ],
-   "reparto": [
-    65,
-    35
-   ],
-   "reparto_texto": "1 65 / 2 35",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Atalanta",
-     "sede": "7 PJ · 3-2-2 · 15:15 · 11 pts (casa)",
-     "temporada": "14 PJ · 5-4-5 · 25:27 · 19 pts",
-     "goles": "25:27 (25 a favor, 27 en contra)",
-     "puntos": "19 pts (1.36 por partido)",
-     "ultimos": "7 PJ · 3-2-2 · 15:15 · 11 pts",
-     "racha": [
-      "E 2-2 ✈ Lazio",
-      "V 2-1 ✈ Lecce",
-      "E 4-4 🏠 Inter",
-      "V 1-0 ✈ Monza",
-      "D 0-3 🏠 Parma"
-     ],
-     "forma": "8 pts, 9:10 · 1.60 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Genoa",
-     "sede": "6 PJ · 2-0-4 · 5:10 · 6 pts (fuera)",
-     "temporada": "14 PJ · 5-2-7 · 15:22 · 17 pts",
-     "goles": "15:22 (15 a favor, 22 en contra)",
-     "puntos": "17 pts (1.21 por partido)",
-     "ultimos": "6 PJ · 2-0-4 · 5:10 · 6 pts",
-     "racha": [
-      "E 2-2 🏠 Torino",
-      "D 0-4 ✈ Inter",
-      "V 2-0 ✈ Sassuolo",
-      "D 1-2 🏠 Milan",
-      "V 2-1 ✈ Lecce"
-     ],
-     "forma": "7 pts, 7:9 · 1.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       50.4,
-       18.5,
-       31.1
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       52.9,
-       21.8,
-       25.3
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       46.8,
-       22.5,
-       30.6
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       46.7,
-       22.6,
-       30.7
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.98,
-     "visitante": 1.31,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      45.2,
-      23.4,
-      31.4
-     ],
-     "partidos": 140
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.97574,
-     1.310869
-    ],
-    "fuentes": {
-     "A": [
-      0.503783,
-      0.185093,
-      0.311124
-     ],
-     "D": [
-      0.468142,
-      0.225409,
-      0.306449
-     ],
-     "E": [
-      0.467337,
-      0.225819,
-      0.306844
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 14,
-     "visitante": 14
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [
-    {
-     "clave": "fav_x",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "texto": "Favorito claro (51 %): mejor 1X que 12",
-     "ayuda": "El favorito tiene el 51 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
-    }
-   ],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "I1",
-   "liga_nombre": "Serie A",
-   "jornada": 15,
-   "local": "Juventus",
-   "visitante": "Monza",
-   "fecha": "lun 14/12 20:45",
-   "fecha_iso": "2026-12-14T19:45+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    61.0,
-    18.9,
-    20.1
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 12",
-   "signos": [
-    "1",
-    "2"
-   ],
-   "reparto": [
-    75,
-    25
-   ],
-   "reparto_texto": "1 75 / 2 25",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": true,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Juventus",
-     "sede": "7 PJ · 5-1-1 · 15:4 · 16 pts (casa)",
-     "temporada": "14 PJ · 7-3-4 · 23:15 · 24 pts",
-     "goles": "23:15 (23 a favor, 15 en contra)",
-     "puntos": "24 pts (1.71 por partido)",
-     "ultimos": "7 PJ · 5-1-1 · 15:4 · 16 pts",
-     "racha": [
-      "V 4-0 🏠 Udinese",
-      "D 0-3 ✈ Como",
-      "V 4-0 🏠 Venezia",
-      "E 2-2 ✈ Fiorentina",
-      "V 2-0 🏠 Napoli"
-     ],
-     "forma": "10 pts, 12:5 · 2.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Monza",
-     "sede": "7 PJ · 0-1-6 · 8:20 · 1 pts (fuera)",
-     "temporada": "14 PJ · 4-1-9 · 22:29 · 13 pts",
-     "goles": "22:29 (22 a favor, 29 en contra)",
-     "puntos": "13 pts (0.93 por partido)",
-     "ultimos": "7 PJ · 0-1-6 · 8:20 · 1 pts",
-     "racha": [
-      "V 2-0 🏠 Como",
-      "D 0-4 ✈ Roma",
-      "V 3-0 🏠 Fiorentina",
-      "D 0-1 🏠 Atalanta",
-      "D 1-2 ✈ Bologna"
-     ],
-     "forma": "6 pts, 6:7 · 1.20 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       64.7,
-       18.1,
-       17.3
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       63.7,
-       19.0,
-       17.3
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       54.3,
-       18.9,
-       26.9
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       54.6,
-       18.7,
-       26.7
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 2.3,
-     "visitante": 1.12,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      45.2,
-      23.4,
-      31.4
-     ],
-     "partidos": 140
-    }
-   },
-   "recalculo": {
-    "lam": [
-     2.296471,
-     1.119633
-    ],
-    "fuentes": {
-     "A": [
-      0.646734,
-      0.180669,
-      0.172597
-     ],
-     "D": [
-      0.542968,
-      0.188524,
-      0.268508
-     ],
-     "E": [
-      0.546405,
-      0.186885,
-      0.266711
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 14,
-     "visitante": 14
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [
-    {
-     "clave": "fav_x",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "texto": "Favorito claro (61 %): mejor 1X que 12",
-     "ayuda": "El favorito tiene el 61 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
-    }
-   ],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "SP1",
-   "liga_nombre": "LaLiga",
-   "jornada": 20,
-   "local": "Espanol",
-   "visitante": "Celta",
-   "fecha": "lun 14/12 21:00",
-   "fecha_iso": "2026-12-14T20:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    43.5,
-    30.0,
-    26.5
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
-   "signos": [
-    "1",
-    "X"
-   ],
-   "reparto": [
-    59,
-    41
-   ],
-   "reparto_texto": "1 59 / X 41",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Espanol",
-     "sede": "7 PJ · 1-3-3 · 6:7 · 6 pts (casa)",
-     "temporada": "15 PJ · 4-5-6 · 16:16 · 17 pts",
-     "goles": "16:16 (16 a favor, 16 en contra)",
-     "puntos": "17 pts (1.13 por partido)",
-     "ultimos": "7 PJ · 1-3-3 · 6:7 · 6 pts",
-     "racha": [
-      "E 2-2 ✈ Alaves",
-      "E 0-0 🏠 Getafe",
-      "V 1-0 ✈ Ath Bilbao",
-      "E 0-0 🏠 La Coruna",
-      "V 1-0 ✈ Villarreal"
-     ],
-     "forma": "9 pts, 4:2 · 1.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Celta",
-     "sede": "7 PJ · 0-4-3 · 3:10 · 4 pts (fuera)",
-     "temporada": "15 PJ · 2-7-6 · 13:18 · 13 pts",
-     "goles": "13:18 (13 a favor, 18 en contra)",
-     "puntos": "13 pts (0.87 por partido)",
-     "ultimos": "7 PJ · 0-4-3 · 3:10 · 4 pts",
-     "racha": [
-      "D 1-4 ✈ Barcelona",
-      "D 1-2 🏠 Villarreal",
-      "D 1-2 ✈ Real Madrid",
-      "E 0-0 🏠 Levante",
-      "D 0-3 ✈ Vallecano"
-     ],
-     "forma": "1 pts, 3:11 · 0.20 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       34.5,
-       39.7,
-       25.8
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       43.7,
-       31.7,
-       24.6
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       46.0,
-       23.5,
-       30.5
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       57.8,
-       17.6,
-       24.6
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.1,
-     "visitante": 0.74,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      42.9,
-      25.2,
-      31.9
-     ],
-     "partidos": 152
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.097553,
-     0.743114
-    ],
-    "fuentes": {
-     "A": [
-      0.345457,
-      0.396558,
-      0.257985
-     ],
-     "D": [
-      0.460475,
-      0.234957,
-      0.304568
-     ],
-     "E": [
-      0.577818,
-      0.176218,
-      0.245964
+      0.431003,
+      0.270637,
+      0.29836
      ]
     },
     "goleadores": {
@@ -18313,176 +16049,6 @@
     "partidos": {
      "local": 15,
      "visitante": 15
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "E0",
-   "liga_nombre": "Premier League",
-   "jornada": 15,
-   "local": "Hull",
-   "visitante": "Tottenham",
-   "fecha": "lun 14/12 21:00",
-   "fecha_iso": "2026-12-14T20:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    42.2,
-    30.4,
-    27.4
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
-   "signos": [
-    "1",
-    "X"
-   ],
-   "reparto": [
-    58,
-    42
-   ],
-   "reparto_texto": "1 58 / X 42",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Hull",
-     "sede": "7 PJ · 2-5-0 · 10:6 · 11 pts (casa)",
-     "temporada": "14 PJ · 5-6-3 · 19:14 · 21 pts",
-     "goles": "19:14 (19 a favor, 14 en contra)",
-     "puntos": "21 pts (1.50 por partido)",
-     "ultimos": "7 PJ · 2-5-0 · 10:6 · 11 pts",
-     "racha": [
-      "V 2-0 ✈ Bournemouth",
-      "E 1-1 🏠 Nott'm Forest",
-      "V 3-2 ✈ Crystal Palace",
-      "V 2-0 🏠 Brighton",
-      "D 0-1 ✈ Arsenal"
-     ],
-     "forma": "10 pts, 8:4 · 2.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Tottenham",
-     "sede": "6 PJ · 2-2-2 · 5:5 · 8 pts (fuera)",
-     "temporada": "14 PJ · 5-5-4 · 16:13 · 20 pts",
-     "goles": "16:13 (16 a favor, 13 en contra)",
-     "puntos": "20 pts (1.43 por partido)",
-     "ultimos": "6 PJ · 2-2-2 · 5:5 · 8 pts",
-     "racha": [
-      "E 1-1 🏠 Arsenal",
-      "E 1-1 🏠 Fulham",
-      "V 2-0 ✈ Sunderland",
-      "V 2-0 🏠 Ipswich",
-      "D 0-1 ✈ Leeds"
-     ],
-     "forma": "8 pts, 6:3 · 1.60 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       36.2,
-       41.7,
-       22.1
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       42.3,
-       30.5,
-       27.2
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       44.0,
-       26.5,
-       29.5
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       45.5,
-       25.6,
-       28.9
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.14,
-     "visitante": 0.85,
-     "media": 1.4,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.2,
-      27.0,
-      29.8
-     ],
-     "partidos": 140
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.140518,
-     0.851902
-    ],
-    "fuentes": {
-     "A": [
-      0.362297,
-      0.416843,
-      0.22086
-     ],
-     "D": [
-      0.439776,
-      0.265233,
-      0.294991
-     ],
-     "E": [
-      0.454882,
-      0.256471,
-      0.288647
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 14,
-     "visitante": 14
     },
     "bajas": {
      "local": [],
@@ -19623,10 +17189,10 @@
      ],
      "bajas": [
       "Joshua Kimmich (1 gol, 3 % de los goles; sanción (roja))",
-      "Harry Kane (4 goles, 14 % de los goles; lesión, lleva 3 Wochen und 3 Tagen)",
-      "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen und 2 Tagen)",
-      "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 2 Wochen und 5 Tagen)",
-      "Ismael Saibari (2 goles, 8 % de los goles; lesión, lleva 1 Monat und 1 Woche)"
+      "Harry Kane (4 goles, 14 % de los goles; lesión, lleva 3 Wochen und 4 Tagen)",
+      "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen und 3 Tagen)",
+      "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 2 Wochen und 6 Tagen)",
+      "Ismael Saibari (2 goles, 8 % de los goles; lesión, lleva 1 Monat und 2 Wochen)"
      ],
      "aviso": "",
      "cansancio": ""
@@ -19662,7 +17228,7 @@
      ],
      "bajas": [
       "Marco Friedl (1 gol, 4 % de los goles; sanción (doble amarilla))",
-      "Mitchell Weiser (1 gol, 4 % de los goles; lesión, lleva 1 Woche und 2 Tagen)"
+      "Mitchell Weiser (1 gol, 4 % de los goles; lesión, lleva 1 Woche und 3 Tagen)"
      ],
      "aviso": "",
      "cansancio": ""
@@ -19929,7 +17495,7 @@
        "goles": 4,
        "duda": false,
        "motivo": "lesión",
-       "desde": "3 Wochen und 3 Tagen",
+       "desde": "3 Wochen und 4 Tagen",
        "fuente": "web",
        "a_mano": false,
        "desde_fecha": "2026-11-20",
@@ -19942,7 +17508,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "lesión",
-       "desde": "2 Wochen und 2 Tagen",
+       "desde": "2 Wochen und 3 Tagen",
        "fuente": "web",
        "a_mano": false,
        "desde_fecha": "2026-11-28",
@@ -19955,7 +17521,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "Muskelfaserriss Oberschenkel",
-       "desde": "2 Wochen und 5 Tagen",
+       "desde": "2 Wochen und 6 Tagen",
        "fuente": "web",
        "a_mano": false,
        "desde_fecha": "2026-11-25",
@@ -19968,10 +17534,10 @@
        "goles": 2,
        "duda": false,
        "motivo": "lesión",
-       "desde": "1 Monat und 1 Woche",
+       "desde": "1 Monat und 2 Wochen",
        "fuente": "web",
        "a_mano": false,
-       "desde_fecha": "2026-11-07",
+       "desde_fecha": "2026-11-01",
        "partidos_sin": 5,
        "partidos_equipo": 13
       }
@@ -19996,7 +17562,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "lesión",
-       "desde": "1 Woche und 2 Tagen",
+       "desde": "1 Woche und 3 Tagen",
        "fuente": "web",
        "a_mano": false,
        "desde_fecha": "2026-12-05",
@@ -20033,7 +17599,7 @@
       "nombre": "Harry Kane",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Wochen und 3 Tagen",
+      "desde": "3 Wochen und 4 Tagen",
       "duda": false,
       "parte": 0.129,
       "goles": 4,
@@ -20043,7 +17609,7 @@
       "nombre": "Konrad Laimer",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen und 2 Tagen",
+      "desde": "2 Wochen und 3 Tagen",
       "duda": false,
       "parte": 0.0323,
       "goles": 1,
@@ -20053,7 +17619,7 @@
       "nombre": "Jamal Musiala",
       "motivo": "Muskelfaserriss Oberschenkel",
       "estado": "fuera",
-      "desde": "2 Wochen und 5 Tagen",
+      "desde": "2 Wochen und 6 Tagen",
       "duda": false,
       "parte": 0.0323,
       "goles": 1,
@@ -20063,7 +17629,7 @@
       "nombre": "Ismael Saibari",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Monat und 1 Woche",
+      "desde": "1 Monat und 2 Wochen",
       "duda": false,
       "parte": 0.0645,
       "goles": 2,
@@ -20085,7 +17651,7 @@
       "nombre": "Mitchell Weiser",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 2 Tagen",
+      "desde": "1 Woche und 3 Tagen",
       "duda": false,
       "parte": 0.04,
       "goles": 1,
@@ -20095,7 +17661,7 @@
       "nombre": "Olivier Deman",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Tagen",
+      "desde": "4 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -20115,7 +17681,7 @@
       "nombre": "Moussa Ndiaye",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Monaten und 3 Tagen",
+      "desde": "3 Monaten und 4 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -20155,7 +17721,7 @@
       "nombre": "Youri Regeer",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "Gestern",
+      "desde": "2 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -24476,29 +22042,29 @@
  ],
  "aciertos": {
   "temporada": 2026,
-  "jornadas": 143,
+  "jornadas": 149,
   "resumenes": [
    {
     "etiqueta": "Todos los partidos",
-    "n": 1345,
+    "n": 1404,
     "favorito": {
-     "propuestos": 1345,
-     "acertados": 649,
-     "pct": 48.3
+     "propuestos": 1404,
+     "acertados": 676,
+     "pct": 48.1
     },
     "fijos": {
-     "propuestos": 61,
-     "acertados": 39,
-     "pct": 63.9
+     "propuestos": 65,
+     "acertados": 42,
+     "pct": 64.6
     },
     "dobles": {
-     "propuestos": 997,
-     "acertados": 763,
-     "pct": 76.5
+     "propuestos": 1039,
+     "acertados": 793,
+     "pct": 76.3
     },
     "triples": {
-     "propuestos": 287,
-     "acertados": 287,
+     "propuestos": 300,
+     "acertados": 300,
      "pct": 100.0
     }
    },
@@ -24528,6 +22094,177 @@
    }
   ],
   "lineas": [
+   {
+    "liga": "SP1",
+    "jornada": 20,
+    "fecha": "lun 14/12",
+    "local": "Espanol",
+    "visitante": "Celta",
+    "pct": [
+     43.4,
+     30.1,
+     26.4
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 59 / X 41",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E0",
+    "jornada": 15,
+    "fecha": "lun 14/12",
+    "local": "Hull",
+    "visitante": "Tottenham",
+    "pct": [
+     42.2,
+     30.4,
+     27.4
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 58 / X 42",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "I1",
+    "jornada": 15,
+    "fecha": "lun 14/12",
+    "local": "Juventus",
+    "visitante": "Monza",
+    "pct": [
+     61.0,
+     18.9,
+     20.1
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 75 / 2 25",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "I1",
+    "jornada": 15,
+    "fecha": "lun 14/12",
+    "local": "Atalanta",
+    "visitante": "Genoa",
+    "pct": [
+     50.8,
+     21.7,
+     27.5
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 65 / 2 35",
+    "marcador": "3-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "SP1",
+    "jornada": 20,
+    "fecha": "dom 13/12",
+    "local": "Real Madrid",
+    "visitante": "Osasuna",
+    "pct": [
+     69.2,
+     15.9,
+     14.9
+    ],
+    "tipo": "fijo",
+    "propuesta": "📌 1",
+    "reparto": "100 %",
+    "marcador": "5-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "I1",
+    "jornada": 15,
+    "fecha": "dom 13/12",
+    "local": "Napoli",
+    "visitante": "Milan",
+    "pct": [
+     32.7,
+     24.0,
+     43.3
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 57 / 1 43",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": false,
+    "n": null
+   },
+   {
+    "liga": "F1",
+    "jornada": 14,
+    "fecha": "dom 13/12",
+    "local": "Lyon",
+    "visitante": "Marseille",
+    "pct": [
+     42.1,
+     23.8,
+     34.2
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 55 / 2 45",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "N1",
+    "jornada": 17,
+    "fecha": "dom 13/12",
+    "local": "Ajax",
+    "visitante": "Cambuur",
+    "pct": [
+     63.4,
+     17.3,
+     19.3
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 77 / 2 23",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E0",
+    "jornada": 15,
+    "fecha": "dom 13/12",
+    "local": "Crystal Palace",
+    "visitante": "Man United",
+    "pct": [
+     42.3,
+     22.7,
+     35.0
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 55 / 2 45",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
    {
     "liga": "BL3",
     "jornada": 17,
@@ -24567,6 +22304,44 @@
     "n": 8
    },
    {
+    "liga": "SP1",
+    "jornada": 20,
+    "fecha": "dom 13/12",
+    "local": "Sociedad",
+    "visitante": "Getafe",
+    "pct": [
+     55.5,
+     22.0,
+     22.5
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 71 / 2 29",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "I1",
+    "jornada": 15,
+    "fecha": "dom 13/12",
+    "local": "Parma",
+    "visitante": "Fiorentina",
+    "pct": [
+     37.1,
+     23.1,
+     39.9
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 21X",
+    "reparto": "2 40 / 1 37 / X 23",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
     "liga": "BL1",
     "jornada": 13,
     "fecha": "dom 13/12",
@@ -24584,6 +22359,63 @@
     "signo": "1",
     "acierta": true,
     "n": 7
+   },
+   {
+    "liga": "E0",
+    "jornada": 15,
+    "fecha": "dom 13/12",
+    "local": "Coventry",
+    "visitante": "Aston Villa",
+    "pct": [
+     37.2,
+     24.1,
+     38.7
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 21X",
+    "reparto": "2 39 / 1 37 / X 24",
+    "marcador": "0-6",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "F1",
+    "jornada": 14,
+    "fecha": "dom 13/12",
+    "local": "Rennes",
+    "visitante": "Monaco",
+    "pct": [
+     40.1,
+     22.4,
+     37.4
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 52 / 2 48",
+    "marcador": "4-2",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "N1",
+    "jornada": 17,
+    "fecha": "dom 13/12",
+    "local": "AZ Alkmaar",
+    "visitante": "Nijmegen",
+    "pct": [
+     52.7,
+     20.6,
+     26.7
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 66 / 2 34",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": true,
+    "n": null
    },
    {
     "liga": "BL3",
@@ -24605,6 +22437,25 @@
     "n": null
    },
    {
+    "liga": "SP1",
+    "jornada": 20,
+    "fecha": "dom 13/12",
+    "local": "La Coruna",
+    "visitante": "Ath Bilbao",
+    "pct": [
+     32.4,
+     25.4,
+     42.2
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 57 / 1 43",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": false,
+    "n": null
+   },
+   {
     "liga": "BL1",
     "jornada": 13,
     "fecha": "dom 13/12",
@@ -24622,6 +22473,177 @@
     "signo": "2",
     "acierta": true,
     "n": 6
+   },
+   {
+    "liga": "I1",
+    "jornada": 15,
+    "fecha": "dom 13/12",
+    "local": "Inter",
+    "visitante": "Torino",
+    "pct": [
+     67.1,
+     15.6,
+     17.2
+    ],
+    "tipo": "fijo",
+    "propuesta": "📌 1",
+    "reparto": "100 %",
+    "marcador": "3-3",
+    "signo": "X",
+    "acierta": false,
+    "n": null
+   },
+   {
+    "liga": "F1",
+    "jornada": 14,
+    "fecha": "dom 13/12",
+    "local": "Lorient",
+    "visitante": "Lille",
+    "pct": [
+     35.9,
+     30.3,
+     33.8
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 12X",
+    "reparto": "1 36 / 2 34 / X 30",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "dom 13/12",
+    "local": "Lincoln",
+    "visitante": "Norwich",
+    "pct": [
+     29.9,
+     22.9,
+     47.2
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 61 / 1 39",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": false,
+    "n": null
+   },
+   {
+    "liga": "E0",
+    "jornada": 15,
+    "fecha": "dom 13/12",
+    "local": "Sunderland",
+    "visitante": "Nott'm Forest",
+    "pct": [
+     36.3,
+     29.7,
+     34.0
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 12X",
+    "reparto": "1 36 / 2 34 / X 30",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E0",
+    "jornada": 15,
+    "fecha": "dom 13/12",
+    "local": "Brighton",
+    "visitante": "Everton",
+    "pct": [
+     58.9,
+     22.9,
+     18.3
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 72 / X 28",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E0",
+    "jornada": 15,
+    "fecha": "dom 13/12",
+    "local": "Arsenal",
+    "visitante": "Bournemouth",
+    "pct": [
+     51.3,
+     24.8,
+     23.8
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 67 / X 33",
+    "marcador": "4-1",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "N1",
+    "jornada": 17,
+    "fecha": "dom 13/12",
+    "local": "Willem II",
+    "visitante": "Den Haag",
+    "pct": [
+     31.9,
+     22.4,
+     45.7
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 59 / 1 41",
+    "marcador": "0-0",
+    "signo": "X",
+    "acierta": false,
+    "n": null
+   },
+   {
+    "liga": "N1",
+    "jornada": 17,
+    "fecha": "dom 13/12",
+    "local": "Groningen",
+    "visitante": "Feyenoord",
+    "pct": [
+     29.1,
+     19.0,
+     51.9
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 64 / 1 36",
+    "marcador": "6-5",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "SP1",
+    "jornada": 20,
+    "fecha": "dom 13/12",
+    "local": "Ath Madrid",
+    "visitante": "Valencia",
+    "pct": [
+     61.4,
+     19.1,
+     19.5
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 76 / 2 24",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": false,
+    "n": null
    },
    {
     "liga": "BL3",
@@ -24700,6 +22722,177 @@
     "n": 11
    },
    {
+    "liga": "I1",
+    "jornada": 15,
+    "fecha": "dom 13/12",
+    "local": "Lazio",
+    "visitante": "Roma",
+    "pct": [
+     41.8,
+     23.5,
+     34.7
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 12X",
+    "reparto": "1 42 / 2 35 / X 23",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "N1",
+    "jornada": 17,
+    "fecha": "dom 13/12",
+    "local": "PSV Eindhoven",
+    "visitante": "Telstar",
+    "pct": [
+     74.2,
+     13.2,
+     12.6
+    ],
+    "tipo": "fijo",
+    "propuesta": "📌 1",
+    "reparto": "100 %",
+    "marcador": "4-1",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "SP1",
+    "jornada": 20,
+    "fecha": "sáb 12/12",
+    "local": "Betis",
+    "visitante": "Santander",
+    "pct": [
+     59.7,
+     17.7,
+     22.6
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 73 / 2 27",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": false,
+    "n": null
+   },
+   {
+    "liga": "N1",
+    "jornada": 17,
+    "fecha": "sáb 12/12",
+    "local": "Zwolle",
+    "visitante": "Excelsior",
+    "pct": [
+     40.6,
+     23.9,
+     35.5
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 12X",
+    "reparto": "1 41 / 2 35 / X 24",
+    "marcador": "0-2",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "I1",
+    "jornada": 15,
+    "fecha": "sáb 12/12",
+    "local": "Como",
+    "visitante": "Bologna",
+    "pct": [
+     50.6,
+     24.4,
+     25.0
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 67 / 2 33",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "F1",
+    "jornada": 14,
+    "fecha": "sáb 12/12",
+    "local": "Nice",
+    "visitante": "Lens",
+    "pct": [
+     45.8,
+     23.2,
+     30.9
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 60 / 2 40",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "F1",
+    "jornada": 14,
+    "fecha": "sáb 12/12",
+    "local": "Le Havre",
+    "visitante": "Le Mans",
+    "pct": [
+     32.6,
+     23.0,
+     44.3
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 58 / 1 42",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "F1",
+    "jornada": 14,
+    "fecha": "sáb 12/12",
+    "local": "Brest",
+    "visitante": "Troyes",
+    "pct": [
+     61.7,
+     19.2,
+     19.1
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 76 / X 24",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": false,
+    "n": null
+   },
+   {
+    "liga": "F1",
+    "jornada": 14,
+    "fecha": "sáb 12/12",
+    "local": "Angers",
+    "visitante": "Strasbourg",
+    "pct": [
+     33.5,
+     20.9,
+     45.6
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 58 / 1 42",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
     "liga": "BL2",
     "jornada": 15,
     "fecha": "sáb 12/12",
@@ -24717,6 +22910,25 @@
     "signo": "1",
     "acierta": true,
     "n": 9
+   },
+   {
+    "liga": "N1",
+    "jornada": 17,
+    "fecha": "sáb 12/12",
+    "local": "Heerenveen",
+    "visitante": "Go Ahead Eagles",
+    "pct": [
+     58.4,
+     19.2,
+     22.3
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 72 / 2 28",
+    "marcador": "3-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
    },
    {
     "liga": "BL1",
@@ -24738,6 +22950,82 @@
     "n": 5
    },
    {
+    "liga": "SP1",
+    "jornada": 20,
+    "fecha": "sáb 12/12",
+    "local": "Malaga",
+    "visitante": "Barcelona",
+    "pct": [
+     9.6,
+     8.8,
+     81.6
+    ],
+    "tipo": "fijo",
+    "propuesta": "📌 2",
+    "reparto": "100 %",
+    "marcador": "0-6",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E0",
+    "jornada": 15,
+    "fecha": "sáb 12/12",
+    "local": "Man City",
+    "visitante": "Chelsea",
+    "pct": [
+     54.2,
+     20.8,
+     25.0
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 68 / 2 32",
+    "marcador": "3-3",
+    "signo": "X",
+    "acierta": false,
+    "n": null
+   },
+   {
+    "liga": "I1",
+    "jornada": 15,
+    "fecha": "sáb 12/12",
+    "local": "Lecce",
+    "visitante": "Sassuolo",
+    "pct": [
+     47.2,
+     21.7,
+     31.1
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 60 / 2 40",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "F1",
+    "jornada": 14,
+    "fecha": "sáb 12/12",
+    "local": "Paris SG",
+    "visitante": "Paris FC",
+    "pct": [
+     49.9,
+     23.1,
+     27.0
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 65 / 2 35",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
     "liga": "BL3",
     "jornada": 17,
     "fecha": "sáb 12/12",
@@ -24753,6 +23041,234 @@
     "reparto": "1 40 / 2 35 / X 25",
     "marcador": "2-1",
     "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "N1",
+    "jornada": 17,
+    "fecha": "sáb 12/12",
+    "local": "Utrecht",
+    "visitante": "For Sittard",
+    "pct": [
+     29.9,
+     21.5,
+     48.5
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 62 / 1 38",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "SP1",
+    "jornada": 20,
+    "fecha": "sáb 12/12",
+    "local": "Villarreal",
+    "visitante": "Vallecano",
+    "pct": [
+     54.1,
+     22.1,
+     23.8
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 69 / 2 31",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "sáb 12/12",
+    "local": "Wolves",
+    "visitante": "Millwall",
+    "pct": [
+     62.1,
+     19.2,
+     18.7
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 76 / X 24",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "sáb 12/12",
+    "local": "West Ham",
+    "visitante": "Bristol City",
+    "pct": [
+     61.7,
+     19.4,
+     18.8
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 76 / X 24",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "sáb 12/12",
+    "local": "Sheffield United",
+    "visitante": "Burnley",
+    "pct": [
+     56.0,
+     22.3,
+     21.7
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 72 / X 28",
+    "marcador": "3-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "sáb 12/12",
+    "local": "Portsmouth",
+    "visitante": "Birmingham",
+    "pct": [
+     37.5,
+     25.5,
+     37.0
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 12X",
+    "reparto": "1 37 / 2 37 / X 26",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "sáb 12/12",
+    "local": "Charlton",
+    "visitante": "Swansea",
+    "pct": [
+     34.1,
+     24.4,
+     41.5
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 21X",
+    "reparto": "2 42 / 1 34 / X 24",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "sáb 12/12",
+    "local": "Cardiff",
+    "visitante": "Southampton",
+    "pct": [
+     31.6,
+     23.0,
+     45.4
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 59 / 1 41",
+    "marcador": "4-1",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "sáb 12/12",
+    "local": "Blackburn",
+    "visitante": "Derby",
+    "pct": [
+     57.8,
+     21.5,
+     20.7
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 73 / X 27",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": false,
+    "n": null
+   },
+   {
+    "liga": "E0",
+    "jornada": 15,
+    "fecha": "sáb 12/12",
+    "local": "Liverpool",
+    "visitante": "Leeds",
+    "pct": [
+     41.4,
+     28.1,
+     30.5
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 12X",
+    "reparto": "1 41 / 2 31 / X 28",
+    "marcador": "0-0",
+    "signo": "X",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E0",
+    "jornada": 15,
+    "fecha": "sáb 12/12",
+    "local": "Ipswich",
+    "visitante": "Newcastle",
+    "pct": [
+     37.6,
+     24.2,
+     38.2
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 21X",
+    "reparto": "2 38 / 1 38 / X 24",
+    "marcador": "0-3",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E0",
+    "jornada": 15,
+    "fecha": "sáb 12/12",
+    "local": "Fulham",
+    "visitante": "Brentford",
+    "pct": [
+     29.4,
+     26.7,
+     43.9
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 60 / 1 40",
+    "marcador": "0-2",
+    "signo": "2",
     "acierta": true,
     "n": null
    },
@@ -24831,6 +23347,25 @@
     "signo": "1",
     "acierta": true,
     "n": 3
+   },
+   {
+    "liga": "I1",
+    "jornada": 15,
+    "fecha": "sáb 12/12",
+    "local": "Cagliari",
+    "visitante": "Venezia",
+    "pct": [
+     48.6,
+     25.1,
+     26.2
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 65 / 2 35",
+    "marcador": "0-0",
+    "signo": "X",
+    "acierta": false,
+    "n": null
    },
    {
     "liga": "BL3",
@@ -24928,6 +23463,82 @@
     "n": null
    },
    {
+    "liga": "SP1",
+    "jornada": 19,
+    "fecha": "sáb 12/12",
+    "local": "Levante",
+    "visitante": "Alaves",
+    "pct": [
+     35.4,
+     24.3,
+     40.3
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 21X",
+    "reparto": "2 40 / 1 36 / X 24",
+    "marcador": "3-3",
+    "signo": "X",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "sáb 12/12",
+    "local": "Stoke",
+    "visitante": "West Brom",
+    "pct": [
+     38.9,
+     26.8,
+     34.4
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 12X",
+    "reparto": "1 39 / 2 34 / X 27",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "sáb 12/12",
+    "local": "QPR",
+    "visitante": "Watford",
+    "pct": [
+     57.4,
+     23.9,
+     18.7
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 71 / X 29",
+    "marcador": "3-2",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "sáb 12/12",
+    "local": "Preston",
+    "visitante": "Middlesbrough",
+    "pct": [
+     25.4,
+     21.6,
+     53.0
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 68 / 1 32",
+    "marcador": "1-3",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
+   {
     "liga": "BL2",
     "jornada": 15,
     "fecha": "sáb 12/12",
@@ -24982,6 +23593,82 @@
     "marcador": "4-2",
     "signo": "1",
     "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "SP1",
+    "jornada": 19,
+    "fecha": "vie 11/12",
+    "local": "Elche",
+    "visitante": "Sevilla",
+    "pct": [
+     34.6,
+     22.8,
+     42.6
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 55 / 1 45",
+    "marcador": "0-0",
+    "signo": "X",
+    "acierta": false,
+    "n": null
+   },
+   {
+    "liga": "E1",
+    "jornada": 23,
+    "fecha": "vie 11/12",
+    "local": "Bolton",
+    "visitante": "Wrexham",
+    "pct": [
+     38.7,
+     25.9,
+     35.4
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 12X",
+    "reparto": "1 39 / 2 35 / X 26",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "I1",
+    "jornada": 15,
+    "fecha": "vie 11/12",
+    "local": "Udinese",
+    "visitante": "Frosinone",
+    "pct": [
+     26.5,
+     18.4,
+     55.1
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 68 / 1 32",
+    "marcador": "2-3",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "F1",
+    "jornada": 14,
+    "fecha": "vie 11/12",
+    "local": "Auxerre",
+    "visitante": "Toulouse",
+    "pct": [
+     33.2,
+     23.8,
+     43.0
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 56 / 1 44",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": false,
     "n": null
    },
    {
@@ -27204,1127 +25891,6 @@
     "reparto": "2 67 / 1 33",
     "marcador": "0-1",
     "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "I1",
-    "jornada": 13,
-    "fecha": "lun 30/11",
-    "local": "Lecce",
-    "visitante": "Atalanta",
-    "pct": [
-     35.0,
-     21.0,
-     44.1
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 56 / 1 44",
-    "marcador": "1-2",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "SP1",
-    "jornada": 17,
-    "fecha": "dom 29/11",
-    "local": "Sociedad",
-    "visitante": "Sevilla",
-    "pct": [
-     47.7,
-     22.9,
-     29.4
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 62 / 2 38",
-    "marcador": "2-4",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "I1",
-    "jornada": 13,
-    "fecha": "dom 29/11",
-    "local": "Como",
-    "visitante": "Juventus",
-    "pct": [
-     47.0,
-     25.3,
-     27.7
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 63 / 2 37",
-    "marcador": "3-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "F1",
-    "jornada": 12,
-    "fecha": "dom 29/11",
-    "local": "Lyon",
-    "visitante": "Monaco",
-    "pct": [
-     47.9,
-     26.5,
-     25.5
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 1X",
-    "reparto": "1 64 / X 36",
-    "marcador": "1-3",
-    "signo": "2",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "N1",
-    "jornada": 15,
-    "fecha": "dom 29/11",
-    "local": "Nijmegen",
-    "visitante": "Twente",
-    "pct": [
-     22.7,
-     20.3,
-     56.9
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 71 / 1 29",
-    "marcador": "0-1",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "BL3",
-    "jornada": 15,
-    "fecha": "dom 29/11",
-    "local": "FC Ingolstadt 04",
-    "visitante": "Jahn Regensburg",
-    "pct": [
-     41.9,
-     22.7,
-     35.4
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 54 / 2 46",
-    "marcador": "1-1",
-    "signo": "X",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "BL1",
-    "jornada": 11,
-    "fecha": "dom 29/11",
-    "local": "Borussia Dortmund",
-    "visitante": "Bayer 04 Leverkusen",
-    "pct": [
-     54.4,
-     21.6,
-     24.0
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 69 / 2 31",
-    "marcador": "1-2",
-    "signo": "2",
-    "acierta": true,
-    "n": 1
-   },
-   {
-    "liga": "SP1",
-    "jornada": 17,
-    "fecha": "dom 29/11",
-    "local": "Celta",
-    "visitante": "Villarreal",
-    "pct": [
-     39.2,
-     28.7,
-     32.1
-    ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 39 / 2 32 / X 29",
-    "marcador": "1-2",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "I1",
-    "jornada": 13,
-    "fecha": "dom 29/11",
-    "local": "Roma",
-    "visitante": "Monza",
-    "pct": [
-     75.5,
-     12.2,
-     12.2
-    ],
-    "tipo": "fijo",
-    "propuesta": "📌 1",
-    "reparto": "100 %",
-    "marcador": "4-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "BL1",
-    "jornada": 11,
-    "fecha": "dom 29/11",
-    "local": "TSG Hoffenheim",
-    "visitante": "FC Augsburg",
-    "pct": [
-     45.8,
-     20.6,
-     33.6
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 58 / 2 42",
-    "marcador": "0-4",
-    "signo": "2",
-    "acierta": true,
-    "n": 8
-   },
-   {
-    "liga": "E0",
-    "jornada": 12,
-    "fecha": "dom 29/11",
-    "local": "Arsenal",
-    "visitante": "Man City",
-    "pct": [
-     50.7,
-     23.4,
-     26.0
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 66 / 2 34",
-    "marcador": "2-2",
-    "signo": "X",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "F1",
-    "jornada": 12,
-    "fecha": "dom 29/11",
-    "local": "Toulouse",
-    "visitante": "Rennes",
-    "pct": [
-     46.1,
-     22.1,
-     31.8
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 59 / 2 41",
-    "marcador": "3-2",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "N1",
-    "jornada": 15,
-    "fecha": "dom 29/11",
-    "local": "Zwolle",
-    "visitante": "AZ Alkmaar",
-    "pct": [
-     25.4,
-     19.2,
-     55.3
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 68 / 1 32",
-    "marcador": "1-1",
-    "signo": "X",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "BL3",
-    "jornada": 15,
-    "fecha": "dom 29/11",
-    "local": "SV Wehen Wiesbaden",
-    "visitante": "SV Meppen",
-    "pct": [
-     51.8,
-     21.9,
-     26.3
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 66 / 2 34",
-    "marcador": "1-1",
-    "signo": "X",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "SP1",
-    "jornada": 17,
-    "fecha": "dom 29/11",
-    "local": "La Coruna",
-    "visitante": "Barcelona",
-    "pct": [
-     20.7,
-     16.8,
-     62.5
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 75 / 1 25",
-    "marcador": "1-5",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "BL1",
-    "jornada": 11,
-    "fecha": "dom 29/11",
-    "local": "SC Freiburg",
-    "visitante": "RB Leipzig",
-    "pct": [
-     46.5,
-     21.0,
-     32.5
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 59 / 2 41",
-    "marcador": "2-2",
-    "signo": "X",
-    "acierta": false,
-    "n": 7
-   },
-   {
-    "liga": "E0",
-    "jornada": 12,
-    "fecha": "dom 29/11",
-    "local": "Sunderland",
-    "visitante": "Tottenham",
-    "pct": [
-     32.3,
-     28.1,
-     39.6
-    ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 40 / 1 32 / X 28",
-    "marcador": "0-2",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E0",
-    "jornada": 12,
-    "fecha": "dom 29/11",
-    "local": "Fulham",
-    "visitante": "Bournemouth",
-    "pct": [
-     36.2,
-     26.0,
-     37.8
-    ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 38 / 1 36 / X 26",
-    "marcador": "1-2",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E0",
-    "jornada": 12,
-    "fecha": "dom 29/11",
-    "local": "Crystal Palace",
-    "visitante": "Hull",
-    "pct": [
-     30.2,
-     23.0,
-     46.8
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 61 / 1 39",
-    "marcador": "2-3",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E0",
-    "jornada": 12,
-    "fecha": "dom 29/11",
-    "local": "Brighton",
-    "visitante": "Newcastle",
-    "pct": [
-     65.2,
-     18.1,
-     16.8
-    ],
-    "tipo": "fijo",
-    "propuesta": "📌 1",
-    "reparto": "100 %",
-    "marcador": "0-1",
-    "signo": "2",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "I1",
-    "jornada": 13,
-    "fecha": "dom 29/11",
-    "local": "Sassuolo",
-    "visitante": "Napoli",
-    "pct": [
-     28.7,
-     19.7,
-     51.5
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 64 / 1 36",
-    "marcador": "0-0",
-    "signo": "X",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "F1",
-    "jornada": 12,
-    "fecha": "dom 29/11",
-    "local": "Auxerre",
-    "visitante": "Marseille",
-    "pct": [
-     29.8,
-     19.5,
-     50.7
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 63 / 1 37",
-    "marcador": "0-2",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "N1",
-    "jornada": 15,
-    "fecha": "dom 29/11",
-    "local": "For Sittard",
-    "visitante": "Heerenveen",
-    "pct": [
-     33.9,
-     24.1,
-     42.0
-    ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 42 / 1 34 / X 24",
-    "marcador": "1-2",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "N1",
-    "jornada": 15,
-    "fecha": "dom 29/11",
-    "local": "Feyenoord",
-    "visitante": "Ajax",
-    "pct": [
-     37.4,
-     22.0,
-     40.5
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 52 / 1 48",
-    "marcador": "1-1",
-    "signo": "X",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "SP1",
-    "jornada": 17,
-    "fecha": "dom 29/11",
-    "local": "Valencia",
-    "visitante": "Osasuna",
-    "pct": [
-     39.4,
-     26.5,
-     34.0
-    ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 39 / 2 34 / X 27",
-    "marcador": "1-1",
-    "signo": "X",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "BL3",
-    "jornada": 15,
-    "fecha": "dom 29/11",
-    "local": "Viktoria Köln",
-    "visitante": "Fortuna Köln",
-    "pct": [
-     67.3,
-     16.4,
-     16.2
-    ],
-    "tipo": "fijo",
-    "propuesta": "📌 1",
-    "reparto": "100 %",
-    "marcador": "4-1",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "BL2",
-    "jornada": 13,
-    "fecha": "dom 29/11",
-    "local": "SpVgg Greuther Fürth",
-    "visitante": "DSC Arminia Bielefeld",
-    "pct": [
-     38.4,
-     23.3,
-     38.3
-    ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 39 / 2 38 / X 23",
-    "marcador": "0-0",
-    "signo": "X",
-    "acierta": true,
-    "n": 12
-   },
-   {
-    "liga": "BL2",
-    "jornada": 13,
-    "fecha": "dom 29/11",
-    "local": "Eintracht Braunschweig",
-    "visitante": "VfL Wolfsburg",
-    "pct": [
-     33.9,
-     22.4,
-     43.6
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 56 / 1 44",
-    "marcador": "1-1",
-    "signo": "X",
-    "acierta": false,
-    "n": 11
-   },
-   {
-    "liga": "BL2",
-    "jornada": 13,
-    "fecha": "dom 29/11",
-    "local": "1. FC Magdeburg",
-    "visitante": "Energie Cottbus",
-    "pct": [
-     65.1,
-     17.5,
-     17.4
-    ],
-    "tipo": "fijo",
-    "propuesta": "📌 1",
-    "reparto": "100 %",
-    "marcador": "2-1",
-    "signo": "1",
-    "acierta": true,
-    "n": 10
-   },
-   {
-    "liga": "E1",
-    "jornada": 20,
-    "fecha": "dom 29/11",
-    "local": "Swansea",
-    "visitante": "Cardiff",
-    "pct": [
-     53.4,
-     22.3,
-     24.3
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 69 / 2 31",
-    "marcador": "3-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E0",
-    "jornada": 12,
-    "fecha": "dom 29/11",
-    "local": "Everton",
-    "visitante": "Liverpool",
-    "pct": [
-     33.0,
-     26.1,
-     40.9
-    ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 41 / 1 33 / X 26",
-    "marcador": "1-1",
-    "signo": "X",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "I1",
-    "jornada": 13,
-    "fecha": "dom 29/11",
-    "local": "Udinese",
-    "visitante": "Fiorentina",
-    "pct": [
-     41.2,
-     21.2,
-     37.6
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 52 / 2 48",
-    "marcador": "1-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "N1",
-    "jornada": 15,
-    "fecha": "dom 29/11",
-    "local": "Den Haag",
-    "visitante": "Utrecht",
-    "pct": [
-     41.1,
-     21.3,
-     37.7
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 52 / 2 48",
-    "marcador": "3-4",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "SP1",
-    "jornada": 17,
-    "fecha": "sáb 28/11",
-    "local": "Real Madrid",
-    "visitante": "Alaves",
-    "pct": [
-     66.3,
-     18.0,
-     15.7
-    ],
-    "tipo": "fijo",
-    "propuesta": "📌 1",
-    "reparto": "100 %",
-    "marcador": "1-2",
-    "signo": "2",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "N1",
-    "jornada": 15,
-    "fecha": "sáb 28/11",
-    "local": "Cambuur",
-    "visitante": "Sparta Rotterdam",
-    "pct": [
-     52.8,
-     18.7,
-     28.4
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 65 / 2 35",
-    "marcador": "2-2",
-    "signo": "X",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "I1",
-    "jornada": 13,
-    "fecha": "sáb 28/11",
-    "local": "Inter",
-    "visitante": "Genoa",
-    "pct": [
-     63.0,
-     17.3,
-     19.7
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 76 / 2 24",
-    "marcador": "4-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "F1",
-    "jornada": 12,
-    "fecha": "sáb 28/11",
-    "local": "Paris SG",
-    "visitante": "Lorient",
-    "pct": [
-     53.7,
-     23.5,
-     22.8
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 1X",
-    "reparto": "1 70 / X 30",
-    "marcador": "2-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "F1",
-    "jornada": 12,
-    "fecha": "sáb 28/11",
-    "local": "Nice",
-    "visitante": "Troyes",
-    "pct": [
-     54.9,
-     22.8,
-     22.4
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 1X",
-    "reparto": "1 71 / X 29",
-    "marcador": "4-1",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "F1",
-    "jornada": 12,
-    "fecha": "sáb 28/11",
-    "local": "Le Mans",
-    "visitante": "Lille",
-    "pct": [
-     29.9,
-     25.0,
-     45.1
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 60 / 1 40",
-    "marcador": "2-1",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "F1",
-    "jornada": 12,
-    "fecha": "sáb 28/11",
-    "local": "Le Havre",
-    "visitante": "Strasbourg",
-    "pct": [
-     34.0,
-     20.8,
-     45.2
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 57 / 1 43",
-    "marcador": "1-3",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "BL2",
-    "jornada": 13,
-    "fecha": "sáb 28/11",
-    "local": "VfL Osnabrück",
-    "visitante": "Hannover 96",
-    "pct": [
-     44.9,
-     24.8,
-     30.3
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 60 / 2 40",
-    "marcador": "0-1",
-    "signo": "2",
-    "acierta": true,
-    "n": 9
-   },
-   {
-    "liga": "N1",
-    "jornada": 15,
-    "fecha": "sáb 28/11",
-    "local": "PSV Eindhoven",
-    "visitante": "Go Ahead Eagles",
-    "pct": [
-     68.2,
-     15.7,
-     16.1
-    ],
-    "tipo": "fijo",
-    "propuesta": "📌 1",
-    "reparto": "100 %",
-    "marcador": "4-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "BL1",
-    "jornada": 11,
-    "fecha": "sáb 28/11",
-    "local": "VfB Stuttgart",
-    "visitante": "Eintracht Frankfurt",
-    "pct": [
-     50.0,
-     22.0,
-     28.0
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 64 / 2 36",
-    "marcador": "2-2",
-    "signo": "X",
-    "acierta": false,
-    "n": 6
-   },
-   {
-    "liga": "SP1",
-    "jornada": 17,
-    "fecha": "sáb 28/11",
-    "local": "Elche",
-    "visitante": "Ath Madrid",
-    "pct": [
-     22.6,
-     20.0,
-     57.5
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 72 / 1 28",
-    "marcador": "2-3",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E0",
-    "jornada": 12,
-    "fecha": "sáb 28/11",
-    "local": "Ipswich",
-    "visitante": "Aston Villa",
-    "pct": [
-     40.8,
-     24.3,
-     34.9
-    ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 35 / X 24",
-    "marcador": "2-2",
-    "signo": "X",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "I1",
-    "jornada": 13,
-    "fecha": "sáb 28/11",
-    "local": "Torino",
-    "visitante": "Lazio",
-    "pct": [
-     23.1,
-     19.4,
-     57.4
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 71 / 1 29",
-    "marcador": "1-2",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "F1",
-    "jornada": 12,
-    "fecha": "sáb 28/11",
-    "local": "Angers",
-    "visitante": "Lens",
-    "pct": [
-     29.6,
-     22.3,
-     48.1
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 62 / 1 38",
-    "marcador": "2-5",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "BL3",
-    "jornada": 15,
-    "fecha": "sáb 28/11",
-    "local": "SG Sonnenhof Großaspach",
-    "visitante": "MSV Duisburg",
-    "pct": [
-     21.0,
-     15.0,
-     64.0
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 75 / 1 25",
-    "marcador": "1-2",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "N1",
-    "jornada": 15,
-    "fecha": "sáb 28/11",
-    "local": "Excelsior",
-    "visitante": "Telstar",
-    "pct": [
-     40.7,
-     21.7,
-     37.6
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 52 / 2 48",
-    "marcador": "1-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "SP1",
-    "jornada": 17,
-    "fecha": "sáb 28/11",
-    "local": "Malaga",
-    "visitante": "Ath Bilbao",
-    "pct": [
-     23.3,
-     23.6,
-     53.1
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 2X",
-    "reparto": "2 69 / X 31",
-    "marcador": "3-4",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E1",
-    "jornada": 20,
-    "fecha": "sáb 28/11",
-    "local": "Wrexham",
-    "visitante": "Portsmouth",
-    "pct": [
-     38.6,
-     28.4,
-     32.9
-    ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 39 / 2 33 / X 28",
-    "marcador": "1-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E1",
-    "jornada": 20,
-    "fecha": "sáb 28/11",
-    "local": "West Ham",
-    "visitante": "Stoke",
-    "pct": [
-     44.4,
-     22.0,
-     33.6
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 57 / 2 43",
-    "marcador": "1-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E1",
-    "jornada": 20,
-    "fecha": "sáb 28/11",
-    "local": "West Brom",
-    "visitante": "Bristol City",
-    "pct": [
-     58.5,
-     22.2,
-     19.3
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 1X",
-    "reparto": "1 72 / X 28",
-    "marcador": "1-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E1",
-    "jornada": 20,
-    "fecha": "sáb 28/11",
-    "local": "QPR",
-    "visitante": "Sheffield United",
-    "pct": [
-     44.6,
-     26.1,
-     29.3
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 60 / 2 40",
-    "marcador": "1-1",
-    "signo": "X",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "E1",
-    "jornada": 20,
-    "fecha": "sáb 28/11",
-    "local": "Millwall",
-    "visitante": "Burnley",
-    "pct": [
-     50.4,
-     22.0,
-     27.6
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 65 / 2 35",
-    "marcador": "0-1",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E1",
-    "jornada": 20,
-    "fecha": "sáb 28/11",
-    "local": "Derby",
-    "visitante": "Watford",
-    "pct": [
-     40.1,
-     26.3,
-     33.6
-    ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 40 / 2 34 / X 26",
-    "marcador": "0-0",
-    "signo": "X",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E1",
-    "jornada": 20,
-    "fecha": "sáb 28/11",
-    "local": "Birmingham",
-    "visitante": "Bolton",
-    "pct": [
-     63.7,
-     19.5,
-     16.8
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 1X",
-    "reparto": "1 77 / X 23",
-    "marcador": "2-4",
-    "signo": "2",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "E0",
-    "jornada": 12,
-    "fecha": "sáb 28/11",
-    "local": "Man United",
-    "visitante": "Brentford",
-    "pct": [
-     27.6,
-     23.5,
-     48.9
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 64 / 1 36",
-    "marcador": "0-4",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E0",
-    "jornada": 12,
-    "fecha": "sáb 28/11",
-    "local": "Leeds",
-    "visitante": "Coventry",
-    "pct": [
-     56.8,
-     23.2,
-     20.0
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 1X",
-    "reparto": "1 71 / X 29",
-    "marcador": "3-0",
-    "signo": "1",
     "acierta": true,
     "n": null
    }
