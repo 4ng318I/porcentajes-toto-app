@@ -1,7 +1,7 @@
 {
  "version": 6,
- "generado": "2026-12-18T19:09:53+00:00",
- "actualizado": "2026-12-18T19:09:28+00:00",
+ "generado": "2026-12-18T21:29:45+00:00",
+ "actualizado": "2026-12-18T21:29:20+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
  "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 16, Championship · jornada 24, LaLiga · jornada 20, Serie A · jornada 16, Eredivisie · jornada 18",
@@ -422,16 +422,6 @@
         "estado": "duda",
         "desde": "3 Monaten und 3 Tagen",
         "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "L. Zingerle",
-        "motivo": "Off the Roster",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -2819,16 +2809,6 @@
         "cuenta": false
        },
        {
-        "nombre": "D. Seimen",
-        "motivo": "Muskelverletzung",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
         "nombre": "L. Stergiou",
         "motivo": "Off the Roster",
         "estado": "fuera",
@@ -3317,16 +3297,6 @@
         "cuenta": false
        },
        {
-        "nombre": "Valentin Gendrey",
-        "motivo": "lesión",
-        "estado": "fuera",
-        "desde": "1 Monat und 2 Wochen",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
         "nombre": "Albian Hajdari",
         "motivo": "lesión",
         "estado": "fuera",
@@ -3342,6 +3312,16 @@
         "estado": "fuera",
         "desde": "2 Monaten und 1 Tag",
         "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Valentin Gendrey",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 2 Wochen",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -5394,7 +5374,7 @@
      "jornada": 16,
      "local": "1. FC Nürnberg",
      "visitante": "VfL Osnabrück",
-     "fecha": "vie 18/12 18:30",
+     "fecha": "vie 18/12",
      "fecha_iso": "2026-12-18T17:30+00:00",
      "del_boleto": false,
      "toto": false,
@@ -5418,8 +5398,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
-     "marcador": "",
-     "marca": "",
+     "marcador": "2-2",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "1. FC Nürnberg",
@@ -5438,15 +5418,15 @@
        "forma": "4 pts, 6:9 · 0.80 por partido",
        "goleadores": [
         {
-         "texto": "Mohamed Alì Zoma 7 (24 %)",
+         "texto": "Mohamed Alì Zoma 7 (23 %)",
          "baja": false
         },
         {
-         "texto": "P. Scobel 6 (21 %)",
+         "texto": "P. Scobel 6 (19 %)",
          "baja": false
         },
         {
-         "texto": "J. Justvan 4 (14 %)",
+         "texto": "Adam Markhiyev 4 (13 %)",
          "baja": false
         }
        ],
@@ -5472,15 +5452,15 @@
        "forma": "2 pts, 1:4 · 0.40 por partido",
        "goleadores": [
         {
-         "texto": "R. Meißner 4 (29 %)",
+         "texto": "R. Meißner 4 (25 %)",
          "baja": false
         },
         {
-         "texto": "D. Kyereh 2 (14 %)",
+         "texto": "Leon Opitz 2 (12 %)",
          "baja": false
         },
         {
-         "texto": "I. Badjie 2 (14 %)",
+         "texto": "D. Kyereh 2 (12 %)",
          "baja": false
         }
        ],
@@ -5571,91 +5551,98 @@
         {
          "nombre": "Mohamed Alì Zoma",
          "goles": 7,
-         "parte": 0.2414,
+         "parte": 0.2258,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "P. Scobel",
          "goles": 6,
-         "parte": 0.2069,
+         "parte": 0.1935,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "Adam Markhiyev",
+         "goles": 4,
+         "parte": 0.129,
          "recientes": 1,
          "parte_reciente": 0.1667
         },
         {
          "nombre": "J. Justvan",
          "goles": 4,
-         "parte": 0.1379,
+         "parte": 0.129,
          "recientes": 1,
          "parte_reciente": 0.1667
         },
         {
-         "nombre": "Adam Markhiyev",
-         "goles": 3,
-         "parte": 0.1034,
-         "recientes": 0,
-         "parte_reciente": 0.0
-        },
-        {
          "nombre": "F. Otto",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
+         "recientes": 1,
+         "parte_reciente": 0.1667
+        },
+        {
+         "nombre": "Javier Fernández",
+         "goles": 1,
+         "parte": 0.0323,
          "recientes": 1,
          "parte_reciente": 0.1667
         },
         {
          "nombre": "M. Costly",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 1,
          "parte_reciente": 0.1667
         },
         {
          "nombre": "R. Lubach",
          "goles": 1,
-         "parte": 0.0345,
-         "recientes": 1,
-         "parte_reciente": 0.1667
-        },
-        {
-         "nombre": "William Bøving",
-         "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 1,
          "parte_reciente": 0.1667
         },
         {
          "nombre": "I. Masouras",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Marc Kornwachs Barjuan",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "S. Haugen",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Styopa Mkrtchyan",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Tim Janisch",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "William Bøving",
+         "goles": 1,
+         "parte": 0.0323,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -5664,63 +5651,70 @@
         {
          "nombre": "R. Meißner",
          "goles": 4,
-         "parte": 0.2857,
+         "parte": 0.25,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
+         "nombre": "Leon Opitz",
+         "goles": 2,
+         "parte": 0.125,
+         "recientes": 2,
+         "parte_reciente": 0.6667
+        },
+        {
          "nombre": "D. Kyereh",
          "goles": 2,
-         "parte": 0.1429,
+         "parte": 0.125,
          "recientes": 1,
-         "parte_reciente": 1.0
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "I. Badjie",
          "goles": 2,
-         "parte": 0.1429,
+         "parte": 0.125,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "B. Jacobsen",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "D. Kopacz",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Daniel Kofi Kyereh",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "J. Gómez",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "N. Wiemann",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "R. Fabinski",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -5920,7 +5914,7 @@
      "jornada": 16,
      "local": "Energie Cottbus",
      "visitante": "Holstein Kiel",
-     "fecha": "vie 18/12 18:30",
+     "fecha": "vie 18/12",
      "fecha_iso": "2026-12-18T17:30+00:00",
      "del_boleto": false,
      "toto": false,
@@ -5946,8 +5940,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "1-0",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "Energie Cottbus",
@@ -5966,11 +5960,11 @@
        "forma": "4 pts, 3:10 · 0.80 por partido",
        "goleadores": [
         {
-         "texto": "J. Butler 6 (29 %)",
+         "texto": "J. Butler 7 (32 %)",
          "baja": false
         },
         {
-         "texto": "Tolcay Cigerci 5 (24 %)",
+         "texto": "Tolcay Cigerci 5 (23 %)",
          "baja": false
         },
         {
@@ -6098,64 +6092,64 @@
        "local": [
         {
          "nombre": "J. Butler",
-         "goles": 6,
-         "parte": 0.2857,
-         "recientes": 1,
-         "parte_reciente": 0.3333
+         "goles": 7,
+         "parte": 0.3182,
+         "recientes": 2,
+         "parte_reciente": 0.5
         },
         {
          "nombre": "Tolcay Cigerci",
          "goles": 5,
-         "parte": 0.2381,
+         "parte": 0.2273,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Dmytro Bogdanov",
          "goles": 3,
-         "parte": 0.1429,
+         "parte": 0.1364,
          "recientes": 1,
-         "parte_reciente": 0.3333
+         "parte_reciente": 0.25
         },
         {
          "nombre": "Lucas Copado",
          "goles": 2,
-         "parte": 0.0952,
+         "parte": 0.0909,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "C. Kinsombi",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.3333
+         "parte_reciente": 0.25
         },
         {
          "nombre": "Dominik Pelivan",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "King Manu",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Luca Erlein",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Lukas Michelbrink",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -6166,35 +6160,28 @@
          "goles": 8,
          "parte": 0.4211,
          "recientes": 4,
-         "parte_reciente": 0.4444
+         "parte_reciente": 0.5
         },
         {
          "nombre": "J. Therkelsen",
          "goles": 4,
          "parte": 0.2105,
          "recientes": 2,
-         "parte_reciente": 0.2222
+         "parte_reciente": 0.25
         },
         {
          "nombre": "G. Balzi",
          "goles": 2,
          "parte": 0.1053,
          "recientes": 1,
-         "parte_reciente": 0.1111
-        },
-        {
-         "nombre": "Hiroki Sekine",
-         "goles": 1,
-         "parte": 0.0526,
-         "recientes": 1,
-         "parte_reciente": 0.1111
+         "parte_reciente": 0.125
         },
         {
          "nombre": "Lasse Rosenboom",
          "goles": 1,
          "parte": 0.0526,
          "recientes": 1,
-         "parte_reciente": 0.1111
+         "parte_reciente": 0.125
         },
         {
          "nombre": "Adrián Kaprálik",
@@ -6205,6 +6192,13 @@
         },
         {
          "nombre": "Giorgi Kvilitaia",
+         "goles": 1,
+         "parte": 0.0526,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "Hiroki Sekine",
          "goles": 1,
          "parte": 0.0526,
          "recientes": 0,
@@ -6241,7 +6235,7 @@
      "jornada": 18,
      "local": "Viktoria Köln",
      "visitante": "SV Waldhof Mannheim",
-     "fecha": "vie 18/12 19:00",
+     "fecha": "vie 18/12",
      "fecha_iso": "2026-12-18T18:00+00:00",
      "del_boleto": false,
      "toto": false,
@@ -6263,8 +6257,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "1-0",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "Viktoria Köln",
@@ -6417,50 +6411,50 @@
          "nombre": "D. Otto",
          "goles": 11,
          "parte": 0.275,
-         "recientes": 6,
-         "parte_reciente": 0.3
+         "recientes": 5,
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "L. Wolf",
          "goles": 5,
          "parte": 0.125,
-         "recientes": 4,
+         "recientes": 3,
          "parte_reciente": 0.2
         },
         {
          "nombre": "N. Castelle",
          "goles": 5,
          "parte": 0.125,
-         "recientes": 2,
-         "parte_reciente": 0.1
+         "recientes": 1,
+         "parte_reciente": 0.0667
         },
         {
          "nombre": "T. Duman",
          "goles": 3,
          "parte": 0.075,
-         "recientes": 1,
-         "parte_reciente": 0.05
-        },
-        {
-         "nombre": "N. Swider",
-         "goles": 2,
-         "parte": 0.05,
-         "recientes": 2,
-         "parte_reciente": 0.1
+         "recientes": 0,
+         "parte_reciente": 0.0
         },
         {
          "nombre": "P. Fallmann",
          "goles": 2,
          "parte": 0.05,
          "recientes": 2,
-         "parte_reciente": 0.1
+         "parte_reciente": 0.1333
+        },
+        {
+         "nombre": "N. Swider",
+         "goles": 2,
+         "parte": 0.05,
+         "recientes": 1,
+         "parte_reciente": 0.0667
         },
         {
          "nombre": "T. Kloss",
          "goles": 2,
          "parte": 0.05,
          "recientes": 1,
-         "parte_reciente": 0.05
+         "parte_reciente": 0.0667
         },
         {
          "nombre": "K. Jakob",
@@ -6481,14 +6475,14 @@
          "goles": 1,
          "parte": 0.025,
          "recientes": 1,
-         "parte_reciente": 0.05
+         "parte_reciente": 0.0667
         },
         {
          "nombre": "Tobias Eisenhuth",
          "goles": 1,
          "parte": 0.025,
          "recientes": 1,
-         "parte_reciente": 0.05
+         "parte_reciente": 0.0667
         },
         {
          "nombre": "Alexander Prokopenko",
@@ -6517,15 +6511,15 @@
          "nombre": "T. Boyd",
          "goles": 6,
          "parte": 0.25,
-         "recientes": 3,
-         "parte_reciente": 0.6
+         "recientes": 2,
+         "parte_reciente": 0.6667
         },
         {
          "nombre": "J. Ulbricht",
          "goles": 3,
          "parte": 0.125,
-         "recientes": 1,
-         "parte_reciente": 0.2
+         "recientes": 0,
+         "parte_reciente": 0.0
         },
         {
          "nombre": "Gonçalo Gregório",
@@ -6553,7 +6547,7 @@
          "goles": 1,
          "parte": 0.0417,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "J. Rieckmann",
@@ -6817,12 +6811,12 @@
      "jornada": 14,
      "local": "FC Bayern München",
      "visitante": "SV Werder Bremen",
-     "fecha": "vie 18/12 20:30",
+     "fecha": "vie 18/12",
      "fecha_iso": "2026-12-18T19:30+00:00",
      "del_boleto": false,
      "toto": false,
      "pct": [
-      59.8,
+      59.7,
       20.2,
       20.0
      ],
@@ -6841,8 +6835,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
-     "marcador": "",
-     "marca": "",
+     "marcador": "2-0",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "FC Bayern München",
@@ -6861,15 +6855,15 @@
        "forma": "8 pts, 5:5 · 1.60 por partido",
        "goleadores": [
         {
-         "texto": "M. Olise 7 (23 %)",
+         "texto": "M. Olise 7 (21 %)",
          "baja": false
         },
         {
-         "texto": "H. Kane 4 (13 %)",
+         "texto": "Luis Díaz 5 (15 %)",
          "baja": false
         },
         {
-         "texto": "Luis Díaz 4 (13 %)",
+         "texto": "D. Upamecano 4 (12 %)",
          "baja": false
         }
        ],
@@ -7011,84 +7005,84 @@
         {
          "nombre": "M. Olise",
          "goles": 7,
-         "parte": 0.2258,
+         "parte": 0.2121,
+         "recientes": 1,
+         "parte_reciente": 0.2
+        },
+        {
+         "nombre": "Luis Díaz",
+         "goles": 5,
+         "parte": 0.1515,
+         "recientes": 1,
+         "parte_reciente": 0.2
+        },
+        {
+         "nombre": "D. Upamecano",
+         "goles": 4,
+         "parte": 0.1212,
          "recientes": 1,
          "parte_reciente": 0.2
         },
         {
          "nombre": "H. Kane",
          "goles": 4,
-         "parte": 0.129,
-         "recientes": 0,
-         "parte_reciente": 0.0
-        },
-        {
-         "nombre": "Luis Díaz",
-         "goles": 4,
-         "parte": 0.129,
+         "parte": 0.1212,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "N. Brown",
          "goles": 3,
-         "parte": 0.0968,
+         "parte": 0.0909,
          "recientes": 2,
          "parte_reciente": 0.4
         },
         {
-         "nombre": "D. Upamecano",
-         "goles": 3,
-         "parte": 0.0968,
-         "recientes": 0,
-         "parte_reciente": 0.0
-        },
-        {
-         "nombre": "Lennart Karl",
-         "goles": 2,
-         "parte": 0.0645,
-         "recientes": 1,
-         "parte_reciente": 0.2
-        },
-        {
          "nombre": "Aleksandar Pavlovic",
          "goles": 2,
-         "parte": 0.0645,
+         "parte": 0.0606,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "I. Saibari",
          "goles": 2,
-         "parte": 0.0645,
+         "parte": 0.0606,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "Lennart Karl",
+         "goles": 2,
+         "parte": 0.0606,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "J. Kimmich",
          "goles": 1,
-         "parte": 0.0323,
-         "recientes": 1,
-         "parte_reciente": 0.2
+         "parte": 0.0303,
+         "recientes": 0,
+         "parte_reciente": 0.0
         },
         {
          "nombre": "J. Musiala",
          "goles": 1,
-         "parte": 0.0323,
+         "parte": 0.0303,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "K. Laimer",
          "goles": 1,
-         "parte": 0.0323,
+         "parte": 0.0303,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "S. Gnabry",
          "goles": 1,
-         "parte": 0.0323,
+         "parte": 0.0303,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -7283,7 +7277,7 @@
         "estado": "fuera",
         "desde": "",
         "duda": false,
-        "parte": 0.0323,
+        "parte": 0.0303,
         "goles": 1,
         "cuenta": true
        },
@@ -7303,7 +7297,7 @@
         "estado": "fuera",
         "desde": "4 Wochen",
         "duda": false,
-        "parte": 0.129,
+        "parte": 0.1212,
         "goles": 4,
         "cuenta": true
        },
@@ -7313,7 +7307,7 @@
         "estado": "fuera",
         "desde": "2 Wochen und 6 Tagen",
         "duda": false,
-        "parte": 0.0323,
+        "parte": 0.0303,
         "goles": 1,
         "cuenta": true
        },
@@ -7323,7 +7317,7 @@
         "estado": "fuera",
         "desde": "3 Wochen und 2 Tagen",
         "duda": false,
-        "parte": 0.0323,
+        "parte": 0.0303,
         "goles": 1,
         "cuenta": true
        },
@@ -7333,7 +7327,7 @@
         "estado": "duda",
         "desde": "1 Monat und 2 Wochen",
         "duda": true,
-        "parte": 0.0645,
+        "parte": 0.0606,
         "goles": 2,
         "cuenta": true
        },
@@ -7343,7 +7337,7 @@
         "estado": "duda",
         "desde": "Heute",
         "duda": true,
-        "parte": 0.0645,
+        "parte": 0.0606,
         "goles": 2,
         "cuenta": true
        }
@@ -21937,7 +21931,7 @@
      "jornada": 16,
      "local": "1. FC Nürnberg",
      "visitante": "VfL Osnabrück",
-     "fecha": "vie 18/12 18:30",
+     "fecha": "vie 18/12",
      "fecha_iso": "2026-12-18T17:30+00:00",
      "del_boleto": false,
      "toto": false,
@@ -21961,8 +21955,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
-     "marcador": "",
-     "marca": "",
+     "marcador": "2-2",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "1. FC Nürnberg",
@@ -21981,15 +21975,15 @@
        "forma": "4 pts, 6:9 · 0.80 por partido",
        "goleadores": [
         {
-         "texto": "Mohamed Alì Zoma 7 (24 %)",
+         "texto": "Mohamed Alì Zoma 7 (23 %)",
          "baja": false
         },
         {
-         "texto": "P. Scobel 6 (21 %)",
+         "texto": "P. Scobel 6 (19 %)",
          "baja": false
         },
         {
-         "texto": "J. Justvan 4 (14 %)",
+         "texto": "Adam Markhiyev 4 (13 %)",
          "baja": false
         }
        ],
@@ -22015,15 +22009,15 @@
        "forma": "2 pts, 1:4 · 0.40 por partido",
        "goleadores": [
         {
-         "texto": "R. Meißner 4 (29 %)",
+         "texto": "R. Meißner 4 (25 %)",
          "baja": false
         },
         {
-         "texto": "D. Kyereh 2 (14 %)",
+         "texto": "Leon Opitz 2 (12 %)",
          "baja": false
         },
         {
-         "texto": "I. Badjie 2 (14 %)",
+         "texto": "D. Kyereh 2 (12 %)",
          "baja": false
         }
        ],
@@ -22114,91 +22108,98 @@
         {
          "nombre": "Mohamed Alì Zoma",
          "goles": 7,
-         "parte": 0.2414,
+         "parte": 0.2258,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "P. Scobel",
          "goles": 6,
-         "parte": 0.2069,
+         "parte": 0.1935,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "Adam Markhiyev",
+         "goles": 4,
+         "parte": 0.129,
          "recientes": 1,
          "parte_reciente": 0.1667
         },
         {
          "nombre": "J. Justvan",
          "goles": 4,
-         "parte": 0.1379,
+         "parte": 0.129,
          "recientes": 1,
          "parte_reciente": 0.1667
         },
         {
-         "nombre": "Adam Markhiyev",
-         "goles": 3,
-         "parte": 0.1034,
-         "recientes": 0,
-         "parte_reciente": 0.0
-        },
-        {
          "nombre": "F. Otto",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
+         "recientes": 1,
+         "parte_reciente": 0.1667
+        },
+        {
+         "nombre": "Javier Fernández",
+         "goles": 1,
+         "parte": 0.0323,
          "recientes": 1,
          "parte_reciente": 0.1667
         },
         {
          "nombre": "M. Costly",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 1,
          "parte_reciente": 0.1667
         },
         {
          "nombre": "R. Lubach",
          "goles": 1,
-         "parte": 0.0345,
-         "recientes": 1,
-         "parte_reciente": 0.1667
-        },
-        {
-         "nombre": "William Bøving",
-         "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 1,
          "parte_reciente": 0.1667
         },
         {
          "nombre": "I. Masouras",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Marc Kornwachs Barjuan",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "S. Haugen",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Styopa Mkrtchyan",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Tim Janisch",
          "goles": 1,
-         "parte": 0.0345,
+         "parte": 0.0323,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "William Bøving",
+         "goles": 1,
+         "parte": 0.0323,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -22207,63 +22208,70 @@
         {
          "nombre": "R. Meißner",
          "goles": 4,
-         "parte": 0.2857,
+         "parte": 0.25,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
+         "nombre": "Leon Opitz",
+         "goles": 2,
+         "parte": 0.125,
+         "recientes": 2,
+         "parte_reciente": 0.6667
+        },
+        {
          "nombre": "D. Kyereh",
          "goles": 2,
-         "parte": 0.1429,
+         "parte": 0.125,
          "recientes": 1,
-         "parte_reciente": 1.0
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "I. Badjie",
          "goles": 2,
-         "parte": 0.1429,
+         "parte": 0.125,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "B. Jacobsen",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "D. Kopacz",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Daniel Kofi Kyereh",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "J. Gómez",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "N. Wiemann",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "R. Fabinski",
          "goles": 1,
-         "parte": 0.0714,
+         "parte": 0.0625,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -22463,7 +22471,7 @@
      "jornada": 16,
      "local": "Energie Cottbus",
      "visitante": "Holstein Kiel",
-     "fecha": "vie 18/12 18:30",
+     "fecha": "vie 18/12",
      "fecha_iso": "2026-12-18T17:30+00:00",
      "del_boleto": false,
      "toto": false,
@@ -22489,8 +22497,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "1-0",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "Energie Cottbus",
@@ -22509,11 +22517,11 @@
        "forma": "4 pts, 3:10 · 0.80 por partido",
        "goleadores": [
         {
-         "texto": "J. Butler 6 (29 %)",
+         "texto": "J. Butler 7 (32 %)",
          "baja": false
         },
         {
-         "texto": "Tolcay Cigerci 5 (24 %)",
+         "texto": "Tolcay Cigerci 5 (23 %)",
          "baja": false
         },
         {
@@ -22641,64 +22649,64 @@
        "local": [
         {
          "nombre": "J. Butler",
-         "goles": 6,
-         "parte": 0.2857,
-         "recientes": 1,
-         "parte_reciente": 0.3333
+         "goles": 7,
+         "parte": 0.3182,
+         "recientes": 2,
+         "parte_reciente": 0.5
         },
         {
          "nombre": "Tolcay Cigerci",
          "goles": 5,
-         "parte": 0.2381,
+         "parte": 0.2273,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Dmytro Bogdanov",
          "goles": 3,
-         "parte": 0.1429,
+         "parte": 0.1364,
          "recientes": 1,
-         "parte_reciente": 0.3333
+         "parte_reciente": 0.25
         },
         {
          "nombre": "Lucas Copado",
          "goles": 2,
-         "parte": 0.0952,
+         "parte": 0.0909,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "C. Kinsombi",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.3333
+         "parte_reciente": 0.25
         },
         {
          "nombre": "Dominik Pelivan",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "King Manu",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Luca Erlein",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Lukas Michelbrink",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -22709,35 +22717,28 @@
          "goles": 8,
          "parte": 0.4211,
          "recientes": 4,
-         "parte_reciente": 0.4444
+         "parte_reciente": 0.5
         },
         {
          "nombre": "J. Therkelsen",
          "goles": 4,
          "parte": 0.2105,
          "recientes": 2,
-         "parte_reciente": 0.2222
+         "parte_reciente": 0.25
         },
         {
          "nombre": "G. Balzi",
          "goles": 2,
          "parte": 0.1053,
          "recientes": 1,
-         "parte_reciente": 0.1111
-        },
-        {
-         "nombre": "Hiroki Sekine",
-         "goles": 1,
-         "parte": 0.0526,
-         "recientes": 1,
-         "parte_reciente": 0.1111
+         "parte_reciente": 0.125
         },
         {
          "nombre": "Lasse Rosenboom",
          "goles": 1,
          "parte": 0.0526,
          "recientes": 1,
-         "parte_reciente": 0.1111
+         "parte_reciente": 0.125
         },
         {
          "nombre": "Adrián Kaprálik",
@@ -22748,6 +22749,13 @@
         },
         {
          "nombre": "Giorgi Kvilitaia",
+         "goles": 1,
+         "parte": 0.0526,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "Hiroki Sekine",
          "goles": 1,
          "parte": 0.0526,
          "recientes": 0,
@@ -22784,7 +22792,7 @@
      "jornada": 18,
      "local": "Viktoria Köln",
      "visitante": "SV Waldhof Mannheim",
-     "fecha": "vie 18/12 19:00",
+     "fecha": "vie 18/12",
      "fecha_iso": "2026-12-18T18:00+00:00",
      "del_boleto": false,
      "toto": false,
@@ -22806,8 +22814,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "1-0",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "Viktoria Köln",
@@ -22960,50 +22968,50 @@
          "nombre": "D. Otto",
          "goles": 11,
          "parte": 0.275,
-         "recientes": 6,
-         "parte_reciente": 0.3
+         "recientes": 5,
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "L. Wolf",
          "goles": 5,
          "parte": 0.125,
-         "recientes": 4,
+         "recientes": 3,
          "parte_reciente": 0.2
         },
         {
          "nombre": "N. Castelle",
          "goles": 5,
          "parte": 0.125,
-         "recientes": 2,
-         "parte_reciente": 0.1
+         "recientes": 1,
+         "parte_reciente": 0.0667
         },
         {
          "nombre": "T. Duman",
          "goles": 3,
          "parte": 0.075,
-         "recientes": 1,
-         "parte_reciente": 0.05
-        },
-        {
-         "nombre": "N. Swider",
-         "goles": 2,
-         "parte": 0.05,
-         "recientes": 2,
-         "parte_reciente": 0.1
+         "recientes": 0,
+         "parte_reciente": 0.0
         },
         {
          "nombre": "P. Fallmann",
          "goles": 2,
          "parte": 0.05,
          "recientes": 2,
-         "parte_reciente": 0.1
+         "parte_reciente": 0.1333
+        },
+        {
+         "nombre": "N. Swider",
+         "goles": 2,
+         "parte": 0.05,
+         "recientes": 1,
+         "parte_reciente": 0.0667
         },
         {
          "nombre": "T. Kloss",
          "goles": 2,
          "parte": 0.05,
          "recientes": 1,
-         "parte_reciente": 0.05
+         "parte_reciente": 0.0667
         },
         {
          "nombre": "K. Jakob",
@@ -23024,14 +23032,14 @@
          "goles": 1,
          "parte": 0.025,
          "recientes": 1,
-         "parte_reciente": 0.05
+         "parte_reciente": 0.0667
         },
         {
          "nombre": "Tobias Eisenhuth",
          "goles": 1,
          "parte": 0.025,
          "recientes": 1,
-         "parte_reciente": 0.05
+         "parte_reciente": 0.0667
         },
         {
          "nombre": "Alexander Prokopenko",
@@ -23060,15 +23068,15 @@
          "nombre": "T. Boyd",
          "goles": 6,
          "parte": 0.25,
-         "recientes": 3,
-         "parte_reciente": 0.6
+         "recientes": 2,
+         "parte_reciente": 0.6667
         },
         {
          "nombre": "J. Ulbricht",
          "goles": 3,
          "parte": 0.125,
-         "recientes": 1,
-         "parte_reciente": 0.2
+         "recientes": 0,
+         "parte_reciente": 0.0
         },
         {
          "nombre": "Gonçalo Gregório",
@@ -23096,7 +23104,7 @@
          "goles": 1,
          "parte": 0.0417,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "J. Rieckmann",
@@ -23360,7 +23368,7 @@
      "jornada": 14,
      "local": "FC Bayern München",
      "visitante": "SV Werder Bremen",
-     "fecha": "vie 18/12 20:30",
+     "fecha": "vie 18/12",
      "fecha_iso": "2026-12-18T19:30+00:00",
      "del_boleto": false,
      "toto": false,
@@ -23384,8 +23392,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
-     "marcador": "",
-     "marca": "",
+     "marcador": "2-0",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "FC Bayern München",
@@ -23404,15 +23412,15 @@
        "forma": "8 pts, 5:5 · 1.60 por partido",
        "goleadores": [
         {
-         "texto": "M. Olise 7 (23 %)",
+         "texto": "M. Olise 7 (21 %)",
          "baja": false
         },
         {
-         "texto": "H. Kane 4 (13 %)",
+         "texto": "Luis Díaz 5 (15 %)",
          "baja": false
         },
         {
-         "texto": "Luis Díaz 4 (13 %)",
+         "texto": "D. Upamecano 4 (12 %)",
          "baja": false
         }
        ],
@@ -23554,84 +23562,84 @@
         {
          "nombre": "M. Olise",
          "goles": 7,
-         "parte": 0.2258,
+         "parte": 0.2121,
+         "recientes": 1,
+         "parte_reciente": 0.2
+        },
+        {
+         "nombre": "Luis Díaz",
+         "goles": 5,
+         "parte": 0.1515,
+         "recientes": 1,
+         "parte_reciente": 0.2
+        },
+        {
+         "nombre": "D. Upamecano",
+         "goles": 4,
+         "parte": 0.1212,
          "recientes": 1,
          "parte_reciente": 0.2
         },
         {
          "nombre": "H. Kane",
          "goles": 4,
-         "parte": 0.129,
-         "recientes": 0,
-         "parte_reciente": 0.0
-        },
-        {
-         "nombre": "Luis Díaz",
-         "goles": 4,
-         "parte": 0.129,
+         "parte": 0.1212,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "N. Brown",
          "goles": 3,
-         "parte": 0.0968,
+         "parte": 0.0909,
          "recientes": 2,
          "parte_reciente": 0.4
         },
         {
-         "nombre": "D. Upamecano",
-         "goles": 3,
-         "parte": 0.0968,
-         "recientes": 0,
-         "parte_reciente": 0.0
-        },
-        {
-         "nombre": "Lennart Karl",
-         "goles": 2,
-         "parte": 0.0645,
-         "recientes": 1,
-         "parte_reciente": 0.2
-        },
-        {
          "nombre": "Aleksandar Pavlovic",
          "goles": 2,
-         "parte": 0.0645,
+         "parte": 0.0606,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "I. Saibari",
          "goles": 2,
-         "parte": 0.0645,
+         "parte": 0.0606,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "Lennart Karl",
+         "goles": 2,
+         "parte": 0.0606,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "J. Kimmich",
          "goles": 1,
-         "parte": 0.0323,
-         "recientes": 1,
-         "parte_reciente": 0.2
+         "parte": 0.0303,
+         "recientes": 0,
+         "parte_reciente": 0.0
         },
         {
          "nombre": "J. Musiala",
          "goles": 1,
-         "parte": 0.0323,
+         "parte": 0.0303,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "K. Laimer",
          "goles": 1,
-         "parte": 0.0323,
+         "parte": 0.0303,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "S. Gnabry",
          "goles": 1,
-         "parte": 0.0323,
+         "parte": 0.0303,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -23826,7 +23834,7 @@
         "estado": "fuera",
         "desde": "",
         "duda": false,
-        "parte": 0.0323,
+        "parte": 0.0303,
         "goles": 1,
         "cuenta": true
        },
@@ -23846,7 +23854,7 @@
         "estado": "fuera",
         "desde": "4 Wochen",
         "duda": false,
-        "parte": 0.129,
+        "parte": 0.1212,
         "goles": 4,
         "cuenta": true
        },
@@ -23856,7 +23864,7 @@
         "estado": "fuera",
         "desde": "2 Wochen und 6 Tagen",
         "duda": false,
-        "parte": 0.0323,
+        "parte": 0.0303,
         "goles": 1,
         "cuenta": true
        },
@@ -23866,7 +23874,7 @@
         "estado": "fuera",
         "desde": "3 Wochen und 2 Tagen",
         "duda": false,
-        "parte": 0.0323,
+        "parte": 0.0303,
         "goles": 1,
         "cuenta": true
        },
@@ -23876,7 +23884,7 @@
         "estado": "duda",
         "desde": "1 Monat und 2 Wochen",
         "duda": true,
-        "parte": 0.0645,
+        "parte": 0.0606,
         "goles": 2,
         "cuenta": true
        },
@@ -23886,7 +23894,7 @@
         "estado": "duda",
         "desde": "Heute",
         "duda": true,
-        "parte": 0.0645,
+        "parte": 0.0606,
         "goles": 2,
         "cuenta": true
        }
@@ -33300,16 +33308,6 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
-       },
-       {
-        "nombre": "L. Zingerle",
-        "motivo": "Off the Roster",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
        }
       ],
       "visitante": [
@@ -38462,16 +38460,6 @@
         "cuenta": false
        },
        {
-        "nombre": "D. Seimen",
-        "motivo": "Muskelverletzung",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
         "nombre": "L. Stergiou",
         "motivo": "Off the Roster",
         "estado": "fuera",
@@ -39844,16 +39832,6 @@
         "cuenta": false
        },
        {
-        "nombre": "Valentin Gendrey",
-        "motivo": "lesión",
-        "estado": "fuera",
-        "desde": "1 Monat und 2 Wochen",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
         "nombre": "Albian Hajdari",
         "motivo": "lesión",
         "estado": "fuera",
@@ -39869,6 +39847,16 @@
         "estado": "fuera",
         "desde": "2 Monaten und 1 Tag",
         "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Valentin Gendrey",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 2 Wochen",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -42152,9 +42140,9 @@
     "arriba": "hubo un 29 % de empates (36 % en 1.ª y 2.ª Bundesliga), frente al 25 % de siempre (304 partidos de 9 ligas, 2024-26: pocos)"
    },
    "nu": {
-    "bl1": 0.591437,
-    "bl2": 0.785659,
-    "bl3": 0.54911,
+    "bl1": 0.586094,
+    "bl2": 0.798173,
+    "bl3": 0.545874,
     "E0": 0.884898,
     "E1": 0.784259,
     "SP1": 0.767826,
@@ -42164,7 +42152,7 @@
    }
   }
  },
- "lesionados_cuando": "2026-12-18T19:09:16+00:00",
+ "lesionados_cuando": "2026-12-18T21:29:09+00:00",
  "partidos": [
   {
    "n": 1,
@@ -42573,16 +42561,6 @@
       "estado": "duda",
       "desde": "3 Monaten und 3 Tagen",
       "duda": true,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "L. Zingerle",
-      "motivo": "Off the Roster",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
@@ -44970,16 +44948,6 @@
       "cuenta": false
      },
      {
-      "nombre": "D. Seimen",
-      "motivo": "Muskelverletzung",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
       "nombre": "L. Stergiou",
       "motivo": "Off the Roster",
       "estado": "fuera",
@@ -45468,16 +45436,6 @@
       "cuenta": false
      },
      {
-      "nombre": "Valentin Gendrey",
-      "motivo": "lesión",
-      "estado": "fuera",
-      "desde": "1 Monat und 2 Wochen",
-      "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
       "nombre": "Albian Hajdari",
       "motivo": "lesión",
       "estado": "fuera",
@@ -45493,6 +45451,16 @@
       "estado": "fuera",
       "desde": "2 Monaten und 1 Tag",
       "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Valentin Gendrey",
+      "motivo": "entrenando aparte",
+      "estado": "duda",
+      "desde": "1 Monat und 2 Wochen",
+      "duda": true,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
@@ -47545,7 +47513,7 @@
    "jornada": 16,
    "local": "1. FC Nürnberg",
    "visitante": "VfL Osnabrück",
-   "fecha": "vie 18/12 18:30",
+   "fecha": "vie 18/12",
    "fecha_iso": "2026-12-18T17:30+00:00",
    "del_boleto": false,
    "toto": false,
@@ -47569,8 +47537,8 @@
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": true,
-   "marcador": "",
-   "marca": "",
+   "marcador": "2-2",
+   "marca": "✔",
    "detalle": {
     "local": {
      "nombre": "1. FC Nürnberg",
@@ -47589,15 +47557,15 @@
      "forma": "4 pts, 6:9 · 0.80 por partido",
      "goleadores": [
       {
-       "texto": "Mohamed Alì Zoma 7 (24 %)",
+       "texto": "Mohamed Alì Zoma 7 (23 %)",
        "baja": false
       },
       {
-       "texto": "P. Scobel 6 (21 %)",
+       "texto": "P. Scobel 6 (19 %)",
        "baja": false
       },
       {
-       "texto": "J. Justvan 4 (14 %)",
+       "texto": "Adam Markhiyev 4 (13 %)",
        "baja": false
       }
      ],
@@ -47623,15 +47591,15 @@
      "forma": "2 pts, 1:4 · 0.40 por partido",
      "goleadores": [
       {
-       "texto": "R. Meißner 4 (29 %)",
+       "texto": "R. Meißner 4 (25 %)",
        "baja": false
       },
       {
-       "texto": "D. Kyereh 2 (14 %)",
+       "texto": "Leon Opitz 2 (12 %)",
        "baja": false
       },
       {
-       "texto": "I. Badjie 2 (14 %)",
+       "texto": "D. Kyereh 2 (12 %)",
        "baja": false
       }
      ],
@@ -47722,91 +47690,98 @@
       {
        "nombre": "Mohamed Alì Zoma",
        "goles": 7,
-       "parte": 0.2414,
+       "parte": 0.2258,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "P. Scobel",
        "goles": 6,
-       "parte": 0.2069,
+       "parte": 0.1935,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Adam Markhiyev",
+       "goles": 4,
+       "parte": 0.129,
        "recientes": 1,
        "parte_reciente": 0.1667
       },
       {
        "nombre": "J. Justvan",
        "goles": 4,
-       "parte": 0.1379,
+       "parte": 0.129,
        "recientes": 1,
        "parte_reciente": 0.1667
       },
       {
-       "nombre": "Adam Markhiyev",
-       "goles": 3,
-       "parte": 0.1034,
-       "recientes": 0,
-       "parte_reciente": 0.0
-      },
-      {
        "nombre": "F. Otto",
        "goles": 1,
-       "parte": 0.0345,
+       "parte": 0.0323,
+       "recientes": 1,
+       "parte_reciente": 0.1667
+      },
+      {
+       "nombre": "Javier Fernández",
+       "goles": 1,
+       "parte": 0.0323,
        "recientes": 1,
        "parte_reciente": 0.1667
       },
       {
        "nombre": "M. Costly",
        "goles": 1,
-       "parte": 0.0345,
+       "parte": 0.0323,
        "recientes": 1,
        "parte_reciente": 0.1667
       },
       {
        "nombre": "R. Lubach",
        "goles": 1,
-       "parte": 0.0345,
-       "recientes": 1,
-       "parte_reciente": 0.1667
-      },
-      {
-       "nombre": "William Bøving",
-       "goles": 1,
-       "parte": 0.0345,
+       "parte": 0.0323,
        "recientes": 1,
        "parte_reciente": 0.1667
       },
       {
        "nombre": "I. Masouras",
        "goles": 1,
-       "parte": 0.0345,
+       "parte": 0.0323,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Marc Kornwachs Barjuan",
        "goles": 1,
-       "parte": 0.0345,
+       "parte": 0.0323,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "S. Haugen",
        "goles": 1,
-       "parte": 0.0345,
+       "parte": 0.0323,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Styopa Mkrtchyan",
        "goles": 1,
-       "parte": 0.0345,
+       "parte": 0.0323,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Tim Janisch",
        "goles": 1,
-       "parte": 0.0345,
+       "parte": 0.0323,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "William Bøving",
+       "goles": 1,
+       "parte": 0.0323,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -47815,63 +47790,70 @@
       {
        "nombre": "R. Meißner",
        "goles": 4,
-       "parte": 0.2857,
+       "parte": 0.25,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
+       "nombre": "Leon Opitz",
+       "goles": 2,
+       "parte": 0.125,
+       "recientes": 2,
+       "parte_reciente": 0.6667
+      },
+      {
        "nombre": "D. Kyereh",
        "goles": 2,
-       "parte": 0.1429,
+       "parte": 0.125,
        "recientes": 1,
-       "parte_reciente": 1.0
+       "parte_reciente": 0.3333
       },
       {
        "nombre": "I. Badjie",
        "goles": 2,
-       "parte": 0.1429,
+       "parte": 0.125,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "B. Jacobsen",
        "goles": 1,
-       "parte": 0.0714,
+       "parte": 0.0625,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "D. Kopacz",
        "goles": 1,
-       "parte": 0.0714,
+       "parte": 0.0625,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Daniel Kofi Kyereh",
        "goles": 1,
-       "parte": 0.0714,
+       "parte": 0.0625,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "J. Gómez",
        "goles": 1,
-       "parte": 0.0714,
+       "parte": 0.0625,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "N. Wiemann",
        "goles": 1,
-       "parte": 0.0714,
+       "parte": 0.0625,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "R. Fabinski",
        "goles": 1,
-       "parte": 0.0714,
+       "parte": 0.0625,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -48071,7 +48053,7 @@
    "jornada": 16,
    "local": "Energie Cottbus",
    "visitante": "Holstein Kiel",
-   "fecha": "vie 18/12 18:30",
+   "fecha": "vie 18/12",
    "fecha_iso": "2026-12-18T17:30+00:00",
    "del_boleto": false,
    "toto": false,
@@ -48097,8 +48079,8 @@
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "1-0",
+   "marca": "✔",
    "detalle": {
     "local": {
      "nombre": "Energie Cottbus",
@@ -48117,11 +48099,11 @@
      "forma": "4 pts, 3:10 · 0.80 por partido",
      "goleadores": [
       {
-       "texto": "J. Butler 6 (29 %)",
+       "texto": "J. Butler 7 (32 %)",
        "baja": false
       },
       {
-       "texto": "Tolcay Cigerci 5 (24 %)",
+       "texto": "Tolcay Cigerci 5 (23 %)",
        "baja": false
       },
       {
@@ -48249,64 +48231,64 @@
      "local": [
       {
        "nombre": "J. Butler",
-       "goles": 6,
-       "parte": 0.2857,
-       "recientes": 1,
-       "parte_reciente": 0.3333
+       "goles": 7,
+       "parte": 0.3182,
+       "recientes": 2,
+       "parte_reciente": 0.5
       },
       {
        "nombre": "Tolcay Cigerci",
        "goles": 5,
-       "parte": 0.2381,
+       "parte": 0.2273,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Dmytro Bogdanov",
        "goles": 3,
-       "parte": 0.1429,
+       "parte": 0.1364,
        "recientes": 1,
-       "parte_reciente": 0.3333
+       "parte_reciente": 0.25
       },
       {
        "nombre": "Lucas Copado",
        "goles": 2,
-       "parte": 0.0952,
+       "parte": 0.0909,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "C. Kinsombi",
        "goles": 1,
-       "parte": 0.0476,
+       "parte": 0.0455,
        "recientes": 1,
-       "parte_reciente": 0.3333
+       "parte_reciente": 0.25
       },
       {
        "nombre": "Dominik Pelivan",
        "goles": 1,
-       "parte": 0.0476,
+       "parte": 0.0455,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "King Manu",
        "goles": 1,
-       "parte": 0.0476,
+       "parte": 0.0455,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Luca Erlein",
        "goles": 1,
-       "parte": 0.0476,
+       "parte": 0.0455,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Lukas Michelbrink",
        "goles": 1,
-       "parte": 0.0476,
+       "parte": 0.0455,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -48317,35 +48299,28 @@
        "goles": 8,
        "parte": 0.4211,
        "recientes": 4,
-       "parte_reciente": 0.4444
+       "parte_reciente": 0.5
       },
       {
        "nombre": "J. Therkelsen",
        "goles": 4,
        "parte": 0.2105,
        "recientes": 2,
-       "parte_reciente": 0.2222
+       "parte_reciente": 0.25
       },
       {
        "nombre": "G. Balzi",
        "goles": 2,
        "parte": 0.1053,
        "recientes": 1,
-       "parte_reciente": 0.1111
-      },
-      {
-       "nombre": "Hiroki Sekine",
-       "goles": 1,
-       "parte": 0.0526,
-       "recientes": 1,
-       "parte_reciente": 0.1111
+       "parte_reciente": 0.125
       },
       {
        "nombre": "Lasse Rosenboom",
        "goles": 1,
        "parte": 0.0526,
        "recientes": 1,
-       "parte_reciente": 0.1111
+       "parte_reciente": 0.125
       },
       {
        "nombre": "Adrián Kaprálik",
@@ -48356,6 +48331,13 @@
       },
       {
        "nombre": "Giorgi Kvilitaia",
+       "goles": 1,
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Hiroki Sekine",
        "goles": 1,
        "parte": 0.0526,
        "recientes": 0,
@@ -48392,7 +48374,7 @@
    "jornada": 18,
    "local": "Viktoria Köln",
    "visitante": "SV Waldhof Mannheim",
-   "fecha": "vie 18/12 19:00",
+   "fecha": "vie 18/12",
    "fecha_iso": "2026-12-18T18:00+00:00",
    "del_boleto": false,
    "toto": false,
@@ -48414,8 +48396,8 @@
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "1-0",
+   "marca": "✔",
    "detalle": {
     "local": {
      "nombre": "Viktoria Köln",
@@ -48568,50 +48550,50 @@
        "nombre": "D. Otto",
        "goles": 11,
        "parte": 0.275,
-       "recientes": 6,
-       "parte_reciente": 0.3
+       "recientes": 5,
+       "parte_reciente": 0.3333
       },
       {
        "nombre": "L. Wolf",
        "goles": 5,
        "parte": 0.125,
-       "recientes": 4,
+       "recientes": 3,
        "parte_reciente": 0.2
       },
       {
        "nombre": "N. Castelle",
        "goles": 5,
        "parte": 0.125,
-       "recientes": 2,
-       "parte_reciente": 0.1
+       "recientes": 1,
+       "parte_reciente": 0.0667
       },
       {
        "nombre": "T. Duman",
        "goles": 3,
        "parte": 0.075,
-       "recientes": 1,
-       "parte_reciente": 0.05
-      },
-      {
-       "nombre": "N. Swider",
-       "goles": 2,
-       "parte": 0.05,
-       "recientes": 2,
-       "parte_reciente": 0.1
+       "recientes": 0,
+       "parte_reciente": 0.0
       },
       {
        "nombre": "P. Fallmann",
        "goles": 2,
        "parte": 0.05,
        "recientes": 2,
-       "parte_reciente": 0.1
+       "parte_reciente": 0.1333
+      },
+      {
+       "nombre": "N. Swider",
+       "goles": 2,
+       "parte": 0.05,
+       "recientes": 1,
+       "parte_reciente": 0.0667
       },
       {
        "nombre": "T. Kloss",
        "goles": 2,
        "parte": 0.05,
        "recientes": 1,
-       "parte_reciente": 0.05
+       "parte_reciente": 0.0667
       },
       {
        "nombre": "K. Jakob",
@@ -48632,14 +48614,14 @@
        "goles": 1,
        "parte": 0.025,
        "recientes": 1,
-       "parte_reciente": 0.05
+       "parte_reciente": 0.0667
       },
       {
        "nombre": "Tobias Eisenhuth",
        "goles": 1,
        "parte": 0.025,
        "recientes": 1,
-       "parte_reciente": 0.05
+       "parte_reciente": 0.0667
       },
       {
        "nombre": "Alexander Prokopenko",
@@ -48668,15 +48650,15 @@
        "nombre": "T. Boyd",
        "goles": 6,
        "parte": 0.25,
-       "recientes": 3,
-       "parte_reciente": 0.6
+       "recientes": 2,
+       "parte_reciente": 0.6667
       },
       {
        "nombre": "J. Ulbricht",
        "goles": 3,
        "parte": 0.125,
-       "recientes": 1,
-       "parte_reciente": 0.2
+       "recientes": 0,
+       "parte_reciente": 0.0
       },
       {
        "nombre": "Gonçalo Gregório",
@@ -48704,7 +48686,7 @@
        "goles": 1,
        "parte": 0.0417,
        "recientes": 1,
-       "parte_reciente": 0.2
+       "parte_reciente": 0.3333
       },
       {
        "nombre": "J. Rieckmann",
@@ -48968,12 +48950,12 @@
    "jornada": 14,
    "local": "FC Bayern München",
    "visitante": "SV Werder Bremen",
-   "fecha": "vie 18/12 20:30",
+   "fecha": "vie 18/12",
    "fecha_iso": "2026-12-18T19:30+00:00",
    "del_boleto": false,
    "toto": false,
    "pct": [
-    59.8,
+    59.7,
     20.2,
     20.0
    ],
@@ -48992,8 +48974,8 @@
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": true,
-   "marcador": "",
-   "marca": "",
+   "marcador": "2-0",
+   "marca": "✔",
    "detalle": {
     "local": {
      "nombre": "FC Bayern München",
@@ -49012,15 +48994,15 @@
      "forma": "8 pts, 5:5 · 1.60 por partido",
      "goleadores": [
       {
-       "texto": "M. Olise 7 (23 %)",
+       "texto": "M. Olise 7 (21 %)",
        "baja": false
       },
       {
-       "texto": "H. Kane 4 (13 %)",
+       "texto": "Luis Díaz 5 (15 %)",
        "baja": false
       },
       {
-       "texto": "Luis Díaz 4 (13 %)",
+       "texto": "D. Upamecano 4 (12 %)",
        "baja": false
       }
      ],
@@ -49162,84 +49144,84 @@
       {
        "nombre": "M. Olise",
        "goles": 7,
-       "parte": 0.2258,
+       "parte": 0.2121,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "Luis Díaz",
+       "goles": 5,
+       "parte": 0.1515,
+       "recientes": 1,
+       "parte_reciente": 0.2
+      },
+      {
+       "nombre": "D. Upamecano",
+       "goles": 4,
+       "parte": 0.1212,
        "recientes": 1,
        "parte_reciente": 0.2
       },
       {
        "nombre": "H. Kane",
        "goles": 4,
-       "parte": 0.129,
-       "recientes": 0,
-       "parte_reciente": 0.0
-      },
-      {
-       "nombre": "Luis Díaz",
-       "goles": 4,
-       "parte": 0.129,
+       "parte": 0.1212,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "N. Brown",
        "goles": 3,
-       "parte": 0.0968,
+       "parte": 0.0909,
        "recientes": 2,
        "parte_reciente": 0.4
       },
       {
-       "nombre": "D. Upamecano",
-       "goles": 3,
-       "parte": 0.0968,
-       "recientes": 0,
-       "parte_reciente": 0.0
-      },
-      {
-       "nombre": "Lennart Karl",
-       "goles": 2,
-       "parte": 0.0645,
-       "recientes": 1,
-       "parte_reciente": 0.2
-      },
-      {
        "nombre": "Aleksandar Pavlovic",
        "goles": 2,
-       "parte": 0.0645,
+       "parte": 0.0606,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "I. Saibari",
        "goles": 2,
-       "parte": 0.0645,
+       "parte": 0.0606,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "Lennart Karl",
+       "goles": 2,
+       "parte": 0.0606,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "J. Kimmich",
        "goles": 1,
-       "parte": 0.0323,
-       "recientes": 1,
-       "parte_reciente": 0.2
+       "parte": 0.0303,
+       "recientes": 0,
+       "parte_reciente": 0.0
       },
       {
        "nombre": "J. Musiala",
        "goles": 1,
-       "parte": 0.0323,
+       "parte": 0.0303,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "K. Laimer",
        "goles": 1,
-       "parte": 0.0323,
+       "parte": 0.0303,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "S. Gnabry",
        "goles": 1,
-       "parte": 0.0323,
+       "parte": 0.0303,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -49434,7 +49416,7 @@
       "estado": "fuera",
       "desde": "",
       "duda": false,
-      "parte": 0.0323,
+      "parte": 0.0303,
       "goles": 1,
       "cuenta": true
      },
@@ -49454,7 +49436,7 @@
       "estado": "fuera",
       "desde": "4 Wochen",
       "duda": false,
-      "parte": 0.129,
+      "parte": 0.1212,
       "goles": 4,
       "cuenta": true
      },
@@ -49464,7 +49446,7 @@
       "estado": "fuera",
       "desde": "2 Wochen und 6 Tagen",
       "duda": false,
-      "parte": 0.0323,
+      "parte": 0.0303,
       "goles": 1,
       "cuenta": true
      },
@@ -49474,7 +49456,7 @@
       "estado": "fuera",
       "desde": "3 Wochen und 2 Tagen",
       "duda": false,
-      "parte": 0.0323,
+      "parte": 0.0303,
       "goles": 1,
       "cuenta": true
      },
@@ -49484,7 +49466,7 @@
       "estado": "duda",
       "desde": "1 Monat und 2 Wochen",
       "duda": true,
-      "parte": 0.0645,
+      "parte": 0.0606,
       "goles": 2,
       "cuenta": true
      },
@@ -49494,7 +49476,7 @@
       "estado": "duda",
       "desde": "Heute",
       "duda": true,
-      "parte": 0.0645,
+      "parte": 0.0606,
       "goles": 2,
       "cuenta": true
      }
@@ -62325,29 +62307,29 @@
  ],
  "aciertos": {
   "temporada": 2026,
-  "jornadas": 149,
+  "jornadas": 152,
   "resumenes": [
    {
     "etiqueta": "Todos los partidos",
-    "n": 1404,
+    "n": 1408,
     "favorito": {
-     "propuestos": 1404,
-     "acertados": 676,
-     "pct": 48.1
+     "propuestos": 1408,
+     "acertados": 679,
+     "pct": 48.2
     },
     "fijos": {
-     "propuestos": 65,
-     "acertados": 42,
-     "pct": 64.6
+     "propuestos": 66,
+     "acertados": 43,
+     "pct": 65.2
     },
     "dobles": {
-     "propuestos": 1039,
-     "acertados": 793,
-     "pct": 76.3
+     "propuestos": 1041,
+     "acertados": 795,
+     "pct": 76.4
     },
     "triples": {
-     "propuestos": 300,
-     "acertados": 300,
+     "propuestos": 301,
+     "acertados": 301,
      "pct": 100.0
     }
    },
@@ -62377,6 +62359,82 @@
    }
   ],
   "lineas": [
+   {
+    "liga": "BL1",
+    "jornada": 14,
+    "fecha": "vie 18/12",
+    "local": "FC Bayern München",
+    "visitante": "SV Werder Bremen",
+    "pct": [
+     62.9,
+     18.7,
+     18.4
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 77 / X 23",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "BL3",
+    "jornada": 18,
+    "fecha": "vie 18/12",
+    "local": "Viktoria Köln",
+    "visitante": "SV Waldhof Mannheim",
+    "pct": [
+     68.6,
+     15.0,
+     16.4
+    ],
+    "tipo": "fijo",
+    "propuesta": "📌 1",
+    "reparto": "100 %",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "BL2",
+    "jornada": 16,
+    "fecha": "vie 18/12",
+    "local": "Energie Cottbus",
+    "visitante": "Holstein Kiel",
+    "pct": [
+     38.3,
+     24.9,
+     36.8
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 12X",
+    "reparto": "1 38 / 2 37 / X 25",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true,
+    "n": null
+   },
+   {
+    "liga": "BL2",
+    "jornada": 16,
+    "fecha": "vie 18/12",
+    "local": "1. FC Nürnberg",
+    "visitante": "VfL Osnabrück",
+    "pct": [
+     58.5,
+     20.9,
+     20.5
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 74 / X 26",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": true,
+    "n": null
+   },
    {
     "liga": "SP1",
     "jornada": 20,
@@ -66098,82 +66156,6 @@
     "reparto": "1 75 / 2 25",
     "marcador": "2-1",
     "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "SP1",
-    "jornada": 18,
-    "fecha": "mié 02/12",
-    "local": "Sociedad",
-    "visitante": "Real Madrid",
-    "pct": [
-     27.0,
-     18.6,
-     54.4
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 67 / 1 33",
-    "marcador": "0-4",
-    "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "E0",
-    "jornada": 13,
-    "fecha": "mar 01/12",
-    "local": "Coventry",
-    "visitante": "Ipswich",
-    "pct": [
-     41.7,
-     23.2,
-     35.0
-    ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 42 / 2 35 / X 23",
-    "marcador": "2-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "SP1",
-    "jornada": 17,
-    "fecha": "lun 30/11",
-    "local": "Espanol",
-    "visitante": "Getafe",
-    "pct": [
-     52.8,
-     25.7,
-     21.5
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 1X",
-    "reparto": "1 67 / X 33",
-    "marcador": "0-0",
-    "signo": "X",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "I1",
-    "jornada": 13,
-    "fecha": "lun 30/11",
-    "local": "Cagliari",
-    "visitante": "Milan",
-    "pct": [
-     25.6,
-     21.9,
-     52.5
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 67 / 1 33",
-    "marcador": "0-1",
-    "signo": "2",
     "acierta": true,
     "n": null
    }
