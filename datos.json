@@ -1,7 +1,7 @@
 {
  "version": 6,
- "generado": "2026-12-18T18:49:59+00:00",
- "actualizado": "2026-12-18T18:49:31+00:00",
+ "generado": "2026-12-18T19:09:45+00:00",
+ "actualizado": "2026-12-18T19:09:28+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
  "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 16, Championship · jornada 24, LaLiga · jornada 20, Serie A · jornada 16, Eredivisie · jornada 18",
@@ -6822,9 +6822,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      58.8,
-      20.6,
-      20.6
+      59.8,
+      20.2,
+      20.0
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -6834,10 +6834,10 @@
       "X"
      ],
      "reparto": [
-      74,
-      26
+      75,
+      25
      ],
-     "reparto_texto": "1 74 / X 26",
+     "reparto_texto": "1 75 / X 25",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
@@ -6879,8 +6879,7 @@
         "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen und 6 Tagen)",
         "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 3 Wochen und 2 Tagen)",
         "Ismael Saibari (2 goles, 8 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 2 Wochen)",
-        "Aleksandar Pavlović (2 goles, 6 % de los goles; tocado, en duda, lleva Heute)",
-        "Michael Olise (7 goles, 23 % de los goles; Fußprellung, en duda)"
+        "Aleksandar Pavlović (2 goles, 6 % de los goles; tocado, en duda, lleva Heute)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -6937,9 +6936,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         63.8,
-         18.8,
-         17.4
+         65.3,
+         18.2,
+         16.5
         ]
        },
        {
@@ -6962,7 +6961,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.33,
+       "local": 2.41,
        "visitante": 1.14,
        "media": 1.51,
        "sin_bajas": [
@@ -7243,19 +7242,6 @@
          "desde_fecha": "2026-12-18",
          "partidos_sin": 0,
          "partidos_equipo": 13
-        },
-        {
-         "nombre": "Michael Olise",
-         "parte": 0.2258,
-         "goles": 7,
-         "duda": true,
-         "motivo": "Fußprellung",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 13
         }
        ],
        "visitante": [
@@ -7359,26 +7345,6 @@
         "duda": true,
         "parte": 0.0645,
         "goles": 2,
-        "cuenta": true
-       },
-       {
-        "nombre": "Jonas Urbig",
-        "motivo": "Schädelprellung",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Michael Olise",
-        "motivo": "Fußprellung",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.2258,
-        "goles": 7,
         "cuenta": true
        }
       ],
@@ -23399,9 +23365,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      58.8,
-      20.6,
-      20.6
+      59.7,
+      20.2,
+      20.0
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -23411,10 +23377,10 @@
       "X"
      ],
      "reparto": [
-      74,
-      26
+      75,
+      25
      ],
-     "reparto_texto": "1 74 / X 26",
+     "reparto_texto": "1 75 / X 25",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
@@ -23456,8 +23422,7 @@
         "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen und 6 Tagen)",
         "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 3 Wochen und 2 Tagen)",
         "Ismael Saibari (2 goles, 8 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 2 Wochen)",
-        "Aleksandar Pavlović (2 goles, 6 % de los goles; tocado, en duda, lleva Heute)",
-        "Michael Olise (7 goles, 23 % de los goles; Fußprellung, en duda)"
+        "Aleksandar Pavlović (2 goles, 6 % de los goles; tocado, en duda, lleva Heute)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -23514,9 +23479,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         63.8,
-         18.8,
-         17.4
+         65.3,
+         18.2,
+         16.5
         ]
        },
        {
@@ -23539,7 +23504,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.33,
+       "local": 2.41,
        "visitante": 1.14,
        "media": 1.51,
        "sin_bajas": [
@@ -23820,19 +23785,6 @@
          "desde_fecha": "2026-12-18",
          "partidos_sin": 0,
          "partidos_equipo": 13
-        },
-        {
-         "nombre": "Michael Olise",
-         "parte": 0.2258,
-         "goles": 7,
-         "duda": true,
-         "motivo": "Fußprellung",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 13
         }
        ],
        "visitante": [
@@ -23936,26 +23888,6 @@
         "duda": true,
         "parte": 0.0645,
         "goles": 2,
-        "cuenta": true
-       },
-       {
-        "nombre": "Jonas Urbig",
-        "motivo": "Schädelprellung",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Michael Olise",
-        "motivo": "Fußprellung",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.2258,
-        "goles": 7,
         "cuenta": true
        }
       ],
@@ -42232,7 +42164,7 @@
    }
   }
  },
- "lesionados_cuando": "2026-12-18T18:49:19+00:00",
+ "lesionados_cuando": "2026-12-18T19:09:16+00:00",
  "partidos": [
   {
    "n": 1,
@@ -49041,9 +48973,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    58.8,
-    20.6,
-    20.6
+    59.8,
+    20.2,
+    20.0
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -49053,10 +48985,10 @@
     "X"
    ],
    "reparto": [
-    74,
-    26
+    75,
+    25
    ],
-   "reparto_texto": "1 74 / X 26",
+   "reparto_texto": "1 75 / X 25",
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": true,
@@ -49098,8 +49030,7 @@
       "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen und 6 Tagen)",
       "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 3 Wochen und 2 Tagen)",
       "Ismael Saibari (2 goles, 8 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 2 Wochen)",
-      "Aleksandar Pavlović (2 goles, 6 % de los goles; tocado, en duda, lleva Heute)",
-      "Michael Olise (7 goles, 23 % de los goles; Fußprellung, en duda)"
+      "Aleksandar Pavlović (2 goles, 6 % de los goles; tocado, en duda, lleva Heute)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -49156,9 +49087,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       63.8,
-       18.8,
-       17.4
+       65.3,
+       18.2,
+       16.5
       ]
      },
      {
@@ -49181,7 +49112,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.33,
+     "local": 2.41,
      "visitante": 1.14,
      "media": 1.51,
      "sin_bajas": [
@@ -49462,19 +49393,6 @@
        "desde_fecha": "2026-12-18",
        "partidos_sin": 0,
        "partidos_equipo": 13
-      },
-      {
-       "nombre": "Michael Olise",
-       "parte": 0.2258,
-       "goles": 7,
-       "duda": true,
-       "motivo": "Fußprellung",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 13
       }
      ],
      "visitante": [
@@ -49578,26 +49496,6 @@
       "duda": true,
       "parte": 0.0645,
       "goles": 2,
-      "cuenta": true
-     },
-     {
-      "nombre": "Jonas Urbig",
-      "motivo": "Schädelprellung",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Michael Olise",
-      "motivo": "Fußprellung",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
-      "parte": 0.2258,
-      "goles": 7,
       "cuenta": true
      }
     ],
