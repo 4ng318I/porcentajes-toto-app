@@ -1,7 +1,7 @@
 {
  "version": 6,
- "generado": "2026-12-18T13:00:10+00:00",
- "actualizado": "2026-12-18T12:59:17+00:00",
+ "generado": "2026-12-18T13:44:34+00:00",
+ "actualizado": "2026-12-18T13:44:30+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
  "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 16",
@@ -28,9 +28,9 @@
      "del_boleto": false,
      "toto": true,
      "pct": [
-      46.4,
+      46.5,
       21.8,
-      31.8
+      31.7
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -81,6 +81,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -114,9 +115,11 @@
        ],
        "bajas": [
         "Felix Nmecha (7 goles, 33 % de los goles; sanción (amarillas))",
-        "Giannis Konstantelias (1 gol, 5 % de los goles; lesión, lleva 3 Monaten und 2 Wochen)"
+        "Giannis Konstantelias (1 gol, 5 % de los goles; lesión, lleva 3 Monaten und 2 Wochen)",
+        "D. Svensson (1 gol, 5 % de los goles; Prellung, en duda)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -133,9 +136,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         50.0,
+         50.2,
          22.6,
-         27.4
+         27.2
         ]
        },
        {
@@ -159,7 +162,7 @@
       ],
       "goles_esperados": {
        "local": 1.86,
-       "visitante": 1.33,
+       "visitante": 1.32,
        "media": 1.51,
        "sin_bajas": [
         1.86,
@@ -374,6 +377,19 @@
          "desde_fecha": "2026-09-05",
          "partidos_sin": 12,
          "partidos_equipo": 13
+        },
+        {
+         "nombre": "D. Svensson",
+         "parte": 0.0476,
+         "goles": 1,
+         "duda": true,
+         "motivo": "Prellung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
         }
        ]
       }
@@ -407,6 +423,16 @@
         "estado": "duda",
         "desde": "3 Monaten und 3 Tagen",
         "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "L. Zingerle",
+        "motivo": "Off the Roster",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -492,6 +518,26 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "D. Svensson",
+        "motivo": "Prellung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0476,
+        "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "E. dos Santos",
+        "motivo": "Erkrankung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ]
      }
@@ -508,9 +554,9 @@
      "del_boleto": false,
      "toto": true,
      "pct": [
-      61.2,
-      18.6,
-      20.2
+      59.5,
+      19.2,
+      21.3
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -520,10 +566,10 @@
       "2"
      ],
      "reparto": [
-      75,
-      25
+      74,
+      26
      ],
-     "reparto_texto": "1 75 / 2 25",
+     "reparto_texto": "1 74 / 2 26",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
@@ -548,7 +594,7 @@
        "goleadores": [
         {
          "texto": "P. Schick 13 (41 %)",
-         "baja": false
+         "baja": true
         },
         {
          "texto": "A. Moreira 3 (9 %)",
@@ -561,9 +607,11 @@
        ],
        "bajas": [
         "Facundo Medina (1 gol, 3 % de los goles; sanción (roja))",
-        "Robert Andrich (1 gol, 4 % de los goles; Muskelverletzung Wade, lleva 2 Wochen und 5 Tagen)"
+        "Robert Andrich (1 gol, 4 % de los goles; Muskelverletzung Wade, lleva 2 Wochen und 5 Tagen)",
+        "P. Schick (13 goles, 41 % de los goles; Oberschenkelverletzung (Beuger), en duda)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -597,6 +645,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -613,9 +662,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         67.6,
-         16.0,
-         16.4
+         64.7,
+         17.1,
+         18.2
         ]
        },
        {
@@ -638,7 +687,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.86,
+       "local": 2.68,
        "visitante": 1.4,
        "media": 1.51,
        "sin_bajas": [
@@ -853,6 +902,19 @@
          "desde_fecha": "2026-11-29",
          "partidos_sin": 3,
          "partidos_equipo": 13
+        },
+        {
+         "nombre": "P. Schick",
+         "parte": 0.4062,
+         "goles": 13,
+         "duda": true,
+         "motivo": "Oberschenkelverletzung (Beuger)",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
         }
        ],
        "visitante": []
@@ -865,8 +927,8 @@
         "1",
         "X"
        ],
-       "texto": "Favorito claro (61 %): mejor 1X que 12",
-       "ayuda": "El favorito tiene el 61 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
+       "texto": "Favorito claro (59 %): mejor 1X que 12",
+       "ayuda": "El favorito tiene el 59 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
       }
      ],
      "lesionados": {
@@ -889,6 +951,36 @@
         "duda": false,
         "parte": 0.0312,
         "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "K. Eichhorn",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Terrier",
+        "motivo": "Wieder fit, Kaderplatz offen",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "P. Schick",
+        "motivo": "Oberschenkelverletzung (Beuger)",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.4062,
+        "goles": 13,
         "cuenta": true
        }
       ],
@@ -971,6 +1063,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -1004,6 +1097,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "⚠ sede extrema: 6 partidos en fuera, 0 victorias",
        "cansancio": ""
       },
       "fuentes": [
@@ -1298,6 +1392,16 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "Banks",
+        "motivo": "Nach Knieverletzung wieder einsatzbereit",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -1399,6 +1503,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -1434,6 +1539,7 @@
         "Thijs Dallinga (2 goles, 20 % de los goles; lesión, lleva 2 Monaten und 2 Wochen)"
        ],
        "aviso": "",
+       "sede_extrema": "⚠ sede extrema: 6 partidos en fuera, 0 victorias",
        "cansancio": ""
       },
       "fuentes": [
@@ -1682,11 +1788,31 @@
         "cuenta": false
        },
        {
+        "nombre": "Dominik Kohr",
+        "motivo": "Grippaler Infekt",
+        "estado": "duda",
+        "desde": "Heute",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
         "nombre": "Kaishu Sano",
         "motivo": "tocado",
         "estado": "duda",
         "desde": "5 Tagen",
         "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Silas",
+        "motivo": "Trainingsrückstand",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -1762,6 +1888,26 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "I. Rondić",
+        "motivo": "Trainingsrückstand",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "T. Hubers",
+        "motivo": "Knieverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ]
      }
@@ -1778,9 +1924,9 @@
      "del_boleto": false,
      "toto": true,
      "pct": [
-      62.2,
-      17.5,
-      20.3
+      62.6,
+      17.4,
+      20.0
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -1790,10 +1936,10 @@
       "2"
      ],
      "reparto": [
-      75,
-      25
+      76,
+      24
      ],
-     "reparto_texto": "1 75 / 2 25",
+     "reparto_texto": "1 76 / 2 24",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
@@ -1831,6 +1977,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -1863,9 +2010,11 @@
         }
        ],
        "bajas": [
-        "Miro Muheim (3 goles, 30 % de los goles; entrenando aparte, en duda, lleva 3 Wochen und 5 Tagen)"
+        "Miro Muheim (3 goles, 30 % de los goles; entrenando aparte, en duda, lleva 3 Wochen und 5 Tagen)",
+        "Y. Poulsen (2 goles, 15 % de los goles; Nach Wadenverletzung im Aufbau, en duda)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -1882,9 +2031,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         70.2,
-         15.8,
-         14.0
+         70.7,
+         15.7,
+         13.6
         ]
        },
        {
@@ -1908,7 +2057,7 @@
       ],
       "goles_esperados": {
        "local": 2.75,
-       "visitante": 1.19,
+       "visitante": 1.16,
        "media": 1.51,
        "sin_bajas": [
         2.75,
@@ -2117,6 +2266,19 @@
          "desde_fecha": "2026-11-22",
          "partidos_sin": 4,
          "partidos_equipo": 13
+        },
+        {
+         "nombre": "Y. Poulsen",
+         "parte": 0.1538,
+         "goles": 2,
+         "duda": true,
+         "motivo": "Nach Wadenverletzung im Aufbau",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
         }
        ]
       }
@@ -2128,12 +2290,23 @@
         "1",
         "X"
        ],
-       "texto": "Favorito claro (62 %): mejor 1X que 12",
-       "ayuda": "El favorito tiene el 62 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
+       "texto": "Favorito claro (63 %): mejor 1X que 12",
+       "ayuda": "El favorito tiene el 63 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
       }
      ],
      "lesionados": {
-      "local": [],
+      "local": [
+       {
+        "nombre": "William Cole Campbell",
+        "motivo": "Sprunggelenk",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       }
+      ],
       "visitante": [
        {
         "nombre": "Warmed Omari",
@@ -2174,6 +2347,26 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "Y. Poulsen",
+        "motivo": "Nach Wadenverletzung im Aufbau",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.1538,
+        "goles": 2,
+        "cuenta": true
+       },
+       {
+        "nombre": "M. Adeline",
+        "motivo": "Belastungssteuerung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ]
      }
@@ -2190,9 +2383,9 @@
      "del_boleto": false,
      "toto": true,
      "pct": [
-      61.3,
-      19.1,
-      19.6
+      60.1,
+      19.6,
+      20.3
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -2202,10 +2395,10 @@
       "2"
      ],
      "reparto": [
-      76,
-      24
+      75,
+      25
      ],
-     "reparto_texto": "1 76 / 2 24",
+     "reparto_texto": "1 75 / 2 25",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
@@ -2242,9 +2435,11 @@
         }
        ],
        "bajas": [
-        "Derry Scherhant (2 goles, 10 % de los goles; lesión, lleva 2 Wochen und 2 Tagen)"
+        "Derry Scherhant (2 goles, 10 % de los goles; lesión, lleva 2 Wochen und 2 Tagen)",
+        "Igor Matanović (8 goles, 31 % de los goles; Schlag auf den Fuß, en duda)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": "🥵 Conference League hace 3 días"
       },
       "visitante": {
@@ -2280,6 +2475,7 @@
         "Julian Chabot (1 gol, 6 % de los goles; lesión, lleva 2 Wochen und 3 Tagen)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -2296,9 +2492,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         66.6,
-         18.1,
-         15.4
+         64.5,
+         19.0,
+         16.5
         ]
        },
        {
@@ -2321,7 +2517,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.38,
+       "local": 2.27,
        "visitante": 1.07,
        "media": 1.51,
        "sin_bajas": [
@@ -2530,6 +2726,19 @@
          "desde_fecha": "2026-12-02",
          "partidos_sin": 2,
          "partidos_equipo": 13
+        },
+        {
+         "nombre": "Igor Matanović",
+         "parte": 0.3077,
+         "goles": 8,
+         "duda": true,
+         "motivo": "Schlag auf den Fuß",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
         }
        ],
        "visitante": [
@@ -2556,8 +2765,8 @@
         "1",
         "X"
        ],
-       "texto": "Favorito claro (61 %): mejor 1X que 12",
-       "ayuda": "El favorito tiene el 61 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
+       "texto": "Favorito claro (60 %): mejor 1X que 12",
+       "ayuda": "El favorito tiene el 60 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
       }
      ],
      "lesionados": {
@@ -2580,6 +2789,16 @@
         "duda": false,
         "parte": 0.0769,
         "goles": 2,
+        "cuenta": true
+       },
+       {
+        "nombre": "Igor Matanović",
+        "motivo": "Schlag auf den Fuß",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.3077,
+        "goles": 8,
         "cuenta": true
        }
       ],
@@ -2607,6 +2826,46 @@
        {
         "nombre": "Justin Diehl",
         "motivo": "Nicht berücksichtigt",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "D. Seimen",
+        "motivo": "Muskelverletzung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "L. Stergiou",
+        "motivo": "Off the Roster",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "S. Drljaca",
+        "motivo": "Off the Roster",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "R. Hendriks",
+        "motivo": "Fußverletzung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -2682,6 +2941,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -2717,6 +2977,7 @@
         "Ozan Kabak (1 gol, 5 % de los goles; sanción (roja))"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -2999,10 +3260,10 @@
         "cuenta": false
        },
        {
-        "nombre": "Robert Skov",
+        "nombre": "Felix Uduokhai",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Monat und 2 Wochen",
+        "desde": "1 Monat und 3 Wochen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -3024,6 +3285,16 @@
         "estado": "duda",
         "desde": "1 Monat und 1 Tag",
         "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "R. Skov",
+        "motivo": "Verletzung (nicht näher bezeichnet)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -3160,6 +3431,7 @@
         "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 4 Wochen)"
        ],
        "aviso": "",
+       "sede_extrema": "⚠ sede extrema: 6 partidos en casa, 0 victorias",
        "cansancio": ""
       },
       "visitante": {
@@ -3193,6 +3465,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -3455,6 +3728,46 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "Vozar",
+        "motivo": "Wieder im Mannschaftstraining",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Wober",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Schallenberg",
+        "motivo": "Wieder im Mannschaftstraining",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Tanaka",
+        "motivo": "Nach Erkrankung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -3483,6 +3796,26 @@
         "motivo": "entrenando aparte",
         "estado": "duda",
         "desde": "1 Monat und 2 Wochen",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Leszczyński",
+        "motivo": "Nach Knieverletzung wieder im Mannschaftstraining",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Fleck",
+        "motivo": "Zuletzt nicht im Kader",
+        "estado": "duda",
+        "desde": "",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -3558,6 +3891,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -3591,6 +3925,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -3924,6 +4259,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -3957,6 +4293,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -4299,6 +4636,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -4332,6 +4670,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -4644,6 +4983,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -4677,6 +5017,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -4941,6 +5282,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -4961,6 +5303,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -5124,6 +5467,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -5157,6 +5501,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -5478,6 +5823,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -5511,6 +5857,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -5793,6 +6140,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -5826,6 +6174,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -6134,9 +6483,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      60.3,
-      20.0,
-      19.7
+      58.8,
+      20.6,
+      20.6
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -6146,10 +6495,10 @@
       "X"
      ],
      "reparto": [
-      75,
-      25
+      74,
+      26
      ],
-     "reparto_texto": "1 75 / X 25",
+     "reparto_texto": "1 74 / X 26",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
@@ -6190,9 +6539,12 @@
         "Harry Kane (4 goles, 14 % de los goles; lesión, lleva 4 Wochen)",
         "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen und 6 Tagen)",
         "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 3 Wochen und 2 Tagen)",
-        "Ismael Saibari (2 goles, 8 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 2 Wochen)"
+        "Ismael Saibari (2 goles, 8 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 2 Wochen)",
+        "Aleksandar Pavlović (2 goles, 6 % de los goles; Unbekannte Blessur, en duda, lleva Heute)",
+        "Michael Olise (7 goles, 23 % de los goles; Fußprellung, en duda)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -6229,6 +6581,7 @@
         "Mitchell Weiser (1 gol, 4 % de los goles; lesión, lleva 1 Woche und 6 Tagen)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -6245,9 +6598,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         66.2,
-         17.8,
-         16.0
+         63.8,
+         18.8,
+         17.4
         ]
        },
        {
@@ -6270,7 +6623,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.45,
+       "local": 2.33,
        "visitante": 1.14,
        "media": 1.51,
        "sin_bajas": [
@@ -6538,6 +6891,32 @@
          "desde_fecha": "2026-11-04",
          "partidos_sin": 5,
          "partidos_equipo": 13
+        },
+        {
+         "nombre": "Aleksandar Pavlović",
+         "parte": 0.0645,
+         "goles": 2,
+         "duda": true,
+         "motivo": "Unbekannte Blessur",
+         "desde": "Heute",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "2026-12-18",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
+        },
+        {
+         "nombre": "Michael Olise",
+         "parte": 0.2258,
+         "goles": 7,
+         "duda": true,
+         "motivo": "Fußprellung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
         }
        ],
        "visitante": [
@@ -6631,6 +7010,36 @@
         "duda": true,
         "parte": 0.0645,
         "goles": 2,
+        "cuenta": true
+       },
+       {
+        "nombre": "Aleksandar Pavlović",
+        "motivo": "Unbekannte Blessur",
+        "estado": "duda",
+        "desde": "Heute",
+        "duda": true,
+        "parte": 0.0645,
+        "goles": 2,
+        "cuenta": true
+       },
+       {
+        "nombre": "Jonas Urbig",
+        "motivo": "Schädelprellung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Michael Olise",
+        "motivo": "Fußprellung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.2258,
+        "goles": 7,
         "cuenta": true
        }
       ],
@@ -6803,6 +7212,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -6836,6 +7246,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -7172,6 +7583,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -7205,6 +7617,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -7557,6 +7970,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -7590,6 +8004,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
        "cansancio": ""
       },
       "fuentes": [
@@ -7902,6 +8317,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -7935,6 +8351,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -8222,6 +8639,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -8255,6 +8673,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -8612,6 +9031,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -8645,6 +9065,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -8988,6 +9409,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -9021,6 +9443,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -9307,6 +9730,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -9340,6 +9764,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -9673,6 +10098,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -9706,6 +10132,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -10039,6 +10466,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -10072,6 +10500,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -10412,6 +10841,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -10445,6 +10875,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
        "cansancio": ""
       },
       "fuentes": [
@@ -10760,6 +11191,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -10793,6 +11225,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -11113,6 +11546,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -11133,6 +11567,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -11283,6 +11718,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -11303,6 +11739,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -11453,6 +11890,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -11473,6 +11911,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -11623,6 +12062,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -11643,6 +12083,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -11803,6 +12244,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -11823,6 +12265,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -11975,6 +12418,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -11995,6 +12439,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -12147,6 +12592,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -12167,6 +12613,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -12317,6 +12764,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -12337,6 +12785,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -12489,6 +12938,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -12509,6 +12959,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -12659,6 +13110,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -12679,6 +13131,7 @@
        "goleadores": [],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -12852,6 +13305,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -12885,6 +13339,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -13206,6 +13661,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -13239,6 +13695,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -13521,6 +13978,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -13554,6 +14012,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -13862,9 +14321,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      60.3,
-      20.0,
-      19.7
+      58.8,
+      20.6,
+      20.6
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -13874,10 +14333,10 @@
       "X"
      ],
      "reparto": [
-      75,
-      25
+      74,
+      26
      ],
-     "reparto_texto": "1 75 / X 25",
+     "reparto_texto": "1 74 / X 26",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
@@ -13918,9 +14377,12 @@
         "Harry Kane (4 goles, 14 % de los goles; lesión, lleva 4 Wochen)",
         "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen und 6 Tagen)",
         "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 3 Wochen und 2 Tagen)",
-        "Ismael Saibari (2 goles, 8 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 2 Wochen)"
+        "Ismael Saibari (2 goles, 8 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 2 Wochen)",
+        "Aleksandar Pavlović (2 goles, 6 % de los goles; Unbekannte Blessur, en duda, lleva Heute)",
+        "Michael Olise (7 goles, 23 % de los goles; Fußprellung, en duda)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -13957,6 +14419,7 @@
         "Mitchell Weiser (1 gol, 4 % de los goles; lesión, lleva 1 Woche und 6 Tagen)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -13973,9 +14436,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         66.2,
-         17.8,
-         16.0
+         63.8,
+         18.8,
+         17.4
         ]
        },
        {
@@ -13998,7 +14461,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.45,
+       "local": 2.33,
        "visitante": 1.14,
        "media": 1.51,
        "sin_bajas": [
@@ -14266,6 +14729,32 @@
          "desde_fecha": "2026-11-04",
          "partidos_sin": 5,
          "partidos_equipo": 13
+        },
+        {
+         "nombre": "Aleksandar Pavlović",
+         "parte": 0.0645,
+         "goles": 2,
+         "duda": true,
+         "motivo": "Unbekannte Blessur",
+         "desde": "Heute",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "2026-12-18",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
+        },
+        {
+         "nombre": "Michael Olise",
+         "parte": 0.2258,
+         "goles": 7,
+         "duda": true,
+         "motivo": "Fußprellung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
         }
        ],
        "visitante": [
@@ -14359,6 +14848,36 @@
         "duda": true,
         "parte": 0.0645,
         "goles": 2,
+        "cuenta": true
+       },
+       {
+        "nombre": "Aleksandar Pavlović",
+        "motivo": "Unbekannte Blessur",
+        "estado": "duda",
+        "desde": "Heute",
+        "duda": true,
+        "parte": 0.0645,
+        "goles": 2,
+        "cuenta": true
+       },
+       {
+        "nombre": "Jonas Urbig",
+        "motivo": "Schädelprellung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Michael Olise",
+        "motivo": "Fußprellung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.2258,
+        "goles": 7,
         "cuenta": true
        }
       ],
@@ -14531,6 +15050,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -14564,6 +15084,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -14900,6 +15421,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -14933,6 +15455,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -15285,6 +15808,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -15318,6 +15842,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
        "cansancio": ""
       },
       "fuentes": [
@@ -15630,6 +16155,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -15663,6 +16189,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -15950,6 +16477,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -15983,6 +16511,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -16340,6 +16869,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -16373,6 +16903,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -16716,6 +17247,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -16749,6 +17281,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -17035,6 +17568,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -17068,6 +17602,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -17348,9 +17883,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      62.2,
-      17.5,
-      20.3
+      62.6,
+      17.4,
+      20.0
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -17360,10 +17895,10 @@
       "2"
      ],
      "reparto": [
-      75,
-      25
+      76,
+      24
      ],
-     "reparto_texto": "1 75 / 2 25",
+     "reparto_texto": "1 76 / 2 24",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
@@ -17401,6 +17936,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -17433,9 +17969,11 @@
         }
        ],
        "bajas": [
-        "Miro Muheim (3 goles, 30 % de los goles; entrenando aparte, en duda, lleva 3 Wochen und 5 Tagen)"
+        "Miro Muheim (3 goles, 30 % de los goles; entrenando aparte, en duda, lleva 3 Wochen und 5 Tagen)",
+        "Y. Poulsen (2 goles, 15 % de los goles; Nach Wadenverletzung im Aufbau, en duda)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -17452,9 +17990,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         70.2,
-         15.8,
-         14.0
+         70.7,
+         15.7,
+         13.6
         ]
        },
        {
@@ -17478,7 +18016,7 @@
       ],
       "goles_esperados": {
        "local": 2.75,
-       "visitante": 1.19,
+       "visitante": 1.16,
        "media": 1.51,
        "sin_bajas": [
         2.75,
@@ -17687,6 +18225,19 @@
          "desde_fecha": "2026-11-22",
          "partidos_sin": 4,
          "partidos_equipo": 13
+        },
+        {
+         "nombre": "Y. Poulsen",
+         "parte": 0.1538,
+         "goles": 2,
+         "duda": true,
+         "motivo": "Nach Wadenverletzung im Aufbau",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
         }
        ]
       }
@@ -17698,12 +18249,23 @@
         "1",
         "X"
        ],
-       "texto": "Favorito claro (62 %): mejor 1X que 12",
-       "ayuda": "El favorito tiene el 62 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
+       "texto": "Favorito claro (63 %): mejor 1X que 12",
+       "ayuda": "El favorito tiene el 63 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
       }
      ],
      "lesionados": {
-      "local": [],
+      "local": [
+       {
+        "nombre": "William Cole Campbell",
+        "motivo": "Sprunggelenk",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       }
+      ],
       "visitante": [
        {
         "nombre": "Warmed Omari",
@@ -17744,6 +18306,26 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "Y. Poulsen",
+        "motivo": "Nach Wadenverletzung im Aufbau",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.1538,
+        "goles": 2,
+        "cuenta": true
+       },
+       {
+        "nombre": "M. Adeline",
+        "motivo": "Belastungssteuerung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ]
      }
@@ -17760,9 +18342,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      61.2,
-      18.6,
-      20.2
+      59.5,
+      19.2,
+      21.3
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -17772,10 +18354,10 @@
       "2"
      ],
      "reparto": [
-      75,
-      25
+      74,
+      26
      ],
-     "reparto_texto": "1 75 / 2 25",
+     "reparto_texto": "1 74 / 2 26",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
@@ -17800,7 +18382,7 @@
        "goleadores": [
         {
          "texto": "P. Schick 13 (41 %)",
-         "baja": false
+         "baja": true
         },
         {
          "texto": "A. Moreira 3 (9 %)",
@@ -17813,9 +18395,11 @@
        ],
        "bajas": [
         "Facundo Medina (1 gol, 3 % de los goles; sanción (roja))",
-        "Robert Andrich (1 gol, 4 % de los goles; Muskelverletzung Wade, lleva 2 Wochen und 5 Tagen)"
+        "Robert Andrich (1 gol, 4 % de los goles; Muskelverletzung Wade, lleva 2 Wochen und 5 Tagen)",
+        "P. Schick (13 goles, 41 % de los goles; Oberschenkelverletzung (Beuger), en duda)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -17849,6 +18433,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -17865,9 +18450,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         67.6,
-         16.0,
-         16.4
+         64.7,
+         17.1,
+         18.2
         ]
        },
        {
@@ -17890,7 +18475,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.86,
+       "local": 2.68,
        "visitante": 1.4,
        "media": 1.51,
        "sin_bajas": [
@@ -18105,6 +18690,19 @@
          "desde_fecha": "2026-11-29",
          "partidos_sin": 3,
          "partidos_equipo": 13
+        },
+        {
+         "nombre": "P. Schick",
+         "parte": 0.4062,
+         "goles": 13,
+         "duda": true,
+         "motivo": "Oberschenkelverletzung (Beuger)",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
         }
        ],
        "visitante": []
@@ -18117,8 +18715,8 @@
         "1",
         "X"
        ],
-       "texto": "Favorito claro (61 %): mejor 1X que 12",
-       "ayuda": "El favorito tiene el 61 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
+       "texto": "Favorito claro (59 %): mejor 1X que 12",
+       "ayuda": "El favorito tiene el 59 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
       }
      ],
      "lesionados": {
@@ -18141,6 +18739,36 @@
         "duda": false,
         "parte": 0.0312,
         "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "K. Eichhorn",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Terrier",
+        "motivo": "Wieder fit, Kaderplatz offen",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "P. Schick",
+        "motivo": "Oberschenkelverletzung (Beuger)",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.4062,
+        "goles": 13,
         "cuenta": true
        }
       ],
@@ -18223,6 +18851,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -18256,6 +18885,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "⚠ sede extrema: 6 partidos en fuera, 0 victorias",
        "cansancio": ""
       },
       "fuentes": [
@@ -18550,6 +19180,16 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "Banks",
+        "motivo": "Nach Knieverletzung wieder einsatzbereit",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -18651,6 +19291,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -18686,6 +19327,7 @@
         "Thijs Dallinga (2 goles, 20 % de los goles; lesión, lleva 2 Monaten und 2 Wochen)"
        ],
        "aviso": "",
+       "sede_extrema": "⚠ sede extrema: 6 partidos en fuera, 0 victorias",
        "cansancio": ""
       },
       "fuentes": [
@@ -18934,11 +19576,31 @@
         "cuenta": false
        },
        {
+        "nombre": "Dominik Kohr",
+        "motivo": "Grippaler Infekt",
+        "estado": "duda",
+        "desde": "Heute",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
         "nombre": "Kaishu Sano",
         "motivo": "tocado",
         "estado": "duda",
         "desde": "5 Tagen",
         "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Silas",
+        "motivo": "Trainingsrückstand",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -19014,6 +19676,26 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "I. Rondić",
+        "motivo": "Trainingsrückstand",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "T. Hubers",
+        "motivo": "Knieverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ]
      }
@@ -19083,6 +19765,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -19116,6 +19799,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -19396,9 +20080,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      46.4,
+      46.5,
       21.8,
-      31.8
+      31.7
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -19449,6 +20133,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -19482,9 +20167,11 @@
        ],
        "bajas": [
         "Felix Nmecha (7 goles, 33 % de los goles; sanción (amarillas))",
-        "Giannis Konstantelias (1 gol, 5 % de los goles; lesión, lleva 3 Monaten und 2 Wochen)"
+        "Giannis Konstantelias (1 gol, 5 % de los goles; lesión, lleva 3 Monaten und 2 Wochen)",
+        "D. Svensson (1 gol, 5 % de los goles; Prellung, en duda)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -19501,9 +20188,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         50.0,
+         50.2,
          22.6,
-         27.4
+         27.2
         ]
        },
        {
@@ -19527,7 +20214,7 @@
       ],
       "goles_esperados": {
        "local": 1.86,
-       "visitante": 1.33,
+       "visitante": 1.32,
        "media": 1.51,
        "sin_bajas": [
         1.86,
@@ -19742,6 +20429,19 @@
          "desde_fecha": "2026-09-05",
          "partidos_sin": 12,
          "partidos_equipo": 13
+        },
+        {
+         "nombre": "D. Svensson",
+         "parte": 0.0476,
+         "goles": 1,
+         "duda": true,
+         "motivo": "Prellung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
         }
        ]
       }
@@ -19775,6 +20475,16 @@
         "estado": "duda",
         "desde": "3 Monaten und 3 Tagen",
         "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "L. Zingerle",
+        "motivo": "Off the Roster",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -19860,6 +20570,26 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "D. Svensson",
+        "motivo": "Prellung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0476,
+        "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "E. dos Santos",
+        "motivo": "Erkrankung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ]
      }
@@ -19931,6 +20661,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -19964,6 +20695,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -20297,6 +21029,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -20330,6 +21063,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -20670,6 +21404,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -20703,6 +21438,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -20980,6 +21716,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -21013,6 +21750,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -21355,6 +22093,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -21388,6 +22127,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -21647,9 +22387,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      61.3,
-      19.1,
-      19.6
+      60.1,
+      19.6,
+      20.3
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -21659,10 +22399,10 @@
       "2"
      ],
      "reparto": [
-      76,
-      24
+      75,
+      25
      ],
-     "reparto_texto": "1 76 / 2 24",
+     "reparto_texto": "1 75 / 2 25",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": true,
@@ -21699,9 +22439,11 @@
         }
        ],
        "bajas": [
-        "Derry Scherhant (2 goles, 10 % de los goles; lesión, lleva 2 Wochen und 2 Tagen)"
+        "Derry Scherhant (2 goles, 10 % de los goles; lesión, lleva 2 Wochen und 2 Tagen)",
+        "Igor Matanović (8 goles, 31 % de los goles; Schlag auf den Fuß, en duda)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": "🥵 Conference League hace 3 días"
       },
       "visitante": {
@@ -21737,6 +22479,7 @@
         "Julian Chabot (1 gol, 6 % de los goles; lesión, lleva 2 Wochen und 3 Tagen)"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -21753,9 +22496,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         66.6,
-         18.1,
-         15.4
+         64.5,
+         19.0,
+         16.5
         ]
        },
        {
@@ -21778,7 +22521,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.38,
+       "local": 2.27,
        "visitante": 1.07,
        "media": 1.51,
        "sin_bajas": [
@@ -21987,6 +22730,19 @@
          "desde_fecha": "2026-12-02",
          "partidos_sin": 2,
          "partidos_equipo": 13
+        },
+        {
+         "nombre": "Igor Matanović",
+         "parte": 0.3077,
+         "goles": 8,
+         "duda": true,
+         "motivo": "Schlag auf den Fuß",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
         }
        ],
        "visitante": [
@@ -22013,8 +22769,8 @@
         "1",
         "X"
        ],
-       "texto": "Favorito claro (61 %): mejor 1X que 12",
-       "ayuda": "El favorito tiene el 61 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
+       "texto": "Favorito claro (60 %): mejor 1X que 12",
+       "ayuda": "El favorito tiene el 60 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
       }
      ],
      "lesionados": {
@@ -22037,6 +22793,16 @@
         "duda": false,
         "parte": 0.0769,
         "goles": 2,
+        "cuenta": true
+       },
+       {
+        "nombre": "Igor Matanović",
+        "motivo": "Schlag auf den Fuß",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.3077,
+        "goles": 8,
         "cuenta": true
        }
       ],
@@ -22064,6 +22830,46 @@
        {
         "nombre": "Justin Diehl",
         "motivo": "Nicht berücksichtigt",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "D. Seimen",
+        "motivo": "Muskelverletzung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "L. Stergiou",
+        "motivo": "Off the Roster",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "S. Drljaca",
+        "motivo": "Off the Roster",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "R. Hendriks",
+        "motivo": "Fußverletzung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -22139,6 +22945,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -22172,6 +22979,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
        "cansancio": ""
       },
       "fuentes": [
@@ -22487,6 +23295,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -22522,6 +23331,7 @@
         "Ozan Kabak (1 gol, 5 % de los goles; sanción (roja))"
        ],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -22804,10 +23614,10 @@
         "cuenta": false
        },
        {
-        "nombre": "Robert Skov",
+        "nombre": "Felix Uduokhai",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Monat und 2 Wochen",
+        "desde": "1 Monat und 3 Wochen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -22829,6 +23639,16 @@
         "estado": "duda",
         "desde": "1 Monat und 1 Tag",
         "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "R. Skov",
+        "motivo": "Verletzung (nicht näher bezeichnet)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -22963,6 +23783,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "visitante": {
@@ -22996,6 +23817,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -23317,6 +24139,7 @@
         "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 4 Wochen)"
        ],
        "aviso": "",
+       "sede_extrema": "⚠ sede extrema: 6 partidos en casa, 0 victorias",
        "cansancio": ""
       },
       "visitante": {
@@ -23350,6 +24173,7 @@
        ],
        "bajas": [],
        "aviso": "",
+       "sede_extrema": "",
        "cansancio": ""
       },
       "fuentes": [
@@ -23612,6 +24436,46 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "Vozar",
+        "motivo": "Wieder im Mannschaftstraining",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Wober",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Schallenberg",
+        "motivo": "Wieder im Mannschaftstraining",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Tanaka",
+        "motivo": "Nach Erkrankung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -23640,6 +24504,26 @@
         "motivo": "entrenando aparte",
         "estado": "duda",
         "desde": "1 Monat und 2 Wochen",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Leszczyński",
+        "motivo": "Nach Knieverletzung wieder im Mannschaftstraining",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Fleck",
+        "motivo": "Zuletzt nicht im Kader",
+        "estado": "duda",
+        "desde": "",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -23727,7 +24611,7 @@
    }
   }
  },
- "lesionados_cuando": "2026-12-18T12:59:09+00:00",
+ "lesionados_cuando": "2026-12-18T13:44:24+00:00",
  "partidos": [
   {
    "n": 1,
@@ -23741,9 +24625,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    46.4,
+    46.5,
     21.8,
-    31.8
+    31.7
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -23794,6 +24678,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -23827,9 +24712,11 @@
      ],
      "bajas": [
       "Felix Nmecha (7 goles, 33 % de los goles; sanción (amarillas))",
-      "Giannis Konstantelias (1 gol, 5 % de los goles; lesión, lleva 3 Monaten und 2 Wochen)"
+      "Giannis Konstantelias (1 gol, 5 % de los goles; lesión, lleva 3 Monaten und 2 Wochen)",
+      "D. Svensson (1 gol, 5 % de los goles; Prellung, en duda)"
      ],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -23846,9 +24733,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       50.0,
+       50.2,
        22.6,
-       27.4
+       27.2
       ]
      },
      {
@@ -23872,7 +24759,7 @@
     ],
     "goles_esperados": {
      "local": 1.86,
-     "visitante": 1.33,
+     "visitante": 1.32,
      "media": 1.51,
      "sin_bajas": [
       1.86,
@@ -24087,6 +24974,19 @@
        "desde_fecha": "2026-09-05",
        "partidos_sin": 12,
        "partidos_equipo": 13
+      },
+      {
+       "nombre": "D. Svensson",
+       "parte": 0.0476,
+       "goles": 1,
+       "duda": true,
+       "motivo": "Prellung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 13
       }
      ]
     }
@@ -24120,6 +25020,16 @@
       "estado": "duda",
       "desde": "3 Monaten und 3 Tagen",
       "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "L. Zingerle",
+      "motivo": "Off the Roster",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
@@ -24205,6 +25115,26 @@
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
+     },
+     {
+      "nombre": "D. Svensson",
+      "motivo": "Prellung",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0476,
+      "goles": 1,
+      "cuenta": true
+     },
+     {
+      "nombre": "E. dos Santos",
+      "motivo": "Erkrankung",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
      }
     ]
    }
@@ -24221,9 +25151,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    61.2,
-    18.6,
-    20.2
+    59.5,
+    19.2,
+    21.3
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -24233,10 +25163,10 @@
     "2"
    ],
    "reparto": [
-    75,
-    25
+    74,
+    26
    ],
-   "reparto_texto": "1 75 / 2 25",
+   "reparto_texto": "1 74 / 2 26",
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": true,
@@ -24261,7 +25191,7 @@
      "goleadores": [
       {
        "texto": "P. Schick 13 (41 %)",
-       "baja": false
+       "baja": true
       },
       {
        "texto": "A. Moreira 3 (9 %)",
@@ -24274,9 +25204,11 @@
      ],
      "bajas": [
       "Facundo Medina (1 gol, 3 % de los goles; sanción (roja))",
-      "Robert Andrich (1 gol, 4 % de los goles; Muskelverletzung Wade, lleva 2 Wochen und 5 Tagen)"
+      "Robert Andrich (1 gol, 4 % de los goles; Muskelverletzung Wade, lleva 2 Wochen und 5 Tagen)",
+      "P. Schick (13 goles, 41 % de los goles; Oberschenkelverletzung (Beuger), en duda)"
      ],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -24310,6 +25242,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -24326,9 +25259,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       67.6,
-       16.0,
-       16.4
+       64.7,
+       17.1,
+       18.2
       ]
      },
      {
@@ -24351,7 +25284,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.86,
+     "local": 2.68,
      "visitante": 1.4,
      "media": 1.51,
      "sin_bajas": [
@@ -24566,6 +25499,19 @@
        "desde_fecha": "2026-11-29",
        "partidos_sin": 3,
        "partidos_equipo": 13
+      },
+      {
+       "nombre": "P. Schick",
+       "parte": 0.4062,
+       "goles": 13,
+       "duda": true,
+       "motivo": "Oberschenkelverletzung (Beuger)",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 13
       }
      ],
      "visitante": []
@@ -24578,8 +25524,8 @@
       "1",
       "X"
      ],
-     "texto": "Favorito claro (61 %): mejor 1X que 12",
-     "ayuda": "El favorito tiene el 61 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
+     "texto": "Favorito claro (59 %): mejor 1X que 12",
+     "ayuda": "El favorito tiene el 59 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
     }
    ],
    "lesionados": {
@@ -24602,6 +25548,36 @@
       "duda": false,
       "parte": 0.0312,
       "goles": 1,
+      "cuenta": true
+     },
+     {
+      "nombre": "K. Eichhorn",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "M. Terrier",
+      "motivo": "Wieder fit, Kaderplatz offen",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "P. Schick",
+      "motivo": "Oberschenkelverletzung (Beuger)",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.4062,
+      "goles": 13,
       "cuenta": true
      }
     ],
@@ -24684,6 +25660,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -24717,6 +25694,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "⚠ sede extrema: 6 partidos en fuera, 0 victorias",
      "cansancio": ""
     },
     "fuentes": [
@@ -25011,6 +25989,16 @@
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
+     },
+     {
+      "nombre": "Banks",
+      "motivo": "Nach Knieverletzung wieder einsatzbereit",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
      }
     ],
     "visitante": [
@@ -25112,6 +26100,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -25147,6 +26136,7 @@
       "Thijs Dallinga (2 goles, 20 % de los goles; lesión, lleva 2 Monaten und 2 Wochen)"
      ],
      "aviso": "",
+     "sede_extrema": "⚠ sede extrema: 6 partidos en fuera, 0 victorias",
      "cansancio": ""
     },
     "fuentes": [
@@ -25395,11 +26385,31 @@
       "cuenta": false
      },
      {
+      "nombre": "Dominik Kohr",
+      "motivo": "Grippaler Infekt",
+      "estado": "duda",
+      "desde": "Heute",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
       "nombre": "Kaishu Sano",
       "motivo": "tocado",
       "estado": "duda",
       "desde": "5 Tagen",
       "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Silas",
+      "motivo": "Trainingsrückstand",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
@@ -25475,6 +26485,26 @@
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
+     },
+     {
+      "nombre": "I. Rondić",
+      "motivo": "Trainingsrückstand",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "T. Hubers",
+      "motivo": "Knieverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
      }
     ]
    }
@@ -25491,9 +26521,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    62.2,
-    17.5,
-    20.3
+    62.6,
+    17.4,
+    20.0
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -25503,10 +26533,10 @@
     "2"
    ],
    "reparto": [
-    75,
-    25
+    76,
+    24
    ],
-   "reparto_texto": "1 75 / 2 25",
+   "reparto_texto": "1 76 / 2 24",
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": true,
@@ -25544,6 +26574,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -25576,9 +26607,11 @@
       }
      ],
      "bajas": [
-      "Miro Muheim (3 goles, 30 % de los goles; entrenando aparte, en duda, lleva 3 Wochen und 5 Tagen)"
+      "Miro Muheim (3 goles, 30 % de los goles; entrenando aparte, en duda, lleva 3 Wochen und 5 Tagen)",
+      "Y. Poulsen (2 goles, 15 % de los goles; Nach Wadenverletzung im Aufbau, en duda)"
      ],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -25595,9 +26628,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       70.2,
-       15.8,
-       14.0
+       70.7,
+       15.7,
+       13.6
       ]
      },
      {
@@ -25621,7 +26654,7 @@
     ],
     "goles_esperados": {
      "local": 2.75,
-     "visitante": 1.19,
+     "visitante": 1.16,
      "media": 1.51,
      "sin_bajas": [
       2.75,
@@ -25830,6 +26863,19 @@
        "desde_fecha": "2026-11-22",
        "partidos_sin": 4,
        "partidos_equipo": 13
+      },
+      {
+       "nombre": "Y. Poulsen",
+       "parte": 0.1538,
+       "goles": 2,
+       "duda": true,
+       "motivo": "Nach Wadenverletzung im Aufbau",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 13
       }
      ]
     }
@@ -25841,12 +26887,23 @@
       "1",
       "X"
      ],
-     "texto": "Favorito claro (62 %): mejor 1X que 12",
-     "ayuda": "El favorito tiene el 62 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
+     "texto": "Favorito claro (63 %): mejor 1X que 12",
+     "ayuda": "El favorito tiene el 63 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
     }
    ],
    "lesionados": {
-    "local": [],
+    "local": [
+     {
+      "nombre": "William Cole Campbell",
+      "motivo": "Sprunggelenk",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     }
+    ],
     "visitante": [
      {
       "nombre": "Warmed Omari",
@@ -25887,6 +26944,26 @@
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
+     },
+     {
+      "nombre": "Y. Poulsen",
+      "motivo": "Nach Wadenverletzung im Aufbau",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.1538,
+      "goles": 2,
+      "cuenta": true
+     },
+     {
+      "nombre": "M. Adeline",
+      "motivo": "Belastungssteuerung",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
      }
     ]
    }
@@ -25903,9 +26980,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    61.3,
-    19.1,
-    19.6
+    60.1,
+    19.6,
+    20.3
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -25915,10 +26992,10 @@
     "2"
    ],
    "reparto": [
-    76,
-    24
+    75,
+    25
    ],
-   "reparto_texto": "1 76 / 2 24",
+   "reparto_texto": "1 75 / 2 25",
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": true,
@@ -25955,9 +27032,11 @@
       }
      ],
      "bajas": [
-      "Derry Scherhant (2 goles, 10 % de los goles; lesión, lleva 2 Wochen und 2 Tagen)"
+      "Derry Scherhant (2 goles, 10 % de los goles; lesión, lleva 2 Wochen und 2 Tagen)",
+      "Igor Matanović (8 goles, 31 % de los goles; Schlag auf den Fuß, en duda)"
      ],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": "🥵 Conference League hace 3 días"
     },
     "visitante": {
@@ -25993,6 +27072,7 @@
       "Julian Chabot (1 gol, 6 % de los goles; lesión, lleva 2 Wochen und 3 Tagen)"
      ],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -26009,9 +27089,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       66.6,
-       18.1,
-       15.4
+       64.5,
+       19.0,
+       16.5
       ]
      },
      {
@@ -26034,7 +27114,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.38,
+     "local": 2.27,
      "visitante": 1.07,
      "media": 1.51,
      "sin_bajas": [
@@ -26243,6 +27323,19 @@
        "desde_fecha": "2026-12-02",
        "partidos_sin": 2,
        "partidos_equipo": 13
+      },
+      {
+       "nombre": "Igor Matanović",
+       "parte": 0.3077,
+       "goles": 8,
+       "duda": true,
+       "motivo": "Schlag auf den Fuß",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 13
       }
      ],
      "visitante": [
@@ -26269,8 +27362,8 @@
       "1",
       "X"
      ],
-     "texto": "Favorito claro (61 %): mejor 1X que 12",
-     "ayuda": "El favorito tiene el 61 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
+     "texto": "Favorito claro (60 %): mejor 1X que 12",
+     "ayuda": "El favorito tiene el 60 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
     }
    ],
    "lesionados": {
@@ -26293,6 +27386,16 @@
       "duda": false,
       "parte": 0.0769,
       "goles": 2,
+      "cuenta": true
+     },
+     {
+      "nombre": "Igor Matanović",
+      "motivo": "Schlag auf den Fuß",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.3077,
+      "goles": 8,
       "cuenta": true
      }
     ],
@@ -26320,6 +27423,46 @@
      {
       "nombre": "Justin Diehl",
       "motivo": "Nicht berücksichtigt",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "D. Seimen",
+      "motivo": "Muskelverletzung",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "L. Stergiou",
+      "motivo": "Off the Roster",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "S. Drljaca",
+      "motivo": "Off the Roster",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "R. Hendriks",
+      "motivo": "Fußverletzung",
       "estado": "fuera",
       "desde": "",
       "duda": false,
@@ -26395,6 +27538,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -26430,6 +27574,7 @@
       "Ozan Kabak (1 gol, 5 % de los goles; sanción (roja))"
      ],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -26712,10 +27857,10 @@
       "cuenta": false
      },
      {
-      "nombre": "Robert Skov",
+      "nombre": "Felix Uduokhai",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Monat und 2 Wochen",
+      "desde": "1 Monat und 3 Wochen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -26737,6 +27882,16 @@
       "estado": "duda",
       "desde": "1 Monat und 1 Tag",
       "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "R. Skov",
+      "motivo": "Verletzung (nicht näher bezeichnet)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
@@ -26873,6 +28028,7 @@
       "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 4 Wochen)"
      ],
      "aviso": "",
+     "sede_extrema": "⚠ sede extrema: 6 partidos en casa, 0 victorias",
      "cansancio": ""
     },
     "visitante": {
@@ -26906,6 +28062,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -27168,6 +28325,46 @@
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
+     },
+     {
+      "nombre": "Vozar",
+      "motivo": "Wieder im Mannschaftstraining",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "M. Wober",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Schallenberg",
+      "motivo": "Wieder im Mannschaftstraining",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Tanaka",
+      "motivo": "Nach Erkrankung",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
      }
     ],
     "visitante": [
@@ -27196,6 +28393,26 @@
       "motivo": "entrenando aparte",
       "estado": "duda",
       "desde": "1 Monat und 2 Wochen",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Leszczyński",
+      "motivo": "Nach Knieverletzung wieder im Mannschaftstraining",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Fleck",
+      "motivo": "Zuletzt nicht im Kader",
+      "estado": "duda",
+      "desde": "",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -27271,6 +28488,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -27304,6 +28522,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -27637,6 +28856,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -27670,6 +28890,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -28012,6 +29233,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -28045,6 +29267,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -28357,6 +29580,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -28390,6 +29614,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -28654,6 +29879,7 @@
      "goleadores": [],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -28674,6 +29900,7 @@
      "goleadores": [],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -28837,6 +30064,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -28870,6 +30098,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -29191,6 +30420,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -29224,6 +30454,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -29506,6 +30737,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -29539,6 +30771,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -29847,9 +31080,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    60.3,
-    20.0,
-    19.7
+    58.8,
+    20.6,
+    20.6
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -29859,10 +31092,10 @@
     "X"
    ],
    "reparto": [
-    75,
-    25
+    74,
+    26
    ],
-   "reparto_texto": "1 75 / X 25",
+   "reparto_texto": "1 74 / X 26",
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": true,
@@ -29903,9 +31136,12 @@
       "Harry Kane (4 goles, 14 % de los goles; lesión, lleva 4 Wochen)",
       "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 2 Wochen und 6 Tagen)",
       "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 3 Wochen und 2 Tagen)",
-      "Ismael Saibari (2 goles, 8 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 2 Wochen)"
+      "Ismael Saibari (2 goles, 8 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 2 Wochen)",
+      "Aleksandar Pavlović (2 goles, 6 % de los goles; Unbekannte Blessur, en duda, lleva Heute)",
+      "Michael Olise (7 goles, 23 % de los goles; Fußprellung, en duda)"
      ],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -29942,6 +31178,7 @@
       "Mitchell Weiser (1 gol, 4 % de los goles; lesión, lleva 1 Woche und 6 Tagen)"
      ],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -29958,9 +31195,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       66.2,
-       17.8,
-       16.0
+       63.8,
+       18.8,
+       17.4
       ]
      },
      {
@@ -29983,7 +31220,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.45,
+     "local": 2.33,
      "visitante": 1.14,
      "media": 1.51,
      "sin_bajas": [
@@ -30251,6 +31488,32 @@
        "desde_fecha": "2026-11-04",
        "partidos_sin": 5,
        "partidos_equipo": 13
+      },
+      {
+       "nombre": "Aleksandar Pavlović",
+       "parte": 0.0645,
+       "goles": 2,
+       "duda": true,
+       "motivo": "Unbekannte Blessur",
+       "desde": "Heute",
+       "fuente": "web",
+       "a_mano": false,
+       "desde_fecha": "2026-12-18",
+       "partidos_sin": 0,
+       "partidos_equipo": 13
+      },
+      {
+       "nombre": "Michael Olise",
+       "parte": 0.2258,
+       "goles": 7,
+       "duda": true,
+       "motivo": "Fußprellung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 13
       }
      ],
      "visitante": [
@@ -30344,6 +31607,36 @@
       "duda": true,
       "parte": 0.0645,
       "goles": 2,
+      "cuenta": true
+     },
+     {
+      "nombre": "Aleksandar Pavlović",
+      "motivo": "Unbekannte Blessur",
+      "estado": "duda",
+      "desde": "Heute",
+      "duda": true,
+      "parte": 0.0645,
+      "goles": 2,
+      "cuenta": true
+     },
+     {
+      "nombre": "Jonas Urbig",
+      "motivo": "Schädelprellung",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Michael Olise",
+      "motivo": "Fußprellung",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.2258,
+      "goles": 7,
       "cuenta": true
      }
     ],
@@ -30516,6 +31809,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -30549,6 +31843,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -30885,6 +32180,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -30918,6 +32214,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -31270,6 +32567,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -31303,6 +32601,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
      "cansancio": ""
     },
     "fuentes": [
@@ -31615,6 +32914,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -31648,6 +32948,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -31935,6 +33236,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -31968,6 +33270,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -32325,6 +33628,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -32358,6 +33662,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -32701,6 +34006,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -32734,6 +34040,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -33020,6 +34327,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -33053,6 +34361,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -33386,6 +34695,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -33419,6 +34729,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -33752,6 +35063,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -33785,6 +35097,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
@@ -34125,6 +35438,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -34158,6 +35472,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
      "cansancio": ""
     },
     "fuentes": [
@@ -34473,6 +35788,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "visitante": {
@@ -34506,6 +35822,7 @@
      ],
      "bajas": [],
      "aviso": "",
+     "sede_extrema": "",
      "cansancio": ""
     },
     "fuentes": [
