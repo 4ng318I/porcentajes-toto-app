@@ -1,7 +1,7 @@
 {
  "version": 6,
- "generado": "2026-12-18T05:48:13+00:00",
- "actualizado": "2026-12-18T05:47:48+00:00",
+ "generado": "2026-12-18T13:00:03+00:00",
+ "actualizado": "2026-12-18T12:59:17+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
  "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 16",
@@ -1677,6 +1677,16 @@
         "estado": "fuera",
         "desde": "2 Wochen und 6 Tagen",
         "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Kaishu Sano",
+        "motivo": "tocado",
+        "estado": "duda",
+        "desde": "5 Tagen",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -18922,6 +18932,16 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "Kaishu Sano",
+        "motivo": "tocado",
+        "estado": "duda",
+        "desde": "5 Tagen",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -23707,7 +23727,7 @@
    }
   }
  },
- "lesionados_cuando": "2026-12-18T05:47:39+00:00",
+ "lesionados_cuando": "2026-12-18T12:59:09+00:00",
  "partidos": [
   {
    "n": 1,
@@ -25370,6 +25390,16 @@
       "estado": "fuera",
       "desde": "2 Wochen und 6 Tagen",
       "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Kaishu Sano",
+      "motivo": "tocado",
+      "estado": "duda",
+      "desde": "5 Tagen",
+      "duda": true,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
