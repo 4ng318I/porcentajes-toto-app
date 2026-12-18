@@ -29,7 +29,8 @@ hay cobertura, busca datos nuevos sola y, si los hay, avisa para recargar.
 * **🎫 Jornada** — los partidos con sus tres porcentajes, la propuesta (1, X, 2 o doble), el
   reparto de la doble y los avisos de la jornada. Filtro **Solo Toto / Todos**.
   Al tocar un partido se abre el detalle: en su sede y fuera, goles, puntos, forma, máximos
-  goleadores, bajas y el aviso de cansancio.
+  goleadores, bajas y los avisos de **cansancio** y de **⚠ sede extrema** (un equipo con 5 o
+  más partidos en su sede sin ganar, o con 1 gol o menos; solo avisa, la propuesta no cambia).
 * **📊 Aciertos** — cómo va el modelo esta temporada: favorito, fijos, dobles y triples, con
   el resumen de todos los partidos y el de los del Toto, y las últimas jornadas ya jugadas.
 
@@ -79,8 +80,9 @@ Comprobado el 14-12-2026 con `paridad_bajas.py` (node): 3.936 comprobaciones, 0 
 diferencia máxima con el Python 0,00003 puntos (0,05 contra el `datos.json` publicado, que va
 redondeado a 0,1).
 
-Las bajas que el PC ya ha puesto (los lesionados y sancionados que baja de ligainsider) **vienen
-marcadas**, con su motivo y cuánto llevan fuera. Desde aquí puedo:
+Las bajas que el PC ya ha puesto (los lesionados y sancionados que baja de **ligainsider** y de
+**buli-tipphilfe**) **vienen marcadas**, con su motivo y cuánto llevan fuera. Cuando las dos
+fuentes no dicen lo mismo, el texto lo avisa (⚠). Desde aquí puedo:
 
 * **quitar** una que ya no aplica (el PC no la vuelve a meter cuando descargue otra vez);
 * **añadir** a mano otra que no salga;

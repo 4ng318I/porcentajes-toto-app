@@ -409,9 +409,16 @@ function detalleEquipo(equipo, icono) {
     caja.appendChild(filaConChips('Goleadores', chips));
   }
   if (equipo.cansancio) caja.appendChild(fila('Cansancio', equipo.cansancio));
-  if (equipo.aviso) {
+  if (equipo.aviso || equipo.sede_extrema) {
     const chips = crear('div', 'chips');
-    chips.appendChild(crear('span', 'chip aviso', `⚠ ${equipo.aviso}`));
+    if (equipo.aviso) chips.appendChild(crear('span', 'chip aviso', `⚠ ${equipo.aviso}`));
+    if (equipo.sede_extrema) {
+      // racha rara en su sede: el modelo la suaviza con el encogimiento, así que solo se avisa
+      const chip = crear('span', 'chip aviso', equipo.sede_extrema);
+      chip.title = 'El modelo mezcla esos números con la media de la liga, así que el '
+        + 'porcentaje sale más suave que la racha. Es solo un aviso: la propuesta no cambia.';
+      chips.appendChild(chip);
+    }
     caja.appendChild(filaConChips('Aviso', chips));
   }
   return caja;
