@@ -1,7 +1,7 @@
 {
  "version": 6,
- "generado": "2026-12-19T10:23:49+00:00",
- "actualizado": "2026-12-19T10:23:03+00:00",
+ "generado": "2026-12-19T13:55:47+00:00",
+ "actualizado": "2026-12-19T13:55:31+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
  "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 16, Championship · jornada 24, LaLiga · jornada 20, Serie A · jornada 16, Eredivisie · jornada 18",
@@ -959,6 +959,16 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "Mario Götze",
+        "motivo": "Krankheit",
+        "estado": "duda",
+        "desde": "Heute",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ]
      }
@@ -1415,9 +1425,9 @@
      "del_boleto": false,
      "toto": true,
      "pct": [
-      44.0,
-      22.8,
-      33.2
+      42.7,
+      23.0,
+      34.2
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -1427,10 +1437,10 @@
       "2"
      ],
      "reparto": [
-      57,
-      43
+      56,
+      44
      ],
-     "reparto_texto": "1 57 / 2 43",
+     "reparto_texto": "1 56 / 2 44",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
@@ -1466,7 +1476,9 @@
          "baja": false
         }
        ],
-       "bajas": [],
+       "bajas": [
+        "Anthony Caci (4 goles, 17 % de los goles; Grippaler Infekt, en duda, lleva Heute)"
+       ],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -1521,9 +1533,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         43.8,
-         21.8,
-         34.4
+         41.7,
+         22.2,
+         36.1
         ]
        },
        {
@@ -1546,7 +1558,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.92,
+       "local": 1.82,
        "visitante": 1.68,
        "media": 1.51,
        "sin_bajas": [
@@ -1721,7 +1733,21 @@
        "visitante": 13
       },
       "bajas": {
-       "local": [],
+       "local": [
+        {
+         "nombre": "Anthony Caci",
+         "parte": 0.1667,
+         "goles": 4,
+         "duda": true,
+         "motivo": "Grippaler Infekt",
+         "desde": "Heute",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "2026-12-19",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
+        }
+       ],
        "visitante": [
         {
          "nombre": "Thijs Dallinga",
@@ -1761,6 +1787,16 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "Anthony Caci",
+        "motivo": "Grippaler Infekt",
+        "estado": "duda",
+        "desde": "Heute",
+        "duda": true,
+        "parte": 0.1667,
+        "goles": 4,
+        "cuenta": true
        },
        {
         "nombre": "Kaishu Sano",
@@ -3409,9 +3445,9 @@
      "del_boleto": false,
      "toto": true,
      "pct": [
-      44.6,
-      24.5,
-      30.9
+      45.0,
+      24.4,
+      30.6
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -3460,9 +3496,7 @@
          "baja": false
         }
        ],
-       "bajas": [
-        "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 4 Wochen)"
-       ],
+       "bajas": [],
        "aviso": "",
        "sede_extrema": "⚠ sede extrema: 6 partidos en casa, 0 victorias",
        "cansancio": ""
@@ -3515,9 +3549,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         43.4,
-         24.7,
-         31.9
+         44.0,
+         24.6,
+         31.4
         ]
        },
        {
@@ -3540,19 +3574,12 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.56,
+       "local": 1.59,
        "visitante": 1.3,
        "media": 1.51,
-       "sin_bajas": [
-        1.59,
-        1.3
-       ]
+       "sin_bajas": null
       },
-      "sin_bajas": [
-       45.0,
-       24.4,
-       30.6
-      ],
+      "sin_bajas": null,
       "recalibracion": null,
       "base": {
        "pct": [
@@ -3701,21 +3728,7 @@
        "visitante": 13
       },
       "bajas": {
-       "local": [
-        {
-         "nombre": "Maximilian Wöber",
-         "parte": 0.1111,
-         "goles": 1,
-         "duda": true,
-         "motivo": "entrenando aparte",
-         "desde": "1 Monat und 4 Wochen",
-         "fuente": "web",
-         "a_mano": false,
-         "desde_fecha": "2026-10-22",
-         "partidos_sin": 7,
-         "partidos_equipo": 13
-        }
-       ],
+       "local": [],
        "visitante": []
       }
      },
@@ -3723,41 +3736,21 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Junior Dina Ebimbe",
-        "motivo": "lesión",
+        "nombre": "B. Lasme",
+        "motivo": "Oberschenkelverletzung",
         "estado": "fuera",
-        "desde": "3 Wochen",
+        "desde": "",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
        },
        {
-        "nombre": "Emil Højlund",
-        "motivo": "Achillessehnenverletzung",
+        "nombre": "J. Dina Ebimbe",
+        "motivo": "Oberschenkelverletzung",
         "estado": "fuera",
-        "desde": "1 Jahr und 3 Monaten",
+        "desde": "",
         "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Maximilian Wöber",
-        "motivo": "entrenando aparte",
-        "estado": "duda",
-        "desde": "1 Monat und 4 Wochen",
-        "duda": true,
-        "parte": 0.1111,
-        "goles": 1,
-        "cuenta": true
-       },
-       {
-        "nombre": "Bryan Lasme",
-        "motivo": "entrenando aparte",
-        "estado": "duda",
-        "desde": "3 Wochen und 5 Tagen",
-        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -7462,96 +7455,6 @@
       ],
       "visitante": [
        {
-        "nombre": "Mitchell Weiser",
-        "motivo": "lesión",
-        "estado": "fuera",
-        "desde": "2 Wochen",
-        "duda": false,
-        "parte": 0.04,
-        "goles": 1,
-        "cuenta": true
-       },
-       {
-        "nombre": "Olivier Deman",
-        "motivo": "lesión",
-        "estado": "fuera",
-        "desde": "1 Woche und 1 Tag",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Salim Musah",
-        "motivo": "lesión",
-        "estado": "fuera",
-        "desde": "2 Monaten und 2 Wochen",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Moussa Ndiaye",
-        "motivo": "lesión",
-        "estado": "fuera",
-        "desde": "3 Monaten und 1 Woche",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Jens Stage",
-        "motivo": "entrenando aparte",
-        "estado": "duda",
-        "desde": "3 Monaten und 2 Wochen",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Keke Topp",
-        "motivo": "entrenando aparte",
-        "estado": "duda",
-        "desde": "8 Monaten und 3 Wochen",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Youri Regeer",
-        "motivo": "tocado",
-        "estado": "duda",
-        "desde": "6 Tagen",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Skelly Alvero",
-        "motivo": "Grippaler Infekt",
-        "estado": "duda",
-        "desde": "2 Wochen und 1 Tag",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Kenny Quetant",
-        "motivo": "Grippaler Infekt",
-        "estado": "duda",
-        "desde": "2 Tagen",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
         "nombre": "F. Agu",
         "motivo": "Wadenverletzung",
         "estado": "fuera",
@@ -7572,8 +7475,58 @@
         "cuenta": true
        },
        {
+        "nombre": "J. Stage",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "K. Quetant",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "K. Topp",
+        "motivo": "Verletzung (Details offen)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
         "nombre": "M. Friedl",
         "motivo": "Rotsperre",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.04,
+        "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "M. N'Diaye",
+        "motivo": "Leistenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Weiser",
+        "motivo": "Muskelverletzung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -7587,6 +7540,46 @@
         "estado": "duda",
         "desde": "",
         "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "O. Deman",
+        "motivo": "Fußverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "S. Alvero",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "S. Musah",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Y. Regeer",
+        "motivo": "Gehirnerschütterung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -24099,96 +24092,6 @@
       ],
       "visitante": [
        {
-        "nombre": "Mitchell Weiser",
-        "motivo": "lesión",
-        "estado": "fuera",
-        "desde": "2 Wochen",
-        "duda": false,
-        "parte": 0.04,
-        "goles": 1,
-        "cuenta": true
-       },
-       {
-        "nombre": "Olivier Deman",
-        "motivo": "lesión",
-        "estado": "fuera",
-        "desde": "1 Woche und 1 Tag",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Salim Musah",
-        "motivo": "lesión",
-        "estado": "fuera",
-        "desde": "2 Monaten und 2 Wochen",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Moussa Ndiaye",
-        "motivo": "lesión",
-        "estado": "fuera",
-        "desde": "3 Monaten und 1 Woche",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Jens Stage",
-        "motivo": "entrenando aparte",
-        "estado": "duda",
-        "desde": "3 Monaten und 2 Wochen",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Keke Topp",
-        "motivo": "entrenando aparte",
-        "estado": "duda",
-        "desde": "8 Monaten und 3 Wochen",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Youri Regeer",
-        "motivo": "tocado",
-        "estado": "duda",
-        "desde": "6 Tagen",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Skelly Alvero",
-        "motivo": "Grippaler Infekt",
-        "estado": "duda",
-        "desde": "2 Wochen und 1 Tag",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Kenny Quetant",
-        "motivo": "Grippaler Infekt",
-        "estado": "duda",
-        "desde": "2 Tagen",
-        "duda": true,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
         "nombre": "F. Agu",
         "motivo": "Wadenverletzung",
         "estado": "fuera",
@@ -24209,8 +24112,58 @@
         "cuenta": true
        },
        {
+        "nombre": "J. Stage",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "K. Quetant",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "K. Topp",
+        "motivo": "Verletzung (Details offen)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
         "nombre": "M. Friedl",
         "motivo": "Rotsperre",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.04,
+        "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "M. N'Diaye",
+        "motivo": "Leistenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Weiser",
+        "motivo": "Muskelverletzung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -24224,6 +24177,46 @@
         "estado": "duda",
         "desde": "",
         "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "O. Deman",
+        "motivo": "Fußverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "S. Alvero",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "S. Musah",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Y. Regeer",
+        "motivo": "Gehirnerschütterung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -29748,6 +29741,16 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "Mario Götze",
+        "motivo": "Krankheit",
+        "estado": "duda",
+        "desde": "Heute",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ]
      }
@@ -30204,9 +30207,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      44.0,
-      22.8,
-      33.2
+      42.7,
+      23.0,
+      34.2
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -30216,10 +30219,10 @@
       "2"
      ],
      "reparto": [
-      57,
-      43
+      56,
+      44
      ],
-     "reparto_texto": "1 57 / 2 43",
+     "reparto_texto": "1 56 / 2 44",
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
@@ -30255,7 +30258,9 @@
          "baja": false
         }
        ],
-       "bajas": [],
+       "bajas": [
+        "Anthony Caci (4 goles, 17 % de los goles; Grippaler Infekt, en duda, lleva Heute)"
+       ],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -30310,9 +30315,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         43.8,
-         21.8,
-         34.4
+         41.7,
+         22.2,
+         36.1
         ]
        },
        {
@@ -30335,7 +30340,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.92,
+       "local": 1.82,
        "visitante": 1.68,
        "media": 1.51,
        "sin_bajas": [
@@ -30510,7 +30515,21 @@
        "visitante": 13
       },
       "bajas": {
-       "local": [],
+       "local": [
+        {
+         "nombre": "Anthony Caci",
+         "parte": 0.1667,
+         "goles": 4,
+         "duda": true,
+         "motivo": "Grippaler Infekt",
+         "desde": "Heute",
+         "fuente": "web",
+         "a_mano": false,
+         "desde_fecha": "2026-12-19",
+         "partidos_sin": 0,
+         "partidos_equipo": 13
+        }
+       ],
        "visitante": [
         {
          "nombre": "Thijs Dallinga",
@@ -30550,6 +30569,16 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "Anthony Caci",
+        "motivo": "Grippaler Infekt",
+        "estado": "duda",
+        "desde": "Heute",
+        "duda": true,
+        "parte": 0.1667,
+        "goles": 4,
+        "cuenta": true
        },
        {
         "nombre": "Kaishu Sano",
@@ -41054,9 +41083,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      44.6,
-      24.5,
-      30.9
+      45.0,
+      24.4,
+      30.6
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -41105,9 +41134,7 @@
          "baja": false
         }
        ],
-       "bajas": [
-        "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 4 Wochen)"
-       ],
+       "bajas": [],
        "aviso": "",
        "sede_extrema": "⚠ sede extrema: 6 partidos en casa, 0 victorias",
        "cansancio": ""
@@ -41160,9 +41187,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         43.4,
-         24.7,
-         31.9
+         44.0,
+         24.6,
+         31.4
         ]
        },
        {
@@ -41185,19 +41212,12 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.56,
+       "local": 1.59,
        "visitante": 1.3,
        "media": 1.51,
-       "sin_bajas": [
-        1.59,
-        1.3
-       ]
+       "sin_bajas": null
       },
-      "sin_bajas": [
-       45.0,
-       24.4,
-       30.6
-      ],
+      "sin_bajas": null,
       "recalibracion": null,
       "base": {
        "pct": [
@@ -41346,21 +41366,7 @@
        "visitante": 13
       },
       "bajas": {
-       "local": [
-        {
-         "nombre": "Maximilian Wöber",
-         "parte": 0.1111,
-         "goles": 1,
-         "duda": true,
-         "motivo": "entrenando aparte",
-         "desde": "1 Monat und 4 Wochen",
-         "fuente": "web",
-         "a_mano": false,
-         "desde_fecha": "2026-10-22",
-         "partidos_sin": 7,
-         "partidos_equipo": 13
-        }
-       ],
+       "local": [],
        "visitante": []
       }
      },
@@ -41368,41 +41374,21 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Junior Dina Ebimbe",
-        "motivo": "lesión",
+        "nombre": "B. Lasme",
+        "motivo": "Oberschenkelverletzung",
         "estado": "fuera",
-        "desde": "3 Wochen",
+        "desde": "",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
        },
        {
-        "nombre": "Emil Højlund",
-        "motivo": "Achillessehnenverletzung",
+        "nombre": "J. Dina Ebimbe",
+        "motivo": "Oberschenkelverletzung",
         "estado": "fuera",
-        "desde": "1 Jahr und 3 Monaten",
+        "desde": "",
         "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Maximilian Wöber",
-        "motivo": "entrenando aparte",
-        "estado": "duda",
-        "desde": "1 Monat und 4 Wochen",
-        "duda": true,
-        "parte": 0.1111,
-        "goles": 1,
-        "cuenta": true
-       },
-       {
-        "nombre": "Bryan Lasme",
-        "motivo": "entrenando aparte",
-        "estado": "duda",
-        "desde": "3 Wochen und 5 Tagen",
-        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -42448,7 +42434,7 @@
    }
   }
  },
- "lesionados_cuando": "2026-12-19T10:22:55+00:00",
+ "lesionados_cuando": "2026-12-19T13:55:19+00:00",
  "partidos": [
   {
    "n": 1,
@@ -43394,6 +43380,16 @@
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
+     },
+     {
+      "nombre": "Mario Götze",
+      "motivo": "Krankheit",
+      "estado": "duda",
+      "desde": "Heute",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
      }
     ]
    }
@@ -43850,9 +43846,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    44.0,
-    22.8,
-    33.2
+    42.7,
+    23.0,
+    34.2
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -43862,10 +43858,10 @@
     "2"
    ],
    "reparto": [
-    57,
-    43
+    56,
+    44
    ],
-   "reparto_texto": "1 57 / 2 43",
+   "reparto_texto": "1 56 / 2 44",
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": false,
@@ -43901,7 +43897,9 @@
        "baja": false
       }
      ],
-     "bajas": [],
+     "bajas": [
+      "Anthony Caci (4 goles, 17 % de los goles; Grippaler Infekt, en duda, lleva Heute)"
+     ],
      "aviso": "",
      "sede_extrema": "",
      "cansancio": ""
@@ -43956,9 +43954,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       43.8,
-       21.8,
-       34.4
+       41.7,
+       22.2,
+       36.1
       ]
      },
      {
@@ -43981,7 +43979,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.92,
+     "local": 1.82,
      "visitante": 1.68,
      "media": 1.51,
      "sin_bajas": [
@@ -44156,7 +44154,21 @@
      "visitante": 13
     },
     "bajas": {
-     "local": [],
+     "local": [
+      {
+       "nombre": "Anthony Caci",
+       "parte": 0.1667,
+       "goles": 4,
+       "duda": true,
+       "motivo": "Grippaler Infekt",
+       "desde": "Heute",
+       "fuente": "web",
+       "a_mano": false,
+       "desde_fecha": "2026-12-19",
+       "partidos_sin": 0,
+       "partidos_equipo": 13
+      }
+     ],
      "visitante": [
       {
        "nombre": "Thijs Dallinga",
@@ -44196,6 +44208,16 @@
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
+     },
+     {
+      "nombre": "Anthony Caci",
+      "motivo": "Grippaler Infekt",
+      "estado": "duda",
+      "desde": "Heute",
+      "duda": true,
+      "parte": 0.1667,
+      "goles": 4,
+      "cuenta": true
      },
      {
       "nombre": "Kaishu Sano",
@@ -45844,9 +45866,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    44.6,
-    24.5,
-    30.9
+    45.0,
+    24.4,
+    30.6
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -45895,9 +45917,7 @@
        "baja": false
       }
      ],
-     "bajas": [
-      "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 4 Wochen)"
-     ],
+     "bajas": [],
      "aviso": "",
      "sede_extrema": "⚠ sede extrema: 6 partidos en casa, 0 victorias",
      "cansancio": ""
@@ -45950,9 +45970,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       43.4,
-       24.7,
-       31.9
+       44.0,
+       24.6,
+       31.4
       ]
      },
      {
@@ -45975,19 +45995,12 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.56,
+     "local": 1.59,
      "visitante": 1.3,
      "media": 1.51,
-     "sin_bajas": [
-      1.59,
-      1.3
-     ]
+     "sin_bajas": null
     },
-    "sin_bajas": [
-     45.0,
-     24.4,
-     30.6
-    ],
+    "sin_bajas": null,
     "recalibracion": null,
     "base": {
      "pct": [
@@ -46136,21 +46149,7 @@
      "visitante": 13
     },
     "bajas": {
-     "local": [
-      {
-       "nombre": "Maximilian Wöber",
-       "parte": 0.1111,
-       "goles": 1,
-       "duda": true,
-       "motivo": "entrenando aparte",
-       "desde": "1 Monat und 4 Wochen",
-       "fuente": "web",
-       "a_mano": false,
-       "desde_fecha": "2026-10-22",
-       "partidos_sin": 7,
-       "partidos_equipo": 13
-      }
-     ],
+     "local": [],
      "visitante": []
     }
    },
@@ -46158,41 +46157,21 @@
    "lesionados": {
     "local": [
      {
-      "nombre": "Junior Dina Ebimbe",
-      "motivo": "lesión",
+      "nombre": "B. Lasme",
+      "motivo": "Oberschenkelverletzung",
       "estado": "fuera",
-      "desde": "3 Wochen",
+      "desde": "",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
      },
      {
-      "nombre": "Emil Højlund",
-      "motivo": "Achillessehnenverletzung",
+      "nombre": "J. Dina Ebimbe",
+      "motivo": "Oberschenkelverletzung",
       "estado": "fuera",
-      "desde": "1 Jahr und 3 Monaten",
+      "desde": "",
       "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Maximilian Wöber",
-      "motivo": "entrenando aparte",
-      "estado": "duda",
-      "desde": "1 Monat und 4 Wochen",
-      "duda": true,
-      "parte": 0.1111,
-      "goles": 1,
-      "cuenta": true
-     },
-     {
-      "nombre": "Bryan Lasme",
-      "motivo": "entrenando aparte",
-      "estado": "duda",
-      "desde": "3 Wochen und 5 Tagen",
-      "duda": true,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
@@ -49897,96 +49876,6 @@
     ],
     "visitante": [
      {
-      "nombre": "Mitchell Weiser",
-      "motivo": "lesión",
-      "estado": "fuera",
-      "desde": "2 Wochen",
-      "duda": false,
-      "parte": 0.04,
-      "goles": 1,
-      "cuenta": true
-     },
-     {
-      "nombre": "Olivier Deman",
-      "motivo": "lesión",
-      "estado": "fuera",
-      "desde": "1 Woche und 1 Tag",
-      "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Salim Musah",
-      "motivo": "lesión",
-      "estado": "fuera",
-      "desde": "2 Monaten und 2 Wochen",
-      "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Moussa Ndiaye",
-      "motivo": "lesión",
-      "estado": "fuera",
-      "desde": "3 Monaten und 1 Woche",
-      "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Jens Stage",
-      "motivo": "entrenando aparte",
-      "estado": "duda",
-      "desde": "3 Monaten und 2 Wochen",
-      "duda": true,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Keke Topp",
-      "motivo": "entrenando aparte",
-      "estado": "duda",
-      "desde": "8 Monaten und 3 Wochen",
-      "duda": true,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Youri Regeer",
-      "motivo": "tocado",
-      "estado": "duda",
-      "desde": "6 Tagen",
-      "duda": true,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Skelly Alvero",
-      "motivo": "Grippaler Infekt",
-      "estado": "duda",
-      "desde": "2 Wochen und 1 Tag",
-      "duda": true,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Kenny Quetant",
-      "motivo": "Grippaler Infekt",
-      "estado": "duda",
-      "desde": "2 Tagen",
-      "duda": true,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
       "nombre": "F. Agu",
       "motivo": "Wadenverletzung",
       "estado": "fuera",
@@ -50007,8 +49896,58 @@
       "cuenta": true
      },
      {
+      "nombre": "J. Stage",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "K. Quetant",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "K. Topp",
+      "motivo": "Verletzung (Details offen)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
       "nombre": "M. Friedl",
       "motivo": "Rotsperre",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.04,
+      "goles": 1,
+      "cuenta": true
+     },
+     {
+      "nombre": "M. N'Diaye",
+      "motivo": "Leistenverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "M. Weiser",
+      "motivo": "Muskelverletzung",
       "estado": "fuera",
       "desde": "",
       "duda": false,
@@ -50022,6 +49961,46 @@
       "estado": "duda",
       "desde": "",
       "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "O. Deman",
+      "motivo": "Fußverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "S. Alvero",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "S. Musah",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Y. Regeer",
+      "motivo": "Gehirnerschütterung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
