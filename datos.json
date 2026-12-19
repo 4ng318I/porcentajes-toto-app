@@ -1,7 +1,7 @@
 {
  "version": 6,
- "generado": "2026-12-19T17:00:29+00:00",
- "actualizado": "2026-12-19T17:00:22+00:00",
+ "generado": "2026-12-19T19:32:02+00:00",
+ "actualizado": "2026-12-19T19:31:41+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
  "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 16, Championship · jornada 24, LaLiga · jornada 20, Serie A · jornada 16, Eredivisie · jornada 18",
@@ -22,10 +22,10 @@
      "jornada": 14,
      "local": "RB Leipzig",
      "visitante": "Borussia Dortmund",
-     "fecha": "sáb 19/12 18:30",
+     "fecha": "sáb 19/12",
      "fecha_iso": "2026-12-19T17:30+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
       46.5,
       21.8,
@@ -46,8 +46,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "2-0",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "RB Leipzig",
@@ -66,15 +66,15 @@
        "forma": "7 pts, 14:12 · 1.40 por partido",
        "goleadores": [
         {
-         "texto": "C. Nkunku 6 (17 %)",
+         "texto": "C. Nkunku 8 (21 %)",
          "baja": false
         },
         {
-         "texto": "Romulo 6 (17 %)",
+         "texto": "Romulo 6 (16 %)",
          "baja": false
         },
         {
-         "texto": "A. Nusa 5 (14 %)",
+         "texto": "A. Nusa 5 (13 %)",
          "baja": false
         }
        ],
@@ -209,85 +209,85 @@
        "local": [
         {
          "nombre": "C. Nkunku",
-         "goles": 6,
-         "parte": 0.1667,
-         "recientes": 2,
-         "parte_reciente": 0.1429
+         "goles": 8,
+         "parte": 0.2105,
+         "recientes": 3,
+         "parte_reciente": 0.2727
         },
         {
          "nombre": "Romulo",
          "goles": 6,
-         "parte": 0.1667,
-         "recientes": 2,
-         "parte_reciente": 0.1429
+         "parte": 0.1579,
+         "recientes": 1,
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "A. Nusa",
          "goles": 5,
-         "parte": 0.1389,
+         "parte": 0.1316,
          "recientes": 1,
-         "parte_reciente": 0.0714
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "C. Baumgartner",
          "goles": 4,
-         "parte": 0.1111,
-         "recientes": 3,
-         "parte_reciente": 0.2143
+         "parte": 0.1053,
+         "recientes": 2,
+         "parte_reciente": 0.1818
         },
         {
          "nombre": "R. Reitz",
          "goles": 3,
-         "parte": 0.0833,
+         "parte": 0.0789,
          "recientes": 2,
-         "parte_reciente": 0.1429
+         "parte_reciente": 0.1818
         },
         {
          "nombre": "R. Baku",
          "goles": 3,
-         "parte": 0.0833,
+         "parte": 0.0789,
          "recientes": 1,
-         "parte_reciente": 0.0714
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "T. Gomis",
          "goles": 3,
-         "parte": 0.0833,
+         "parte": 0.0789,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "E. Banzuzi",
          "goles": 2,
-         "parte": 0.0556,
-         "recientes": 1,
-         "parte_reciente": 0.0714
+         "parte": 0.0526,
+         "recientes": 0,
+         "parte_reciente": 0.0
         },
         {
          "nombre": "B. Gruda",
          "goles": 1,
-         "parte": 0.0278,
+         "parte": 0.0263,
          "recientes": 1,
-         "parte_reciente": 0.0714
-        },
-        {
-         "nombre": "D. Raum",
-         "goles": 1,
-         "parte": 0.0278,
-         "recientes": 1,
-         "parte_reciente": 0.0714
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "A. Maksimovic",
          "goles": 1,
-         "parte": 0.0278,
+         "parte": 0.0263,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "D. Raum",
+         "goles": 1,
+         "parte": 0.0263,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "W. Orbán",
          "goles": 1,
-         "parte": 0.0278,
+         "parte": 0.0263,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -297,22 +297,22 @@
          "nombre": "F. Nmecha",
          "goles": 7,
          "parte": 0.3333,
-         "recientes": 5,
-         "parte_reciente": 0.625
+         "recientes": 3,
+         "parte_reciente": 0.5
         },
         {
          "nombre": "S. Guirassy",
          "goles": 5,
          "parte": 0.2381,
          "recientes": 2,
-         "parte_reciente": 0.25
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "Fabio Silva",
          "goles": 4,
          "parte": 0.1905,
          "recientes": 1,
-         "parte_reciente": 0.125
+         "parte_reciente": 0.1667
         },
         {
          "nombre": "M. Beier",
@@ -425,6 +425,26 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "C. Lukeba",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Esteve",
+        "motivo": "Gesichtsverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -510,7 +530,7 @@
        },
        {
         "nombre": "D. Svensson",
-        "motivo": "Prellung",
+        "motivo": "Hüftverletzung",
         "estado": "duda",
         "desde": "",
         "duda": true,
@@ -524,6 +544,36 @@
         "estado": "duda",
         "desde": "",
         "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "K. Karetsas",
+        "motivo": "Sprunggelenksverletzung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Sabitzer",
+        "motivo": "Wadenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "W. Anton",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -923,10 +973,20 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "F. Medina",
-        "motivo": "Rotsperre",
+        "nombre": "Facundo Medina",
+        "motivo": "sanción (roja)",
         "estado": "fuera",
         "desde": "",
+        "duda": false,
+        "parte": 0.0278,
+        "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "Robert Andrich",
+        "motivo": "Muskelverletzung Wade",
+        "estado": "fuera",
+        "desde": "2 Wochen und 6 Tagen",
         "duda": false,
         "parte": 0.0278,
         "goles": 1,
@@ -971,16 +1031,6 @@
         "parte": 0.3889,
         "goles": 14,
         "cuenta": true
-       },
-       {
-        "nombre": "R. Andrich",
-        "motivo": "Wadenverletzung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0278,
-        "goles": 1,
-        "cuenta": true
        }
       ],
       "visitante": [
@@ -1005,18 +1055,28 @@
         "cuenta": false
        },
        {
-        "nombre": "C. Uzun",
-        "motivo": "Erkrankung",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.0952,
-        "goles": 2,
-        "cuenta": true
-       },
-       {
         "nombre": "J. Ngankam",
         "motivo": "Leistenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Gotze",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "N. Atubolu",
+        "motivo": "Erkrankung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -1484,6 +1544,16 @@
        }
       ],
       "visitante": [
+       {
+        "nombre": "Stefano Marino",
+        "motivo": "sanción (doble amarilla)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.2632,
+        "goles": 5,
+        "cuenta": true
+       },
        {
         "nombre": "Laurin Curda",
         "motivo": "lesión",
@@ -2438,9 +2508,9 @@
        {
         "nombre": "C. Campbell",
         "motivo": "Sprunggelenksverletzung",
-        "estado": "duda",
+        "estado": "fuera",
         "desde": "",
-        "duda": true,
+        "duda": false,
         "parte": 0.0741,
         "goles": 2,
         "cuenta": true
@@ -2458,11 +2528,51 @@
       ],
       "visitante": [
        {
-        "nombre": "B. Nadir",
-        "motivo": "Muskelverletzung",
+        "nombre": "Warmed Omari",
+        "motivo": "lesión",
         "estado": "fuera",
-        "desde": "",
+        "desde": "1 Woche und 4 Tagen",
         "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Nicolai Remberg",
+        "motivo": "lesión",
+        "estado": "fuera",
+        "desde": "2 Monaten und 1 Woche",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Miro Muheim",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "3 Wochen und 6 Tagen",
+        "duda": true,
+        "parte": 0.2143,
+        "goles": 3,
+        "cuenta": true
+       },
+       {
+        "nombre": "Bilal Nadir",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 3 Wochen",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Daniel Heuer Fernandes",
+        "motivo": "tocado",
+        "estado": "duda",
+        "desde": "2 Tagen",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -2470,36 +2580,6 @@
        {
         "nombre": "I. Pherai",
         "motivo": "Erkrankung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "M. Muheim",
-        "motivo": "Wadenverletzung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.2143,
-        "goles": 3,
-        "cuenta": true
-       },
-       {
-        "nombre": "N. Remberg",
-        "motivo": "Verletzung (Details offen)",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "W. Omari",
-        "motivo": "Sprunggelenksverletzung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -3397,18 +3477,8 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "A. Markgraf",
-        "motivo": "Knieverletzung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
         "nombre": "Derrick Köhn",
-        "motivo": "Rot-Sperre",
+        "motivo": "sanción (doble amarilla)",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -3417,31 +3487,51 @@
         "cuenta": false
        },
        {
-        "nombre": "F. Uduokhai",
-        "motivo": "Muskelverletzung",
+        "nombre": "Andrik Markgraf",
+        "motivo": "Kreuzbandriss",
         "estado": "fuera",
-        "desde": "",
+        "desde": "5 Monaten und 1 Woche",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
        },
        {
-        "nombre": "J. Juranovic",
-        "motivo": "Erkrankung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
+        "nombre": "Rani Khedira",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "4 Wochen",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
        },
        {
-        "nombre": "R. Khedira",
-        "motivo": "Verletzung (nicht näher bezeichnet)",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
+        "nombre": "Felix Uduokhai",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 3 Wochen",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Stanley Nsoki",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "5 Monaten und 2 Wochen",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Josip Juranović",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 2 Tagen",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -3449,16 +3539,6 @@
        {
         "nombre": "R. Skov",
         "motivo": "Verletzung (nicht näher bezeichnet)",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "S. Nsoki",
-        "motivo": "Muskelverletzung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -3979,31 +4059,31 @@
       ],
       "visitante": [
        {
-        "nombre": "D. Hashioka",
-        "motivo": "Muskelverletzung",
+        "nombre": "Enzo Leopold",
+        "motivo": "lesión",
         "estado": "fuera",
-        "desde": "",
+        "desde": "3 Monaten und 2 Wochen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
        },
        {
-        "nombre": "E. Leopold",
-        "motivo": "Verletzung (Details offen)",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
+        "nombre": "Lukas Ullrich",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 1 Woche",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
        },
        {
-        "nombre": "L. Ullrich",
-        "motivo": "Verletzung (Details offen)",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
+        "nombre": "Daiki Hashioka",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 2 Wochen",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -5979,178 +6059,6 @@
     },
     {
      "n": null,
-     "liga": "I1",
-     "liga_nombre": "Serie A",
-     "jornada": 16,
-     "local": "Frosinone",
-     "visitante": "Lazio",
-     "fecha": "vie 18/12 18:30",
-     "fecha_iso": "2026-12-18T17:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      33.3,
-      19.9,
-      46.8
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 21",
-     "signos": [
-      "2",
-      "1"
-     ],
-     "reparto": [
-      58,
-      42
-     ],
-     "reparto_texto": "2 58 / 1 42",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Frosinone",
-       "sede": "8 PJ · 6-1-1 · 23:10 · 19 pts (casa)",
-       "temporada": "15 PJ · 8-3-4 · 35:26 · 27 pts",
-       "goles": "35:26 (35 a favor, 26 en contra)",
-       "puntos": "27 pts (1.80 por partido)",
-       "ultimos": "8 PJ · 6-1-1 · 23:10 · 19 pts",
-       "racha": [
-        "V 3-2 ✈ Udinese",
-        "E 4-4 🏠 Inter",
-        "V 3-0 🏠 Parma",
-        "D 1-5 ✈ Milan",
-        "D 0-1 ✈ Cagliari"
-       ],
-       "forma": "7 pts, 11:12 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Lazio",
-       "sede": "7 PJ · 6-1-0 · 17:5 · 19 pts (fuera)",
-       "temporada": "15 PJ · 12-3-0 · 34:13 · 39 pts",
-       "goles": "34:13 (34 a favor, 13 en contra)",
-       "puntos": "39 pts (2.60 por partido)",
-       "ultimos": "7 PJ · 6-1-0 · 17:5 · 19 pts",
-       "racha": [
-        "V 2-1 🏠 Roma",
-        "E 2-2 🏠 Atalanta",
-        "V 2-1 ✈ Torino",
-        "V 3-0 🏠 Lecce",
-        "E 1-1 ✈ Napoli"
-       ],
-       "forma": "11 pts, 10:5 · 2.20 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         41.1,
-         17.4,
-         41.4
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         29.5,
-         20.8,
-         49.6
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         38.3,
-         18.8,
-         42.9
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         39.5,
-         19.6,
-         40.9
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.62,
-       "visitante": 2.13,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        45.1,
-        23.5,
-        31.4
-       ],
-       "partidos": 150
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.619143,
-       2.129713
-      ],
-      "fuentes": {
-       "A": [
-        0.411459,
-        0.174311,
-        0.414229
-       ],
-       "D": [
-        0.382979,
-        0.188065,
-        0.428956
-       ],
-       "E": [
-        0.395087,
-        0.195901,
-        0.409012
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 15
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
      "liga": "BL2",
      "liga_nombre": "2. Bundesliga",
      "jornada": 16,
@@ -6859,188 +6767,6 @@
       }
      },
      "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
-     "liga": "N1",
-     "liga_nombre": "Eredivisie",
-     "jornada": 18,
-     "local": "Telstar",
-     "visitante": "Willem II",
-     "fecha": "vie 18/12 20:00",
-     "fecha_iso": "2026-12-18T19:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      52.7,
-      22.2,
-      25.0
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 12",
-     "signos": [
-      "1",
-      "2"
-     ],
-     "reparto": [
-      68,
-      32
-     ],
-     "reparto_texto": "1 68 / 2 32",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Telstar",
-       "sede": "8 PJ · 1-3-4 · 14:21 · 6 pts (casa)",
-       "temporada": "16 PJ · 2-5-9 · 21:34 · 11 pts",
-       "goles": "21:34 (21 a favor, 34 en contra)",
-       "puntos": "11 pts (0.69 por partido)",
-       "ultimos": "8 PJ · 1-3-4 · 14:21 · 6 pts",
-       "racha": [
-        "D 1-4 ✈ PSV Eindhoven",
-        "E 1-1 🏠 Groningen",
-        "D 0-1 ✈ Excelsior",
-        "D 1-3 🏠 Zwolle",
-        "E 2-2 ✈ For Sittard"
-       ],
-       "forma": "2 pts, 5:11 · 0.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Willem II",
-       "sede": "8 PJ · 0-2-6 · 8:26 · 2 pts (fuera)",
-       "temporada": "16 PJ · 1-5-10 · 14:43 · 8 pts",
-       "goles": "14:43 (14 a favor, 43 en contra)",
-       "puntos": "8 pts (0.50 por partido)",
-       "ultimos": "8 PJ · 0-2-6 · 8:26 · 2 pts",
-       "racha": [
-        "E 0-0 🏠 Den Haag",
-        "V 1-0 🏠 Feyenoord",
-        "E 1-1 ✈ Groningen",
-        "D 1-2 ✈ Twente",
-        "E 1-1 🏠 Zwolle"
-       ],
-       "forma": "6 pts, 4:4 · 1.20 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         42.7,
-         29.1,
-         28.2
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         59.2,
-         19.9,
-         20.9
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         43.2,
-         24.5,
-         32.3
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         36.1,
-         21.5,
-         42.5
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 2.23,
-       "visitante": 1.26,
-       "media": 1.56,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        40.9,
-        25.7,
-        33.3
-       ],
-       "partidos": 142
-      }
-     },
-     "recalculo": {
-      "lam": [
-       2.227835,
-       1.264402
-      ],
-      "fuentes": {
-       "A": [
-        0.426689,
-        0.291321,
-        0.281989
-       ],
-       "D": [
-        0.432278,
-        0.245177,
-        0.322545
-       ],
-       "E": [
-        0.360873,
-        0.21453,
-        0.424598
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 16
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [
-      {
-       "clave": "fav_x",
-       "signos": [
-        "1",
-        "X"
-       ],
-       "texto": "Favorito claro (53 %): mejor 1X que 12",
-       "ayuda": "El favorito tiene el 53 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
-      }
-     ],
      "lesionados": {
       "local": [],
       "visitante": []
@@ -14385,7 +14111,7 @@
      "jornada": 18,
      "local": "SV Meppen",
      "visitante": "FC Ingolstadt 04",
-     "fecha": "sáb 19/12 16:30",
+     "fecha": "sáb 19/12",
      "fecha_iso": "2026-12-19T15:30+00:00",
      "del_boleto": false,
      "toto": false,
@@ -14409,8 +14135,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "0-2",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "SV Meppen",
@@ -14433,11 +14159,11 @@
          "baja": false
         },
         {
-         "texto": "T. Deters 3 (17 %)",
+         "texto": "Stefan Rankic 3 (17 %)",
          "baja": false
         },
         {
-         "texto": "Stefan Rankic 3 (17 %)",
+         "texto": "T. Deters 3 (17 %)",
          "baja": false
         }
        ],
@@ -14463,15 +14189,15 @@
        "forma": "7 pts, 7:10 · 1.40 por partido",
        "goleadores": [
         {
-         "texto": "O. Ugondu 5 (26 %)",
+         "texto": "O. Ugondu 6 (29 %)",
          "baja": false
         },
         {
-         "texto": "K. Bennetts 2 (11 %)",
+         "texto": "K. Bennetts 3 (14 %)",
          "baja": false
         },
         {
-         "texto": "F. Carlsen 2 (11 %)",
+         "texto": "F. Carlsen 2 (10 %)",
          "baja": false
         }
        ],
@@ -14564,17 +14290,17 @@
          "goles": 3,
          "parte": 0.1667,
          "recientes": 1,
-         "parte_reciente": 0.2
-        },
-        {
-         "nombre": "T. Deters",
-         "goles": 3,
-         "parte": 0.1667,
-         "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "Stefan Rankic",
+         "goles": 3,
+         "parte": 0.1667,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "T. Deters",
          "goles": 3,
          "parte": 0.1667,
          "recientes": 0,
@@ -14588,28 +14314,28 @@
          "parte_reciente": 0.0
         },
         {
-         "nombre": "J. Goldenstein",
-         "goles": 1,
-         "parte": 0.0556,
-         "recientes": 1,
-         "parte_reciente": 0.2
-        },
-        {
          "nombre": "K. Ghawilu",
          "goles": 1,
          "parte": 0.0556,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "L. Sprekelmayer",
          "goles": 1,
          "parte": 0.0556,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "Cyrill Akono",
+         "goles": 1,
+         "parte": 0.0556,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "J. Goldenstein",
          "goles": 1,
          "parte": 0.0556,
          "recientes": 0,
@@ -14640,92 +14366,92 @@
        "visitante": [
         {
          "nombre": "O. Ugondu",
-         "goles": 5,
-         "parte": 0.2632,
+         "goles": 6,
+         "parte": 0.2857,
          "recientes": 1,
-         "parte_reciente": 0.1429
+         "parte_reciente": 0.1667
         },
         {
          "nombre": "K. Bennetts",
-         "goles": 2,
-         "parte": 0.1053,
-         "recientes": 2,
-         "parte_reciente": 0.2857
+         "goles": 3,
+         "parte": 0.1429,
+         "recientes": 3,
+         "parte_reciente": 0.5
         },
         {
          "nombre": "F. Carlsen",
          "goles": 2,
-         "parte": 0.1053,
-         "recientes": 1,
-         "parte_reciente": 0.1429
+         "parte": 0.0952,
+         "recientes": 0,
+         "parte_reciente": 0.0
         },
         {
          "nombre": "B. Kanuric",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 1,
-         "parte_reciente": 0.1429
+         "parte_reciente": 0.1667
         },
         {
          "nombre": "D. Kaygin",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 1,
-         "parte_reciente": 0.1429
-        },
-        {
-         "nombre": "S. Lorenz",
-         "goles": 1,
-         "parte": 0.0526,
-         "recientes": 1,
-         "parte_reciente": 0.1429
+         "parte_reciente": 0.1667
         },
         {
          "nombre": "D. Sekulovic",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "E. Gül",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "J. Scholz",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "L. Lokotch",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Lokotsch",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "M. Plath",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "S. Lorenz",
+         "goles": 1,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "V. Šapina",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -22686,178 +22412,6 @@
     },
     {
      "n": null,
-     "liga": "I1",
-     "liga_nombre": "Serie A",
-     "jornada": 16,
-     "local": "Frosinone",
-     "visitante": "Lazio",
-     "fecha": "vie 18/12 18:30",
-     "fecha_iso": "2026-12-18T17:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      33.3,
-      19.9,
-      46.8
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 21",
-     "signos": [
-      "2",
-      "1"
-     ],
-     "reparto": [
-      58,
-      42
-     ],
-     "reparto_texto": "2 58 / 1 42",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Frosinone",
-       "sede": "8 PJ · 6-1-1 · 23:10 · 19 pts (casa)",
-       "temporada": "15 PJ · 8-3-4 · 35:26 · 27 pts",
-       "goles": "35:26 (35 a favor, 26 en contra)",
-       "puntos": "27 pts (1.80 por partido)",
-       "ultimos": "8 PJ · 6-1-1 · 23:10 · 19 pts",
-       "racha": [
-        "V 3-2 ✈ Udinese",
-        "E 4-4 🏠 Inter",
-        "V 3-0 🏠 Parma",
-        "D 1-5 ✈ Milan",
-        "D 0-1 ✈ Cagliari"
-       ],
-       "forma": "7 pts, 11:12 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Lazio",
-       "sede": "7 PJ · 6-1-0 · 17:5 · 19 pts (fuera)",
-       "temporada": "15 PJ · 12-3-0 · 34:13 · 39 pts",
-       "goles": "34:13 (34 a favor, 13 en contra)",
-       "puntos": "39 pts (2.60 por partido)",
-       "ultimos": "7 PJ · 6-1-0 · 17:5 · 19 pts",
-       "racha": [
-        "V 2-1 🏠 Roma",
-        "E 2-2 🏠 Atalanta",
-        "V 2-1 ✈ Torino",
-        "V 3-0 🏠 Lecce",
-        "E 1-1 ✈ Napoli"
-       ],
-       "forma": "11 pts, 10:5 · 2.20 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         41.1,
-         17.4,
-         41.4
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         29.5,
-         20.8,
-         49.6
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         38.3,
-         18.8,
-         42.9
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         39.5,
-         19.6,
-         40.9
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.62,
-       "visitante": 2.13,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        45.1,
-        23.5,
-        31.4
-       ],
-       "partidos": 150
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.619143,
-       2.129713
-      ],
-      "fuentes": {
-       "A": [
-        0.411459,
-        0.174311,
-        0.414229
-       ],
-       "D": [
-        0.382979,
-        0.188065,
-        0.428956
-       ],
-       "E": [
-        0.395087,
-        0.195901,
-        0.409012
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 15
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
      "liga": "BL2",
      "liga_nombre": "2. Bundesliga",
      "jornada": 16,
@@ -23566,188 +23120,6 @@
       }
      },
      "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
-     "liga": "N1",
-     "liga_nombre": "Eredivisie",
-     "jornada": 18,
-     "local": "Telstar",
-     "visitante": "Willem II",
-     "fecha": "vie 18/12 20:00",
-     "fecha_iso": "2026-12-18T19:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      52.7,
-      22.2,
-      25.0
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 12",
-     "signos": [
-      "1",
-      "2"
-     ],
-     "reparto": [
-      68,
-      32
-     ],
-     "reparto_texto": "1 68 / 2 32",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Telstar",
-       "sede": "8 PJ · 1-3-4 · 14:21 · 6 pts (casa)",
-       "temporada": "16 PJ · 2-5-9 · 21:34 · 11 pts",
-       "goles": "21:34 (21 a favor, 34 en contra)",
-       "puntos": "11 pts (0.69 por partido)",
-       "ultimos": "8 PJ · 1-3-4 · 14:21 · 6 pts",
-       "racha": [
-        "D 1-4 ✈ PSV Eindhoven",
-        "E 1-1 🏠 Groningen",
-        "D 0-1 ✈ Excelsior",
-        "D 1-3 🏠 Zwolle",
-        "E 2-2 ✈ For Sittard"
-       ],
-       "forma": "2 pts, 5:11 · 0.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Willem II",
-       "sede": "8 PJ · 0-2-6 · 8:26 · 2 pts (fuera)",
-       "temporada": "16 PJ · 1-5-10 · 14:43 · 8 pts",
-       "goles": "14:43 (14 a favor, 43 en contra)",
-       "puntos": "8 pts (0.50 por partido)",
-       "ultimos": "8 PJ · 0-2-6 · 8:26 · 2 pts",
-       "racha": [
-        "E 0-0 🏠 Den Haag",
-        "V 1-0 🏠 Feyenoord",
-        "E 1-1 ✈ Groningen",
-        "D 1-2 ✈ Twente",
-        "E 1-1 🏠 Zwolle"
-       ],
-       "forma": "6 pts, 4:4 · 1.20 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         42.7,
-         29.1,
-         28.2
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         59.2,
-         19.9,
-         20.9
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         43.2,
-         24.5,
-         32.3
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         36.1,
-         21.5,
-         42.5
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 2.23,
-       "visitante": 1.26,
-       "media": 1.56,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        40.9,
-        25.7,
-        33.3
-       ],
-       "partidos": 142
-      }
-     },
-     "recalculo": {
-      "lam": [
-       2.227835,
-       1.264402
-      ],
-      "fuentes": {
-       "A": [
-        0.426689,
-        0.291321,
-        0.281989
-       ],
-       "D": [
-        0.432278,
-        0.245177,
-        0.322545
-       ],
-       "E": [
-        0.360873,
-        0.21453,
-        0.424598
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 16
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [
-      {
-       "clave": "fav_x",
-       "signos": [
-        "1",
-        "X"
-       ],
-       "texto": "Favorito claro (53 %): mejor 1X que 12",
-       "ayuda": "El favorito tiene el 53 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
-      }
-     ],
      "lesionados": {
       "local": [],
       "visitante": []
@@ -29562,9 +28934,9 @@
        {
         "nombre": "C. Campbell",
         "motivo": "Sprunggelenksverletzung",
-        "estado": "duda",
+        "estado": "fuera",
         "desde": "",
-        "duda": true,
+        "duda": false,
         "parte": 0.0741,
         "goles": 2,
         "cuenta": true
@@ -29582,11 +28954,51 @@
       ],
       "visitante": [
        {
-        "nombre": "B. Nadir",
-        "motivo": "Muskelverletzung",
+        "nombre": "Warmed Omari",
+        "motivo": "lesión",
         "estado": "fuera",
-        "desde": "",
+        "desde": "1 Woche und 4 Tagen",
         "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Nicolai Remberg",
+        "motivo": "lesión",
+        "estado": "fuera",
+        "desde": "2 Monaten und 1 Woche",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Miro Muheim",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "3 Wochen und 6 Tagen",
+        "duda": true,
+        "parte": 0.2143,
+        "goles": 3,
+        "cuenta": true
+       },
+       {
+        "nombre": "Bilal Nadir",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 3 Wochen",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Daniel Heuer Fernandes",
+        "motivo": "tocado",
+        "estado": "duda",
+        "desde": "2 Tagen",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -29594,36 +29006,6 @@
        {
         "nombre": "I. Pherai",
         "motivo": "Erkrankung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "M. Muheim",
-        "motivo": "Wadenverletzung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.2143,
-        "goles": 3,
-        "cuenta": true
-       },
-       {
-        "nombre": "N. Remberg",
-        "motivo": "Verletzung (Details offen)",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "W. Omari",
-        "motivo": "Sprunggelenksverletzung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -30036,10 +29418,20 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "F. Medina",
-        "motivo": "Rotsperre",
+        "nombre": "Facundo Medina",
+        "motivo": "sanción (roja)",
         "estado": "fuera",
         "desde": "",
+        "duda": false,
+        "parte": 0.0278,
+        "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "Robert Andrich",
+        "motivo": "Muskelverletzung Wade",
+        "estado": "fuera",
+        "desde": "2 Wochen und 6 Tagen",
         "duda": false,
         "parte": 0.0278,
         "goles": 1,
@@ -30084,16 +29476,6 @@
         "parte": 0.3889,
         "goles": 14,
         "cuenta": true
-       },
-       {
-        "nombre": "R. Andrich",
-        "motivo": "Wadenverletzung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0278,
-        "goles": 1,
-        "cuenta": true
        }
       ],
       "visitante": [
@@ -30118,18 +29500,28 @@
         "cuenta": false
        },
        {
-        "nombre": "C. Uzun",
-        "motivo": "Erkrankung",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.0952,
-        "goles": 2,
-        "cuenta": true
-       },
-       {
         "nombre": "J. Ngankam",
         "motivo": "Leistenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Gotze",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "N. Atubolu",
+        "motivo": "Erkrankung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -30597,6 +29989,16 @@
        }
       ],
       "visitante": [
+       {
+        "nombre": "Stefano Marino",
+        "motivo": "sanción (doble amarilla)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.2632,
+        "goles": 5,
+        "cuenta": true
+       },
        {
         "nombre": "Laurin Curda",
         "motivo": "lesión",
@@ -33081,7 +32483,7 @@
      "jornada": 18,
      "local": "SV Meppen",
      "visitante": "FC Ingolstadt 04",
-     "fecha": "sáb 19/12 16:30",
+     "fecha": "sáb 19/12",
      "fecha_iso": "2026-12-19T15:30+00:00",
      "del_boleto": false,
      "toto": false,
@@ -33105,8 +32507,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "0-2",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "SV Meppen",
@@ -33129,11 +32531,11 @@
          "baja": false
         },
         {
-         "texto": "T. Deters 3 (17 %)",
+         "texto": "Stefan Rankic 3 (17 %)",
          "baja": false
         },
         {
-         "texto": "Stefan Rankic 3 (17 %)",
+         "texto": "T. Deters 3 (17 %)",
          "baja": false
         }
        ],
@@ -33159,15 +32561,15 @@
        "forma": "7 pts, 7:10 · 1.40 por partido",
        "goleadores": [
         {
-         "texto": "O. Ugondu 5 (26 %)",
+         "texto": "O. Ugondu 6 (29 %)",
          "baja": false
         },
         {
-         "texto": "K. Bennetts 2 (11 %)",
+         "texto": "K. Bennetts 3 (14 %)",
          "baja": false
         },
         {
-         "texto": "F. Carlsen 2 (11 %)",
+         "texto": "F. Carlsen 2 (10 %)",
          "baja": false
         }
        ],
@@ -33260,17 +32662,17 @@
          "goles": 3,
          "parte": 0.1667,
          "recientes": 1,
-         "parte_reciente": 0.2
-        },
-        {
-         "nombre": "T. Deters",
-         "goles": 3,
-         "parte": 0.1667,
-         "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "Stefan Rankic",
+         "goles": 3,
+         "parte": 0.1667,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "T. Deters",
          "goles": 3,
          "parte": 0.1667,
          "recientes": 0,
@@ -33284,28 +32686,28 @@
          "parte_reciente": 0.0
         },
         {
-         "nombre": "J. Goldenstein",
-         "goles": 1,
-         "parte": 0.0556,
-         "recientes": 1,
-         "parte_reciente": 0.2
-        },
-        {
          "nombre": "K. Ghawilu",
          "goles": 1,
          "parte": 0.0556,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "L. Sprekelmayer",
          "goles": 1,
          "parte": 0.0556,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "Cyrill Akono",
+         "goles": 1,
+         "parte": 0.0556,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "J. Goldenstein",
          "goles": 1,
          "parte": 0.0556,
          "recientes": 0,
@@ -33336,92 +32738,92 @@
        "visitante": [
         {
          "nombre": "O. Ugondu",
-         "goles": 5,
-         "parte": 0.2632,
+         "goles": 6,
+         "parte": 0.2857,
          "recientes": 1,
-         "parte_reciente": 0.1429
+         "parte_reciente": 0.1667
         },
         {
          "nombre": "K. Bennetts",
-         "goles": 2,
-         "parte": 0.1053,
-         "recientes": 2,
-         "parte_reciente": 0.2857
+         "goles": 3,
+         "parte": 0.1429,
+         "recientes": 3,
+         "parte_reciente": 0.5
         },
         {
          "nombre": "F. Carlsen",
          "goles": 2,
-         "parte": 0.1053,
-         "recientes": 1,
-         "parte_reciente": 0.1429
+         "parte": 0.0952,
+         "recientes": 0,
+         "parte_reciente": 0.0
         },
         {
          "nombre": "B. Kanuric",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 1,
-         "parte_reciente": 0.1429
+         "parte_reciente": 0.1667
         },
         {
          "nombre": "D. Kaygin",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 1,
-         "parte_reciente": 0.1429
-        },
-        {
-         "nombre": "S. Lorenz",
-         "goles": 1,
-         "parte": 0.0526,
-         "recientes": 1,
-         "parte_reciente": 0.1429
+         "parte_reciente": 0.1667
         },
         {
          "nombre": "D. Sekulovic",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "E. Gül",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "J. Scholz",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "L. Lokotch",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Lokotsch",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "M. Plath",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "S. Lorenz",
+         "goles": 1,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "V. Šapina",
          "goles": 1,
-         "parte": 0.0526,
+         "parte": 0.0476,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -33621,7 +33023,7 @@
      "jornada": 14,
      "local": "RB Leipzig",
      "visitante": "Borussia Dortmund",
-     "fecha": "sáb 19/12 18:30",
+     "fecha": "sáb 19/12",
      "fecha_iso": "2026-12-19T17:30+00:00",
      "del_boleto": false,
      "toto": false,
@@ -33645,8 +33047,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "2-0",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "RB Leipzig",
@@ -33665,15 +33067,15 @@
        "forma": "7 pts, 14:12 · 1.40 por partido",
        "goleadores": [
         {
-         "texto": "C. Nkunku 6 (17 %)",
+         "texto": "C. Nkunku 8 (21 %)",
          "baja": false
         },
         {
-         "texto": "Romulo 6 (17 %)",
+         "texto": "Romulo 6 (16 %)",
          "baja": false
         },
         {
-         "texto": "A. Nusa 5 (14 %)",
+         "texto": "A. Nusa 5 (13 %)",
          "baja": false
         }
        ],
@@ -33808,85 +33210,85 @@
        "local": [
         {
          "nombre": "C. Nkunku",
-         "goles": 6,
-         "parte": 0.1667,
-         "recientes": 2,
-         "parte_reciente": 0.1429
+         "goles": 8,
+         "parte": 0.2105,
+         "recientes": 3,
+         "parte_reciente": 0.2727
         },
         {
          "nombre": "Romulo",
          "goles": 6,
-         "parte": 0.1667,
-         "recientes": 2,
-         "parte_reciente": 0.1429
+         "parte": 0.1579,
+         "recientes": 1,
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "A. Nusa",
          "goles": 5,
-         "parte": 0.1389,
+         "parte": 0.1316,
          "recientes": 1,
-         "parte_reciente": 0.0714
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "C. Baumgartner",
          "goles": 4,
-         "parte": 0.1111,
-         "recientes": 3,
-         "parte_reciente": 0.2143
+         "parte": 0.1053,
+         "recientes": 2,
+         "parte_reciente": 0.1818
         },
         {
          "nombre": "R. Reitz",
          "goles": 3,
-         "parte": 0.0833,
+         "parte": 0.0789,
          "recientes": 2,
-         "parte_reciente": 0.1429
+         "parte_reciente": 0.1818
         },
         {
          "nombre": "R. Baku",
          "goles": 3,
-         "parte": 0.0833,
+         "parte": 0.0789,
          "recientes": 1,
-         "parte_reciente": 0.0714
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "T. Gomis",
          "goles": 3,
-         "parte": 0.0833,
+         "parte": 0.0789,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "E. Banzuzi",
          "goles": 2,
-         "parte": 0.0556,
-         "recientes": 1,
-         "parte_reciente": 0.0714
+         "parte": 0.0526,
+         "recientes": 0,
+         "parte_reciente": 0.0
         },
         {
          "nombre": "B. Gruda",
          "goles": 1,
-         "parte": 0.0278,
+         "parte": 0.0263,
          "recientes": 1,
-         "parte_reciente": 0.0714
-        },
-        {
-         "nombre": "D. Raum",
-         "goles": 1,
-         "parte": 0.0278,
-         "recientes": 1,
-         "parte_reciente": 0.0714
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "A. Maksimovic",
          "goles": 1,
-         "parte": 0.0278,
+         "parte": 0.0263,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "D. Raum",
+         "goles": 1,
+         "parte": 0.0263,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "W. Orbán",
          "goles": 1,
-         "parte": 0.0278,
+         "parte": 0.0263,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -33896,22 +33298,22 @@
          "nombre": "F. Nmecha",
          "goles": 7,
          "parte": 0.3333,
-         "recientes": 5,
-         "parte_reciente": 0.625
+         "recientes": 3,
+         "parte_reciente": 0.5
         },
         {
          "nombre": "S. Guirassy",
          "goles": 5,
          "parte": 0.2381,
          "recientes": 2,
-         "parte_reciente": 0.25
+         "parte_reciente": 0.3333
         },
         {
          "nombre": "Fabio Silva",
          "goles": 4,
          "parte": 0.1905,
          "recientes": 1,
-         "parte_reciente": 0.125
+         "parte_reciente": 0.1667
         },
         {
          "nombre": "M. Beier",
@@ -34024,6 +33426,26 @@
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
+       },
+       {
+        "nombre": "C. Lukeba",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Esteve",
+        "motivo": "Gesichtsverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -34109,7 +33531,7 @@
        },
        {
         "nombre": "D. Svensson",
-        "motivo": "Prellung",
+        "motivo": "Hüftverletzung",
         "estado": "duda",
         "desde": "",
         "duda": true,
@@ -34123,6 +33545,36 @@
         "estado": "duda",
         "desde": "",
         "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "K. Karetsas",
+        "motivo": "Sprunggelenksverletzung",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. Sabitzer",
+        "motivo": "Wadenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "W. Anton",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -40474,18 +39926,8 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "A. Markgraf",
-        "motivo": "Knieverletzung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
         "nombre": "Derrick Köhn",
-        "motivo": "Rot-Sperre",
+        "motivo": "sanción (doble amarilla)",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -40494,31 +39936,51 @@
         "cuenta": false
        },
        {
-        "nombre": "F. Uduokhai",
-        "motivo": "Muskelverletzung",
+        "nombre": "Andrik Markgraf",
+        "motivo": "Kreuzbandriss",
         "estado": "fuera",
-        "desde": "",
+        "desde": "5 Monaten und 1 Woche",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
        },
        {
-        "nombre": "J. Juranovic",
-        "motivo": "Erkrankung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
+        "nombre": "Rani Khedira",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "4 Wochen",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
        },
        {
-        "nombre": "R. Khedira",
-        "motivo": "Verletzung (nicht näher bezeichnet)",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
+        "nombre": "Felix Uduokhai",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 3 Wochen",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Stanley Nsoki",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "5 Monaten und 2 Wochen",
+        "duda": true,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Josip Juranović",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 2 Tagen",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -40526,16 +39988,6 @@
        {
         "nombre": "R. Skov",
         "motivo": "Verletzung (nicht näher bezeichnet)",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "S. Nsoki",
-        "motivo": "Muskelverletzung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -41938,31 +41390,31 @@
       ],
       "visitante": [
        {
-        "nombre": "D. Hashioka",
-        "motivo": "Muskelverletzung",
+        "nombre": "Enzo Leopold",
+        "motivo": "lesión",
         "estado": "fuera",
-        "desde": "",
+        "desde": "3 Monaten und 2 Wochen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
        },
        {
-        "nombre": "E. Leopold",
-        "motivo": "Verletzung (Details offen)",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
+        "nombre": "Lukas Ullrich",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 1 Woche",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
        },
        {
-        "nombre": "L. Ullrich",
-        "motivo": "Verletzung (Details offen)",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
+        "nombre": "Daiki Hashioka",
+        "motivo": "entrenando aparte",
+        "estado": "duda",
+        "desde": "1 Monat und 2 Wochen",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -42924,9 +42376,9 @@
     "arriba": "hubo un 29 % de empates (36 % en 1.ª y 2.ª Bundesliga), frente al 25 % de siempre (304 partidos de 9 ligas, 2024-26: pocos)"
    },
    "nu": {
-    "bl1": 0.617046,
+    "bl1": 0.610757,
     "bl2": 0.802854,
-    "bl3": 0.545281,
+    "bl3": 0.541512,
     "E0": 0.884898,
     "E1": 0.784259,
     "SP1": 0.767826,
@@ -42936,7 +42388,7 @@
    }
   }
  },
- "lesionados_cuando": "2026-12-19T17:00:10+00:00",
+ "lesionados_cuando": "2026-12-19T19:31:34+00:00",
  "partidos": [
   {
    "n": 1,
@@ -42945,10 +42397,10 @@
    "jornada": 14,
    "local": "RB Leipzig",
    "visitante": "Borussia Dortmund",
-   "fecha": "sáb 19/12 18:30",
+   "fecha": "sáb 19/12",
    "fecha_iso": "2026-12-19T17:30+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
     46.5,
     21.8,
@@ -42969,8 +42421,8 @@
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "2-0",
+   "marca": "✔",
    "detalle": {
     "local": {
      "nombre": "RB Leipzig",
@@ -42989,15 +42441,15 @@
      "forma": "7 pts, 14:12 · 1.40 por partido",
      "goleadores": [
       {
-       "texto": "C. Nkunku 6 (17 %)",
+       "texto": "C. Nkunku 8 (21 %)",
        "baja": false
       },
       {
-       "texto": "Romulo 6 (17 %)",
+       "texto": "Romulo 6 (16 %)",
        "baja": false
       },
       {
-       "texto": "A. Nusa 5 (14 %)",
+       "texto": "A. Nusa 5 (13 %)",
        "baja": false
       }
      ],
@@ -43132,85 +42584,85 @@
      "local": [
       {
        "nombre": "C. Nkunku",
-       "goles": 6,
-       "parte": 0.1667,
-       "recientes": 2,
-       "parte_reciente": 0.1429
+       "goles": 8,
+       "parte": 0.2105,
+       "recientes": 3,
+       "parte_reciente": 0.2727
       },
       {
        "nombre": "Romulo",
        "goles": 6,
-       "parte": 0.1667,
-       "recientes": 2,
-       "parte_reciente": 0.1429
+       "parte": 0.1579,
+       "recientes": 1,
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "A. Nusa",
        "goles": 5,
-       "parte": 0.1389,
+       "parte": 0.1316,
        "recientes": 1,
-       "parte_reciente": 0.0714
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "C. Baumgartner",
        "goles": 4,
-       "parte": 0.1111,
-       "recientes": 3,
-       "parte_reciente": 0.2143
+       "parte": 0.1053,
+       "recientes": 2,
+       "parte_reciente": 0.1818
       },
       {
        "nombre": "R. Reitz",
        "goles": 3,
-       "parte": 0.0833,
+       "parte": 0.0789,
        "recientes": 2,
-       "parte_reciente": 0.1429
+       "parte_reciente": 0.1818
       },
       {
        "nombre": "R. Baku",
        "goles": 3,
-       "parte": 0.0833,
+       "parte": 0.0789,
        "recientes": 1,
-       "parte_reciente": 0.0714
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "T. Gomis",
        "goles": 3,
-       "parte": 0.0833,
+       "parte": 0.0789,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "E. Banzuzi",
        "goles": 2,
-       "parte": 0.0556,
-       "recientes": 1,
-       "parte_reciente": 0.0714
+       "parte": 0.0526,
+       "recientes": 0,
+       "parte_reciente": 0.0
       },
       {
        "nombre": "B. Gruda",
        "goles": 1,
-       "parte": 0.0278,
+       "parte": 0.0263,
        "recientes": 1,
-       "parte_reciente": 0.0714
-      },
-      {
-       "nombre": "D. Raum",
-       "goles": 1,
-       "parte": 0.0278,
-       "recientes": 1,
-       "parte_reciente": 0.0714
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "A. Maksimovic",
        "goles": 1,
-       "parte": 0.0278,
+       "parte": 0.0263,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "D. Raum",
+       "goles": 1,
+       "parte": 0.0263,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "W. Orbán",
        "goles": 1,
-       "parte": 0.0278,
+       "parte": 0.0263,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -43220,22 +42672,22 @@
        "nombre": "F. Nmecha",
        "goles": 7,
        "parte": 0.3333,
-       "recientes": 5,
-       "parte_reciente": 0.625
+       "recientes": 3,
+       "parte_reciente": 0.5
       },
       {
        "nombre": "S. Guirassy",
        "goles": 5,
        "parte": 0.2381,
        "recientes": 2,
-       "parte_reciente": 0.25
+       "parte_reciente": 0.3333
       },
       {
        "nombre": "Fabio Silva",
        "goles": 4,
        "parte": 0.1905,
        "recientes": 1,
-       "parte_reciente": 0.125
+       "parte_reciente": 0.1667
       },
       {
        "nombre": "M. Beier",
@@ -43348,6 +42800,26 @@
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
+     },
+     {
+      "nombre": "C. Lukeba",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "M. Esteve",
+      "motivo": "Gesichtsverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
      }
     ],
     "visitante": [
@@ -43433,7 +42905,7 @@
      },
      {
       "nombre": "D. Svensson",
-      "motivo": "Prellung",
+      "motivo": "Hüftverletzung",
       "estado": "duda",
       "desde": "",
       "duda": true,
@@ -43447,6 +42919,36 @@
       "estado": "duda",
       "desde": "",
       "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "K. Karetsas",
+      "motivo": "Sprunggelenksverletzung",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "M. Sabitzer",
+      "motivo": "Wadenverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "W. Anton",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
@@ -43846,10 +43348,20 @@
    "lesionados": {
     "local": [
      {
-      "nombre": "F. Medina",
-      "motivo": "Rotsperre",
+      "nombre": "Facundo Medina",
+      "motivo": "sanción (roja)",
       "estado": "fuera",
       "desde": "",
+      "duda": false,
+      "parte": 0.0278,
+      "goles": 1,
+      "cuenta": true
+     },
+     {
+      "nombre": "Robert Andrich",
+      "motivo": "Muskelverletzung Wade",
+      "estado": "fuera",
+      "desde": "2 Wochen und 6 Tagen",
       "duda": false,
       "parte": 0.0278,
       "goles": 1,
@@ -43894,16 +43406,6 @@
       "parte": 0.3889,
       "goles": 14,
       "cuenta": true
-     },
-     {
-      "nombre": "R. Andrich",
-      "motivo": "Wadenverletzung",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.0278,
-      "goles": 1,
-      "cuenta": true
      }
     ],
     "visitante": [
@@ -43928,18 +43430,28 @@
       "cuenta": false
      },
      {
-      "nombre": "C. Uzun",
-      "motivo": "Erkrankung",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
-      "parte": 0.0952,
-      "goles": 2,
-      "cuenta": true
-     },
-     {
       "nombre": "J. Ngankam",
       "motivo": "Leistenverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "M. Gotze",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "N. Atubolu",
+      "motivo": "Erkrankung",
       "estado": "fuera",
       "desde": "",
       "duda": false,
@@ -44407,6 +43919,16 @@
      }
     ],
     "visitante": [
+     {
+      "nombre": "Stefano Marino",
+      "motivo": "sanción (doble amarilla)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.2632,
+      "goles": 5,
+      "cuenta": true
+     },
      {
       "nombre": "Laurin Curda",
       "motivo": "lesión",
@@ -45361,9 +44883,9 @@
      {
       "nombre": "C. Campbell",
       "motivo": "Sprunggelenksverletzung",
-      "estado": "duda",
+      "estado": "fuera",
       "desde": "",
-      "duda": true,
+      "duda": false,
       "parte": 0.0741,
       "goles": 2,
       "cuenta": true
@@ -45381,11 +44903,51 @@
     ],
     "visitante": [
      {
-      "nombre": "B. Nadir",
-      "motivo": "Muskelverletzung",
+      "nombre": "Warmed Omari",
+      "motivo": "lesión",
       "estado": "fuera",
-      "desde": "",
+      "desde": "1 Woche und 4 Tagen",
       "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Nicolai Remberg",
+      "motivo": "lesión",
+      "estado": "fuera",
+      "desde": "2 Monaten und 1 Woche",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Miro Muheim",
+      "motivo": "entrenando aparte",
+      "estado": "duda",
+      "desde": "3 Wochen und 6 Tagen",
+      "duda": true,
+      "parte": 0.2143,
+      "goles": 3,
+      "cuenta": true
+     },
+     {
+      "nombre": "Bilal Nadir",
+      "motivo": "entrenando aparte",
+      "estado": "duda",
+      "desde": "1 Monat und 3 Wochen",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Daniel Heuer Fernandes",
+      "motivo": "tocado",
+      "estado": "duda",
+      "desde": "2 Tagen",
+      "duda": true,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
@@ -45393,36 +44955,6 @@
      {
       "nombre": "I. Pherai",
       "motivo": "Erkrankung",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "M. Muheim",
-      "motivo": "Wadenverletzung",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.2143,
-      "goles": 3,
-      "cuenta": true
-     },
-     {
-      "nombre": "N. Remberg",
-      "motivo": "Verletzung (Details offen)",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "W. Omari",
-      "motivo": "Sprunggelenksverletzung",
       "estado": "fuera",
       "desde": "",
       "duda": false,
@@ -46320,18 +45852,8 @@
    "lesionados": {
     "local": [
      {
-      "nombre": "A. Markgraf",
-      "motivo": "Knieverletzung",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
       "nombre": "Derrick Köhn",
-      "motivo": "Rot-Sperre",
+      "motivo": "sanción (doble amarilla)",
       "estado": "fuera",
       "desde": "",
       "duda": false,
@@ -46340,31 +45862,51 @@
       "cuenta": false
      },
      {
-      "nombre": "F. Uduokhai",
-      "motivo": "Muskelverletzung",
+      "nombre": "Andrik Markgraf",
+      "motivo": "Kreuzbandriss",
       "estado": "fuera",
-      "desde": "",
+      "desde": "5 Monaten und 1 Woche",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
      },
      {
-      "nombre": "J. Juranovic",
-      "motivo": "Erkrankung",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
+      "nombre": "Rani Khedira",
+      "motivo": "entrenando aparte",
+      "estado": "duda",
+      "desde": "4 Wochen",
+      "duda": true,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
      },
      {
-      "nombre": "R. Khedira",
-      "motivo": "Verletzung (nicht näher bezeichnet)",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
+      "nombre": "Felix Uduokhai",
+      "motivo": "entrenando aparte",
+      "estado": "duda",
+      "desde": "1 Monat und 3 Wochen",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Stanley Nsoki",
+      "motivo": "entrenando aparte",
+      "estado": "duda",
+      "desde": "5 Monaten und 2 Wochen",
+      "duda": true,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Josip Juranović",
+      "motivo": "entrenando aparte",
+      "estado": "duda",
+      "desde": "1 Monat und 2 Tagen",
+      "duda": true,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
@@ -46372,16 +45914,6 @@
      {
       "nombre": "R. Skov",
       "motivo": "Verletzung (nicht näher bezeichnet)",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "S. Nsoki",
-      "motivo": "Muskelverletzung",
       "estado": "fuera",
       "desde": "",
       "duda": false,
@@ -46902,31 +46434,31 @@
     ],
     "visitante": [
      {
-      "nombre": "D. Hashioka",
-      "motivo": "Muskelverletzung",
+      "nombre": "Enzo Leopold",
+      "motivo": "lesión",
       "estado": "fuera",
-      "desde": "",
+      "desde": "3 Monaten und 2 Wochen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
      },
      {
-      "nombre": "E. Leopold",
-      "motivo": "Verletzung (Details offen)",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
+      "nombre": "Lukas Ullrich",
+      "motivo": "entrenando aparte",
+      "estado": "duda",
+      "desde": "1 Monat und 1 Woche",
+      "duda": true,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
      },
      {
-      "nombre": "L. Ullrich",
-      "motivo": "Verletzung (Details offen)",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
+      "nombre": "Daiki Hashioka",
+      "motivo": "entrenando aparte",
+      "estado": "duda",
+      "desde": "1 Monat und 2 Wochen",
+      "duda": true,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
@@ -48902,178 +48434,6 @@
   },
   {
    "n": null,
-   "liga": "I1",
-   "liga_nombre": "Serie A",
-   "jornada": 16,
-   "local": "Frosinone",
-   "visitante": "Lazio",
-   "fecha": "vie 18/12 18:30",
-   "fecha_iso": "2026-12-18T17:30+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    33.3,
-    19.9,
-    46.8
-   ],
-   "favorito": "2",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 21",
-   "signos": [
-    "2",
-    "1"
-   ],
-   "reparto": [
-    58,
-    42
-   ],
-   "reparto_texto": "2 58 / 1 42",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Frosinone",
-     "sede": "8 PJ · 6-1-1 · 23:10 · 19 pts (casa)",
-     "temporada": "15 PJ · 8-3-4 · 35:26 · 27 pts",
-     "goles": "35:26 (35 a favor, 26 en contra)",
-     "puntos": "27 pts (1.80 por partido)",
-     "ultimos": "8 PJ · 6-1-1 · 23:10 · 19 pts",
-     "racha": [
-      "V 3-2 ✈ Udinese",
-      "E 4-4 🏠 Inter",
-      "V 3-0 🏠 Parma",
-      "D 1-5 ✈ Milan",
-      "D 0-1 ✈ Cagliari"
-     ],
-     "forma": "7 pts, 11:12 · 1.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Lazio",
-     "sede": "7 PJ · 6-1-0 · 17:5 · 19 pts (fuera)",
-     "temporada": "15 PJ · 12-3-0 · 34:13 · 39 pts",
-     "goles": "34:13 (34 a favor, 13 en contra)",
-     "puntos": "39 pts (2.60 por partido)",
-     "ultimos": "7 PJ · 6-1-0 · 17:5 · 19 pts",
-     "racha": [
-      "V 2-1 🏠 Roma",
-      "E 2-2 🏠 Atalanta",
-      "V 2-1 ✈ Torino",
-      "V 3-0 🏠 Lecce",
-      "E 1-1 ✈ Napoli"
-     ],
-     "forma": "11 pts, 10:5 · 2.20 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       41.1,
-       17.4,
-       41.4
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       29.5,
-       20.8,
-       49.6
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       38.3,
-       18.8,
-       42.9
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       39.5,
-       19.6,
-       40.9
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.62,
-     "visitante": 2.13,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      45.1,
-      23.5,
-      31.4
-     ],
-     "partidos": 150
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.619143,
-     2.129713
-    ],
-    "fuentes": {
-     "A": [
-      0.411459,
-      0.174311,
-      0.414229
-     ],
-     "D": [
-      0.382979,
-      0.188065,
-      0.428956
-     ],
-     "E": [
-      0.395087,
-      0.195901,
-      0.409012
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 15,
-     "visitante": 15
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
    "liga": "BL2",
    "liga_nombre": "2. Bundesliga",
    "jornada": 16,
@@ -49782,188 +49142,6 @@
     }
    },
    "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "N1",
-   "liga_nombre": "Eredivisie",
-   "jornada": 18,
-   "local": "Telstar",
-   "visitante": "Willem II",
-   "fecha": "vie 18/12 20:00",
-   "fecha_iso": "2026-12-18T19:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    52.7,
-    22.2,
-    25.0
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 12",
-   "signos": [
-    "1",
-    "2"
-   ],
-   "reparto": [
-    68,
-    32
-   ],
-   "reparto_texto": "1 68 / 2 32",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": true,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Telstar",
-     "sede": "8 PJ · 1-3-4 · 14:21 · 6 pts (casa)",
-     "temporada": "16 PJ · 2-5-9 · 21:34 · 11 pts",
-     "goles": "21:34 (21 a favor, 34 en contra)",
-     "puntos": "11 pts (0.69 por partido)",
-     "ultimos": "8 PJ · 1-3-4 · 14:21 · 6 pts",
-     "racha": [
-      "D 1-4 ✈ PSV Eindhoven",
-      "E 1-1 🏠 Groningen",
-      "D 0-1 ✈ Excelsior",
-      "D 1-3 🏠 Zwolle",
-      "E 2-2 ✈ For Sittard"
-     ],
-     "forma": "2 pts, 5:11 · 0.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Willem II",
-     "sede": "8 PJ · 0-2-6 · 8:26 · 2 pts (fuera)",
-     "temporada": "16 PJ · 1-5-10 · 14:43 · 8 pts",
-     "goles": "14:43 (14 a favor, 43 en contra)",
-     "puntos": "8 pts (0.50 por partido)",
-     "ultimos": "8 PJ · 0-2-6 · 8:26 · 2 pts",
-     "racha": [
-      "E 0-0 🏠 Den Haag",
-      "V 1-0 🏠 Feyenoord",
-      "E 1-1 ✈ Groningen",
-      "D 1-2 ✈ Twente",
-      "E 1-1 🏠 Zwolle"
-     ],
-     "forma": "6 pts, 4:4 · 1.20 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       42.7,
-       29.1,
-       28.2
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       59.2,
-       19.9,
-       20.9
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       43.2,
-       24.5,
-       32.3
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       36.1,
-       21.5,
-       42.5
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 2.23,
-     "visitante": 1.26,
-     "media": 1.56,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      40.9,
-      25.7,
-      33.3
-     ],
-     "partidos": 142
-    }
-   },
-   "recalculo": {
-    "lam": [
-     2.227835,
-     1.264402
-    ],
-    "fuentes": {
-     "A": [
-      0.426689,
-      0.291321,
-      0.281989
-     ],
-     "D": [
-      0.432278,
-      0.245177,
-      0.322545
-     ],
-     "E": [
-      0.360873,
-      0.21453,
-      0.424598
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 16,
-     "visitante": 16
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [
-    {
-     "clave": "fav_x",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "texto": "Favorito claro (53 %): mejor 1X que 12",
-     "ayuda": "El favorito tiene el 53 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 1X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
-    }
-   ],
    "lesionados": {
     "local": [],
     "visitante": []
@@ -57308,7 +56486,7 @@
    "jornada": 18,
    "local": "SV Meppen",
    "visitante": "FC Ingolstadt 04",
-   "fecha": "sáb 19/12 16:30",
+   "fecha": "sáb 19/12",
    "fecha_iso": "2026-12-19T15:30+00:00",
    "del_boleto": false,
    "toto": false,
@@ -57332,8 +56510,8 @@
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "0-2",
+   "marca": "✔",
    "detalle": {
     "local": {
      "nombre": "SV Meppen",
@@ -57356,11 +56534,11 @@
        "baja": false
       },
       {
-       "texto": "T. Deters 3 (17 %)",
+       "texto": "Stefan Rankic 3 (17 %)",
        "baja": false
       },
       {
-       "texto": "Stefan Rankic 3 (17 %)",
+       "texto": "T. Deters 3 (17 %)",
        "baja": false
       }
      ],
@@ -57386,15 +56564,15 @@
      "forma": "7 pts, 7:10 · 1.40 por partido",
      "goleadores": [
       {
-       "texto": "O. Ugondu 5 (26 %)",
+       "texto": "O. Ugondu 6 (29 %)",
        "baja": false
       },
       {
-       "texto": "K. Bennetts 2 (11 %)",
+       "texto": "K. Bennetts 3 (14 %)",
        "baja": false
       },
       {
-       "texto": "F. Carlsen 2 (11 %)",
+       "texto": "F. Carlsen 2 (10 %)",
        "baja": false
       }
      ],
@@ -57487,17 +56665,17 @@
        "goles": 3,
        "parte": 0.1667,
        "recientes": 1,
-       "parte_reciente": 0.2
-      },
-      {
-       "nombre": "T. Deters",
-       "goles": 3,
-       "parte": 0.1667,
-       "recientes": 1,
-       "parte_reciente": 0.2
+       "parte_reciente": 0.3333
       },
       {
        "nombre": "Stefan Rankic",
+       "goles": 3,
+       "parte": 0.1667,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "T. Deters",
        "goles": 3,
        "parte": 0.1667,
        "recientes": 0,
@@ -57511,28 +56689,28 @@
        "parte_reciente": 0.0
       },
       {
-       "nombre": "J. Goldenstein",
-       "goles": 1,
-       "parte": 0.0556,
-       "recientes": 1,
-       "parte_reciente": 0.2
-      },
-      {
        "nombre": "K. Ghawilu",
        "goles": 1,
        "parte": 0.0556,
        "recientes": 1,
-       "parte_reciente": 0.2
+       "parte_reciente": 0.3333
       },
       {
        "nombre": "L. Sprekelmayer",
        "goles": 1,
        "parte": 0.0556,
        "recientes": 1,
-       "parte_reciente": 0.2
+       "parte_reciente": 0.3333
       },
       {
        "nombre": "Cyrill Akono",
+       "goles": 1,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "J. Goldenstein",
        "goles": 1,
        "parte": 0.0556,
        "recientes": 0,
@@ -57563,92 +56741,92 @@
      "visitante": [
       {
        "nombre": "O. Ugondu",
-       "goles": 5,
-       "parte": 0.2632,
+       "goles": 6,
+       "parte": 0.2857,
        "recientes": 1,
-       "parte_reciente": 0.1429
+       "parte_reciente": 0.1667
       },
       {
        "nombre": "K. Bennetts",
-       "goles": 2,
-       "parte": 0.1053,
-       "recientes": 2,
-       "parte_reciente": 0.2857
+       "goles": 3,
+       "parte": 0.1429,
+       "recientes": 3,
+       "parte_reciente": 0.5
       },
       {
        "nombre": "F. Carlsen",
        "goles": 2,
-       "parte": 0.1053,
-       "recientes": 1,
-       "parte_reciente": 0.1429
+       "parte": 0.0952,
+       "recientes": 0,
+       "parte_reciente": 0.0
       },
       {
        "nombre": "B. Kanuric",
        "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0476,
        "recientes": 1,
-       "parte_reciente": 0.1429
+       "parte_reciente": 0.1667
       },
       {
        "nombre": "D. Kaygin",
        "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0476,
        "recientes": 1,
-       "parte_reciente": 0.1429
-      },
-      {
-       "nombre": "S. Lorenz",
-       "goles": 1,
-       "parte": 0.0526,
-       "recientes": 1,
-       "parte_reciente": 0.1429
+       "parte_reciente": 0.1667
       },
       {
        "nombre": "D. Sekulovic",
        "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0476,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "E. Gül",
        "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0476,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "J. Scholz",
        "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0476,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "L. Lokotch",
        "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0476,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Lokotsch",
        "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0476,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "M. Plath",
        "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0476,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "S. Lorenz",
+       "goles": 1,
+       "parte": 0.0476,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "V. Šapina",
        "goles": 1,
-       "parte": 0.0526,
+       "parte": 0.0476,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -63487,10 +62665,10 @@
   "resumenes": [
    {
     "etiqueta": "Todos los partidos",
-    "n": 1420,
+    "n": 1422,
     "favorito": {
-     "propuestos": 1420,
-     "acertados": 684,
+     "propuestos": 1422,
+     "acertados": 685,
      "pct": 48.2
     },
     "fijos": {
@@ -63499,9 +62677,9 @@
      "pct": 65.2
     },
     "dobles": {
-     "propuestos": 1051,
-     "acertados": 801,
-     "pct": 76.2
+     "propuestos": 1053,
+     "acertados": 803,
+     "pct": 76.3
     },
     "triples": {
      "propuestos": 303,
@@ -63511,11 +62689,11 @@
    },
    {
     "etiqueta": "Solo los del Toto",
-    "n": 126,
+    "n": 127,
     "favorito": {
-     "propuestos": 126,
-     "acertados": 65,
-     "pct": 51.6
+     "propuestos": 127,
+     "acertados": 66,
+     "pct": 52.0
     },
     "fijos": {
      "propuestos": 7,
@@ -63523,9 +62701,9 @@
      "pct": 57.1
     },
     "dobles": {
-     "propuestos": 101,
-     "acertados": 80,
-     "pct": 79.2
+     "propuestos": 102,
+     "acertados": 81,
+     "pct": 79.4
     },
     "triples": {
      "propuestos": 18,
@@ -63535,6 +62713,44 @@
    }
   ],
   "lineas": [
+   {
+    "liga": "BL1",
+    "jornada": 14,
+    "fecha": "sáb 19/12",
+    "local": "RB Leipzig",
+    "visitante": "Borussia Dortmund",
+    "pct": [
+     42.2,
+     21.5,
+     36.3
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 54 / 2 46",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true,
+    "n": 1
+   },
+   {
+    "liga": "BL3",
+    "jornada": 18,
+    "fecha": "sáb 19/12",
+    "local": "SV Meppen",
+    "visitante": "FC Ingolstadt 04",
+    "pct": [
+     43.3,
+     24.2,
+     32.5
+    ],
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 57 / 2 43",
+    "marcador": "0-2",
+    "signo": "2",
+    "acierta": true,
+    "n": null
+   },
    {
     "liga": "BL1",
     "jornada": 14,
@@ -67293,44 +66509,6 @@
     "propuesta": "📌 1",
     "reparto": "100 %",
     "marcador": "1-0",
-    "signo": "1",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "N1",
-    "jornada": 16,
-    "fecha": "vie 04/12",
-    "local": "Telstar",
-    "visitante": "Groningen",
-    "pct": [
-     33.5,
-     21.4,
-     45.1
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 21",
-    "reparto": "2 57 / 1 43",
-    "marcador": "1-1",
-    "signo": "X",
-    "acierta": false,
-    "n": null
-   },
-   {
-    "liga": "BL3",
-    "jornada": 16,
-    "fecha": "vie 04/12",
-    "local": "MSV Duisburg",
-    "visitante": "SV Waldhof Mannheim",
-    "pct": [
-     62.1,
-     18.1,
-     19.8
-    ],
-    "tipo": "doble",
-    "propuesta": "✌ 12",
-    "reparto": "1 76 / 2 24",
-    "marcador": "3-1",
     "signo": "1",
     "acierta": true,
     "n": null
