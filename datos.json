@@ -1,7 +1,7 @@
 {
  "version": 6,
- "generado": "2026-12-19T19:32:09+00:00",
- "actualizado": "2026-12-19T19:31:41+00:00",
+ "generado": "2026-12-19T20:51:04+00:00",
+ "actualizado": "2026-12-19T20:50:36+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
  "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 16, Championship · jornada 24, LaLiga · jornada 20, Serie A · jornada 16, Eredivisie · jornada 18",
@@ -514,6 +514,16 @@
         "estado": "fuera",
         "desde": "2 Wochen und 2 Tagen",
         "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Ramy Bensebaini",
+        "motivo": "Krankheit",
+        "estado": "duda",
+        "desde": "Heute",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -1034,6 +1044,26 @@
        }
       ],
       "visitante": [
+       {
+        "nombre": "Raphael Onyedika",
+        "motivo": "sanción (amarillas)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0476,
+        "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "Elias Baum",
+        "motivo": "sanción (roja)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
        {
         "nombre": "Robin Koch",
         "motivo": "lesión",
@@ -3055,26 +3085,6 @@
        {
         "nombre": "Justin Diehl",
         "motivo": "Nicht berücksichtigt",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "L. Stergiou",
-        "motivo": "Off the Roster",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "S. Drljaca",
-        "motivo": "Off the Roster",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -7492,360 +7502,6 @@
         "cuenta": false
        }
       ]
-     }
-    },
-    {
-     "n": null,
-     "liga": "I1",
-     "liga_nombre": "Serie A",
-     "jornada": 16,
-     "local": "Lecce",
-     "visitante": "Inter",
-     "fecha": "vie 18/12 20:45",
-     "fecha_iso": "2026-12-18T19:45+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      21.5,
-      16.5,
-      62.0
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 21",
-     "signos": [
-      "2",
-      "1"
-     ],
-     "reparto": [
-      74,
-      26
-     ],
-     "reparto_texto": "2 74 / 1 26",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Lecce",
-       "sede": "7 PJ · 1-0-6 · 6:15 · 3 pts (casa)",
-       "temporada": "15 PJ · 4-1-10 · 14:28 · 13 pts",
-       "goles": "14:28 (14 a favor, 28 en contra)",
-       "puntos": "13 pts (0.87 por partido)",
-       "ultimos": "7 PJ · 1-0-6 · 6:15 · 3 pts",
-       "racha": [
-        "D 0-1 🏠 Sassuolo",
-        "V 1-0 ✈ Napoli",
-        "D 1-2 🏠 Atalanta",
-        "D 0-3 ✈ Lazio",
-        "E 1-1 ✈ Torino"
-       ],
-       "forma": "4 pts, 3:7 · 0.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Inter",
-       "sede": "7 PJ · 3-3-1 · 17:14 · 12 pts (fuera)",
-       "temporada": "15 PJ · 10-4-1 · 43:24 · 34 pts",
-       "goles": "43:24 (43 a favor, 24 en contra)",
-       "puntos": "34 pts (2.27 por partido)",
-       "ultimos": "7 PJ · 3-3-1 · 17:14 · 12 pts",
-       "racha": [
-        "E 3-3 🏠 Torino",
-        "E 4-4 ✈ Frosinone",
-        "V 4-0 🏠 Genoa",
-        "E 4-4 ✈ Atalanta",
-        "V 2-0 🏠 Como"
-       ],
-       "forma": "9 pts, 17:11 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         27.1,
-         22.3,
-         50.6
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         15.1,
-         16.1,
-         68.8
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         32.5,
-         15.3,
-         52.3
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         36.4,
-         17.6,
-         45.9
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.26,
-       "visitante": 2.75,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        45.1,
-        23.5,
-        31.4
-       ],
-       "partidos": 150
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.256822,
-       2.750232
-      ],
-      "fuentes": {
-       "A": [
-        0.271251,
-        0.22295,
-        0.505798
-       ],
-       "D": [
-        0.324685,
-        0.152803,
-        0.522513
-       ],
-       "E": [
-        0.364241,
-        0.176311,
-        0.459448
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 15
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [
-      {
-       "clave": "fav_x",
-       "signos": [
-        "2",
-        "X"
-       ],
-       "texto": "Favorito claro (62 %): mejor 2X que 12",
-       "ayuda": "El favorito tiene el 62 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 2X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
-      }
-     ],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "West Brom",
-     "visitante": "Sheffield United",
-     "fecha": "vie 18/12 21:00",
-     "fecha_iso": "2026-12-18T20:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      46.2,
-      26.8,
-      27.0
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 12",
-     "signos": [
-      "1",
-      "2"
-     ],
-     "reparto": [
-      63,
-      37
-     ],
-     "reparto_texto": "1 63 / 2 37",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "West Brom",
-       "sede": "10 PJ · 5-4-1 · 15:8 · 19 pts (casa)",
-       "temporada": "21 PJ · 11-6-4 · 32:20 · 39 pts",
-       "goles": "32:20 (32 a favor, 20 en contra)",
-       "puntos": "39 pts (1.86 por partido)",
-       "ultimos": "10 PJ · 5-4-1 · 15:8 · 19 pts",
-       "racha": [
-        "D 0-1 ✈ Stoke",
-        "E 1-1 🏠 Cardiff",
-        "V 2-0 ✈ Portsmouth",
-        "V 1-0 🏠 Bristol City",
-        "V 3-1 ✈ Bolton"
-       ],
-       "forma": "10 pts, 7:3 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Sheffield United",
-       "sede": "10 PJ · 3-4-3 · 15:15 · 13 pts (fuera)",
-       "temporada": "21 PJ · 8-8-5 · 33:24 · 32 pts",
-       "goles": "33:24 (33 a favor, 24 en contra)",
-       "puntos": "32 pts (1.52 por partido)",
-       "ultimos": "10 PJ · 3-4-3 · 15:15 · 13 pts",
-       "racha": [
-        "V 3-0 🏠 Burnley",
-        "E 2-2 ✈ Millwall",
-        "E 1-1 🏠 West Ham",
-        "E 1-1 ✈ QPR",
-        "E 1-1 🏠 Southampton"
-       ],
-       "forma": "7 pts, 8:5 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         41.2,
-         35.5,
-         23.4
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         46.3,
-         26.8,
-         26.9
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         47.7,
-         24.0,
-         28.3
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         46.6,
-         24.6,
-         28.8
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.41,
-       "visitante": 1.01,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.41331,
-       1.008285
-      ],
-      "fuentes": {
-       "A": [
-        0.411565,
-        0.354702,
-        0.233733
-       ],
-       "D": [
-        0.476596,
-        0.240404,
-        0.282999
-       ],
-       "E": [
-        0.465655,
-        0.246499,
-        0.287846
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
      }
     },
     {
@@ -23849,360 +23505,6 @@
     },
     {
      "n": null,
-     "liga": "I1",
-     "liga_nombre": "Serie A",
-     "jornada": 16,
-     "local": "Lecce",
-     "visitante": "Inter",
-     "fecha": "vie 18/12 20:45",
-     "fecha_iso": "2026-12-18T19:45+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      21.5,
-      16.5,
-      62.0
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 21",
-     "signos": [
-      "2",
-      "1"
-     ],
-     "reparto": [
-      74,
-      26
-     ],
-     "reparto_texto": "2 74 / 1 26",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Lecce",
-       "sede": "7 PJ · 1-0-6 · 6:15 · 3 pts (casa)",
-       "temporada": "15 PJ · 4-1-10 · 14:28 · 13 pts",
-       "goles": "14:28 (14 a favor, 28 en contra)",
-       "puntos": "13 pts (0.87 por partido)",
-       "ultimos": "7 PJ · 1-0-6 · 6:15 · 3 pts",
-       "racha": [
-        "D 0-1 🏠 Sassuolo",
-        "V 1-0 ✈ Napoli",
-        "D 1-2 🏠 Atalanta",
-        "D 0-3 ✈ Lazio",
-        "E 1-1 ✈ Torino"
-       ],
-       "forma": "4 pts, 3:7 · 0.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Inter",
-       "sede": "7 PJ · 3-3-1 · 17:14 · 12 pts (fuera)",
-       "temporada": "15 PJ · 10-4-1 · 43:24 · 34 pts",
-       "goles": "43:24 (43 a favor, 24 en contra)",
-       "puntos": "34 pts (2.27 por partido)",
-       "ultimos": "7 PJ · 3-3-1 · 17:14 · 12 pts",
-       "racha": [
-        "E 3-3 🏠 Torino",
-        "E 4-4 ✈ Frosinone",
-        "V 4-0 🏠 Genoa",
-        "E 4-4 ✈ Atalanta",
-        "V 2-0 🏠 Como"
-       ],
-       "forma": "9 pts, 17:11 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         27.1,
-         22.3,
-         50.6
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         15.1,
-         16.1,
-         68.8
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         32.5,
-         15.3,
-         52.3
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         36.4,
-         17.6,
-         45.9
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.26,
-       "visitante": 2.75,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        45.1,
-        23.5,
-        31.4
-       ],
-       "partidos": 150
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.256822,
-       2.750232
-      ],
-      "fuentes": {
-       "A": [
-        0.271251,
-        0.22295,
-        0.505798
-       ],
-       "D": [
-        0.324685,
-        0.152803,
-        0.522513
-       ],
-       "E": [
-        0.364241,
-        0.176311,
-        0.459448
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 15
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [
-      {
-       "clave": "fav_x",
-       "signos": [
-        "2",
-        "X"
-       ],
-       "texto": "Favorito claro (62 %): mejor 2X que 12",
-       "ayuda": "El favorito tiene el 62 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 2X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
-      }
-     ],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "West Brom",
-     "visitante": "Sheffield United",
-     "fecha": "vie 18/12 21:00",
-     "fecha_iso": "2026-12-18T20:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      46.2,
-      26.8,
-      27.0
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 12",
-     "signos": [
-      "1",
-      "2"
-     ],
-     "reparto": [
-      63,
-      37
-     ],
-     "reparto_texto": "1 63 / 2 37",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "West Brom",
-       "sede": "10 PJ · 5-4-1 · 15:8 · 19 pts (casa)",
-       "temporada": "21 PJ · 11-6-4 · 32:20 · 39 pts",
-       "goles": "32:20 (32 a favor, 20 en contra)",
-       "puntos": "39 pts (1.86 por partido)",
-       "ultimos": "10 PJ · 5-4-1 · 15:8 · 19 pts",
-       "racha": [
-        "D 0-1 ✈ Stoke",
-        "E 1-1 🏠 Cardiff",
-        "V 2-0 ✈ Portsmouth",
-        "V 1-0 🏠 Bristol City",
-        "V 3-1 ✈ Bolton"
-       ],
-       "forma": "10 pts, 7:3 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Sheffield United",
-       "sede": "10 PJ · 3-4-3 · 15:15 · 13 pts (fuera)",
-       "temporada": "21 PJ · 8-8-5 · 33:24 · 32 pts",
-       "goles": "33:24 (33 a favor, 24 en contra)",
-       "puntos": "32 pts (1.52 por partido)",
-       "ultimos": "10 PJ · 3-4-3 · 15:15 · 13 pts",
-       "racha": [
-        "V 3-0 🏠 Burnley",
-        "E 2-2 ✈ Millwall",
-        "E 1-1 🏠 West Ham",
-        "E 1-1 ✈ QPR",
-        "E 1-1 🏠 Southampton"
-       ],
-       "forma": "7 pts, 8:5 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         41.2,
-         35.5,
-         23.4
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         46.3,
-         26.8,
-         26.9
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         47.7,
-         24.0,
-         28.3
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         46.6,
-         24.6,
-         28.8
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.41,
-       "visitante": 1.01,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.41331,
-       1.008285
-      ],
-      "fuentes": {
-       "A": [
-        0.411565,
-        0.354702,
-        0.233733
-       ],
-       "D": [
-        0.476596,
-        0.240404,
-        0.282999
-       ],
-       "E": [
-        0.465655,
-        0.246499,
-        0.287846
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
-    },
-    {
-     "n": null,
      "liga": "BL2",
      "liga_nombre": "2. Bundesliga",
      "jornada": 16,
@@ -29480,6 +28782,26 @@
       ],
       "visitante": [
        {
+        "nombre": "Raphael Onyedika",
+        "motivo": "sanción (amarillas)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0476,
+        "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "Elias Baum",
+        "motivo": "sanción (roja)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
         "nombre": "Robin Koch",
         "motivo": "lesión",
         "estado": "fuera",
@@ -33515,6 +32837,16 @@
         "estado": "fuera",
         "desde": "2 Wochen und 2 Tagen",
         "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Ramy Bensebaini",
+        "motivo": "Krankheit",
+        "estado": "duda",
+        "desde": "Heute",
+        "duda": true,
         "parte": 0.0,
         "goles": 0,
         "cuenta": false
@@ -38628,26 +37960,6 @@
         "cuenta": false
        },
        {
-        "nombre": "L. Stergiou",
-        "motivo": "Off the Roster",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "S. Drljaca",
-        "motivo": "Off the Roster",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
         "nombre": "R. Hendriks",
         "motivo": "Fußverletzung",
         "estado": "fuera",
@@ -42388,7 +41700,7 @@
    }
   }
  },
- "lesionados_cuando": "2026-12-19T19:31:34+00:00",
+ "lesionados_cuando": "2026-12-19T20:50:29+00:00",
  "partidos": [
   {
    "n": 1,
@@ -42889,6 +42201,16 @@
       "estado": "fuera",
       "desde": "2 Wochen und 2 Tagen",
       "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Ramy Bensebaini",
+      "motivo": "Krankheit",
+      "estado": "duda",
+      "desde": "Heute",
+      "duda": true,
       "parte": 0.0,
       "goles": 0,
       "cuenta": false
@@ -43409,6 +42731,26 @@
      }
     ],
     "visitante": [
+     {
+      "nombre": "Raphael Onyedika",
+      "motivo": "sanción (amarillas)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0476,
+      "goles": 1,
+      "cuenta": true
+     },
+     {
+      "nombre": "Elias Baum",
+      "motivo": "sanción (roja)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
      {
       "nombre": "Robin Koch",
       "motivo": "lesión",
@@ -45430,26 +44772,6 @@
      {
       "nombre": "Justin Diehl",
       "motivo": "Nicht berücksichtigt",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "L. Stergiou",
-      "motivo": "Off the Roster",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "S. Drljaca",
-      "motivo": "Off the Roster",
       "estado": "fuera",
       "desde": "",
       "duda": false,
@@ -49867,360 +49189,6 @@
       "cuenta": false
      }
     ]
-   }
-  },
-  {
-   "n": null,
-   "liga": "I1",
-   "liga_nombre": "Serie A",
-   "jornada": 16,
-   "local": "Lecce",
-   "visitante": "Inter",
-   "fecha": "vie 18/12 20:45",
-   "fecha_iso": "2026-12-18T19:45+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    21.5,
-    16.5,
-    62.0
-   ],
-   "favorito": "2",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 21",
-   "signos": [
-    "2",
-    "1"
-   ],
-   "reparto": [
-    74,
-    26
-   ],
-   "reparto_texto": "2 74 / 1 26",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Lecce",
-     "sede": "7 PJ · 1-0-6 · 6:15 · 3 pts (casa)",
-     "temporada": "15 PJ · 4-1-10 · 14:28 · 13 pts",
-     "goles": "14:28 (14 a favor, 28 en contra)",
-     "puntos": "13 pts (0.87 por partido)",
-     "ultimos": "7 PJ · 1-0-6 · 6:15 · 3 pts",
-     "racha": [
-      "D 0-1 🏠 Sassuolo",
-      "V 1-0 ✈ Napoli",
-      "D 1-2 🏠 Atalanta",
-      "D 0-3 ✈ Lazio",
-      "E 1-1 ✈ Torino"
-     ],
-     "forma": "4 pts, 3:7 · 0.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Inter",
-     "sede": "7 PJ · 3-3-1 · 17:14 · 12 pts (fuera)",
-     "temporada": "15 PJ · 10-4-1 · 43:24 · 34 pts",
-     "goles": "43:24 (43 a favor, 24 en contra)",
-     "puntos": "34 pts (2.27 por partido)",
-     "ultimos": "7 PJ · 3-3-1 · 17:14 · 12 pts",
-     "racha": [
-      "E 3-3 🏠 Torino",
-      "E 4-4 ✈ Frosinone",
-      "V 4-0 🏠 Genoa",
-      "E 4-4 ✈ Atalanta",
-      "V 2-0 🏠 Como"
-     ],
-     "forma": "9 pts, 17:11 · 1.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       27.1,
-       22.3,
-       50.6
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       15.1,
-       16.1,
-       68.8
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       32.5,
-       15.3,
-       52.3
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       36.4,
-       17.6,
-       45.9
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.26,
-     "visitante": 2.75,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      45.1,
-      23.5,
-      31.4
-     ],
-     "partidos": 150
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.256822,
-     2.750232
-    ],
-    "fuentes": {
-     "A": [
-      0.271251,
-      0.22295,
-      0.505798
-     ],
-     "D": [
-      0.324685,
-      0.152803,
-      0.522513
-     ],
-     "E": [
-      0.364241,
-      0.176311,
-      0.459448
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 15,
-     "visitante": 15
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [
-    {
-     "clave": "fav_x",
-     "signos": [
-      "2",
-      "X"
-     ],
-     "texto": "Favorito claro (62 %): mejor 2X que 12",
-     "ayuda": "El favorito tiene el 62 % (≥ 50 %). Con un favorito así, empató el 24 % y ganó el débil el 19 % (1269 partidos de 9 ligas, 2024-26): sale más el empate que la sorpresa. Cambiar el 12 por 2X no cuesta ninguna casilla: se gana un acierto cuando empatan y se pierde uno cuando gana el débil. Ventaja pequeña: +61 aciertos en esos 1269 partidos (unos 5 de cada 100). En la 1.ª y 2.ª Bundesliga casi no se nota (+6 en 341; en 2024/25 salió −10)."
-    }
-   ],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
-  },
-  {
-   "n": null,
-   "liga": "E1",
-   "liga_nombre": "Championship",
-   "jornada": 24,
-   "local": "West Brom",
-   "visitante": "Sheffield United",
-   "fecha": "vie 18/12 21:00",
-   "fecha_iso": "2026-12-18T20:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    46.2,
-    26.8,
-    27.0
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 12",
-   "signos": [
-    "1",
-    "2"
-   ],
-   "reparto": [
-    63,
-    37
-   ],
-   "reparto_texto": "1 63 / 2 37",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": true,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "West Brom",
-     "sede": "10 PJ · 5-4-1 · 15:8 · 19 pts (casa)",
-     "temporada": "21 PJ · 11-6-4 · 32:20 · 39 pts",
-     "goles": "32:20 (32 a favor, 20 en contra)",
-     "puntos": "39 pts (1.86 por partido)",
-     "ultimos": "10 PJ · 5-4-1 · 15:8 · 19 pts",
-     "racha": [
-      "D 0-1 ✈ Stoke",
-      "E 1-1 🏠 Cardiff",
-      "V 2-0 ✈ Portsmouth",
-      "V 1-0 🏠 Bristol City",
-      "V 3-1 ✈ Bolton"
-     ],
-     "forma": "10 pts, 7:3 · 2.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Sheffield United",
-     "sede": "10 PJ · 3-4-3 · 15:15 · 13 pts (fuera)",
-     "temporada": "21 PJ · 8-8-5 · 33:24 · 32 pts",
-     "goles": "33:24 (33 a favor, 24 en contra)",
-     "puntos": "32 pts (1.52 por partido)",
-     "ultimos": "10 PJ · 3-4-3 · 15:15 · 13 pts",
-     "racha": [
-      "V 3-0 🏠 Burnley",
-      "E 2-2 ✈ Millwall",
-      "E 1-1 🏠 West Ham",
-      "E 1-1 ✈ QPR",
-      "E 1-1 🏠 Southampton"
-     ],
-     "forma": "7 pts, 8:5 · 1.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       41.2,
-       35.5,
-       23.4
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       46.3,
-       26.8,
-       26.9
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       47.7,
-       24.0,
-       28.3
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       46.6,
-       24.6,
-       28.8
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.41,
-     "visitante": 1.01,
-     "media": 1.41,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.5,
-      26.4,
-      30.1
-     ],
-     "partidos": 252
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.41331,
-     1.008285
-    ],
-    "fuentes": {
-     "A": [
-      0.411565,
-      0.354702,
-      0.233733
-     ],
-     "D": [
-      0.476596,
-      0.240404,
-      0.282999
-     ],
-     "E": [
-      0.465655,
-      0.246499,
-      0.287846
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 21,
-     "visitante": 21
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
    }
   },
   {
