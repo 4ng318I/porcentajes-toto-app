@@ -199,13 +199,84 @@ function tripleIgualado(t, umbrales, jornada, igualdad) {
   return Math.abs(ppgDe(igualdad.local) - ppgDe(igualdad.visitante)) <= umbrales.triples_igualados_ppg_max;
 }
 
+// Números con d decimales como los escribe Python (f"{x:.1f}"): toFixed redondea un empate
+// exacto (23,25) hacia arriba y Python al par; se mira la expansión exacta para no diferir.
+function fijo(x, d) {
+  const exacto = Math.abs(x).toFixed(Math.min(100, d + 60));
+  const punto = exacto.indexOf('.');
+  const resto = exacto.slice(punto + 1 + d);
+  if (/^50*$/.test(resto)) {
+    const truncado = exacto.slice(0, punto + 1 + d).replace(/\.$/, '');
+    if (Number(truncado.replace('.', '').slice(-1)) % 2 === 0) {
+      return (x < 0 && Number(truncado) !== 0 ? '-' : '') + truncado;
+    }
+  }
+  return x.toFixed(d);
+}
+
+// La regla «⚠ mercado» (modelo._regla_mercado del PC, 20-12-2026), la última, sobre la
+// propuesta final y sin tocar ningún %. `mercado` = recalculo.mercado ({favorito, pp, signo})
+// o null. Si el favorito del mercado no está en la propuesta: fijo -> doble con él; doble ->
+// triple si están igualados (tripleIgualado) y, si no, el más débil se cambia por él.
+// Devuelve null si no cambia nada.
+function reglaMercado(tipo, signos, t, umbrales, jornada, igualdad, mercado) {
+  if (!umbrales || !umbrales.regla_mercado_activa || !mercado || tipo === 'triple') return null;
+  const fav = mercado.favorito;
+  if (SIGNOS.indexOf(fav) === -1 || signos.indexOf(fav) !== -1) return null;
+  const dif = `(diferencia ${fijo(Math.abs(Number(mercado.pp)), 1).replace('.', ',')} pp)`;
+  if (tipo === 'fijo') {
+    const quedan = signos.concat([fav]);
+    return { tipo: 'doble', signos: orden(t).filter(s => quedan.indexOf(s) !== -1),
+      motivo: `⚠ mercado: añadido ${fav} ${dif}` };
+  }
+  if (tripleIgualado(t, umbrales, jornada, igualdad)) {
+    return { tipo: 'triple', signos: orden(t), motivo: `⚠ mercado: añadido ${fav} ${dif}` };
+  }
+  const debil = signos[signos.length - 1];   // de más a menos probable con mis %
+  const quedan = signos.filter(s => s !== debil).concat([fav]);
+  return { tipo: 'doble', signos: orden(t).filter(s => quedan.indexOf(s) !== -1),
+    motivo: `⚠ mercado: sustituido ${debil} por ${fav} ${dif}` };
+}
+
+// El «🔍 ¿Por qué?» de la propuesta: el mismo texto que vista.texto_regla del PC.
+function porQue(t, propuesta, umbrales, igualdad, mercado, forzada) {
+  if (forzada) return 'Propuesta cambiada a mano: las reglas no la tocan.';
+  const reglas = String(propuesta.regla || '').split('+').filter(Boolean);
+  const u = umbrales || {};
+  const pct = t.map(x => x * 100);
+  const textos = [];
+  if (reglas.indexOf('x_dobles') !== -1) {
+    const [p1, pX, p2] = pct;
+    const debil = p1 <= p2 ? '1' : '2';
+    const valor = p1 <= p2 ? p1 : p2;
+    textos.push(`<b>Regla de la X (20-12-2026)</b>: era 12, y la X (${fijo(pX, 1)} %) está a `
+      + `${fijo(Math.abs(pX - valor), 1)} puntos del ${debil} (${fijo(valor, 1)} %), menos de `
+      + `${u.regla_x_dobles_distx_max}: se cambia el ${debil} por la X.`);
+  }
+  if (reglas.indexOf('triples_igualados') !== -1) {
+    const l = ppgDe(igualdad && igualdad.local), v = ppgDe(igualdad && igualdad.visitante);
+    const mn = Math.min(...pct), mx = Math.max(...pct);
+    textos.push(`<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % `
+      + `caben en ${u.triples_igualados_pct_max} puntos y los puntos por partido no se `
+      + `separan más de ${u.triples_igualados_ppg_max}. Aquí: los % van de `
+      + `${fijo(mn, 1)} a ${fijo(mx, 1)} (${fijo(mx - mn, 1)} puntos) y los `
+      + `puntos por partido son ${fijo(l, 2)} y ${fijo(v, 2)} (diferencia ${fijo(Math.abs(l - v), 2)}). Sale `
+      + 'doble con los dos más probables.');
+  }
+  if (reglas.indexOf('mercado') !== -1) {
+    textos.push(`<b>${propuesta.motivo}</b>: el favorito del consenso de cierre de las casas `
+      + `(${mercado && mercado.favorito}) no estaba en la propuesta. Mis % no cambian.`);
+  }
+  return textos.length ? textos.join('<br>') : 'Ninguna regla ha cambiado la propuesta del modelo.';
+}
+
 // signosForzados: los que elegi a mano en el PC (p. ej. ['1','X']). Si vienen, mandan ellos
 // y el tipo sale de cuantos sean; el reparto usa los % de ESOS signos.
 // opciones.tipoForzado: en el PC solo cambie el tipo (doble, triple): los signos son los más
 // probables con los % de ahora. opciones.jornada: para el corte de los fijos.
 function proponer(t, umbrales, signosForzados, opciones) {
   const op = opciones || {};
-  let tipo, signos, regla = '';
+  let tipo, signos, regla = '', motivo = '';
   if (signosForzados && signosForzados.length) {
     signos = orden(t).filter(s => signosForzados.indexOf(s) !== -1);
     tipo = TIPOS[signos.length - 1];
@@ -222,6 +293,16 @@ function proponer(t, umbrales, signosForzados, opciones) {
       signos = orden(t).slice(0, 2);
       regla = 'triples_igualados';
     }
+    // y la última, sobre la propuesta que ya ha salido: el ⚠ mercado (nada forzado)
+    if (!op.tipoForzado) {
+      const m = reglaMercado(tipo, signos, t, umbrales, op.jornada, op.igualdad, op.mercado);
+      if (m) {
+        tipo = m.tipo;
+        signos = m.signos;
+        motivo = m.motivo;
+        regla = regla ? `${regla}+mercado` : 'mercado';
+      }
+    }
   }
   const reparto = signos.length === 1
     ? [100]
@@ -233,6 +314,7 @@ function proponer(t, umbrales, signosForzados, opciones) {
     signos,
     reparto,
     regla,
+    motivo,
     etiqueta: `${emoji} ${nombre} ${signos.join('')}`,
     repartoTexto: tipo === 'fijo' ? '100 %' : signos.map((s, i) => `${s} ${reparto[i]}`).join(' / ')
   };
@@ -416,8 +498,13 @@ function conBajas(recalculo, modelo, bajas, signosForzados, info) {
     if (liga) t = xPorIgualdad(t, empates.nu[liga]);
   }
   const igualdad = recalculo.igualdad;
-  const delModelo = proponer(t, modelo.umbrales, null, { jornada: datos.jornada, igualdad });
-  const forzada = (signosForzados && signosForzados.length) || datos.tipoForzado;
+  const mercado = recalculo.mercado || null;
+  // las 💡X miran la propuesta sin el ⚠ mercado, como en el PC
+  const sinMercado = proponer(t, modelo.umbrales, null, { jornada: datos.jornada, igualdad });
+  const delModelo = mercado
+    ? proponer(t, modelo.umbrales, null, { jornada: datos.jornada, igualdad, mercado })
+    : sinMercado;
+  const forzada = !!((signosForzados && signosForzados.length) || datos.tipoForzado);
   const propuesta = forzada
     ? proponer(t, modelo.umbrales, signosForzados,
       { jornada: datos.jornada, tipoForzado: datos.tipoForzado, igualdad })
@@ -427,13 +514,14 @@ function conBajas(recalculo, modelo, bajas, signosForzados, info) {
     lam: [lamL, lamV],
     factores: [marcaL, marcaV],
     propuesta,
+    porQue: porQue(t, propuesta, modelo.umbrales, igualdad, mercado, forzada),
     dudoso: dudoso(t, propuesta, modelo.aviso_dudoso_puntos),
-    sugerencias: sugerenciasX(t, delModelo.signos, datos.jornada, modelo.empates, datos.sugerencias)
+    sugerencias: sugerenciasX(t, sinMercado.signos, datos.jornada, modelo.empates, datos.sugerencias)
   };
 }
 
 window.Modelo = {
-  conBajas, fuenteC, combinar, conFactores, xPorIgualdad, proponer, repartoEnteros,
+  conBajas, fuenteC, combinar, conFactores, xPorIgualdad, proponer, repartoEnteros, porQue, fijo,
   factorDeBajas, factorDuracion, sinSuplente, terceroGoleador, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX
 };
 })();

@@ -6,7 +6,8 @@
 // El origen 4ng318i.github.io lo comparten todos los proyectos de Pages: por eso el caché
 // lleva su propio prefijo y solo se borran los suyos.
 const PREFIJO = 'toto1x2-';
-const VERSION = 14;  // 14: avisos de toto_odds en el detalle («⚠ mercado» / «📈 movimiento»)
+const VERSION = 15;  // 15: regla «⚠ mercado» en la propuesta y «🔍 ¿Por qué?» en el detalle
+// 14: avisos de toto_odds en el detalle («⚠ mercado» / «📈 movimiento»)
 // 13: factor de sustitución sin freno y bajas «sin suplente»
 // 12: triple solo si están igualados, regla que cambió la propuesta
 // 11: regla de la X en los dobles 12, triples sin 100 %, cambios del 20-12-2026

@@ -1,6 +1,6 @@
 {
- "version": 6,
- "generado": "2026-12-20T13:58:26+00:00",
+ "version": 7,
+ "generado": "2026-12-20T14:17:37+00:00",
  "actualizado": "2026-12-20T13:58:23+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
@@ -45,6 +45,8 @@
      "reparto_texto": "1 55 / 2 45",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-0",
@@ -407,7 +409,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -650,6 +653,8 @@
      "reparto_texto": "1 77 / X 23",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.3 %) está a 1.5 puntos del 2 (19.7 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "4-1",
@@ -1011,7 +1016,8 @@
         }
        ],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -1202,6 +1208,8 @@
      "reparto_texto": "1 73 / X 27",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.2 %) está a 1.2 puntos del 2 (22.4 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "3-2",
@@ -1545,7 +1553,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -1688,6 +1697,8 @@
      "reparto_texto": "1 56 / 2 44",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-2",
@@ -2037,7 +2048,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -2240,6 +2252,8 @@
      "reparto_texto": "1 78 / X 22",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.6 %) está a 3.1 puntos del 2 (20.7 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-1",
@@ -2594,7 +2608,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -2727,6 +2742,8 @@
      "reparto_texto": "1 77 / X 23",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.8 %) está a 0.5 puntos del 2 (19.3 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -3158,7 +3175,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -3269,6 +3287,8 @@
      "reparto_texto": "2 58 / 1 42",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -3843,7 +3863,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -4054,6 +4075,8 @@
      "reparto_texto": "1 64 / X 36",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.6 %) está a 6.3 puntos del 2 (30.9 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -4540,7 +4563,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -4711,6 +4735,8 @@
      "reparto_texto": "2 53 / 1 47",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.5 a 40.2 (15.7 puntos) y los puntos por partido son 1.53 y 2.00 (diferencia 0.47). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-3",
@@ -5054,7 +5080,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -5093,6 +5120,8 @@
      "reparto_texto": "1 60 / 2 40",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -5443,7 +5472,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -5482,6 +5512,8 @@
      "reparto_texto": "1 50 / 2 50",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 27.1 a 36.7 (9.6 puntos) y los puntos por partido son 1.27 y 1.73 (diferencia 0.47). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -5804,7 +5836,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -5843,6 +5876,8 @@
      "reparto_texto": "1 63 / X 37",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 2.4 puntos del 2 (28.8 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -6130,7 +6165,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -6169,6 +6205,8 @@
      "reparto_texto": "1 61 / X 39",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -6747,7 +6785,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -7068,6 +7107,8 @@
      "reparto_texto": "1 74 / X 26",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "2-2",
@@ -7411,7 +7452,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -7452,6 +7494,8 @@
      "reparto_texto": "1 38 / 2 37 / X 25",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -7746,7 +7790,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -7783,6 +7828,8 @@
      "reparto_texto": "100 %",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -8154,7 +8201,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -8193,6 +8241,8 @@
      "reparto_texto": "1 76 / X 24",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "2-0",
@@ -8646,7 +8696,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -8937,6 +8988,8 @@
      "reparto_texto": "1 72 / X 28",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 1.0 puntos del 2 (22.9 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "1-1",
@@ -9273,7 +9326,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -9312,6 +9366,8 @@
      "reparto_texto": "2 71 / X 29",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.5 %) está a 4.8 puntos del 1 (26.3 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-4",
@@ -9669,7 +9725,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -9708,6 +9765,8 @@
      "reparto_texto": "2 54 / 1 46",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.6 a 40.9 (17.3 puntos) y los puntos por partido son 0.80 y 1.27 (diferencia 0.47). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "3-4",
@@ -10051,7 +10110,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -10090,6 +10150,8 @@
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.9 %) está a 1.0 puntos del 2 (23.9 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "1-3",
@@ -10398,7 +10460,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -10437,6 +10500,8 @@
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.4 %) está a 5.1 puntos del 2 (26.5 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "3-3",
@@ -10801,7 +10866,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -10840,6 +10906,8 @@
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.2 %) está a 3.6 puntos del 2 (25.8 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "0-1",
@@ -11190,7 +11258,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -11229,6 +11298,8 @@
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.6 %) está a 7.4 puntos del 2 (29.0 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-3",
@@ -11530,7 +11601,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -11569,6 +11641,8 @@
      "reparto_texto": "1 54 / 2 46",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.9 a 41.1 (17.2 puntos) y los puntos por partido son 1.47 y 1.53 (diferencia 0.06). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -11912,7 +11986,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -11951,6 +12026,8 @@
      "reparto_texto": "1 67 / X 33",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.7 %) está a 5.0 puntos del 2 (28.7 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -12098,7 +12175,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -12137,6 +12215,8 @@
      "reparto_texto": "1 73 / X 27",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -12550,7 +12630,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -12761,6 +12842,8 @@
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -12908,7 +12991,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -12947,6 +13031,8 @@
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -13094,7 +13180,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -13133,6 +13220,8 @@
      "reparto_texto": "1 65 / X 35",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -13576,7 +13665,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -13807,6 +13897,8 @@
      "reparto_texto": "2 66 / X 34",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.9 %) está a 5.4 puntos del 1 (29.4 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -13954,7 +14046,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -13993,6 +14086,8 @@
      "reparto_texto": "1 64 / X 36",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.6 %) está a 2.9 puntos del 2 (28.4 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -14526,7 +14621,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -14817,6 +14913,8 @@
      "reparto_texto": "1 56 / 2 44",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.3 a 41.4 (15.1 puntos) y los puntos por partido son 0.86 y 0.95 (diferencia 0.10). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -14964,7 +15062,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -15005,6 +15104,8 @@
      "reparto_texto": "1 39 / 2 32 / X 29",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -15152,7 +15253,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -15191,6 +15293,8 @@
      "reparto_texto": "2 51 / 1 49",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.3 a 39.2 (15.9 puntos) y los puntos por partido son 1.38 y 2.00 (diferencia 0.62). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -15338,7 +15442,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -15379,6 +15484,8 @@
      "reparto_texto": "2 37 / 1 34 / X 29",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -15526,7 +15633,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -15565,6 +15673,8 @@
      "reparto_texto": "2 70 / X 30",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.0 %) está a 7.8 puntos del 1 (28.9 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -15712,7 +15822,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -15751,6 +15862,8 @@
      "reparto_texto": "1 57 / 2 43",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "0-2",
@@ -16094,7 +16207,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -16133,6 +16247,8 @@
      "reparto_texto": "1 66 / X 34",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.8 %) está a 5.9 puntos del 2 (29.7 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -16280,7 +16396,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -16321,6 +16438,8 @@
      "reparto_texto": "2 40 / 1 34 / X 26",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -16468,7 +16587,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -16507,6 +16627,8 @@
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.6 %) está a 5.1 puntos del 2 (26.7 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -16654,7 +16776,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -16693,6 +16816,8 @@
      "reparto_texto": "1 75 / X 25",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.8 %) está a 0.6 puntos del 2 (20.4 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -16840,7 +16965,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -16877,6 +17003,8 @@
      "reparto_texto": "100 %",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -17024,7 +17152,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -17063,6 +17192,8 @@
      "reparto_texto": "2 77 / X 23",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.7 %) está a 4.8 puntos del 1 (22.5 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -17210,7 +17341,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -17249,6 +17381,8 @@
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.9 %) está a 3.2 puntos del 2 (26.1 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -17396,7 +17530,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -17435,6 +17570,8 @@
      "reparto_texto": "2 56 / 1 44",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -17582,7 +17719,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -17621,6 +17759,8 @@
      "reparto_texto": "1 52 / 2 48",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -17971,7 +18111,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -18010,6 +18151,8 @@
      "reparto_texto": "1 72 / X 28",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.3 %) está a 2.1 puntos del 2 (23.4 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -18157,7 +18300,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -18196,6 +18340,8 @@
      "reparto_texto": "2 54 / 1 46",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -18343,7 +18489,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -18382,6 +18529,8 @@
      "reparto_texto": "1 52 / 2 48",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -18529,7 +18678,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -18566,6 +18716,8 @@
      "reparto_texto": "100 %",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -19039,7 +19191,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -19290,6 +19443,8 @@
      "reparto_texto": "1 67 / X 33",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.9 %) está a 3.6 puntos del 2 (27.5 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -19437,7 +19592,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -19476,6 +19632,8 @@
      "reparto_texto": "1 63 / X 37",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.9 %) está a 4.1 puntos del 2 (30.0 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -20054,7 +20212,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -20375,6 +20534,8 @@
      "reparto_texto": "2 54 / 1 46",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -20522,7 +20683,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -20563,6 +20725,8 @@
      "reparto_texto": "1 40 / 2 32 / X 28",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -20931,7 +21095,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -21112,6 +21277,8 @@
      "reparto_texto": "2 70 / X 30",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.3 %) está a 4.4 puntos del 1 (26.7 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -21259,7 +21426,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -21298,6 +21466,8 @@
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.0 %) está a 5.4 puntos del 2 (26.5 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -21613,7 +21783,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -21652,6 +21823,8 @@
      "reparto_texto": "2 78 / X 22",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.1 %) está a 4.2 puntos del 1 (21.3 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -21799,7 +21972,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -21836,6 +22010,8 @@
      "reparto_texto": "100 %",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -22264,7 +22440,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -22485,6 +22662,8 @@
      "reparto_texto": "1 68 / X 32",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.1 %) está a 4.0 puntos del 2 (27.1 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -22632,7 +22811,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -22671,6 +22851,8 @@
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.6 %) está a 1.2 puntos del 2 (24.8 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -22818,7 +23000,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -22859,6 +23042,8 @@
      "reparto_texto": "2 39 / 1 34 / X 27",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -23006,7 +23191,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -23045,6 +23231,8 @@
      "reparto_texto": "2 65 / X 35",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.7 %) está a 4.0 puntos del 1 (28.7 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -23374,7 +23562,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -23411,6 +23600,8 @@
      "reparto_texto": "100 %",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -23558,7 +23749,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -23597,6 +23789,8 @@
      "reparto_texto": "1 56 / 2 44",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -23744,7 +23938,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -23783,6 +23978,8 @@
      "reparto_texto": "2 74 / X 26",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.2 %) está a 3.2 puntos del 1 (23.4 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -23930,7 +24127,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -23969,6 +24167,8 @@
      "reparto_texto": "1 65 / X 35",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.1 %) está a 7.3 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -24116,7 +24316,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -24155,6 +24356,8 @@
      "reparto_texto": "1 58 / 2 42",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -24643,7 +24846,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -24917,6 +25121,8 @@
      "reparto_texto": "1 38 / 2 34 / X 28",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -25360,7 +25566,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -25591,6 +25798,8 @@
      "reparto_texto": "1 65 / X 35",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -26034,7 +26243,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -26265,6 +26475,8 @@
      "reparto_texto": "2 66 / X 34",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.3 %) está a 0.5 puntos del 1 (25.7 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -26738,7 +26950,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -26989,6 +27202,8 @@
      "reparto_texto": "2 71 / X 29",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.3 %) está a 1.4 puntos del 1 (23.7 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -27402,7 +27617,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -27615,6 +27831,8 @@
      "reparto_texto": "1 41 / 2 31 / X 28",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -28088,7 +28306,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -28341,6 +28560,8 @@
      "reparto_texto": "1 40 / X 30 / 2 30",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -28949,7 +29170,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -29290,6 +29512,8 @@
      "reparto_texto": "2 51 / 1 49",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 25.1 a 38.4 (13.2 puntos) y los puntos por partido son 1.47 y 1.87 (diferencia 0.40). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -29718,7 +29942,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -29939,6 +30164,8 @@
      "reparto_texto": "2 60 / 1 40",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -30442,7 +30669,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -30713,6 +30941,8 @@
      "reparto_texto": "1 52 / 2 48",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.9 a 38.2 (11.3 puntos) y los puntos por partido son 0.73 y 1.00 (diferencia 0.27). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -31186,7 +31416,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -31437,6 +31668,8 @@
      "reparto_texto": "2 76 / X 24",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.2 %) está a 2.3 puntos del 1 (21.5 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -31895,7 +32128,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -32136,6 +32370,8 @@
      "reparto_texto": "1 74 / X 26",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "2-2",
@@ -32479,7 +32715,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -32520,6 +32757,8 @@
      "reparto_texto": "1 38 / 2 37 / X 25",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -32814,7 +33053,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -32851,6 +33091,8 @@
      "reparto_texto": "100 %",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -33222,7 +33464,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -33261,6 +33504,8 @@
      "reparto_texto": "1 76 / X 24",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "2-0",
@@ -33714,7 +33959,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -34005,6 +34251,8 @@
      "reparto_texto": "1 72 / X 28",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 1.0 puntos del 2 (22.9 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "1-1",
@@ -34341,7 +34589,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -34380,6 +34629,8 @@
      "reparto_texto": "2 71 / X 29",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.5 %) está a 4.8 puntos del 1 (26.3 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-4",
@@ -34737,7 +34988,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -34776,6 +35028,8 @@
      "reparto_texto": "2 54 / 1 46",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.6 a 40.9 (17.3 puntos) y los puntos por partido son 0.80 y 1.27 (diferencia 0.47). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "3-4",
@@ -35119,7 +35373,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -35158,6 +35413,8 @@
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.9 %) está a 1.0 puntos del 2 (23.9 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "1-3",
@@ -35466,7 +35723,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -35505,6 +35763,8 @@
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.4 %) está a 5.1 puntos del 2 (26.5 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "3-3",
@@ -35869,7 +36129,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -35908,6 +36169,8 @@
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.2 %) está a 3.6 puntos del 2 (25.8 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "0-1",
@@ -36258,7 +36521,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -36297,6 +36561,8 @@
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.6 %) está a 7.4 puntos del 2 (29.0 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-3",
@@ -36598,7 +36864,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -36637,6 +36904,8 @@
      "reparto_texto": "1 54 / 2 46",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.9 a 41.1 (17.2 puntos) y los puntos por partido son 1.47 y 1.53 (diferencia 0.06). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -36980,7 +37249,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -37019,6 +37289,8 @@
      "reparto_texto": "1 67 / X 33",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.7 %) está a 5.0 puntos del 2 (28.7 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -37166,7 +37438,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -37205,6 +37478,8 @@
      "reparto_texto": "1 77 / X 23",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.3 %) está a 1.5 puntos del 2 (19.7 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "4-1",
@@ -37566,7 +37841,8 @@
         }
        ],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -37757,6 +38033,8 @@
      "reparto_texto": "1 78 / X 22",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.6 %) está a 3.1 puntos del 2 (20.7 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-1",
@@ -38111,7 +38389,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -38242,6 +38521,8 @@
      "reparto_texto": "1 73 / X 27",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.2 %) está a 1.2 puntos del 2 (22.4 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "3-2",
@@ -38585,7 +38866,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -38726,6 +39008,8 @@
      "reparto_texto": "1 56 / 2 44",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-2",
@@ -39075,7 +39359,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -39276,6 +39561,8 @@
      "reparto_texto": "1 73 / X 27",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -39689,7 +39976,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -39900,6 +40188,8 @@
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -40047,7 +40337,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -40086,6 +40377,8 @@
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -40233,7 +40526,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -40272,6 +40566,8 @@
      "reparto_texto": "1 65 / X 35",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -40715,7 +41011,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -40946,6 +41243,8 @@
      "reparto_texto": "2 66 / X 34",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.9 %) está a 5.4 puntos del 1 (29.4 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -41093,7 +41392,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -41132,6 +41432,8 @@
      "reparto_texto": "1 64 / X 36",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.6 %) está a 2.9 puntos del 2 (28.4 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -41665,7 +41967,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -41956,6 +42259,8 @@
      "reparto_texto": "1 56 / 2 44",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.3 a 41.4 (15.1 puntos) y los puntos por partido son 0.86 y 0.95 (diferencia 0.10). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -42103,7 +42408,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -42144,6 +42450,8 @@
      "reparto_texto": "1 39 / 2 32 / X 29",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -42291,7 +42599,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -42330,6 +42639,8 @@
      "reparto_texto": "2 51 / 1 49",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.3 a 39.2 (15.9 puntos) y los puntos por partido son 1.38 y 2.00 (diferencia 0.62). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -42477,7 +42788,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -42518,6 +42830,8 @@
      "reparto_texto": "2 37 / 1 34 / X 29",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -42665,7 +42979,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -42704,6 +43019,8 @@
      "reparto_texto": "2 70 / X 30",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.0 %) está a 7.8 puntos del 1 (28.9 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -42851,7 +43168,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -42890,6 +43208,8 @@
      "reparto_texto": "1 57 / 2 43",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "0-2",
@@ -43233,7 +43553,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -43272,6 +43593,8 @@
      "reparto_texto": "1 66 / X 34",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.8 %) está a 5.9 puntos del 2 (29.7 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -43419,7 +43742,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -43458,6 +43782,8 @@
      "reparto_texto": "1 61 / X 39",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -44036,7 +44362,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -44357,6 +44684,8 @@
      "reparto_texto": "1 55 / 2 45",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-0",
@@ -44719,7 +45048,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -44962,6 +45292,8 @@
      "reparto_texto": "2 40 / 1 34 / X 26",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -45109,7 +45441,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -45148,6 +45481,8 @@
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.6 %) está a 5.1 puntos del 2 (26.7 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -45295,7 +45630,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -45334,6 +45670,8 @@
      "reparto_texto": "2 53 / 1 47",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.5 a 40.2 (15.7 puntos) y los puntos por partido son 1.53 y 2.00 (diferencia 0.47). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-3",
@@ -45677,7 +46015,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -45716,6 +46055,8 @@
      "reparto_texto": "1 75 / X 25",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.8 %) está a 0.6 puntos del 2 (20.4 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -45863,7 +46204,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -45900,6 +46242,8 @@
      "reparto_texto": "100 %",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -46047,7 +46391,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -46086,6 +46431,8 @@
      "reparto_texto": "2 77 / X 23",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.7 %) está a 4.8 puntos del 1 (22.5 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -46233,7 +46580,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -46272,6 +46620,8 @@
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.9 %) está a 3.2 puntos del 2 (26.1 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -46419,7 +46769,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -46458,6 +46809,8 @@
      "reparto_texto": "2 56 / 1 44",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -46605,7 +46958,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -46644,6 +46998,8 @@
      "reparto_texto": "1 60 / 2 40",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -46994,7 +47350,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -47033,6 +47390,8 @@
      "reparto_texto": "1 63 / X 37",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 2.4 puntos del 2 (28.8 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -47320,7 +47679,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -47359,6 +47719,8 @@
      "reparto_texto": "1 52 / 2 48",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -47709,7 +48071,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -47748,6 +48111,8 @@
      "reparto_texto": "1 50 / 2 50",
      "forzada": false,
      "regla": "triples_igualados",
+     "motivo": "",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 27.1 a 36.7 (9.6 puntos) y los puntos por partido son 1.27 y 1.73 (diferencia 0.47). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -48070,7 +48435,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -48109,6 +48475,8 @@
      "reparto_texto": "1 72 / X 28",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.3 %) está a 2.1 puntos del 2 (23.4 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -48256,7 +48624,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -48295,6 +48664,8 @@
      "reparto_texto": "2 54 / 1 46",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -48442,7 +48813,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -48481,6 +48853,8 @@
      "reparto_texto": "1 52 / 2 48",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -48628,7 +49002,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -48665,6 +49040,8 @@
      "reparto_texto": "100 %",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -49138,7 +49515,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -49389,6 +49767,8 @@
      "reparto_texto": "1 67 / X 33",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.9 %) está a 3.6 puntos del 2 (27.5 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -49536,7 +49916,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -49575,6 +49956,8 @@
      "reparto_texto": "1 63 / X 37",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.9 %) está a 4.1 puntos del 2 (30.0 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -50153,7 +50536,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -50474,6 +50858,8 @@
      "reparto_texto": "2 54 / 1 46",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -50621,7 +51007,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -50662,6 +51049,8 @@
      "reparto_texto": "1 40 / 2 32 / X 28",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -51030,7 +51419,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -51211,6 +51601,8 @@
      "reparto_texto": "1 77 / X 23",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.8 %) está a 0.5 puntos del 2 (19.3 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -51642,7 +52034,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -51753,6 +52146,8 @@
      "reparto_texto": "2 70 / X 30",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.3 %) está a 4.4 puntos del 1 (26.7 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -51900,7 +52295,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -51939,6 +52335,8 @@
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.0 %) está a 5.4 puntos del 2 (26.5 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -52254,7 +52652,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -52293,6 +52692,8 @@
      "reparto_texto": "2 78 / X 22",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.1 %) está a 4.2 puntos del 1 (21.3 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -52440,7 +52841,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -52477,6 +52879,8 @@
      "reparto_texto": "100 %",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -52905,7 +53309,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -53126,6 +53531,8 @@
      "reparto_texto": "2 58 / 1 42",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -53700,7 +54107,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -53911,6 +54319,8 @@
      "reparto_texto": "1 68 / X 32",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.1 %) está a 4.0 puntos del 2 (27.1 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -54058,7 +54468,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -54097,6 +54508,8 @@
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.6 %) está a 1.2 puntos del 2 (24.8 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -54244,7 +54657,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -54285,6 +54699,8 @@
      "reparto_texto": "2 39 / 1 34 / X 27",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -54432,7 +54848,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -54471,6 +54888,8 @@
      "reparto_texto": "2 65 / X 35",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.7 %) está a 4.0 puntos del 1 (28.7 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -54800,7 +55219,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -54839,6 +55259,8 @@
      "reparto_texto": "1 64 / X 36",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.6 %) está a 6.3 puntos del 2 (30.9 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -55325,7 +55747,8 @@
          "partidos_equipo": 13
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -55494,6 +55917,8 @@
      "reparto_texto": "100 %",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -55641,7 +56066,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -55680,6 +56106,8 @@
      "reparto_texto": "1 56 / 2 44",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -55827,7 +56255,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -55866,6 +56295,8 @@
      "reparto_texto": "2 74 / X 26",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.2 %) está a 3.2 puntos del 1 (23.4 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -56013,7 +56444,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -56052,6 +56484,8 @@
      "reparto_texto": "1 65 / X 35",
      "forzada": false,
      "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.1 %) está a 7.3 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -56199,7 +56633,8 @@
       "bajas": {
        "local": [],
        "visitante": []
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -56238,6 +56673,8 @@
      "reparto_texto": "1 58 / 2 42",
      "forzada": false,
      "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -56726,7 +57163,8 @@
          "partidos_equipo": 15
         }
        ]
-      }
+      },
+      "mercado": null
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -57015,7 +57453,8 @@
    "triples_igualados_activa": true,
    "triples_igualados_pct_max": 15.0,
    "triples_igualados_ppg_max": 0.25,
-   "triples_igualados_desde_jornada": 6
+   "triples_igualados_desde_jornada": 6,
+   "regla_mercado_activa": true
   },
   "empates": {
    "sugerencias": true,
@@ -57077,6 +57516,8 @@
    "reparto_texto": "1 55 / 2 45",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "2-0",
@@ -57439,7 +57880,8 @@
        "partidos_equipo": 13
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -57682,6 +58124,8 @@
    "reparto_texto": "1 77 / X 23",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.3 %) está a 1.5 puntos del 2 (19.7 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "4-1",
@@ -58043,7 +58487,8 @@
       }
      ],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -58234,6 +58679,8 @@
    "reparto_texto": "1 73 / X 27",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.2 %) está a 1.2 puntos del 2 (22.4 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "3-2",
@@ -58577,7 +59024,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -58720,6 +59168,8 @@
    "reparto_texto": "1 56 / 2 44",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "2-2",
@@ -59069,7 +59519,8 @@
        "partidos_equipo": 13
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -59272,6 +59723,8 @@
    "reparto_texto": "1 78 / X 22",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.6 %) está a 3.1 puntos del 2 (20.7 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-1",
@@ -59626,7 +60079,8 @@
        "partidos_equipo": 13
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -59759,6 +60213,8 @@
    "reparto_texto": "1 77 / X 23",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.8 %) está a 0.5 puntos del 2 (19.3 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -60190,7 +60646,8 @@
        "partidos_equipo": 13
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -60301,6 +60758,8 @@
    "reparto_texto": "2 58 / 1 42",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -60875,7 +61334,8 @@
        "partidos_equipo": 13
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -61086,6 +61546,8 @@
    "reparto_texto": "1 64 / X 36",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.6 %) está a 6.3 puntos del 2 (30.9 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -61572,7 +62034,8 @@
        "partidos_equipo": 13
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -61743,6 +62206,8 @@
    "reparto_texto": "2 53 / 1 47",
    "forzada": false,
    "regla": "triples_igualados",
+   "motivo": "",
+   "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.5 a 40.2 (15.7 puntos) y los puntos por partido son 1.53 y 2.00 (diferencia 0.47). Sale doble con los dos más probables.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "2-3",
@@ -62086,7 +62551,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -62125,6 +62591,8 @@
    "reparto_texto": "1 60 / 2 40",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -62475,7 +62943,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -62514,6 +62983,8 @@
    "reparto_texto": "1 50 / 2 50",
    "forzada": false,
    "regla": "triples_igualados",
+   "motivo": "",
+   "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 27.1 a 36.7 (9.6 puntos) y los puntos por partido son 1.27 y 1.73 (diferencia 0.47). Sale doble con los dos más probables.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -62836,7 +63307,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -62875,6 +63347,8 @@
    "reparto_texto": "1 63 / X 37",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 2.4 puntos del 2 (28.8 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -63162,7 +63636,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -63201,6 +63676,8 @@
    "reparto_texto": "1 61 / X 39",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -63779,7 +64256,8 @@
        "partidos_equipo": 15
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -64100,6 +64578,8 @@
    "reparto_texto": "1 74 / X 26",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "2-2",
@@ -64443,7 +64923,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -64484,6 +64965,8 @@
    "reparto_texto": "1 38 / 2 37 / X 25",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-0",
@@ -64778,7 +65261,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -64815,6 +65299,8 @@
    "reparto_texto": "100 %",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-0",
@@ -65186,7 +65672,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -65225,6 +65712,8 @@
    "reparto_texto": "1 76 / X 24",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "2-0",
@@ -65678,7 +66167,8 @@
        "partidos_equipo": 13
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -65969,6 +66459,8 @@
    "reparto_texto": "1 72 / X 28",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 1.0 puntos del 2 (22.9 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "1-1",
@@ -66305,7 +66797,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -66344,6 +66837,8 @@
    "reparto_texto": "2 71 / X 29",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.5 %) está a 4.8 puntos del 1 (26.3 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-4",
@@ -66701,7 +67196,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -66740,6 +67236,8 @@
    "reparto_texto": "2 54 / 1 46",
    "forzada": false,
    "regla": "triples_igualados",
+   "motivo": "",
+   "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.6 a 40.9 (17.3 puntos) y los puntos por partido son 0.80 y 1.27 (diferencia 0.47). Sale doble con los dos más probables.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "3-4",
@@ -67083,7 +67581,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -67122,6 +67621,8 @@
    "reparto_texto": "1 70 / X 30",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.9 %) está a 1.0 puntos del 2 (23.9 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "1-3",
@@ -67430,7 +67931,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -67469,6 +67971,8 @@
    "reparto_texto": "1 71 / X 29",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.4 %) está a 5.1 puntos del 2 (26.5 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "3-3",
@@ -67833,7 +68337,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -67872,6 +68377,8 @@
    "reparto_texto": "1 70 / X 30",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.2 %) está a 3.6 puntos del 2 (25.8 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "0-1",
@@ -68222,7 +68729,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -68261,6 +68769,8 @@
    "reparto_texto": "1 70 / X 30",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.6 %) está a 7.4 puntos del 2 (29.0 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-3",
@@ -68562,7 +69072,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -68601,6 +69112,8 @@
    "reparto_texto": "1 54 / 2 46",
    "forzada": false,
    "regla": "triples_igualados",
+   "motivo": "",
+   "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.9 a 41.1 (17.2 puntos) y los puntos por partido son 1.47 y 1.53 (diferencia 0.06). Sale doble con los dos más probables.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-0",
@@ -68944,7 +69457,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -68983,6 +69497,8 @@
    "reparto_texto": "1 67 / X 33",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.7 %) está a 5.0 puntos del 2 (28.7 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -69130,7 +69646,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -69169,6 +69686,8 @@
    "reparto_texto": "1 73 / X 27",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -69582,7 +70101,8 @@
        "partidos_equipo": 15
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -69793,6 +70313,8 @@
    "reparto_texto": "1 70 / X 30",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -69940,7 +70462,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -69979,6 +70502,8 @@
    "reparto_texto": "1 69 / X 31",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -70126,7 +70651,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -70165,6 +70691,8 @@
    "reparto_texto": "1 65 / X 35",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -70608,7 +71136,8 @@
        "partidos_equipo": 15
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -70839,6 +71368,8 @@
    "reparto_texto": "2 66 / X 34",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.9 %) está a 5.4 puntos del 1 (29.4 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -70986,7 +71517,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -71025,6 +71557,8 @@
    "reparto_texto": "1 64 / X 36",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.6 %) está a 2.9 puntos del 2 (28.4 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -71558,7 +72092,8 @@
        "partidos_equipo": 15
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -71849,6 +72384,8 @@
    "reparto_texto": "1 56 / 2 44",
    "forzada": false,
    "regla": "triples_igualados",
+   "motivo": "",
+   "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.3 a 41.4 (15.1 puntos) y los puntos por partido son 0.86 y 0.95 (diferencia 0.10). Sale doble con los dos más probables.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -71996,7 +72533,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -72037,6 +72575,8 @@
    "reparto_texto": "1 39 / 2 32 / X 29",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -72184,7 +72724,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -72223,6 +72764,8 @@
    "reparto_texto": "2 51 / 1 49",
    "forzada": false,
    "regla": "triples_igualados",
+   "motivo": "",
+   "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.3 a 39.2 (15.9 puntos) y los puntos por partido son 1.38 y 2.00 (diferencia 0.62). Sale doble con los dos más probables.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -72370,7 +72913,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -72411,6 +72955,8 @@
    "reparto_texto": "2 37 / 1 34 / X 29",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -72558,7 +73104,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -72597,6 +73144,8 @@
    "reparto_texto": "2 70 / X 30",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.0 %) está a 7.8 puntos del 1 (28.9 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -72744,7 +73293,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -72783,6 +73333,8 @@
    "reparto_texto": "1 57 / 2 43",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "0-2",
@@ -73126,7 +73678,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -73165,6 +73718,8 @@
    "reparto_texto": "1 66 / X 34",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.8 %) está a 5.9 puntos del 2 (29.7 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -73312,7 +73867,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -73353,6 +73909,8 @@
    "reparto_texto": "2 40 / 1 34 / X 26",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -73500,7 +74058,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -73539,6 +74098,8 @@
    "reparto_texto": "1 71 / X 29",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.6 %) está a 5.1 puntos del 2 (26.7 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -73686,7 +74247,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -73725,6 +74287,8 @@
    "reparto_texto": "1 75 / X 25",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.8 %) está a 0.6 puntos del 2 (20.4 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -73872,7 +74436,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -73909,6 +74474,8 @@
    "reparto_texto": "100 %",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -74056,7 +74623,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -74095,6 +74663,8 @@
    "reparto_texto": "2 77 / X 23",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.7 %) está a 4.8 puntos del 1 (22.5 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -74242,7 +74812,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -74281,6 +74852,8 @@
    "reparto_texto": "1 69 / X 31",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.9 %) está a 3.2 puntos del 2 (26.1 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -74428,7 +75001,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -74467,6 +75041,8 @@
    "reparto_texto": "2 56 / 1 44",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -74614,7 +75190,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -74653,6 +75230,8 @@
    "reparto_texto": "1 52 / 2 48",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -75003,7 +75582,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -75042,6 +75622,8 @@
    "reparto_texto": "1 72 / X 28",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.3 %) está a 2.1 puntos del 2 (23.4 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -75189,7 +75771,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -75228,6 +75811,8 @@
    "reparto_texto": "2 54 / 1 46",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -75375,7 +75960,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -75414,6 +76000,8 @@
    "reparto_texto": "1 52 / 2 48",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -75561,7 +76149,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -75598,6 +76187,8 @@
    "reparto_texto": "100 %",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -76071,7 +76662,8 @@
        "partidos_equipo": 15
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -76322,6 +76914,8 @@
    "reparto_texto": "1 67 / X 33",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.9 %) está a 3.6 puntos del 2 (27.5 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -76469,7 +77063,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -76508,6 +77103,8 @@
    "reparto_texto": "1 63 / X 37",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.9 %) está a 4.1 puntos del 2 (30.0 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -77086,7 +77683,8 @@
        "partidos_equipo": 15
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -77407,6 +78005,8 @@
    "reparto_texto": "2 54 / 1 46",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -77554,7 +78154,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -77595,6 +78196,8 @@
    "reparto_texto": "1 40 / 2 32 / X 28",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -77963,7 +78566,8 @@
        "partidos_equipo": 15
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -78144,6 +78748,8 @@
    "reparto_texto": "2 70 / X 30",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.3 %) está a 4.4 puntos del 1 (26.7 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -78291,7 +78897,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -78330,6 +78937,8 @@
    "reparto_texto": "1 71 / X 29",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.0 %) está a 5.4 puntos del 2 (26.5 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -78645,7 +79254,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -78684,6 +79294,8 @@
    "reparto_texto": "2 78 / X 22",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.1 %) está a 4.2 puntos del 1 (21.3 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -78831,7 +79443,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -78868,6 +79481,8 @@
    "reparto_texto": "100 %",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -79296,7 +79911,8 @@
        "partidos_equipo": 15
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -79517,6 +80133,8 @@
    "reparto_texto": "1 68 / X 32",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.1 %) está a 4.0 puntos del 2 (27.1 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -79664,7 +80282,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -79703,6 +80322,8 @@
    "reparto_texto": "1 69 / X 31",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.6 %) está a 1.2 puntos del 2 (24.8 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -79850,7 +80471,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -79891,6 +80513,8 @@
    "reparto_texto": "2 39 / 1 34 / X 27",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -80038,7 +80662,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -80077,6 +80702,8 @@
    "reparto_texto": "2 65 / X 35",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.7 %) está a 4.0 puntos del 1 (28.7 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -80406,7 +81033,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -80443,6 +81071,8 @@
    "reparto_texto": "100 %",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -80590,7 +81220,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -80629,6 +81260,8 @@
    "reparto_texto": "1 56 / 2 44",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -80776,7 +81409,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -80815,6 +81449,8 @@
    "reparto_texto": "2 74 / X 26",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.2 %) está a 3.2 puntos del 1 (23.4 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -80962,7 +81598,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -81001,6 +81638,8 @@
    "reparto_texto": "1 65 / X 35",
    "forzada": false,
    "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.1 %) está a 7.3 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -81148,7 +81787,8 @@
     "bajas": {
      "local": [],
      "visitante": []
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -81187,6 +81827,8 @@
    "reparto_texto": "1 58 / 2 42",
    "forzada": false,
    "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -81675,7 +82317,8 @@
        "partidos_equipo": 15
       }
      ]
-    }
+    },
+    "mercado": null
    },
    "sugerencias_x": [],
    "lesionados": {

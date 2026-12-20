@@ -339,12 +339,13 @@ function tarjetaPartido(p) {
   if (p.n) cabecera.appendChild(crear('span', 'numero', p.n));
   cabecera.appendChild(crear('span', null, p.liga));
   if (nuevo) cabecera.appendChild(crear('span', 'chip baja', '✍ con mis bajas'));
-  // la regla que cambió la propuesta del modelo (la X en los 12, o triple que pasa a doble)
+  // las reglas que cambiaron la propuesta del modelo (la X en los 12, triple que pasa a doble,
+  // ⚠ mercado); pueden ser dos juntas: "triples_igualados+mercado"
   const regla = nuevo ? nuevo.propuesta.regla : p.regla;
-  if (regla) {
-    cabecera.appendChild(crear('span', 'chip',
-      regla === 'x_dobles' ? '⚖ regla de la X' : '✂ triple → doble (no igualados)'));
-  }
+  String(regla || '').split('+').filter(Boolean).forEach(r => {
+    cabecera.appendChild(crear('span', 'chip' + (r === 'mercado' ? ' aviso' : ''),
+      CHIP_REGLA[r] || r));
+  });
   cabecera.appendChild(crear('span', 'fecha', p.fecha));
   resumen.appendChild(cabecera);
 
@@ -442,12 +443,41 @@ function detalleEquipo(equipo, icono) {
   return caja;
 }
 
+const CHIP_REGLA = {
+  x_dobles: '⚖ regla de la X',
+  triples_igualados: '✂ triple → doble (no igualados)',
+  mercado: '⚠ mercado'
+};
+
+// El «🔍 ¿Por qué?» del PC (vista.texto_regla): solo lleva <b> y <br>; se pinta sin innerHTML.
+function textoPorQue(html) {
+  const caja = crear('div', 'por-que');
+  String(html || '').split('<br>').forEach(linea => {
+    const parrafo = crear('p');
+    let negrita = false;
+    linea.split(/(<b>|<\/b>)/).forEach(trozo => {
+      if (trozo === '<b>') { negrita = true; return; }
+      if (trozo === '</b>') { negrita = false; return; }
+      if (trozo) parrafo.appendChild(negrita ? crear('b', null, trozo) : document.createTextNode(trozo));
+    });
+    caja.appendChild(parrafo);
+  });
+  return caja;
+}
+
 function detallePartido(p, nuevo) {
   const d = p.detalle;
   const caja = crear('div', 'detalle');
 
+  // 🔍 ¿Por qué?: la regla que cambió la propuesta (igual que en el PC; con mis bajas, rehecha)
+  const porQue = nuevo ? nuevo.porQue : p.por_que;
+  if (porQue) {
+    caja.appendChild(crear('h3', null, '🔍 ¿Por qué?' + (nuevo ? ' · con mis bajas' : '')));
+    caja.appendChild(textoPorQue(porQue));
+  }
+
   // ⚠ mercado / 📈 movimiento: los manda toto_odds y el PC los enseña igual en su detalle.
-  // Solo avisan: no cambian el % ni la propuesta (ni con mis bajas)
+  // No cambian el %; el ⚠ mercado sí puede cambiar la propuesta (regla «⚠ mercado», arriba)
   const mercado = p.avisos_mercado || [];
   if (mercado.length) {
     const chips = crear('div', 'chips');

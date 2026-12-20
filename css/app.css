@@ -176,6 +176,7 @@ details#avisos ul { margin: 0.4rem 0 0.2rem; padding-left: 1.1rem; }
 .marcas { font-size: 0.8rem; color: var(--aviso); margin-top: 0.3rem; }
 .sugerencia { font-size: 0.8rem; color: var(--ambar); margin-top: 0.3rem; }
 .ayuda-sugerencia p { font-size: 0.8rem; margin: 0.2rem 0 0.5rem; line-height: 1.35; }
+.por-que p { font-size: 0.8rem; margin: 0.2rem 0 0.5rem; line-height: 1.35; }
 
 /* ---------------------------------------------------------------- detalle */
 
