@@ -339,6 +339,12 @@ function tarjetaPartido(p) {
   if (p.n) cabecera.appendChild(crear('span', 'numero', p.n));
   cabecera.appendChild(crear('span', null, p.liga));
   if (nuevo) cabecera.appendChild(crear('span', 'chip baja', '✍ con mis bajas'));
+  // la regla que cambió la propuesta del modelo (la X en los 12, o triple que pasa a doble)
+  const regla = nuevo ? nuevo.propuesta.regla : p.regla;
+  if (regla) {
+    cabecera.appendChild(crear('span', 'chip',
+      regla === 'x_dobles' ? '⚖ regla de la X' : '✂ triple → doble (no igualados)'));
+  }
   cabecera.appendChild(crear('span', 'fecha', p.fecha));
   resumen.appendChild(cabecera);
 
