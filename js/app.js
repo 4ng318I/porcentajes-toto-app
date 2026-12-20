@@ -446,6 +446,16 @@ function detallePartido(p, nuevo) {
   const d = p.detalle;
   const caja = crear('div', 'detalle');
 
+  // ⚠ mercado / 📈 movimiento: los manda toto_odds y el PC los enseña igual en su detalle.
+  // Solo avisan: no cambian el % ni la propuesta (ni con mis bajas)
+  const mercado = p.avisos_mercado || [];
+  if (mercado.length) {
+    const chips = crear('div', 'chips');
+    mercado.forEach(texto => chips.appendChild(crear('span', 'chip aviso', texto)));
+    caja.appendChild(filaConChips('Mercado', chips));
+    caja.appendChild(crear('div', 'suave', 'de toto_odds: solo avisa, no cambia el %'));
+  }
+
   const sugerencias = sugerenciasDe(p, nuevo);
   if (sugerencias.length) {
     const ayuda = crear('div', 'ayuda-sugerencia');

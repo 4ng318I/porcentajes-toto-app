@@ -31,6 +31,9 @@ hay cobertura, busca datos nuevos sola y, si los hay, avisa para recargar.
   Al tocar un partido se abre el detalle: en su sede y fuera, goles, puntos, forma, máximos
   goleadores, bajas y los avisos de **cansancio** y de **⚠ sede extrema** (un equipo con 5 o
   más partidos en su sede sin ganar, o con 1 gol o menos; solo avisa, la propuesta no cambia).
+  Desde el 20-12-2026, arriba del detalle, los avisos de toto_odds iguales que en el PC:
+  **⚠ mercado +12 pp en el 1** (mi % se separa 15 puntos o más del consenso de las casas) y
+  **📈 movimiento** (las cuotas se han movido 5 puntos o más). Solo avisan: no cambian el %.
 * **📊 Aciertos** — cómo va el modelo esta temporada: favorito, fijos, dobles y triples, con
   el resumen de todos los partidos y el de los del Toto, y las últimas jornadas ya jugadas.
 
