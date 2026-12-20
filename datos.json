@@ -1,7 +1,7 @@
 {
  "version": 6,
- "generado": "2026-12-19T20:51:12+00:00",
- "actualizado": "2026-12-19T20:50:36+00:00",
+ "generado": "2026-12-20T10:25:39+00:00",
+ "actualizado": "2026-12-20T10:25:32+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
  "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 16, Championship · jornada 24, LaLiga · jornada 20, Serie A · jornada 16, Eredivisie · jornada 18",
@@ -400,7 +400,7 @@
         "nombre": "Nicolas Seiwald",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen",
+        "desde": "2 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -410,7 +410,7 @@
         "nombre": "Assan Ouédraogo",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Monaten und 6 Tagen",
+        "desde": "3 Monaten und 1 Woche",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -420,7 +420,7 @@
         "nombre": "Marc Guiu",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Monaten und 4 Tagen",
+        "desde": "3 Monaten und 5 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -449,14 +449,24 @@
       ],
       "visitante": [
        {
-        "nombre": "Felix Nmecha",
-        "motivo": "sanción (amarillas)",
+        "nombre": "Julian Ryerson",
+        "motivo": "sanción (doble amarilla)",
         "estado": "fuera",
         "desde": "",
         "duda": false,
-        "parte": 0.3333,
-        "goles": 7,
-        "cuenta": true
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Waldemar Anton",
+        "motivo": "sanción (roja)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        },
        {
         "nombre": "Emre Can",
@@ -472,7 +482,7 @@
         "nombre": "Gregor Kobel",
         "motivo": "Arthroskopie Knie",
         "estado": "fuera",
-        "desde": "1 Woche und 2 Tagen",
+        "desde": "1 Woche und 3 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -482,7 +492,7 @@
         "nombre": "Giannis Konstantelias",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Monaten und 2 Wochen",
+        "desde": "3 Monaten und 3 Wochen",
         "duda": false,
         "parte": 0.0476,
         "goles": 1,
@@ -492,7 +502,7 @@
         "nombre": "Samuele Inácio",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Monat und 3 Tagen",
+        "desde": "1 Monat und 4 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -512,7 +522,7 @@
         "nombre": "Luca Reggiani",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 2 Tagen",
+        "desde": "2 Wochen und 3 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -520,9 +530,9 @@
        },
        {
         "nombre": "Ramy Bensebaini",
-        "motivo": "Krankheit",
+        "motivo": "tocado",
         "estado": "duda",
-        "desde": "Heute",
+        "desde": "Gestern",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -559,6 +569,16 @@
         "cuenta": false
        },
        {
+        "nombre": "F. Nmecha",
+        "motivo": "Gelbsperre",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.3333,
+        "goles": 7,
+        "cuenta": true
+       },
+       {
         "nombre": "K. Karetsas",
         "motivo": "Sprunggelenksverletzung",
         "estado": "duda",
@@ -571,16 +591,6 @@
        {
         "nombre": "M. Sabitzer",
         "motivo": "Wadenverletzung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "W. Anton",
-        "motivo": "Erkrankung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -983,20 +993,20 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Facundo Medina",
-        "motivo": "sanción (roja)",
+        "nombre": "Robert Andrich",
+        "motivo": "Muskelverletzung Wade",
         "estado": "fuera",
-        "desde": "",
+        "desde": "3 Wochen",
         "duda": false,
         "parte": 0.0278,
         "goles": 1,
         "cuenta": true
        },
        {
-        "nombre": "Robert Andrich",
-        "motivo": "Muskelverletzung Wade",
+        "nombre": "F. Medina",
+        "motivo": "Rotsperre",
         "estado": "fuera",
-        "desde": "2 Wochen und 6 Tagen",
+        "desde": "",
         "duda": false,
         "parte": 0.0278,
         "goles": 1,
@@ -1068,7 +1078,7 @@
         "nombre": "Robin Koch",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen",
+        "desde": "2 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -1078,7 +1088,7 @@
         "nombre": "Mario Götze",
         "motivo": "Krankheit",
         "estado": "duda",
-        "desde": "Heute",
+        "desde": "Gestern",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -1526,7 +1536,7 @@
         "nombre": "Chrislain Matsima",
         "motivo": "Zahnoperation",
         "estado": "duda",
-        "desde": "2 Tagen",
+        "desde": "3 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -1588,7 +1598,7 @@
         "nombre": "Laurin Curda",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 1 Tag",
+        "desde": "2 Wochen und 2 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -1598,7 +1608,7 @@
         "nombre": "Timur Gayret",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "8 Monaten und 1 Tag",
+        "desde": "8 Monaten und 2 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -1608,7 +1618,7 @@
         "nombre": "Mattes Hansen",
         "motivo": "tocado",
         "estado": "duda",
-        "desde": "1 Woche",
+        "desde": "1 Woche und 1 Tag",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -1990,7 +2000,7 @@
         "nombre": "Kacper Potulski",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Wochen",
+        "desde": "3 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -2000,7 +2010,7 @@
         "nombre": "Dominik Kohr",
         "motivo": "Grippaler Infekt",
         "estado": "duda",
-        "desde": "Gestern",
+        "desde": "2 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -2010,7 +2020,7 @@
         "nombre": "Anthony Caci",
         "motivo": "Grippaler Infekt",
         "estado": "duda",
-        "desde": "Heute",
+        "desde": "Gestern",
         "duda": true,
         "parte": 0.1538,
         "goles": 4,
@@ -2020,7 +2030,7 @@
         "nombre": "Kaishu Sano",
         "motivo": "tocado",
         "estado": "duda",
-        "desde": "6 Tagen",
+        "desde": "1 Woche",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -2052,7 +2062,7 @@
         "nombre": "Alessio Castro-Montes",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Wochen und 4 Tagen",
+        "desde": "3 Wochen und 5 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -2072,7 +2082,7 @@
         "nombre": "Marvin Schwäbe",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Woche und 4 Tagen",
+        "desde": "1 Woche und 5 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -2092,7 +2102,7 @@
         "nombre": "Joël Schmied",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "2 Wochen und 4 Tagen",
+        "desde": "2 Wochen und 5 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -2561,7 +2571,7 @@
         "nombre": "Warmed Omari",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Woche und 4 Tagen",
+        "desde": "1 Woche und 5 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -2581,7 +2591,7 @@
         "nombre": "Miro Muheim",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Wochen und 6 Tagen",
+        "desde": "4 Wochen",
         "duda": true,
         "parte": 0.2143,
         "goles": 3,
@@ -2601,7 +2611,7 @@
         "nombre": "Daniel Heuer Fernandes",
         "motivo": "tocado",
         "estado": "duda",
-        "desde": "2 Tagen",
+        "desde": "3 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -3044,7 +3054,7 @@
         "nombre": "Derry Scherhant",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 3 Tagen",
+        "desde": "2 Wochen und 4 Tagen",
         "duda": false,
         "parte": 0.0769,
         "goles": 2,
@@ -3066,7 +3076,7 @@
         "nombre": "Julian Chabot",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 4 Tagen",
+        "desde": "2 Wochen und 5 Tagen",
         "duda": false,
         "parte": 0.0476,
         "goles": 1,
@@ -3076,7 +3086,7 @@
         "nombre": "Yanik Spalt",
         "motivo": "Muskelverletzung Hüftbeuger",
         "estado": "fuera",
-        "desde": "3 Wochen und 3 Tagen",
+        "desde": "3 Wochen und 4 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -3510,7 +3520,7 @@
         "nombre": "Rani Khedira",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "4 Wochen",
+        "desde": "4 Wochen und 1 Tag",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -3540,7 +3550,7 @@
         "nombre": "Josip Juranović",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Monat und 2 Tagen",
+        "desde": "1 Monat und 3 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -3582,7 +3592,7 @@
         "nombre": "Bernardo",
         "motivo": "Muskelverletzung Adduktoren",
         "estado": "fuera",
-        "desde": "1 Woche und 3 Tagen",
+        "desde": "1 Woche und 4 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -3592,7 +3602,7 @@
         "nombre": "Albian Hajdari",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Monaten und 6 Tagen",
+        "desde": "2 Monaten und 1 Woche",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -3602,7 +3612,7 @@
         "nombre": "Nathan De Cat",
         "motivo": "Außenmeniskusverletzung",
         "estado": "fuera",
-        "desde": "2 Monaten und 2 Tagen",
+        "desde": "2 Monaten und 3 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -3725,7 +3735,7 @@
         }
        ],
        "bajas": [
-        "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 4 Wochen)"
+        "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 2 Monaten)"
        ],
        "aviso": "",
        "sede_extrema": "⚠ sede extrema: 6 partidos en casa, 0 victorias",
@@ -3972,10 +3982,10 @@
          "goles": 1,
          "duda": true,
          "motivo": "entrenando aparte",
-         "desde": "1 Monat und 4 Wochen",
+         "desde": "2 Monaten",
          "fuente": "web",
          "a_mano": false,
-         "desde_fecha": "2026-10-22",
+         "desde_fecha": "2026-10-21",
          "partidos_sin": 7,
          "partidos_equipo": 13
         }
@@ -3990,7 +4000,7 @@
         "nombre": "Junior Dina Ebimbe",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Wochen",
+        "desde": "3 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -4010,7 +4020,7 @@
         "nombre": "Maximilian Wöber",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Monat und 4 Wochen",
+        "desde": "2 Monaten",
         "duda": true,
         "parte": 0.1111,
         "goles": 1,
@@ -4020,7 +4030,7 @@
         "nombre": "Bryan Lasme",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Wochen und 5 Tagen",
+        "desde": "3 Wochen und 6 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -4082,7 +4092,7 @@
         "nombre": "Lukas Ullrich",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Monat und 1 Woche",
+        "desde": "1 Monat und 2 Wochen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -4128,10 +4138,10 @@
      "jornada": 16,
      "local": "VfL Bochum",
      "visitante": "1. FC Magdeburg",
-     "fecha": "sáb 19/12 20:30",
+     "fecha": "sáb 19/12",
      "fecha_iso": "2026-12-19T19:30+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
       35.3,
       24.5,
@@ -4154,8 +4164,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "2-3",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "VfL Bochum",
@@ -4174,15 +4184,15 @@
        "forma": "12 pts, 12:7 · 2.40 por partido",
        "goleadores": [
         {
-         "texto": "P. Hofmann 6 (30 %)",
+         "texto": "P. Hofmann 7 (32 %)",
          "baja": false
         },
         {
-         "texto": "C. Rasmussen 4 (20 %)",
+         "texto": "C. Rasmussen 5 (23 %)",
          "baja": false
         },
         {
-         "texto": "Sean Klaiber 2 (10 %)",
+         "texto": "Sean Klaiber 2 (9 %)",
          "baja": false
         }
        ],
@@ -4208,15 +4218,15 @@
        "forma": "13 pts, 12:4 · 2.60 por partido",
        "goleadores": [
         {
-         "texto": "E. Iyoha 8 (24 %)",
+         "texto": "E. Iyoha 8 (22 %)",
          "baja": false
         },
         {
-         "texto": "M. Zukowski 7 (21 %)",
+         "texto": "M. Zukowski 8 (22 %)",
          "baja": false
         },
         {
-         "texto": "Anselmo García MacNulty 2 (6 %)",
+         "texto": "Felipe Chávez 3 (8 %)",
          "baja": false
         }
        ],
@@ -4306,71 +4316,71 @@
        "local": [
         {
          "nombre": "P. Hofmann",
-         "goles": 6,
-         "parte": 0.3,
-         "recientes": 4,
-         "parte_reciente": 0.3333
+         "goles": 7,
+         "parte": 0.3182,
+         "recientes": 3,
+         "parte_reciente": 0.2727
         },
         {
          "nombre": "C. Rasmussen",
-         "goles": 4,
-         "parte": 0.2,
+         "goles": 5,
+         "parte": 0.2273,
          "recientes": 3,
-         "parte_reciente": 0.25
+         "parte_reciente": 0.2727
         },
         {
          "nombre": "Sean Klaiber",
          "goles": 2,
-         "parte": 0.1,
+         "parte": 0.0909,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "Koji Miyoshi",
          "goles": 2,
-         "parte": 0.1,
+         "parte": 0.0909,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "B. Taz",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "G. Holtmann",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "J. Mbom",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "J.Steuckers",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "P. Hoffmann",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "T. Meyer",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -4379,98 +4389,98 @@
         {
          "nombre": "E. Iyoha",
          "goles": 8,
-         "parte": 0.2424,
+         "parte": 0.2222,
          "recientes": 2,
-         "parte_reciente": 0.1667
+         "parte_reciente": 0.1818
         },
         {
          "nombre": "M. Zukowski",
-         "goles": 7,
-         "parte": 0.2121,
+         "goles": 8,
+         "parte": 0.2222,
          "recientes": 2,
-         "parte_reciente": 0.1667
+         "parte_reciente": 0.1818
+        },
+        {
+         "nombre": "Felipe Chávez",
+         "goles": 3,
+         "parte": 0.0833,
+         "recientes": 3,
+         "parte_reciente": 0.2727
         },
         {
          "nombre": "Anselmo García MacNulty",
          "goles": 2,
-         "parte": 0.0606,
-         "recientes": 2,
-         "parte_reciente": 0.1667
+         "parte": 0.0556,
+         "recientes": 1,
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "F. Michel",
          "goles": 2,
-         "parte": 0.0606,
+         "parte": 0.0556,
          "recientes": 1,
-         "parte_reciente": 0.0833
-        },
-        {
-         "nombre": "R. Simic",
-         "goles": 2,
-         "parte": 0.0606,
-         "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "A. Nollenberg",
          "goles": 2,
-         "parte": 0.0606,
+         "parte": 0.0556,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "R. Simic",
+         "goles": 2,
+         "parte": 0.0556,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "B. Atik",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "Chavez",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
          "recientes": 1,
-         "parte_reciente": 0.0833
-        },
-        {
-         "nombre": "Felipe Chávez",
-         "goles": 1,
-         "parte": 0.0303,
-         "recientes": 1,
-         "parte_reciente": 0.0833
-        },
-        {
-         "nombre": "H. Bockhorn",
-         "goles": 1,
-         "parte": 0.0303,
-         "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "Alexander Nollenberger",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "García MacNulty",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "H. Bockhorn",
+         "goles": 1,
+         "parte": 0.0278,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Leon Mergner",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Luka Hyryläinen",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -7263,7 +7273,7 @@
         "nombre": "Harry Kane",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "4 Wochen und 1 Tag",
+        "desde": "1 Monat",
         "duda": false,
         "parte": 0.1212,
         "goles": 4,
@@ -7273,7 +7283,7 @@
         "nombre": "Konrad Laimer",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Wochen",
+        "desde": "3 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.0303,
         "goles": 1,
@@ -7283,7 +7293,7 @@
         "nombre": "Jamal Musiala",
         "motivo": "Muskelfaserriss Oberschenkel",
         "estado": "fuera",
-        "desde": "3 Wochen und 3 Tagen",
+        "desde": "3 Wochen und 4 Tagen",
         "duda": false,
         "parte": 0.0303,
         "goles": 1,
@@ -7303,7 +7313,7 @@
         "nombre": "Aleksandar Pavlović",
         "motivo": "tocado",
         "estado": "duda",
-        "desde": "Gestern",
+        "desde": "2 Tagen",
         "duda": true,
         "parte": 0.0606,
         "goles": 2,
@@ -7375,7 +7385,7 @@
         "nombre": "Mitchell Weiser",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen",
+        "desde": "2 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.04,
         "goles": 1,
@@ -7385,7 +7395,7 @@
         "nombre": "Olivier Deman",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Woche und 1 Tag",
+        "desde": "1 Woche und 2 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -7395,7 +7405,7 @@
         "nombre": "Salim Musah",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Monaten und 2 Wochen",
+        "desde": "2 Monaten und 3 Wochen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -7415,7 +7425,7 @@
         "nombre": "Jens Stage",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Monaten und 2 Wochen",
+        "desde": "3 Monaten und 3 Wochen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -7435,7 +7445,7 @@
         "nombre": "Youri Regeer",
         "motivo": "tocado",
         "estado": "duda",
-        "desde": "6 Tagen",
+        "desde": "1 Woche",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -7445,7 +7455,7 @@
         "nombre": "Skelly Alvero",
         "motivo": "Grippaler Infekt",
         "estado": "duda",
-        "desde": "2 Wochen und 1 Tag",
+        "desde": "2 Wochen und 2 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -7455,7 +7465,7 @@
         "nombre": "Kenny Quetant",
         "motivo": "Grippaler Infekt",
         "estado": "duda",
-        "desde": "2 Tagen",
+        "desde": "3 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -23262,7 +23272,7 @@
         "nombre": "Harry Kane",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "4 Wochen und 1 Tag",
+        "desde": "1 Monat",
         "duda": false,
         "parte": 0.1212,
         "goles": 4,
@@ -23272,7 +23282,7 @@
         "nombre": "Konrad Laimer",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Wochen",
+        "desde": "3 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.0303,
         "goles": 1,
@@ -23282,7 +23292,7 @@
         "nombre": "Jamal Musiala",
         "motivo": "Muskelfaserriss Oberschenkel",
         "estado": "fuera",
-        "desde": "3 Wochen und 3 Tagen",
+        "desde": "3 Wochen und 4 Tagen",
         "duda": false,
         "parte": 0.0303,
         "goles": 1,
@@ -23302,7 +23312,7 @@
         "nombre": "Aleksandar Pavlović",
         "motivo": "tocado",
         "estado": "duda",
-        "desde": "Gestern",
+        "desde": "2 Tagen",
         "duda": true,
         "parte": 0.0606,
         "goles": 2,
@@ -23374,7 +23384,7 @@
         "nombre": "Mitchell Weiser",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen",
+        "desde": "2 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.04,
         "goles": 1,
@@ -23384,7 +23394,7 @@
         "nombre": "Olivier Deman",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Woche und 1 Tag",
+        "desde": "1 Woche und 2 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -23394,7 +23404,7 @@
         "nombre": "Salim Musah",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Monaten und 2 Wochen",
+        "desde": "2 Monaten und 3 Wochen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -23414,7 +23424,7 @@
         "nombre": "Jens Stage",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Monaten und 2 Wochen",
+        "desde": "3 Monaten und 3 Wochen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -23434,7 +23444,7 @@
         "nombre": "Youri Regeer",
         "motivo": "tocado",
         "estado": "duda",
-        "desde": "6 Tagen",
+        "desde": "1 Woche",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -23444,7 +23454,7 @@
         "nombre": "Skelly Alvero",
         "motivo": "Grippaler Infekt",
         "estado": "duda",
-        "desde": "2 Wochen und 1 Tag",
+        "desde": "2 Wochen und 2 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -23454,7 +23464,7 @@
         "nombre": "Kenny Quetant",
         "motivo": "Grippaler Infekt",
         "estado": "duda",
-        "desde": "2 Tagen",
+        "desde": "3 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -28259,7 +28269,7 @@
         "nombre": "Warmed Omari",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Woche und 4 Tagen",
+        "desde": "1 Woche und 5 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -28279,7 +28289,7 @@
         "nombre": "Miro Muheim",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Wochen und 6 Tagen",
+        "desde": "4 Wochen",
         "duda": true,
         "parte": 0.2143,
         "goles": 3,
@@ -28299,7 +28309,7 @@
         "nombre": "Daniel Heuer Fernandes",
         "motivo": "tocado",
         "estado": "duda",
-        "desde": "2 Tagen",
+        "desde": "3 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -28720,20 +28730,20 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Facundo Medina",
-        "motivo": "sanción (roja)",
+        "nombre": "Robert Andrich",
+        "motivo": "Muskelverletzung Wade",
         "estado": "fuera",
-        "desde": "",
+        "desde": "3 Wochen",
         "duda": false,
         "parte": 0.0278,
         "goles": 1,
         "cuenta": true
        },
        {
-        "nombre": "Robert Andrich",
-        "motivo": "Muskelverletzung Wade",
+        "nombre": "F. Medina",
+        "motivo": "Rotsperre",
         "estado": "fuera",
-        "desde": "2 Wochen und 6 Tagen",
+        "desde": "",
         "duda": false,
         "parte": 0.0278,
         "goles": 1,
@@ -28805,7 +28815,7 @@
         "nombre": "Robin Koch",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen",
+        "desde": "2 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -28815,7 +28825,7 @@
         "nombre": "Mario Götze",
         "motivo": "Krankheit",
         "estado": "duda",
-        "desde": "Heute",
+        "desde": "Gestern",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -29263,7 +29273,7 @@
         "nombre": "Chrislain Matsima",
         "motivo": "Zahnoperation",
         "estado": "duda",
-        "desde": "2 Tagen",
+        "desde": "3 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -29325,7 +29335,7 @@
         "nombre": "Laurin Curda",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 1 Tag",
+        "desde": "2 Wochen und 2 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -29335,7 +29345,7 @@
         "nombre": "Timur Gayret",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "8 Monaten und 1 Tag",
+        "desde": "8 Monaten und 2 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -29345,7 +29355,7 @@
         "nombre": "Mattes Hansen",
         "motivo": "tocado",
         "estado": "duda",
-        "desde": "1 Woche",
+        "desde": "1 Woche und 1 Tag",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -29727,7 +29737,7 @@
         "nombre": "Kacper Potulski",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Wochen",
+        "desde": "3 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -29737,7 +29747,7 @@
         "nombre": "Dominik Kohr",
         "motivo": "Grippaler Infekt",
         "estado": "duda",
-        "desde": "Gestern",
+        "desde": "2 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -29747,7 +29757,7 @@
         "nombre": "Anthony Caci",
         "motivo": "Grippaler Infekt",
         "estado": "duda",
-        "desde": "Heute",
+        "desde": "Gestern",
         "duda": true,
         "parte": 0.1538,
         "goles": 4,
@@ -29757,7 +29767,7 @@
         "nombre": "Kaishu Sano",
         "motivo": "tocado",
         "estado": "duda",
-        "desde": "6 Tagen",
+        "desde": "1 Woche",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -29789,7 +29799,7 @@
         "nombre": "Alessio Castro-Montes",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Wochen und 4 Tagen",
+        "desde": "3 Wochen und 5 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -29809,7 +29819,7 @@
         "nombre": "Marvin Schwäbe",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Woche und 4 Tagen",
+        "desde": "1 Woche und 5 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -29829,7 +29839,7 @@
         "nombre": "Joël Schmied",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "2 Wochen und 4 Tagen",
+        "desde": "2 Wochen und 5 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -32723,7 +32733,7 @@
         "nombre": "Nicolas Seiwald",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen",
+        "desde": "2 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -32733,7 +32743,7 @@
         "nombre": "Assan Ouédraogo",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Monaten und 6 Tagen",
+        "desde": "3 Monaten und 1 Woche",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -32743,7 +32753,7 @@
         "nombre": "Marc Guiu",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Monaten und 4 Tagen",
+        "desde": "3 Monaten und 5 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -32772,14 +32782,24 @@
       ],
       "visitante": [
        {
-        "nombre": "Felix Nmecha",
-        "motivo": "sanción (amarillas)",
+        "nombre": "Julian Ryerson",
+        "motivo": "sanción (doble amarilla)",
         "estado": "fuera",
         "desde": "",
         "duda": false,
-        "parte": 0.3333,
-        "goles": 7,
-        "cuenta": true
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Waldemar Anton",
+        "motivo": "sanción (roja)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0,
+        "goles": 0,
+        "cuenta": false
        },
        {
         "nombre": "Emre Can",
@@ -32795,7 +32815,7 @@
         "nombre": "Gregor Kobel",
         "motivo": "Arthroskopie Knie",
         "estado": "fuera",
-        "desde": "1 Woche und 2 Tagen",
+        "desde": "1 Woche und 3 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -32805,7 +32825,7 @@
         "nombre": "Giannis Konstantelias",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Monaten und 2 Wochen",
+        "desde": "3 Monaten und 3 Wochen",
         "duda": false,
         "parte": 0.0476,
         "goles": 1,
@@ -32815,7 +32835,7 @@
         "nombre": "Samuele Inácio",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "1 Monat und 3 Tagen",
+        "desde": "1 Monat und 4 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -32835,7 +32855,7 @@
         "nombre": "Luca Reggiani",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 2 Tagen",
+        "desde": "2 Wochen und 3 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -32843,9 +32863,9 @@
        },
        {
         "nombre": "Ramy Bensebaini",
-        "motivo": "Krankheit",
+        "motivo": "tocado",
         "estado": "duda",
-        "desde": "Heute",
+        "desde": "Gestern",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -32882,6 +32902,16 @@
         "cuenta": false
        },
        {
+        "nombre": "F. Nmecha",
+        "motivo": "Gelbsperre",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.3333,
+        "goles": 7,
+        "cuenta": true
+       },
+       {
         "nombre": "K. Karetsas",
         "motivo": "Sprunggelenksverletzung",
         "estado": "duda",
@@ -32894,16 +32924,6 @@
        {
         "nombre": "M. Sabitzer",
         "motivo": "Wadenverletzung",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.0,
-        "goles": 0,
-        "cuenta": false
-       },
-       {
-        "nombre": "W. Anton",
-        "motivo": "Erkrankung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -33449,7 +33469,7 @@
      "jornada": 16,
      "local": "VfL Bochum",
      "visitante": "1. FC Magdeburg",
-     "fecha": "sáb 19/12 20:30",
+     "fecha": "sáb 19/12",
      "fecha_iso": "2026-12-19T19:30+00:00",
      "del_boleto": false,
      "toto": false,
@@ -33475,8 +33495,8 @@
      "forzada": false,
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "2-3",
+     "marca": "✔",
      "detalle": {
       "local": {
        "nombre": "VfL Bochum",
@@ -33495,15 +33515,15 @@
        "forma": "12 pts, 12:7 · 2.40 por partido",
        "goleadores": [
         {
-         "texto": "P. Hofmann 6 (30 %)",
+         "texto": "P. Hofmann 7 (32 %)",
          "baja": false
         },
         {
-         "texto": "C. Rasmussen 4 (20 %)",
+         "texto": "C. Rasmussen 5 (23 %)",
          "baja": false
         },
         {
-         "texto": "Sean Klaiber 2 (10 %)",
+         "texto": "Sean Klaiber 2 (9 %)",
          "baja": false
         }
        ],
@@ -33529,15 +33549,15 @@
        "forma": "13 pts, 12:4 · 2.60 por partido",
        "goleadores": [
         {
-         "texto": "E. Iyoha 8 (24 %)",
+         "texto": "E. Iyoha 8 (22 %)",
          "baja": false
         },
         {
-         "texto": "M. Zukowski 7 (21 %)",
+         "texto": "M. Zukowski 8 (22 %)",
          "baja": false
         },
         {
-         "texto": "Anselmo García MacNulty 2 (6 %)",
+         "texto": "Felipe Chávez 3 (8 %)",
          "baja": false
         }
        ],
@@ -33627,71 +33647,71 @@
        "local": [
         {
          "nombre": "P. Hofmann",
-         "goles": 6,
-         "parte": 0.3,
-         "recientes": 4,
-         "parte_reciente": 0.3333
+         "goles": 7,
+         "parte": 0.3182,
+         "recientes": 3,
+         "parte_reciente": 0.2727
         },
         {
          "nombre": "C. Rasmussen",
-         "goles": 4,
-         "parte": 0.2,
+         "goles": 5,
+         "parte": 0.2273,
          "recientes": 3,
-         "parte_reciente": 0.25
+         "parte_reciente": 0.2727
         },
         {
          "nombre": "Sean Klaiber",
          "goles": 2,
-         "parte": 0.1,
+         "parte": 0.0909,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "Koji Miyoshi",
          "goles": 2,
-         "parte": 0.1,
+         "parte": 0.0909,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "B. Taz",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "G. Holtmann",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "J. Mbom",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "J.Steuckers",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "P. Hoffmann",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "T. Meyer",
          "goles": 1,
-         "parte": 0.05,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -33700,98 +33720,98 @@
         {
          "nombre": "E. Iyoha",
          "goles": 8,
-         "parte": 0.2424,
+         "parte": 0.2222,
          "recientes": 2,
-         "parte_reciente": 0.1667
+         "parte_reciente": 0.1818
         },
         {
          "nombre": "M. Zukowski",
-         "goles": 7,
-         "parte": 0.2121,
+         "goles": 8,
+         "parte": 0.2222,
          "recientes": 2,
-         "parte_reciente": 0.1667
+         "parte_reciente": 0.1818
+        },
+        {
+         "nombre": "Felipe Chávez",
+         "goles": 3,
+         "parte": 0.0833,
+         "recientes": 3,
+         "parte_reciente": 0.2727
         },
         {
          "nombre": "Anselmo García MacNulty",
          "goles": 2,
-         "parte": 0.0606,
-         "recientes": 2,
-         "parte_reciente": 0.1667
+         "parte": 0.0556,
+         "recientes": 1,
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "F. Michel",
          "goles": 2,
-         "parte": 0.0606,
+         "parte": 0.0556,
          "recientes": 1,
-         "parte_reciente": 0.0833
-        },
-        {
-         "nombre": "R. Simic",
-         "goles": 2,
-         "parte": 0.0606,
-         "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "A. Nollenberg",
          "goles": 2,
-         "parte": 0.0606,
+         "parte": 0.0556,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "R. Simic",
+         "goles": 2,
+         "parte": 0.0556,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "B. Atik",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
          "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "Chavez",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
          "recientes": 1,
-         "parte_reciente": 0.0833
-        },
-        {
-         "nombre": "Felipe Chávez",
-         "goles": 1,
-         "parte": 0.0303,
-         "recientes": 1,
-         "parte_reciente": 0.0833
-        },
-        {
-         "nombre": "H. Bockhorn",
-         "goles": 1,
-         "parte": 0.0303,
-         "recientes": 1,
-         "parte_reciente": 0.0833
+         "parte_reciente": 0.0909
         },
         {
          "nombre": "Alexander Nollenberger",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "García MacNulty",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
+         "recientes": 0,
+         "parte_reciente": 0.0
+        },
+        {
+         "nombre": "H. Bockhorn",
+         "goles": 1,
+         "parte": 0.0278,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Leon Mergner",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Luka Hyryläinen",
          "goles": 1,
-         "parte": 0.0303,
+         "parte": 0.0278,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -37911,7 +37931,7 @@
         "nombre": "Derry Scherhant",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 3 Tagen",
+        "desde": "2 Wochen und 4 Tagen",
         "duda": false,
         "parte": 0.0769,
         "goles": 2,
@@ -37933,7 +37953,7 @@
         "nombre": "Julian Chabot",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Wochen und 4 Tagen",
+        "desde": "2 Wochen und 5 Tagen",
         "duda": false,
         "parte": 0.0476,
         "goles": 1,
@@ -37943,7 +37963,7 @@
         "nombre": "Yanik Spalt",
         "motivo": "Muskelverletzung Hüftbeuger",
         "estado": "fuera",
-        "desde": "3 Wochen und 3 Tagen",
+        "desde": "3 Wochen und 4 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -39261,7 +39281,7 @@
         "nombre": "Rani Khedira",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "4 Wochen",
+        "desde": "4 Wochen und 1 Tag",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -39291,7 +39311,7 @@
         "nombre": "Josip Juranović",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Monat und 2 Tagen",
+        "desde": "1 Monat und 3 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -39333,7 +39353,7 @@
         "nombre": "Bernardo",
         "motivo": "Muskelverletzung Adduktoren",
         "estado": "fuera",
-        "desde": "1 Woche und 3 Tagen",
+        "desde": "1 Woche und 4 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -39343,7 +39363,7 @@
         "nombre": "Albian Hajdari",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "2 Monaten und 6 Tagen",
+        "desde": "2 Monaten und 1 Woche",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -39353,7 +39373,7 @@
         "nombre": "Nathan De Cat",
         "motivo": "Außenmeniskusverletzung",
         "estado": "fuera",
-        "desde": "2 Monaten und 2 Tagen",
+        "desde": "2 Monaten und 3 Tagen",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -40358,7 +40378,7 @@
         }
        ],
        "bajas": [
-        "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 4 Wochen)"
+        "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 2 Monaten)"
        ],
        "aviso": "",
        "sede_extrema": "⚠ sede extrema: 6 partidos en casa, 0 victorias",
@@ -40605,10 +40625,10 @@
          "goles": 1,
          "duda": true,
          "motivo": "entrenando aparte",
-         "desde": "1 Monat und 4 Wochen",
+         "desde": "2 Monaten",
          "fuente": "web",
          "a_mano": false,
-         "desde_fecha": "2026-10-22",
+         "desde_fecha": "2026-10-21",
          "partidos_sin": 7,
          "partidos_equipo": 13
         }
@@ -40623,7 +40643,7 @@
         "nombre": "Junior Dina Ebimbe",
         "motivo": "lesión",
         "estado": "fuera",
-        "desde": "3 Wochen",
+        "desde": "3 Wochen und 1 Tag",
         "duda": false,
         "parte": 0.0,
         "goles": 0,
@@ -40643,7 +40663,7 @@
         "nombre": "Maximilian Wöber",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Monat und 4 Wochen",
+        "desde": "2 Monaten",
         "duda": true,
         "parte": 0.1111,
         "goles": 1,
@@ -40653,7 +40673,7 @@
         "nombre": "Bryan Lasme",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "3 Wochen und 5 Tagen",
+        "desde": "3 Wochen und 6 Tagen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -40715,7 +40735,7 @@
         "nombre": "Lukas Ullrich",
         "motivo": "entrenando aparte",
         "estado": "duda",
-        "desde": "1 Monat und 1 Woche",
+        "desde": "1 Monat und 2 Wochen",
         "duda": true,
         "parte": 0.0,
         "goles": 0,
@@ -41689,7 +41709,7 @@
    },
    "nu": {
     "bl1": 0.610757,
-    "bl2": 0.802854,
+    "bl2": 0.795265,
     "bl3": 0.541512,
     "E0": 0.884898,
     "E1": 0.784259,
@@ -41700,7 +41720,7 @@
    }
   }
  },
- "lesionados_cuando": "2026-12-19T20:50:29+00:00",
+ "lesionados_cuando": "2026-12-20T10:25:23+00:00",
  "partidos": [
   {
    "n": 1,
@@ -42087,7 +42107,7 @@
       "nombre": "Nicolas Seiwald",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen",
+      "desde": "2 Wochen und 1 Tag",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -42097,7 +42117,7 @@
       "nombre": "Assan Ouédraogo",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Monaten und 6 Tagen",
+      "desde": "3 Monaten und 1 Woche",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -42107,7 +42127,7 @@
       "nombre": "Marc Guiu",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Monaten und 4 Tagen",
+      "desde": "3 Monaten und 5 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -42136,14 +42156,24 @@
     ],
     "visitante": [
      {
-      "nombre": "Felix Nmecha",
-      "motivo": "sanción (amarillas)",
+      "nombre": "Julian Ryerson",
+      "motivo": "sanción (doble amarilla)",
       "estado": "fuera",
       "desde": "",
       "duda": false,
-      "parte": 0.3333,
-      "goles": 7,
-      "cuenta": true
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Waldemar Anton",
+      "motivo": "sanción (roja)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0,
+      "goles": 0,
+      "cuenta": false
      },
      {
       "nombre": "Emre Can",
@@ -42159,7 +42189,7 @@
       "nombre": "Gregor Kobel",
       "motivo": "Arthroskopie Knie",
       "estado": "fuera",
-      "desde": "1 Woche und 2 Tagen",
+      "desde": "1 Woche und 3 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -42169,7 +42199,7 @@
       "nombre": "Giannis Konstantelias",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Monaten und 2 Wochen",
+      "desde": "3 Monaten und 3 Wochen",
       "duda": false,
       "parte": 0.0476,
       "goles": 1,
@@ -42179,7 +42209,7 @@
       "nombre": "Samuele Inácio",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Monat und 3 Tagen",
+      "desde": "1 Monat und 4 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -42199,7 +42229,7 @@
       "nombre": "Luca Reggiani",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen und 2 Tagen",
+      "desde": "2 Wochen und 3 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -42207,9 +42237,9 @@
      },
      {
       "nombre": "Ramy Bensebaini",
-      "motivo": "Krankheit",
+      "motivo": "tocado",
       "estado": "duda",
-      "desde": "Heute",
+      "desde": "Gestern",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -42246,6 +42276,16 @@
       "cuenta": false
      },
      {
+      "nombre": "F. Nmecha",
+      "motivo": "Gelbsperre",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.3333,
+      "goles": 7,
+      "cuenta": true
+     },
+     {
       "nombre": "K. Karetsas",
       "motivo": "Sprunggelenksverletzung",
       "estado": "duda",
@@ -42258,16 +42298,6 @@
      {
       "nombre": "M. Sabitzer",
       "motivo": "Wadenverletzung",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.0,
-      "goles": 0,
-      "cuenta": false
-     },
-     {
-      "nombre": "W. Anton",
-      "motivo": "Erkrankung",
       "estado": "fuera",
       "desde": "",
       "duda": false,
@@ -42670,20 +42700,20 @@
    "lesionados": {
     "local": [
      {
-      "nombre": "Facundo Medina",
-      "motivo": "sanción (roja)",
+      "nombre": "Robert Andrich",
+      "motivo": "Muskelverletzung Wade",
       "estado": "fuera",
-      "desde": "",
+      "desde": "3 Wochen",
       "duda": false,
       "parte": 0.0278,
       "goles": 1,
       "cuenta": true
      },
      {
-      "nombre": "Robert Andrich",
-      "motivo": "Muskelverletzung Wade",
+      "nombre": "F. Medina",
+      "motivo": "Rotsperre",
       "estado": "fuera",
-      "desde": "2 Wochen und 6 Tagen",
+      "desde": "",
       "duda": false,
       "parte": 0.0278,
       "goles": 1,
@@ -42755,7 +42785,7 @@
       "nombre": "Robin Koch",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen",
+      "desde": "2 Wochen und 1 Tag",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -42765,7 +42795,7 @@
       "nombre": "Mario Götze",
       "motivo": "Krankheit",
       "estado": "duda",
-      "desde": "Heute",
+      "desde": "Gestern",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -43213,7 +43243,7 @@
       "nombre": "Chrislain Matsima",
       "motivo": "Zahnoperation",
       "estado": "duda",
-      "desde": "2 Tagen",
+      "desde": "3 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -43275,7 +43305,7 @@
       "nombre": "Laurin Curda",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen und 1 Tag",
+      "desde": "2 Wochen und 2 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -43285,7 +43315,7 @@
       "nombre": "Timur Gayret",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "8 Monaten und 1 Tag",
+      "desde": "8 Monaten und 2 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -43295,7 +43325,7 @@
       "nombre": "Mattes Hansen",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "1 Woche",
+      "desde": "1 Woche und 1 Tag",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -43677,7 +43707,7 @@
       "nombre": "Kacper Potulski",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Wochen",
+      "desde": "3 Wochen und 1 Tag",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -43687,7 +43717,7 @@
       "nombre": "Dominik Kohr",
       "motivo": "Grippaler Infekt",
       "estado": "duda",
-      "desde": "Gestern",
+      "desde": "2 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -43697,7 +43727,7 @@
       "nombre": "Anthony Caci",
       "motivo": "Grippaler Infekt",
       "estado": "duda",
-      "desde": "Heute",
+      "desde": "Gestern",
       "duda": true,
       "parte": 0.1538,
       "goles": 4,
@@ -43707,7 +43737,7 @@
       "nombre": "Kaishu Sano",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "6 Tagen",
+      "desde": "1 Woche",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -43739,7 +43769,7 @@
       "nombre": "Alessio Castro-Montes",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Wochen und 4 Tagen",
+      "desde": "3 Wochen und 5 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -43759,7 +43789,7 @@
       "nombre": "Marvin Schwäbe",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Woche und 4 Tagen",
+      "desde": "1 Woche und 5 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -43779,7 +43809,7 @@
       "nombre": "Joël Schmied",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "2 Wochen und 4 Tagen",
+      "desde": "2 Wochen und 5 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -44248,7 +44278,7 @@
       "nombre": "Warmed Omari",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 4 Tagen",
+      "desde": "1 Woche und 5 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -44268,7 +44298,7 @@
       "nombre": "Miro Muheim",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Wochen und 6 Tagen",
+      "desde": "4 Wochen",
       "duda": true,
       "parte": 0.2143,
       "goles": 3,
@@ -44288,7 +44318,7 @@
       "nombre": "Daniel Heuer Fernandes",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "2 Tagen",
+      "desde": "3 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -44731,7 +44761,7 @@
       "nombre": "Derry Scherhant",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen und 3 Tagen",
+      "desde": "2 Wochen und 4 Tagen",
       "duda": false,
       "parte": 0.0769,
       "goles": 2,
@@ -44753,7 +44783,7 @@
       "nombre": "Julian Chabot",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen und 4 Tagen",
+      "desde": "2 Wochen und 5 Tagen",
       "duda": false,
       "parte": 0.0476,
       "goles": 1,
@@ -44763,7 +44793,7 @@
       "nombre": "Yanik Spalt",
       "motivo": "Muskelverletzung Hüftbeuger",
       "estado": "fuera",
-      "desde": "3 Wochen und 3 Tagen",
+      "desde": "3 Wochen und 4 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -45197,7 +45227,7 @@
       "nombre": "Rani Khedira",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "4 Wochen",
+      "desde": "4 Wochen und 1 Tag",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -45227,7 +45257,7 @@
       "nombre": "Josip Juranović",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Monat und 2 Tagen",
+      "desde": "1 Monat und 3 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -45269,7 +45299,7 @@
       "nombre": "Bernardo",
       "motivo": "Muskelverletzung Adduktoren",
       "estado": "fuera",
-      "desde": "1 Woche und 3 Tagen",
+      "desde": "1 Woche und 4 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -45279,7 +45309,7 @@
       "nombre": "Albian Hajdari",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Monaten und 6 Tagen",
+      "desde": "2 Monaten und 1 Woche",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -45289,7 +45319,7 @@
       "nombre": "Nathan De Cat",
       "motivo": "Außenmeniskusverletzung",
       "estado": "fuera",
-      "desde": "2 Monaten und 2 Tagen",
+      "desde": "2 Monaten und 3 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -45412,7 +45442,7 @@
       }
      ],
      "bajas": [
-      "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 4 Wochen)"
+      "Maximilian Wöber (1 gol, 11 % de los goles; entrenando aparte, en duda, lleva 2 Monaten)"
      ],
      "aviso": "",
      "sede_extrema": "⚠ sede extrema: 6 partidos en casa, 0 victorias",
@@ -45659,10 +45689,10 @@
        "goles": 1,
        "duda": true,
        "motivo": "entrenando aparte",
-       "desde": "1 Monat und 4 Wochen",
+       "desde": "2 Monaten",
        "fuente": "web",
        "a_mano": false,
-       "desde_fecha": "2026-10-22",
+       "desde_fecha": "2026-10-21",
        "partidos_sin": 7,
        "partidos_equipo": 13
       }
@@ -45677,7 +45707,7 @@
       "nombre": "Junior Dina Ebimbe",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Wochen",
+      "desde": "3 Wochen und 1 Tag",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -45697,7 +45727,7 @@
       "nombre": "Maximilian Wöber",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Monat und 4 Wochen",
+      "desde": "2 Monaten",
       "duda": true,
       "parte": 0.1111,
       "goles": 1,
@@ -45707,7 +45737,7 @@
       "nombre": "Bryan Lasme",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Wochen und 5 Tagen",
+      "desde": "3 Wochen und 6 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -45769,7 +45799,7 @@
       "nombre": "Lukas Ullrich",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "1 Monat und 1 Woche",
+      "desde": "1 Monat und 2 Wochen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -45815,10 +45845,10 @@
    "jornada": 16,
    "local": "VfL Bochum",
    "visitante": "1. FC Magdeburg",
-   "fecha": "sáb 19/12 20:30",
+   "fecha": "sáb 19/12",
    "fecha_iso": "2026-12-19T19:30+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
     35.3,
     24.5,
@@ -45841,8 +45871,8 @@
    "forzada": false,
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "2-3",
+   "marca": "✔",
    "detalle": {
     "local": {
      "nombre": "VfL Bochum",
@@ -45861,15 +45891,15 @@
      "forma": "12 pts, 12:7 · 2.40 por partido",
      "goleadores": [
       {
-       "texto": "P. Hofmann 6 (30 %)",
+       "texto": "P. Hofmann 7 (32 %)",
        "baja": false
       },
       {
-       "texto": "C. Rasmussen 4 (20 %)",
+       "texto": "C. Rasmussen 5 (23 %)",
        "baja": false
       },
       {
-       "texto": "Sean Klaiber 2 (10 %)",
+       "texto": "Sean Klaiber 2 (9 %)",
        "baja": false
       }
      ],
@@ -45895,15 +45925,15 @@
      "forma": "13 pts, 12:4 · 2.60 por partido",
      "goleadores": [
       {
-       "texto": "E. Iyoha 8 (24 %)",
+       "texto": "E. Iyoha 8 (22 %)",
        "baja": false
       },
       {
-       "texto": "M. Zukowski 7 (21 %)",
+       "texto": "M. Zukowski 8 (22 %)",
        "baja": false
       },
       {
-       "texto": "Anselmo García MacNulty 2 (6 %)",
+       "texto": "Felipe Chávez 3 (8 %)",
        "baja": false
       }
      ],
@@ -45993,71 +46023,71 @@
      "local": [
       {
        "nombre": "P. Hofmann",
-       "goles": 6,
-       "parte": 0.3,
-       "recientes": 4,
-       "parte_reciente": 0.3333
+       "goles": 7,
+       "parte": 0.3182,
+       "recientes": 3,
+       "parte_reciente": 0.2727
       },
       {
        "nombre": "C. Rasmussen",
-       "goles": 4,
-       "parte": 0.2,
+       "goles": 5,
+       "parte": 0.2273,
        "recientes": 3,
-       "parte_reciente": 0.25
+       "parte_reciente": 0.2727
       },
       {
        "nombre": "Sean Klaiber",
        "goles": 2,
-       "parte": 0.1,
+       "parte": 0.0909,
        "recientes": 1,
-       "parte_reciente": 0.0833
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "Koji Miyoshi",
        "goles": 2,
-       "parte": 0.1,
+       "parte": 0.0909,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "B. Taz",
        "goles": 1,
-       "parte": 0.05,
+       "parte": 0.0455,
        "recientes": 1,
-       "parte_reciente": 0.0833
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "G. Holtmann",
        "goles": 1,
-       "parte": 0.05,
+       "parte": 0.0455,
        "recientes": 1,
-       "parte_reciente": 0.0833
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "J. Mbom",
        "goles": 1,
-       "parte": 0.05,
+       "parte": 0.0455,
        "recientes": 1,
-       "parte_reciente": 0.0833
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "J.Steuckers",
        "goles": 1,
-       "parte": 0.05,
+       "parte": 0.0455,
        "recientes": 1,
-       "parte_reciente": 0.0833
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "P. Hoffmann",
        "goles": 1,
-       "parte": 0.05,
+       "parte": 0.0455,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "T. Meyer",
        "goles": 1,
-       "parte": 0.05,
+       "parte": 0.0455,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -46066,98 +46096,98 @@
       {
        "nombre": "E. Iyoha",
        "goles": 8,
-       "parte": 0.2424,
+       "parte": 0.2222,
        "recientes": 2,
-       "parte_reciente": 0.1667
+       "parte_reciente": 0.1818
       },
       {
        "nombre": "M. Zukowski",
-       "goles": 7,
-       "parte": 0.2121,
+       "goles": 8,
+       "parte": 0.2222,
        "recientes": 2,
-       "parte_reciente": 0.1667
+       "parte_reciente": 0.1818
+      },
+      {
+       "nombre": "Felipe Chávez",
+       "goles": 3,
+       "parte": 0.0833,
+       "recientes": 3,
+       "parte_reciente": 0.2727
       },
       {
        "nombre": "Anselmo García MacNulty",
        "goles": 2,
-       "parte": 0.0606,
-       "recientes": 2,
-       "parte_reciente": 0.1667
+       "parte": 0.0556,
+       "recientes": 1,
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "F. Michel",
        "goles": 2,
-       "parte": 0.0606,
+       "parte": 0.0556,
        "recientes": 1,
-       "parte_reciente": 0.0833
-      },
-      {
-       "nombre": "R. Simic",
-       "goles": 2,
-       "parte": 0.0606,
-       "recientes": 1,
-       "parte_reciente": 0.0833
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "A. Nollenberg",
        "goles": 2,
-       "parte": 0.0606,
+       "parte": 0.0556,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "R. Simic",
+       "goles": 2,
+       "parte": 0.0556,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "B. Atik",
        "goles": 1,
-       "parte": 0.0303,
+       "parte": 0.0278,
        "recientes": 1,
-       "parte_reciente": 0.0833
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "Chavez",
        "goles": 1,
-       "parte": 0.0303,
+       "parte": 0.0278,
        "recientes": 1,
-       "parte_reciente": 0.0833
-      },
-      {
-       "nombre": "Felipe Chávez",
-       "goles": 1,
-       "parte": 0.0303,
-       "recientes": 1,
-       "parte_reciente": 0.0833
-      },
-      {
-       "nombre": "H. Bockhorn",
-       "goles": 1,
-       "parte": 0.0303,
-       "recientes": 1,
-       "parte_reciente": 0.0833
+       "parte_reciente": 0.0909
       },
       {
        "nombre": "Alexander Nollenberger",
        "goles": 1,
-       "parte": 0.0303,
+       "parte": 0.0278,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "García MacNulty",
        "goles": 1,
-       "parte": 0.0303,
+       "parte": 0.0278,
+       "recientes": 0,
+       "parte_reciente": 0.0
+      },
+      {
+       "nombre": "H. Bockhorn",
+       "goles": 1,
+       "parte": 0.0278,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Leon Mergner",
        "goles": 1,
-       "parte": 0.0303,
+       "parte": 0.0278,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Luka Hyryläinen",
        "goles": 1,
-       "parte": 0.0303,
+       "parte": 0.0278,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -48950,7 +48980,7 @@
       "nombre": "Harry Kane",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "4 Wochen und 1 Tag",
+      "desde": "1 Monat",
       "duda": false,
       "parte": 0.1212,
       "goles": 4,
@@ -48960,7 +48990,7 @@
       "nombre": "Konrad Laimer",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "3 Wochen",
+      "desde": "3 Wochen und 1 Tag",
       "duda": false,
       "parte": 0.0303,
       "goles": 1,
@@ -48970,7 +49000,7 @@
       "nombre": "Jamal Musiala",
       "motivo": "Muskelfaserriss Oberschenkel",
       "estado": "fuera",
-      "desde": "3 Wochen und 3 Tagen",
+      "desde": "3 Wochen und 4 Tagen",
       "duda": false,
       "parte": 0.0303,
       "goles": 1,
@@ -48990,7 +49020,7 @@
       "nombre": "Aleksandar Pavlović",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "Gestern",
+      "desde": "2 Tagen",
       "duda": true,
       "parte": 0.0606,
       "goles": 2,
@@ -49062,7 +49092,7 @@
       "nombre": "Mitchell Weiser",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Wochen",
+      "desde": "2 Wochen und 1 Tag",
       "duda": false,
       "parte": 0.04,
       "goles": 1,
@@ -49072,7 +49102,7 @@
       "nombre": "Olivier Deman",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "1 Woche und 1 Tag",
+      "desde": "1 Woche und 2 Tagen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -49082,7 +49112,7 @@
       "nombre": "Salim Musah",
       "motivo": "lesión",
       "estado": "fuera",
-      "desde": "2 Monaten und 2 Wochen",
+      "desde": "2 Monaten und 3 Wochen",
       "duda": false,
       "parte": 0.0,
       "goles": 0,
@@ -49102,7 +49132,7 @@
       "nombre": "Jens Stage",
       "motivo": "entrenando aparte",
       "estado": "duda",
-      "desde": "3 Monaten und 2 Wochen",
+      "desde": "3 Monaten und 3 Wochen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -49122,7 +49152,7 @@
       "nombre": "Youri Regeer",
       "motivo": "tocado",
       "estado": "duda",
-      "desde": "6 Tagen",
+      "desde": "1 Woche",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -49132,7 +49162,7 @@
       "nombre": "Skelly Alvero",
       "motivo": "Grippaler Infekt",
       "estado": "duda",
-      "desde": "2 Wochen und 1 Tag",
+      "desde": "2 Wochen und 2 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -49142,7 +49172,7 @@
       "nombre": "Kenny Quetant",
       "motivo": "Grippaler Infekt",
       "estado": "duda",
-      "desde": "2 Tagen",
+      "desde": "3 Tagen",
       "duda": true,
       "parte": 0.0,
       "goles": 0,
@@ -61633,10 +61663,10 @@
   "resumenes": [
    {
     "etiqueta": "Todos los partidos",
-    "n": 1422,
+    "n": 1423,
     "favorito": {
-     "propuestos": 1422,
-     "acertados": 685,
+     "propuestos": 1423,
+     "acertados": 686,
      "pct": 48.2
     },
     "fijos": {
@@ -61650,18 +61680,18 @@
      "pct": 76.3
     },
     "triples": {
-     "propuestos": 303,
-     "acertados": 303,
+     "propuestos": 304,
+     "acertados": 304,
      "pct": 100.0
     }
    },
    {
     "etiqueta": "Solo los del Toto",
-    "n": 127,
+    "n": 128,
     "favorito": {
-     "propuestos": 127,
-     "acertados": 66,
-     "pct": 52.0
+     "propuestos": 128,
+     "acertados": 67,
+     "pct": 52.3
     },
     "fijos": {
      "propuestos": 7,
@@ -61674,13 +61704,32 @@
      "pct": 79.4
     },
     "triples": {
-     "propuestos": 18,
-     "acertados": 18,
+     "propuestos": 19,
+     "acertados": 19,
      "pct": 100.0
     }
    }
   ],
   "lineas": [
+   {
+    "liga": "BL2",
+    "jornada": 16,
+    "fecha": "sáb 19/12",
+    "local": "VfL Bochum",
+    "visitante": "1. FC Magdeburg",
+    "pct": [
+     35.3,
+     24.5,
+     40.2
+    ],
+    "tipo": "triple",
+    "propuesta": "🎲 21X",
+    "reparto": "2 40 / 1 35 / X 25",
+    "marcador": "2-3",
+    "signo": "2",
+    "acierta": true,
+    "n": 9
+   },
    {
     "liga": "BL1",
     "jornada": 14,
@@ -65459,25 +65508,6 @@
     "reparto": "2 60 / 1 40",
     "marcador": "0-2",
     "signo": "2",
-    "acierta": true,
-    "n": null
-   },
-   {
-    "liga": "BL1",
-    "jornada": 12,
-    "fecha": "vie 04/12",
-    "local": "FC Bayern München",
-    "visitante": "SC Paderborn 07",
-    "pct": [
-     65.1,
-     19.0,
-     15.8
-    ],
-    "tipo": "fijo",
-    "propuesta": "📌 1",
-    "reparto": "100 %",
-    "marcador": "1-0",
-    "signo": "1",
     "acierta": true,
     "n": null
    }
