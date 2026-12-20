@@ -145,8 +145,20 @@ function pintarTodo() {
   $('#pie').textContent = `${DATOS.ligas.length} ligas · ${boleto().titulo || ''}`
     + (DATOS.lesionados_cuando ? ` · 🏥 bajas del ${fechaDeLosDatos(DATOS.lesionados_cuando)}` : '');
   pintarAvisos();
+  pintarCambios();
   pintarPartidos();
   pintarAciertos();
+}
+
+// Los factores de las bajas en uso: el PC los recalcula en cada actualización (con tope)
+function pintarCambios() {
+  const m = DATOS.modelo;
+  const caja = $('#cambios-factores');
+  if (!caja) return;
+  const coma = v => v.toFixed(2).replace('.', ',');
+  caja.textContent = m && m.factor_sustitucion !== undefined
+    ? `Factores en uso: sustitución ${coma(m.factor_sustitucion)} y duda ${coma(m.factor_duda === undefined ? 0.5 : m.factor_duda)} (se recalculan en cada actualización del PC, con tope de ±0,15).`
+    : '';
 }
 
 function pintarAvisos() {
@@ -864,6 +876,24 @@ function cifra(nombre, acierto) {
   return caja;
 }
 
+// El acierto del triple es siempre 100 % (cubre los tres signos): se cuenta cuántos
+// hubo y en cuántos habría bastado un doble, y el reparto por boleto.
+function cifraTriples(detalle, acierto) {
+  const caja = crear('div', 'cifra');
+  const n = detalle ? detalle.n : (acierto ? acierto.propuestos : 0);
+  caja.appendChild(crear('b', null, String(n)));
+  let texto = `🎲 triple${n === 1 ? '' : 's'}`;
+  if (detalle && n) {
+    texto += ` · en ${detalle.con_doble} bastaba un doble`;
+    const conTriples = (detalle.boletos || []).filter(b => b.triples);
+    if (conTriples.length) {
+      texto += ' · ' + conTriples.map(b => `${b.jornada} ${b.triples} (${b.con_doble})`).join(', ');
+    }
+  }
+  caja.appendChild(crear('span', null, texto));
+  return caja;
+}
+
 function pintarAciertos() {
   const datos = DATOS.aciertos || {};
   const caja = $('#resumenes');
@@ -875,7 +905,7 @@ function pintarAciertos() {
     cifras.appendChild(cifra('favorito', r.favorito));
     cifras.appendChild(cifra('📌 fijos', r.fijos));
     cifras.appendChild(cifra('✌ dobles', r.dobles));
-    cifras.appendChild(cifra('🎲 triples', r.triples));
+    cifras.appendChild(cifraTriples(r.triples_detalle, r.triples));
     tarjeta.appendChild(cifras);
     caja.appendChild(tarjeta);
   });

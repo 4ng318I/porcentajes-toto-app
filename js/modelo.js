@@ -159,6 +159,25 @@ function tipoPropuesto(t, umbrales, jornada) {
   return 'doble';
 }
 
+// La regla de la X en los dobles 12 (modelo._regla_x_dobles del PC, 20-12-2026): si la X
+// está a menos de regla_x_dobles_distx_max puntos del más débil de 1 y 2, se cambia el débil
+// por la X (12 -> 1X o X2). Desde la jornada regla_x_dobles_desde_jornada; sin jornada, siempre.
+// Medida en 9 ligas y dos temporadas: +52 aciertos netos sin añadir ninguna casilla.
+function reglaXDobles(signos, t, umbrales, jornada) {
+  if (!umbrales || !umbrales.regla_x_dobles_activa) return signos;
+  if (signos.length !== 2 || signos.indexOf('1') === -1 || signos.indexOf('2') === -1) return signos;
+  const desde = umbrales.regla_x_dobles_desde_jornada;
+  if (jornada !== undefined && jornada !== null && desde !== undefined && desde !== null
+      && jornada < desde) {
+    return signos;
+  }
+  const p1 = t[0] * 100, pX = t[1] * 100, p2 = t[2] * 100;
+  const debil = p1 <= p2 ? '1' : '2';
+  if (Math.abs(pX - Math.min(p1, p2)) >= umbrales.regla_x_dobles_distx_max) return signos;
+  const quedan = signos.filter(s => s !== debil).concat(['X']);
+  return orden(t).filter(s => quedan.indexOf(s) !== -1);
+}
+
 // signosForzados: los que elegi a mano en el PC (p. ej. ['1','X']). Si vienen, mandan ellos
 // y el tipo sale de cuantos sean; el reparto usa los % de ESOS signos.
 // opciones.tipoForzado: en el PC solo cambie el tipo (doble, triple): los signos son los más
@@ -172,7 +191,7 @@ function proponer(t, umbrales, signosForzados, opciones) {
   } else {
     tipo = (op.tipoForzado && VIAS[op.tipoForzado]) ? op.tipoForzado
       : tipoPropuesto(t, umbrales, op.jornada);
-    signos = orden(t).slice(0, VIAS[tipo]);
+    signos = reglaXDobles(orden(t).slice(0, VIAS[tipo]), t, umbrales, op.jornada);
   }
   const reparto = signos.length === 1
     ? [100]
