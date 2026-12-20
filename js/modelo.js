@@ -216,9 +216,12 @@ function fijo(x, d) {
 
 // La regla «⚠ mercado» (modelo._regla_mercado del PC, 20-12-2026), la última, sobre la
 // propuesta final y sin tocar ningún %. `mercado` = recalculo.mercado ({favorito, pp, signo})
-// o null. Si el favorito del mercado no está en la propuesta: fijo -> doble con él; doble ->
-// triple si están igualados (tripleIgualado) y, si no, el más débil se cambia por él.
-// Devuelve null si no cambia nada.
+// o null. Si el favorito del mercado no está en la propuesta: fijo -> doble con él; doble con X
+// (1X, X2) -> triple si están igualados (tripleIgualado) y, si no, sin cambio (la X no se quita
+// nunca); doble 12 con el mercado en X -> triple si están igualados y, si no, el más débil se
+// cambia por la X. Devuelve null si la regla no dice nada (sin aviso, favorito ya dentro...).
+const MERCADO_SIN_CAMBIO = '⚠ mercado: sin cambio (no se quita la X)';
+
 function reglaMercado(tipo, signos, t, umbrales, jornada, igualdad, mercado) {
   if (!umbrales || !umbrales.regla_mercado_activa || !mercado || tipo === 'triple') return null;
   const fav = mercado.favorito;
@@ -232,6 +235,7 @@ function reglaMercado(tipo, signos, t, umbrales, jornada, igualdad, mercado) {
   if (tripleIgualado(t, umbrales, jornada, igualdad)) {
     return { tipo: 'triple', signos: orden(t), motivo: `⚠ mercado: añadido ${fav} ${dif}` };
   }
+  if (signos.indexOf('X') !== -1) return { tipo, signos, motivo: MERCADO_SIN_CAMBIO };
   const debil = signos[signos.length - 1];   // de más a menos probable con mis %
   const quedan = signos.filter(s => s !== debil).concat([fav]);
   return { tipo: 'doble', signos: orden(t).filter(s => quedan.indexOf(s) !== -1),
@@ -263,9 +267,15 @@ function porQue(t, propuesta, umbrales, igualdad, mercado, forzada) {
       + `puntos por partido son ${fijo(l, 2)} y ${fijo(v, 2)} (diferencia ${fijo(Math.abs(l - v), 2)}). Sale `
       + 'doble con los dos más probables.');
   }
-  if (reglas.indexOf('mercado') !== -1) {
+  if (propuesta.motivo && reglas.indexOf('mercado') !== -1) {
     textos.push(`<b>${propuesta.motivo}</b>: el favorito del consenso de cierre de las casas `
       + `(${mercado && mercado.favorito}) no estaba en la propuesta. Mis % no cambian.`);
+  } else if (propuesta.motivo) {
+    textos.push(`<b>${propuesta.motivo}</b>: el favorito del consenso de cierre de las casas `
+      + `(${mercado && mercado.favorito}, diferencia `
+      + `${fijo(Math.abs(Number(mercado && mercado.pp)), 1).replace('.', ',')} pp) no está en `
+      + 'la propuesta, pero un doble con X no pierde la X y no están igualados para pasar a '
+      + 'triple. Mis % no cambian.');
   }
   return textos.length ? textos.join('<br>') : 'Ninguna regla ha cambiado la propuesta del modelo.';
 }
@@ -297,10 +307,13 @@ function proponer(t, umbrales, signosForzados, opciones) {
     if (!op.tipoForzado) {
       const m = reglaMercado(tipo, signos, t, umbrales, op.jornada, op.igualdad, op.mercado);
       if (m) {
+        // la regla solo se apunta si cambió algo; «sin cambio» queda solo en el motivo
+        if (m.tipo !== tipo || m.signos.join('') !== signos.join('')) {
+          regla = regla ? `${regla}+mercado` : 'mercado';
+        }
         tipo = m.tipo;
         signos = m.signos;
         motivo = m.motivo;
-        regla = regla ? `${regla}+mercado` : 'mercado';
       }
     }
   }
