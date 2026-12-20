@@ -157,7 +157,7 @@ function pintarCambios() {
   if (!caja) return;
   const coma = v => v.toFixed(2).replace('.', ',');
   caja.textContent = m && m.factor_sustitucion !== undefined
-    ? `Factores en uso: sustitución ${coma(m.factor_sustitucion)} y duda ${coma(m.factor_duda === undefined ? 0.5 : m.factor_duda)} (se recalculan en cada actualización del PC, con tope de ±0,15).`
+    ? `Factores en uso: sustitución ${coma(m.factor_sustitucion)} y duda ${coma(m.factor_duda === undefined ? 0.5 : m.factor_duda)} (se recalculan en cada actualización del PC; el de sustitución sin freno, entre 0 y 0,30). Si faltan a la vez 2 o más de los 3 máximos goleadores de un equipo, cuentan enteros (nadie los suple).`
     : '';
 }
 

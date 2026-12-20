@@ -287,13 +287,33 @@ function suelo(modelo) {
   return Math.max(1 - tope, 0);
 }
 
+// La parte de los goles del 3.er máximo goleador (del último si hay menos de 3). null sin
+// tabla de goleadores. Como modelo.tercero_goleador del PC.
+function terceroGoleador(goleadores) {
+  const top = (goleadores || []).slice(0, 3);
+  return top.length ? top[top.length - 1].parte : null;
+}
+
+// «Sin suplente» (bajas.BajasPartido.sin_suplente del PC, 20-12-2026): si un equipo tiene de
+// baja SEGURA a sin_suplente_minimo o más de sus 3 máximos goleadores, esas bajas cuentan con
+// factor_sin_suplente (1 = pierden todo su % de goles). Devuelve las bajas que cumplen.
+function sinSuplente(bajas, modelo, tercero) {
+  if (!modelo.sin_suplente_activa || tercero === null || tercero === undefined) return [];
+  const clave = (bajas || []).filter(b => !b.quitada && !b.duda && !b.por_defecto && !b.a_mano
+    && (b.parte || 0) > 0 && b.parte >= tercero - 1e-4);   // 1e-4: lo publicado va a 4 decimales
+  return clave.length >= Math.max(modelo.sin_suplente_minimo || 2, 1) ? clave : [];
+}
+
 // Por cuánto se multiplican los goles de un equipo con esas bajas.
-function factorDeBajas(bajas, modelo) {
+function factorDeBajas(bajas, modelo, tercero) {
   if (!modelo.bajas_activas) return 1;
+  const sin = sinSuplente(bajas, modelo, tercero);
+  const modeloSin = Object.assign({}, modelo, { factor_sustitucion: modelo.factor_sin_suplente });
   let marca = 1;
   for (const b of bajas || []) {
     if (b.quitada) continue;
-    marca *= Math.max(1 + efectoDeBaja(b, modelo).aplicado, 0);
+    const m = sin.indexOf(b) !== -1 ? modeloSin : modelo;
+    marca *= Math.max(1 + efectoDeBaja(b, m).aplicado, 0);
   }
   return Math.max(marca, suelo(modelo), 0);
 }
@@ -381,8 +401,9 @@ function dudoso(t, propuesta, margen) {
  */
 function conBajas(recalculo, modelo, bajas, signosForzados, info) {
   const datos = info || {};
-  const marcaL = factorDeBajas(bajas && bajas.local, modelo);
-  const marcaV = factorDeBajas(bajas && bajas.visitante, modelo);
+  const golea = recalculo.goleadores || {};
+  const marcaL = factorDeBajas(bajas && bajas.local, modelo, terceroGoleador(golea.local));
+  const marcaV = factorDeBajas(bajas && bajas.visitante, modelo, terceroGoleador(golea.visitante));
   const lamL = recalculo.lam[0] * marcaL;
   const lamV = recalculo.lam[1] * marcaV;
   const fuentes = Object.assign({}, recalculo.fuentes);
@@ -413,6 +434,6 @@ function conBajas(recalculo, modelo, bajas, signosForzados, info) {
 
 window.Modelo = {
   conBajas, fuenteC, combinar, conFactores, xPorIgualdad, proponer, repartoEnteros,
-  factorDeBajas, factorDuracion, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX
+  factorDeBajas, factorDuracion, sinSuplente, terceroGoleador, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX
 };
 })();
