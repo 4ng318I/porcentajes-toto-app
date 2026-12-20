@@ -1,7 +1,7 @@
 {
  "version": 6,
- "generado": "2026-12-20T13:53:28+00:00",
- "actualizado": "2026-12-20T12:22:31+00:00",
+ "generado": "2026-12-20T13:58:26+00:00",
+ "actualizado": "2026-12-20T13:58:23+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
  "titulo": "1. Bundesliga · jornada 14, 2. Bundesliga · jornada 16, 3. Liga · jornada 18, Premier League · jornada 16, Championship · jornada 24, LaLiga · jornada 20, Serie A · jornada 16, Eredivisie · jornada 18",
@@ -10062,1746 +10062,6 @@
     },
     {
      "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "Swansea",
-     "visitante": "Preston",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      61.1,
-      20.6,
-      18.2
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      75,
-      25
-     ],
-     "reparto_texto": "1 75 / X 25",
-     "forzada": false,
-     "regla": "",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Swansea",
-       "sede": "10 PJ · 5-3-2 · 17:7 · 18 pts (casa)",
-       "temporada": "21 PJ · 10-4-7 · 34:27 · 34 pts",
-       "goles": "34:27 (34 a favor, 27 en contra)",
-       "puntos": "34 pts (1.62 por partido)",
-       "ultimos": "10 PJ · 5-3-2 · 17:7 · 18 pts",
-       "racha": [
-        "E 1-1 ✈ Charlton",
-        "D 1-2 🏠 Bolton",
-        "V 4-2 ✈ Bristol City",
-        "V 3-0 🏠 Cardiff",
-        "D 1-2 ✈ Middlesbrough"
-       ],
-       "forma": "7 pts, 10:7 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Preston",
-       "sede": "10 PJ · 1-3-6 · 11:19 · 6 pts (fuera)",
-       "temporada": "21 PJ · 3-5-13 · 21:37 · 14 pts",
-       "goles": "21:37 (21 a favor, 37 en contra)",
-       "puntos": "14 pts (0.67 por partido)",
-       "ultimos": "10 PJ · 1-3-6 · 11:19 · 6 pts",
-       "racha": [
-        "D 1-3 🏠 Middlesbrough",
-        "D 0-1 🏠 Portsmouth",
-        "E 1-1 ✈ Burnley",
-        "E 1-1 🏠 Norwich",
-        "V 4-0 ✈ Cardiff"
-       ],
-       "forma": "5 pts, 7:6 · 1.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         51.2,
-         28.8,
-         20.0
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         65.4,
-         19.8,
-         14.8
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         55.9,
-         19.6,
-         24.5
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         46.6,
-         24.6,
-         28.8
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 2.11,
-       "visitante": 0.89,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       2.107467,
-       0.888953
-      ],
-      "fuentes": {
-       "A": [
-        0.511565,
-        0.288035,
-        0.2004
-       ],
-       "D": [
-        0.559034,
-        0.196387,
-        0.244579
-       ],
-       "E": [
-        0.465655,
-        0.246499,
-        0.287846
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "igualdad": {
-       "local": [
-        21,
-        10,
-        4
-       ],
-       "visitante": [
-        21,
-        3,
-        5
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E0",
-     "liga_nombre": "Premier League",
-     "jornada": 16,
-     "local": "Brentford",
-     "visitante": "Newcastle",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      53.4,
-      24.2,
-      22.5
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      69,
-      31
-     ],
-     "reparto_texto": "1 69 / X 31",
-     "forzada": false,
-     "regla": "",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Brentford",
-       "sede": "8 PJ · 4-3-1 · 16:5 · 15 pts (casa)",
-       "temporada": "15 PJ · 6-7-2 · 28:13 · 25 pts",
-       "goles": "28:13 (28 a favor, 13 en contra)",
-       "puntos": "25 pts (1.67 por partido)",
-       "ultimos": "8 PJ · 4-3-1 · 16:5 · 15 pts",
-       "racha": [
-        "V 2-0 ✈ Fulham",
-        "E 1-1 🏠 Man City",
-        "E 1-1 🏠 Arsenal",
-        "V 4-0 ✈ Man United",
-        "V 4-0 🏠 Everton"
-       ],
-       "forma": "11 pts, 12:2 · 2.20 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Caoimhín Kelleher (8 % de los goles por defecto, sin datos de goleadores; Suspended until 30 Dec)",
-        "Nathan Collins (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Expected back 26 Dec)",
-        "Rico Henry (8 % de los goles por defecto, sin datos de goleadores; Hip injury - Unknown return date)",
-        "Aaron Hickey (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
-        "Jannik Schuster (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - Unknown return date)",
-        "Kaye Furo (8 % de los goles por defecto, sin datos de goleadores; Foot injury - Expected back 26 Dec)",
-        "Callum Wilson (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Newcastle",
-       "sede": "7 PJ · 4-1-2 · 11:9 · 13 pts (fuera)",
-       "temporada": "15 PJ · 6-4-5 · 21:20 · 22 pts",
-       "goles": "21:20 (21 a favor, 20 en contra)",
-       "puntos": "22 pts (1.47 por partido)",
-       "ultimos": "7 PJ · 4-1-2 · 11:9 · 13 pts",
-       "racha": [
-        "V 3-0 ✈ Ipswich",
-        "D 0-1 🏠 Sunderland",
-        "V 2-1 🏠 Man United",
-        "V 1-0 ✈ Brighton",
-        "E 2-2 🏠 Arsenal"
-       ],
-       "forma": "10 pts, 8:4 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Ewen Jaouen (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
-        "Sven Botman (8 % de los goles por defecto, sin datos de goleadores; Back injury - 75% chance of playing, en duda)",
-        "Dan Burn (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - 75% chance of playing, en duda)",
-        "Tino Livramento (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
-        "Alex Murphy (8 % de los goles por defecto, sin datos de goleadores; Has joined FC Kaiserslautern on loan for the rest of the season)",
-        "Nick Woltemade (8 % de los goles por defecto, sin datos de goleadores; Has joined Juventus on loan for the rest of the season)",
-        "Yoane Wissa (8 % de los goles por defecto, sin datos de goleadores; Suspended until 30 Dec)",
-        "Sean Neave (8 % de los goles por defecto, sin datos de goleadores; Has joined Wolves on loan for the rest of the season)",
-        "Amar Dedic (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - 75% chance of playing, en duda)",
-        "Leo Shahar (8 % de los goles por defecto, sin datos de goleadores; has joined Arouca on loan for the rest of the seaon.)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         41.0,
-         26.5,
-         32.5
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         59.4,
-         23.0,
-         17.6
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         45.4,
-         25.7,
-         28.9
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         48.6,
-         23.9,
-         27.5
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.78,
-       "visitante": 0.85,
-       "media": 1.41,
-       "sin_bajas": [
-        1.86,
-        0.9
-       ]
-      },
-      "sin_bajas": [
-       53.7,
-       23.8,
-       22.5
-      ],
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.1,
-        27.1,
-        29.8
-       ],
-       "partidos": 150
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.855538,
-       0.895782
-      ],
-      "fuentes": {
-       "A": [
-        0.409857,
-        0.265479,
-        0.324664
-       ],
-       "D": [
-        0.454194,
-        0.257105,
-        0.288701
-       ],
-       "E": [
-        0.485977,
-        0.239062,
-        0.274961
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 15
-      },
-      "igualdad": {
-       "local": [
-        15,
-        6,
-        7
-       ],
-       "visitante": [
-        15,
-        6,
-        4
-       ]
-      },
-      "bajas": {
-       "local": [
-        {
-         "nombre": "Caoimhín Kelleher",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Suspended until 30 Dec",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Nathan Collins",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Knee injury - Expected back 26 Dec",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Rico Henry",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hip injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Aaron Hickey",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Jannik Schuster",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Ankle injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Kaye Furo",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Foot injury - Expected back 26 Dec",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Callum Wilson",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        }
-       ],
-       "visitante": [
-        {
-         "nombre": "Ewen Jaouen",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Sven Botman",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Back injury - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Dan Burn",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Ankle injury - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Tino Livramento",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Alex Murphy",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined FC Kaiserslautern on loan for the rest of the season",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Nick Woltemade",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined Juventus on loan for the rest of the season",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Yoane Wissa",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Suspended until 30 Dec",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Sean Neave",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined Wolves on loan for the rest of the season",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Amar Dedic",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Hamstring injury - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Leo Shahar",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "has joined Arouca on loan for the rest of the seaon.",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        }
-       ]
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [
-       {
-        "nombre": "Caoimhín Kelleher",
-        "motivo": "Suspended until 30 Dec",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Nathan Collins",
-        "motivo": "Knee injury - Expected back 26 Dec",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Rico Henry",
-        "motivo": "Hip injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Aaron Hickey",
-        "motivo": "Hamstring injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Jannik Schuster",
-        "motivo": "Ankle injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Kaye Furo",
-        "motivo": "Foot injury - Expected back 26 Dec",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Callum Wilson",
-        "motivo": "Hamstring injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       }
-      ],
-      "visitante": [
-       {
-        "nombre": "Ewen Jaouen",
-        "motivo": "Hamstring injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Sven Botman",
-        "motivo": "Back injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Dan Burn",
-        "motivo": "Ankle injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Tino Livramento",
-        "motivo": "Hamstring injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Alex Murphy",
-        "motivo": "Has joined FC Kaiserslautern on loan for the rest of the season",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Nick Woltemade",
-        "motivo": "Has joined Juventus on loan for the rest of the season",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Yoane Wissa",
-        "motivo": "Suspended until 30 Dec",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Sean Neave",
-        "motivo": "Has joined Wolves on loan for the rest of the season",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Amar Dedic",
-        "motivo": "Hamstring injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Leo Shahar",
-        "motivo": "has joined Arouca on loan for the rest of the seaon.",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       }
-      ]
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "Millwall",
-     "visitante": "Charlton",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      46.5,
-      25.5,
-      28.0
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      65,
-      35
-     ],
-     "reparto_texto": "1 65 / X 35",
-     "forzada": false,
-     "regla": "x_dobles",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Millwall",
-       "sede": "10 PJ · 3-3-4 · 17:13 · 12 pts (casa)",
-       "temporada": "21 PJ · 6-5-10 · 29:35 · 23 pts",
-       "goles": "29:35 (29 a favor, 35 en contra)",
-       "puntos": "23 pts (1.10 por partido)",
-       "ultimos": "10 PJ · 3-3-4 · 17:13 · 12 pts",
-       "racha": [
-        "E 1-1 ✈ Wolves",
-        "E 2-2 🏠 Sheffield United",
-        "V 2-1 ✈ Watford",
-        "D 0-1 🏠 Burnley",
-        "D 1-2 ✈ Stoke"
-       ],
-       "forma": "5 pts, 6:7 · 1.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Charlton",
-       "sede": "10 PJ · 1-2-7 · 7:21 · 5 pts (fuera)",
-       "temporada": "21 PJ · 6-6-9 · 21:30 · 24 pts",
-       "goles": "21:30 (21 a favor, 30 en contra)",
-       "puntos": "24 pts (1.14 por partido)",
-       "ultimos": "10 PJ · 1-2-7 · 7:21 · 5 pts",
-       "racha": [
-        "E 1-1 🏠 Swansea",
-        "D 0-2 ✈ Wrexham",
-        "V 2-1 🏠 Birmingham",
-        "D 0-1 ✈ Blackburn",
-        "V 4-0 🏠 Lincoln"
-       ],
-       "forma": "7 pts, 7:5 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         47.8,
-         25.5,
-         26.7
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         47.9,
-         25.3,
-         26.8
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         43.1,
-         26.1,
-         30.8
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         41.0,
-         24.2,
-         34.8
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.56,
-       "visitante": 1.1,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.556801,
-       1.097741
-      ],
-      "fuentes": {
-       "A": [
-        0.478231,
-        0.254702,
-        0.267067
-       ],
-       "D": [
-        0.431096,
-        0.26072,
-        0.308184
-       ],
-       "E": [
-        0.410387,
-        0.242097,
-        0.347516
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "igualdad": {
-       "local": [
-        21,
-        6,
-        5
-       ],
-       "visitante": [
-        21,
-        6,
-        6
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "Birmingham",
-     "visitante": "West Ham",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      45.4,
-      25.4,
-      29.3
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      64,
-      36
-     ],
-     "reparto_texto": "1 64 / X 36",
-     "forzada": false,
-     "regla": "x_dobles",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Birmingham",
-       "sede": "10 PJ · 4-5-1 · 24:15 · 17 pts (casa)",
-       "temporada": "21 PJ · 10-6-5 · 37:24 · 36 pts",
-       "goles": "37:24 (37 a favor, 24 en contra)",
-       "puntos": "36 pts (1.71 por partido)",
-       "ultimos": "10 PJ · 4-5-1 · 24:15 · 17 pts",
-       "racha": [
-        "V 1-0 ✈ Portsmouth",
-        "E 3-3 🏠 Watford",
-        "D 1-2 ✈ Charlton",
-        "D 2-4 🏠 Bolton",
-        "V 2-0 ✈ Burnley"
-       ],
-       "forma": "7 pts, 9:9 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "West Ham",
-       "sede": "10 PJ · 3-5-2 · 20:14 · 14 pts (fuera)",
-       "temporada": "21 PJ · 8-7-6 · 42:28 · 31 pts",
-       "goles": "42:28 (42 a favor, 28 en contra)",
-       "puntos": "31 pts (1.48 por partido)",
-       "ultimos": "10 PJ · 3-5-2 · 20:14 · 14 pts",
-       "racha": [
-        "V 2-0 🏠 Bristol City",
-        "D 0-2 🏠 Middlesbrough",
-        "E 1-1 ✈ Sheffield United",
-        "V 1-0 🏠 Stoke",
-        "D 0-1 ✈ Portsmouth"
-       ],
-       "forma": "7 pts, 4:4 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         34.5,
-         42.1,
-         23.4
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         46.6,
-         22.9,
-         30.4
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         46.4,
-         24.7,
-         28.8
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         43.5,
-         26.4,
-         30.1
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.8,
-       "visitante": 1.42,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.799518,
-       1.41732
-      ],
-      "fuentes": {
-       "A": [
-        0.344898,
-        0.421369,
-        0.233733
-       ],
-       "D": [
-        0.464447,
-        0.247176,
-        0.288377
-       ],
-       "E": [
-        0.434694,
-        0.264106,
-        0.3012
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "igualdad": {
-       "local": [
-        21,
-        10,
-        6
-       ],
-       "visitante": [
-        21,
-        8,
-        7
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "Watford",
-     "visitante": "Bolton",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      34.9,
-      23.6,
-      41.5
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 21",
-     "signos": [
-      "2",
-      "1"
-     ],
-     "reparto": [
-      54,
-      46
-     ],
-     "reparto_texto": "2 54 / 1 46",
-     "forzada": false,
-     "regla": "triples_igualados",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Watford",
-       "sede": "10 PJ · 4-2-4 · 10:12 · 14 pts (casa)",
-       "temporada": "21 PJ · 4-5-12 · 19:36 · 17 pts",
-       "goles": "19:36 (19 a favor, 36 en contra)",
-       "puntos": "17 pts (0.81 por partido)",
-       "ultimos": "10 PJ · 4-2-4 · 10:12 · 14 pts",
-       "racha": [
-        "D 2-3 ✈ QPR",
-        "E 3-3 ✈ Birmingham",
-        "D 1-2 🏠 Millwall",
-        "E 0-0 ✈ Derby",
-        "D 0-1 🏠 Blackburn"
-       ],
-       "forma": "2 pts, 6:9 · 0.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Bolton",
-       "sede": "10 PJ · 5-2-3 · 17:17 · 17 pts (fuera)",
-       "temporada": "21 PJ · 9-3-9 · 32:37 · 30 pts",
-       "goles": "32:37 (32 a favor, 37 en contra)",
-       "puntos": "30 pts (1.43 por partido)",
-       "ultimos": "10 PJ · 5-2-3 · 17:17 · 17 pts",
-       "racha": [
-        "V 1-0 🏠 Wrexham",
-        "V 2-1 ✈ Swansea",
-        "V 3-1 🏠 Blackburn",
-        "V 4-2 ✈ Birmingham",
-        "D 1-3 🏠 West Brom"
-       ],
-       "forma": "12 pts, 11:7 · 2.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         37.8,
-         22.1,
-         40.0
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         32.7,
-         24.6,
-         42.8
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         38.4,
-         22.0,
-         39.6
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         34.3,
-         18.9,
-         46.8
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.34,
-       "visitante": 1.56,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.337595,
-       1.564382
-      ],
-      "fuentes": {
-       "A": [
-        0.378231,
-        0.221369,
-        0.4004
-       ],
-       "D": [
-        0.383913,
-        0.220088,
-        0.395999
-       ],
-       "E": [
-        0.343209,
-        0.189276,
-        0.467515
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "igualdad": {
-       "local": [
-        21,
-        4,
-        5
-       ],
-       "visitante": [
-        21,
-        9,
-        3
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "Bristol City",
-     "visitante": "Cardiff",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      35.6,
-      23.4,
-      41.0
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 21",
-     "signos": [
-      "2",
-      "1"
-     ],
-     "reparto": [
-      54,
-      46
-     ],
-     "reparto_texto": "2 54 / 1 46",
-     "forzada": false,
-     "regla": "triples_igualados",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Bristol City",
-       "sede": "10 PJ · 2-1-7 · 7:18 · 7 pts (casa)",
-       "temporada": "21 PJ · 5-4-12 · 19:37 · 19 pts",
-       "goles": "19:37 (19 a favor, 37 en contra)",
-       "puntos": "19 pts (0.90 por partido)",
-       "ultimos": "10 PJ · 2-1-7 · 7:18 · 7 pts",
-       "racha": [
-        "D 0-2 ✈ West Ham",
-        "D 0-3 ✈ Derby",
-        "D 2-4 🏠 Swansea",
-        "D 0-1 ✈ West Brom",
-        "E 1-1 🏠 Wrexham"
-       ],
-       "forma": "1 pts, 3:11 · 0.20 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Cardiff",
-       "sede": "10 PJ · 0-3-7 · 8:20 · 3 pts (fuera)",
-       "temporada": "21 PJ · 6-7-8 · 36:40 · 25 pts",
-       "goles": "36:40 (36 a favor, 40 en contra)",
-       "puntos": "25 pts (1.19 por partido)",
-       "ultimos": "10 PJ · 0-3-7 · 8:20 · 3 pts",
-       "racha": [
-        "V 4-1 🏠 Southampton",
-        "E 1-1 ✈ West Brom",
-        "V 3-2 🏠 Lincoln",
-        "D 0-3 ✈ Swansea",
-        "D 0-4 🏠 Preston"
-       ],
-       "forma": "7 pts, 8:11 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "⚠ sede extrema: 10 partidos en fuera, 0 victorias",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         44.5,
-         22.1,
-         33.4
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         31.3,
-         23.1,
-         45.6
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         41.2,
-         24.4,
-         34.4
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         37.8,
-         21.6,
-         40.6
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.43,
-       "visitante": 1.76,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.428668,
-       1.764629
-      ],
-      "fuentes": {
-       "A": [
-        0.444898,
-        0.221369,
-        0.333733
-       ],
-       "D": [
-        0.412334,
-        0.24379,
-        0.343876
-       ],
-       "E": [
-        0.378358,
-        0.215687,
-        0.405955
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "igualdad": {
-       "local": [
-        21,
-        5,
-        4
-       ],
-       "visitante": [
-        21,
-        6,
-        7
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "SP1",
-     "liga_nombre": "LaLiga",
-     "jornada": 21,
-     "local": "Sevilla",
-     "visitante": "Santander",
-     "fecha": "sáb 19/12 14:00",
-     "fecha_iso": "2026-12-19T13:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      57.4,
-      19.3,
-      23.3
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      75,
-      25
-     ],
-     "reparto_texto": "1 75 / X 25",
-     "forzada": false,
-     "regla": "x_dobles",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Sevilla",
-       "sede": "8 PJ · 4-2-2 · 14:9 · 14 pts (casa)",
-       "temporada": "16 PJ · 7-5-4 · 28:23 · 26 pts",
-       "goles": "28:23 (28 a favor, 23 en contra)",
-       "puntos": "26 pts (1.62 por partido)",
-       "ultimos": "8 PJ · 4-2-2 · 14:9 · 14 pts",
-       "racha": [
-        "E 0-0 ✈ Elche",
-        "V 6-1 🏠 Malaga",
-        "V 4-2 ✈ Sociedad",
-        "E 1-1 🏠 Betis",
-        "E 0-0 🏠 Alaves"
-       ],
-       "forma": "9 pts, 11:4 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Santander",
-       "sede": "7 PJ · 2-0-5 · 9:20 · 6 pts (fuera)",
-       "temporada": "15 PJ · 6-2-7 · 24:35 · 20 pts",
-       "goles": "24:35 (24 a favor, 35 en contra)",
-       "puntos": "20 pts (1.33 por partido)",
-       "ultimos": "7 PJ · 2-0-5 · 9:20 · 6 pts",
-       "racha": [
-        "D 1-2 🏠 La Coruna",
-        "V 3-1 ✈ Levante",
-        "V 3-2 🏠 Sociedad",
-        "V 2-1 ✈ Malaga",
-        "D 0-3 🏠 Real Madrid"
-       ],
-       "forma": "9 pts, 9:9 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         53.3,
-         17.9,
-         28.8
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         63.7,
-         17.4,
-         18.9
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         46.2,
-         23.6,
-         30.2
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         48.3,
-         22.5,
-         29.2
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 2.65,
-       "visitante": 1.42,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        42.7,
-        25.5,
-        31.8
-       ],
-       "partidos": 154
-      }
-     },
-     "recalculo": {
-      "lam": [
-       2.650432,
-       1.421405
-      ],
-      "fuentes": {
-       "A": [
-        0.533336,
-        0.179101,
-        0.287563
-       ],
-       "D": [
-        0.462099,
-        0.236184,
-        0.301717
-       ],
-       "E": [
-        0.482821,
-        0.225282,
-        0.291897
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 15
-      },
-      "igualdad": {
-       "local": [
-        16,
-        7,
-        5
-       ],
-       "visitante": [
-        15,
-        6,
-        2
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
      "liga": "BL3",
      "liga_nombre": "3. Liga",
      "jornada": 18,
@@ -20290,9 +18550,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      68.4,
+      68.5,
       17.2,
-      14.4
+      14.3
      ],
      "favorito": "1",
      "tipo": "fijo",
@@ -20337,7 +18597,6 @@
         "Zadok Yohanna (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - Unknown return date)",
         "Stefanos Tzimas (8 % de los goles por defecto, sin datos de goleadores; Lack of match fitness - 50% chance of playing, en duda)",
         "Evan Ferguson (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - Unknown return date)",
-        "Pascal Struijk (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
         "Malick Yalcouyé (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Unknown return date)",
         "Amario Cozier-Duberry (8 % de los goles por defecto, sin datos de goleadores; Has joined Middlesbrough on loan for the rest of the season)"
        ],
@@ -20391,9 +18650,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         76.2,
-         15.4,
-         8.4
+         76.4,
+         15.3,
+         8.3
         ]
        },
        {
@@ -20416,7 +18675,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.44,
+       "local": 2.45,
        "visitante": 0.68,
        "media": 1.41,
        "sin_bajas": [
@@ -20601,20 +18860,6 @@
          "goles": 0,
          "duda": false,
          "motivo": "Ankle injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Pascal Struijk",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Unspecified injury - 75% chance of playing",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -20885,16 +19130,6 @@
         "estado": "fuera",
         "desde": "",
         "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Pascal Struijk",
-        "motivo": "Unspecified injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -21271,11 +19506,11 @@
         "Arthur Masuaku (8 % de los goles por defecto, sin datos de goleadores; Has joined Konyaspor permanently)",
         "Enzo Le Fée (8 % de los goles por defecto, sin datos de goleadores; Knee injury - 50% chance of playing, en duda)",
         "Granit Xhaka (8 % de los goles por defecto, sin datos de goleadores; Calf injury - Unknown return date)",
-        "Noah Sadiki (8 % de los goles por defecto, sin datos de goleadores; Calf injury - 75% chance of playing, en duda)",
         "Simon Adingra (8 % de los goles por defecto, sin datos de goleadores; Has joined Ajax on loan for the rest of the season)",
         "Romaine Mundle (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Expected back 2 Jan)",
         "Chris Rigg (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
         "Chemsdine Talbi (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Expected back 16 Jan)",
+        "Brian Brobbey (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - 75% chance of playing, en duda)",
         "Wilson Isidor (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - 75% chance of playing, en duda)",
         "Alan Browne (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - Unknown return date)"
        ],
@@ -21537,20 +19772,6 @@
          "partidos_equipo": 15
         },
         {
-         "nombre": "Noah Sadiki",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Calf injury - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
          "nombre": "Simon Adingra",
          "parte": 0.08,
          "goles": 0,
@@ -21598,6 +19819,20 @@
          "goles": 0,
          "duda": false,
          "motivo": "Hamstring injury - Expected back 16 Jan",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 15
+        },
+        {
+         "nombre": "Brian Brobbey",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": true,
+         "motivo": "Hamstring injury - 75% chance of playing",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -21905,16 +20140,6 @@
         "cuenta": true
        },
        {
-        "nombre": "Noah Sadiki",
-        "motivo": "Calf injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
         "nombre": "Simon Adingra",
         "motivo": "Has joined Ajax on loan for the rest of the season",
         "estado": "fuera",
@@ -21950,6 +20175,16 @@
         "estado": "fuera",
         "desde": "",
         "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "Brian Brobbey",
+        "motivo": "Hamstring injury - 75% chance of playing",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -22308,7 +20543,7 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      39.8,
+      39.7,
       28.5,
       31.8
      ],
@@ -22385,7 +20620,6 @@
         "Christian Nørgaard (8 % de los goles por defecto, sin datos de goleadores; Achilles injury - Unknown return date)",
         "Nathan Patterson (8 % de los goles por defecto, sin datos de goleadores; Has joined Torino permanently)",
         "Adam Aznou (8 % de los goles por defecto, sin datos de goleadores; Has joined Malaga on loan for the rest of the season)",
-        "Hayden Hackney (8 % de los goles por defecto, sin datos de goleadores; Knock - 75% chance of playing, en duda)",
         "Norberto Bercique Gomes Betuncal (8 % de los goles por defecto, sin datos de goleadores; Has joined Fiorentina permanently)"
        ],
        "aviso": "",
@@ -22406,9 +20640,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         38.6,
-         29.5,
-         31.9
+         38.5,
+         29.4,
+         32.0
         ]
        },
        {
@@ -22683,20 +20917,6 @@
          "partidos_equipo": 15
         },
         {
-         "nombre": "Hayden Hackney",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Knock - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
          "nombre": "Norberto Bercique Gomes Betuncal",
          "parte": 0.08,
          "goles": 0,
@@ -22844,16 +21064,6 @@
         "estado": "fuera",
         "desde": "",
         "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Hayden Hackney",
-        "motivo": "Knock - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -27363,7 +25573,7 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      49.5,
+      49.6,
       27.2,
       23.3
      ],
@@ -27406,7 +25616,6 @@
         "Christian Nørgaard (8 % de los goles por defecto, sin datos de goleadores; Achilles injury - Unknown return date)",
         "Nathan Patterson (8 % de los goles por defecto, sin datos de goleadores; Has joined Torino permanently)",
         "Adam Aznou (8 % de los goles por defecto, sin datos de goleadores; Has joined Malaga on loan for the rest of the season)",
-        "Hayden Hackney (8 % de los goles por defecto, sin datos de goleadores; Knock - 75% chance of playing, en duda)",
         "Norberto Bercique Gomes Betuncal (8 % de los goles por defecto, sin datos de goleadores; Has joined Fiorentina permanently)"
        ],
        "aviso": "",
@@ -27438,11 +25647,11 @@
         "Arthur Masuaku (8 % de los goles por defecto, sin datos de goleadores; Has joined Konyaspor permanently)",
         "Enzo Le Fée (8 % de los goles por defecto, sin datos de goleadores; Knee injury - 50% chance of playing, en duda)",
         "Granit Xhaka (8 % de los goles por defecto, sin datos de goleadores; Calf injury - Unknown return date)",
-        "Noah Sadiki (8 % de los goles por defecto, sin datos de goleadores; Calf injury - 75% chance of playing, en duda)",
         "Simon Adingra (8 % de los goles por defecto, sin datos de goleadores; Has joined Ajax on loan for the rest of the season)",
         "Romaine Mundle (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Expected back 2 Jan)",
         "Chris Rigg (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
         "Chemsdine Talbi (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Expected back 16 Jan)",
+        "Brian Brobbey (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - 75% chance of playing, en duda)",
         "Wilson Isidor (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - 75% chance of playing, en duda)",
         "Alan Browne (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - Unknown return date)"
        ],
@@ -27464,9 +25673,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         50.8,
-         27.8,
-         21.4
+         51.0,
+         27.7,
+         21.3
         ]
        },
        {
@@ -27590,20 +25799,6 @@
          "goles": 0,
          "duda": false,
          "motivo": "Has joined Malaga on loan for the rest of the season",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Hayden Hackney",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Knock - 75% chance of playing",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -27741,20 +25936,6 @@
          "partidos_equipo": 15
         },
         {
-         "nombre": "Noah Sadiki",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Calf injury - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
          "nombre": "Simon Adingra",
          "parte": 0.08,
          "goles": 0,
@@ -27802,6 +25983,20 @@
          "goles": 0,
          "duda": false,
          "motivo": "Hamstring injury - Expected back 16 Jan",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 15
+        },
+        {
+         "nombre": "Brian Brobbey",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": true,
+         "motivo": "Hamstring injury - 75% chance of playing",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -27870,16 +26065,6 @@
         "estado": "fuera",
         "desde": "",
         "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Hayden Hackney",
-        "motivo": "Knock - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -27977,16 +26162,6 @@
         "cuenta": true
        },
        {
-        "nombre": "Noah Sadiki",
-        "motivo": "Calf injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
         "nombre": "Simon Adingra",
         "motivo": "Has joined Ajax on loan for the rest of the season",
         "estado": "fuera",
@@ -28027,6 +26202,16 @@
         "cuenta": true
        },
        {
+        "nombre": "Brian Brobbey",
+        "motivo": "Hamstring injury - 75% chance of playing",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
         "nombre": "Wilson Isidor",
         "motivo": "Hamstring injury - 75% chance of playing",
         "estado": "duda",
@@ -28062,9 +26247,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      25.8,
+      25.7,
       25.3,
-      48.9
+      49.0
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -28143,7 +26328,6 @@
         "Zadok Yohanna (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - Unknown return date)",
         "Stefanos Tzimas (8 % de los goles por defecto, sin datos de goleadores; Lack of match fitness - 50% chance of playing, en duda)",
         "Evan Ferguson (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - Unknown return date)",
-        "Pascal Struijk (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
         "Malick Yalcouyé (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Unknown return date)",
         "Amario Cozier-Duberry (8 % de los goles por defecto, sin datos de goleadores; Has joined Middlesbrough on loan for the rest of the season)"
        ],
@@ -28165,9 +26349,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         19.5,
-         27.4,
-         53.1
+         19.4,
+         27.3,
+         53.3
         ]
        },
        {
@@ -28191,7 +26375,7 @@
       ],
       "goles_esperados": {
        "local": 0.74,
-       "visitante": 1.41,
+       "visitante": 1.42,
        "media": 1.41,
        "sin_bajas": [
         0.78,
@@ -28526,20 +26710,6 @@
          "partidos_equipo": 15
         },
         {
-         "nombre": "Pascal Struijk",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Unspecified injury - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
          "nombre": "Malick Yalcouyé",
          "parte": 0.08,
          "goles": 0,
@@ -28761,16 +26931,6 @@
         "estado": "fuera",
         "desde": "",
         "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Pascal Struijk",
-        "motivo": "Unspecified injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -36954,1746 +35114,6 @@
         15,
         5,
         4
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "Swansea",
-     "visitante": "Preston",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      61.1,
-      20.6,
-      18.2
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      75,
-      25
-     ],
-     "reparto_texto": "1 75 / X 25",
-     "forzada": false,
-     "regla": "",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Swansea",
-       "sede": "10 PJ · 5-3-2 · 17:7 · 18 pts (casa)",
-       "temporada": "21 PJ · 10-4-7 · 34:27 · 34 pts",
-       "goles": "34:27 (34 a favor, 27 en contra)",
-       "puntos": "34 pts (1.62 por partido)",
-       "ultimos": "10 PJ · 5-3-2 · 17:7 · 18 pts",
-       "racha": [
-        "E 1-1 ✈ Charlton",
-        "D 1-2 🏠 Bolton",
-        "V 4-2 ✈ Bristol City",
-        "V 3-0 🏠 Cardiff",
-        "D 1-2 ✈ Middlesbrough"
-       ],
-       "forma": "7 pts, 10:7 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Preston",
-       "sede": "10 PJ · 1-3-6 · 11:19 · 6 pts (fuera)",
-       "temporada": "21 PJ · 3-5-13 · 21:37 · 14 pts",
-       "goles": "21:37 (21 a favor, 37 en contra)",
-       "puntos": "14 pts (0.67 por partido)",
-       "ultimos": "10 PJ · 1-3-6 · 11:19 · 6 pts",
-       "racha": [
-        "D 1-3 🏠 Middlesbrough",
-        "D 0-1 🏠 Portsmouth",
-        "E 1-1 ✈ Burnley",
-        "E 1-1 🏠 Norwich",
-        "V 4-0 ✈ Cardiff"
-       ],
-       "forma": "5 pts, 7:6 · 1.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         51.2,
-         28.8,
-         20.0
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         65.4,
-         19.8,
-         14.8
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         55.9,
-         19.6,
-         24.5
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         46.6,
-         24.6,
-         28.8
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 2.11,
-       "visitante": 0.89,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       2.107467,
-       0.888953
-      ],
-      "fuentes": {
-       "A": [
-        0.511565,
-        0.288035,
-        0.2004
-       ],
-       "D": [
-        0.559034,
-        0.196387,
-        0.244579
-       ],
-       "E": [
-        0.465655,
-        0.246499,
-        0.287846
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "igualdad": {
-       "local": [
-        21,
-        10,
-        4
-       ],
-       "visitante": [
-        21,
-        3,
-        5
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E0",
-     "liga_nombre": "Premier League",
-     "jornada": 16,
-     "local": "Brentford",
-     "visitante": "Newcastle",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      53.4,
-      24.2,
-      22.5
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      69,
-      31
-     ],
-     "reparto_texto": "1 69 / X 31",
-     "forzada": false,
-     "regla": "",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Brentford",
-       "sede": "8 PJ · 4-3-1 · 16:5 · 15 pts (casa)",
-       "temporada": "15 PJ · 6-7-2 · 28:13 · 25 pts",
-       "goles": "28:13 (28 a favor, 13 en contra)",
-       "puntos": "25 pts (1.67 por partido)",
-       "ultimos": "8 PJ · 4-3-1 · 16:5 · 15 pts",
-       "racha": [
-        "V 2-0 ✈ Fulham",
-        "E 1-1 🏠 Man City",
-        "E 1-1 🏠 Arsenal",
-        "V 4-0 ✈ Man United",
-        "V 4-0 🏠 Everton"
-       ],
-       "forma": "11 pts, 12:2 · 2.20 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Caoimhín Kelleher (8 % de los goles por defecto, sin datos de goleadores; Suspended until 30 Dec)",
-        "Nathan Collins (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Expected back 26 Dec)",
-        "Rico Henry (8 % de los goles por defecto, sin datos de goleadores; Hip injury - Unknown return date)",
-        "Aaron Hickey (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
-        "Jannik Schuster (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - Unknown return date)",
-        "Kaye Furo (8 % de los goles por defecto, sin datos de goleadores; Foot injury - Expected back 26 Dec)",
-        "Callum Wilson (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Newcastle",
-       "sede": "7 PJ · 4-1-2 · 11:9 · 13 pts (fuera)",
-       "temporada": "15 PJ · 6-4-5 · 21:20 · 22 pts",
-       "goles": "21:20 (21 a favor, 20 en contra)",
-       "puntos": "22 pts (1.47 por partido)",
-       "ultimos": "7 PJ · 4-1-2 · 11:9 · 13 pts",
-       "racha": [
-        "V 3-0 ✈ Ipswich",
-        "D 0-1 🏠 Sunderland",
-        "V 2-1 🏠 Man United",
-        "V 1-0 ✈ Brighton",
-        "E 2-2 🏠 Arsenal"
-       ],
-       "forma": "10 pts, 8:4 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Ewen Jaouen (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
-        "Sven Botman (8 % de los goles por defecto, sin datos de goleadores; Back injury - 75% chance of playing, en duda)",
-        "Dan Burn (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - 75% chance of playing, en duda)",
-        "Tino Livramento (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
-        "Alex Murphy (8 % de los goles por defecto, sin datos de goleadores; Has joined FC Kaiserslautern on loan for the rest of the season)",
-        "Nick Woltemade (8 % de los goles por defecto, sin datos de goleadores; Has joined Juventus on loan for the rest of the season)",
-        "Yoane Wissa (8 % de los goles por defecto, sin datos de goleadores; Suspended until 30 Dec)",
-        "Sean Neave (8 % de los goles por defecto, sin datos de goleadores; Has joined Wolves on loan for the rest of the season)",
-        "Amar Dedic (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - 75% chance of playing, en duda)",
-        "Leo Shahar (8 % de los goles por defecto, sin datos de goleadores; has joined Arouca on loan for the rest of the seaon.)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         41.0,
-         26.5,
-         32.5
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         59.4,
-         23.0,
-         17.6
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         45.4,
-         25.7,
-         28.9
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         48.6,
-         23.9,
-         27.5
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.78,
-       "visitante": 0.85,
-       "media": 1.41,
-       "sin_bajas": [
-        1.86,
-        0.9
-       ]
-      },
-      "sin_bajas": [
-       53.7,
-       23.8,
-       22.5
-      ],
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.1,
-        27.1,
-        29.8
-       ],
-       "partidos": 150
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.855538,
-       0.895782
-      ],
-      "fuentes": {
-       "A": [
-        0.409857,
-        0.265479,
-        0.324664
-       ],
-       "D": [
-        0.454194,
-        0.257105,
-        0.288701
-       ],
-       "E": [
-        0.485977,
-        0.239062,
-        0.274961
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 15
-      },
-      "igualdad": {
-       "local": [
-        15,
-        6,
-        7
-       ],
-       "visitante": [
-        15,
-        6,
-        4
-       ]
-      },
-      "bajas": {
-       "local": [
-        {
-         "nombre": "Caoimhín Kelleher",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Suspended until 30 Dec",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Nathan Collins",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Knee injury - Expected back 26 Dec",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Rico Henry",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hip injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Aaron Hickey",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Jannik Schuster",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Ankle injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Kaye Furo",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Foot injury - Expected back 26 Dec",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Callum Wilson",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        }
-       ],
-       "visitante": [
-        {
-         "nombre": "Ewen Jaouen",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Sven Botman",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Back injury - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Dan Burn",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Ankle injury - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Tino Livramento",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Alex Murphy",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined FC Kaiserslautern on loan for the rest of the season",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Nick Woltemade",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined Juventus on loan for the rest of the season",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Yoane Wissa",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Suspended until 30 Dec",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Sean Neave",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined Wolves on loan for the rest of the season",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Amar Dedic",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Hamstring injury - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Leo Shahar",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "has joined Arouca on loan for the rest of the seaon.",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        }
-       ]
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [
-       {
-        "nombre": "Caoimhín Kelleher",
-        "motivo": "Suspended until 30 Dec",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Nathan Collins",
-        "motivo": "Knee injury - Expected back 26 Dec",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Rico Henry",
-        "motivo": "Hip injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Aaron Hickey",
-        "motivo": "Hamstring injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Jannik Schuster",
-        "motivo": "Ankle injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Kaye Furo",
-        "motivo": "Foot injury - Expected back 26 Dec",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Callum Wilson",
-        "motivo": "Hamstring injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       }
-      ],
-      "visitante": [
-       {
-        "nombre": "Ewen Jaouen",
-        "motivo": "Hamstring injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Sven Botman",
-        "motivo": "Back injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Dan Burn",
-        "motivo": "Ankle injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Tino Livramento",
-        "motivo": "Hamstring injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Alex Murphy",
-        "motivo": "Has joined FC Kaiserslautern on loan for the rest of the season",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Nick Woltemade",
-        "motivo": "Has joined Juventus on loan for the rest of the season",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Yoane Wissa",
-        "motivo": "Suspended until 30 Dec",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Sean Neave",
-        "motivo": "Has joined Wolves on loan for the rest of the season",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Amar Dedic",
-        "motivo": "Hamstring injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Leo Shahar",
-        "motivo": "has joined Arouca on loan for the rest of the seaon.",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       }
-      ]
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "Millwall",
-     "visitante": "Charlton",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      46.5,
-      25.5,
-      28.0
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      65,
-      35
-     ],
-     "reparto_texto": "1 65 / X 35",
-     "forzada": false,
-     "regla": "x_dobles",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Millwall",
-       "sede": "10 PJ · 3-3-4 · 17:13 · 12 pts (casa)",
-       "temporada": "21 PJ · 6-5-10 · 29:35 · 23 pts",
-       "goles": "29:35 (29 a favor, 35 en contra)",
-       "puntos": "23 pts (1.10 por partido)",
-       "ultimos": "10 PJ · 3-3-4 · 17:13 · 12 pts",
-       "racha": [
-        "E 1-1 ✈ Wolves",
-        "E 2-2 🏠 Sheffield United",
-        "V 2-1 ✈ Watford",
-        "D 0-1 🏠 Burnley",
-        "D 1-2 ✈ Stoke"
-       ],
-       "forma": "5 pts, 6:7 · 1.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Charlton",
-       "sede": "10 PJ · 1-2-7 · 7:21 · 5 pts (fuera)",
-       "temporada": "21 PJ · 6-6-9 · 21:30 · 24 pts",
-       "goles": "21:30 (21 a favor, 30 en contra)",
-       "puntos": "24 pts (1.14 por partido)",
-       "ultimos": "10 PJ · 1-2-7 · 7:21 · 5 pts",
-       "racha": [
-        "E 1-1 🏠 Swansea",
-        "D 0-2 ✈ Wrexham",
-        "V 2-1 🏠 Birmingham",
-        "D 0-1 ✈ Blackburn",
-        "V 4-0 🏠 Lincoln"
-       ],
-       "forma": "7 pts, 7:5 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         47.8,
-         25.5,
-         26.7
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         47.9,
-         25.3,
-         26.8
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         43.1,
-         26.1,
-         30.8
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         41.0,
-         24.2,
-         34.8
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.56,
-       "visitante": 1.1,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.556801,
-       1.097741
-      ],
-      "fuentes": {
-       "A": [
-        0.478231,
-        0.254702,
-        0.267067
-       ],
-       "D": [
-        0.431096,
-        0.26072,
-        0.308184
-       ],
-       "E": [
-        0.410387,
-        0.242097,
-        0.347516
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "igualdad": {
-       "local": [
-        21,
-        6,
-        5
-       ],
-       "visitante": [
-        21,
-        6,
-        6
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "Birmingham",
-     "visitante": "West Ham",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      45.4,
-      25.4,
-      29.3
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      64,
-      36
-     ],
-     "reparto_texto": "1 64 / X 36",
-     "forzada": false,
-     "regla": "x_dobles",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Birmingham",
-       "sede": "10 PJ · 4-5-1 · 24:15 · 17 pts (casa)",
-       "temporada": "21 PJ · 10-6-5 · 37:24 · 36 pts",
-       "goles": "37:24 (37 a favor, 24 en contra)",
-       "puntos": "36 pts (1.71 por partido)",
-       "ultimos": "10 PJ · 4-5-1 · 24:15 · 17 pts",
-       "racha": [
-        "V 1-0 ✈ Portsmouth",
-        "E 3-3 🏠 Watford",
-        "D 1-2 ✈ Charlton",
-        "D 2-4 🏠 Bolton",
-        "V 2-0 ✈ Burnley"
-       ],
-       "forma": "7 pts, 9:9 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "West Ham",
-       "sede": "10 PJ · 3-5-2 · 20:14 · 14 pts (fuera)",
-       "temporada": "21 PJ · 8-7-6 · 42:28 · 31 pts",
-       "goles": "42:28 (42 a favor, 28 en contra)",
-       "puntos": "31 pts (1.48 por partido)",
-       "ultimos": "10 PJ · 3-5-2 · 20:14 · 14 pts",
-       "racha": [
-        "V 2-0 🏠 Bristol City",
-        "D 0-2 🏠 Middlesbrough",
-        "E 1-1 ✈ Sheffield United",
-        "V 1-0 🏠 Stoke",
-        "D 0-1 ✈ Portsmouth"
-       ],
-       "forma": "7 pts, 4:4 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         34.5,
-         42.1,
-         23.4
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         46.6,
-         22.9,
-         30.4
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         46.4,
-         24.7,
-         28.8
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         43.5,
-         26.4,
-         30.1
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.8,
-       "visitante": 1.42,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.799518,
-       1.41732
-      ],
-      "fuentes": {
-       "A": [
-        0.344898,
-        0.421369,
-        0.233733
-       ],
-       "D": [
-        0.464447,
-        0.247176,
-        0.288377
-       ],
-       "E": [
-        0.434694,
-        0.264106,
-        0.3012
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "igualdad": {
-       "local": [
-        21,
-        10,
-        6
-       ],
-       "visitante": [
-        21,
-        8,
-        7
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "Watford",
-     "visitante": "Bolton",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      34.9,
-      23.6,
-      41.5
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 21",
-     "signos": [
-      "2",
-      "1"
-     ],
-     "reparto": [
-      54,
-      46
-     ],
-     "reparto_texto": "2 54 / 1 46",
-     "forzada": false,
-     "regla": "triples_igualados",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Watford",
-       "sede": "10 PJ · 4-2-4 · 10:12 · 14 pts (casa)",
-       "temporada": "21 PJ · 4-5-12 · 19:36 · 17 pts",
-       "goles": "19:36 (19 a favor, 36 en contra)",
-       "puntos": "17 pts (0.81 por partido)",
-       "ultimos": "10 PJ · 4-2-4 · 10:12 · 14 pts",
-       "racha": [
-        "D 2-3 ✈ QPR",
-        "E 3-3 ✈ Birmingham",
-        "D 1-2 🏠 Millwall",
-        "E 0-0 ✈ Derby",
-        "D 0-1 🏠 Blackburn"
-       ],
-       "forma": "2 pts, 6:9 · 0.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Bolton",
-       "sede": "10 PJ · 5-2-3 · 17:17 · 17 pts (fuera)",
-       "temporada": "21 PJ · 9-3-9 · 32:37 · 30 pts",
-       "goles": "32:37 (32 a favor, 37 en contra)",
-       "puntos": "30 pts (1.43 por partido)",
-       "ultimos": "10 PJ · 5-2-3 · 17:17 · 17 pts",
-       "racha": [
-        "V 1-0 🏠 Wrexham",
-        "V 2-1 ✈ Swansea",
-        "V 3-1 🏠 Blackburn",
-        "V 4-2 ✈ Birmingham",
-        "D 1-3 🏠 West Brom"
-       ],
-       "forma": "12 pts, 11:7 · 2.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         37.8,
-         22.1,
-         40.0
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         32.7,
-         24.6,
-         42.8
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         38.4,
-         22.0,
-         39.6
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         34.3,
-         18.9,
-         46.8
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.34,
-       "visitante": 1.56,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.337595,
-       1.564382
-      ],
-      "fuentes": {
-       "A": [
-        0.378231,
-        0.221369,
-        0.4004
-       ],
-       "D": [
-        0.383913,
-        0.220088,
-        0.395999
-       ],
-       "E": [
-        0.343209,
-        0.189276,
-        0.467515
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "igualdad": {
-       "local": [
-        21,
-        4,
-        5
-       ],
-       "visitante": [
-        21,
-        9,
-        3
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E1",
-     "liga_nombre": "Championship",
-     "jornada": 24,
-     "local": "Bristol City",
-     "visitante": "Cardiff",
-     "fecha": "sáb 19/12 13:30",
-     "fecha_iso": "2026-12-19T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      35.6,
-      23.4,
-      41.0
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 21",
-     "signos": [
-      "2",
-      "1"
-     ],
-     "reparto": [
-      54,
-      46
-     ],
-     "reparto_texto": "2 54 / 1 46",
-     "forzada": false,
-     "regla": "triples_igualados",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Bristol City",
-       "sede": "10 PJ · 2-1-7 · 7:18 · 7 pts (casa)",
-       "temporada": "21 PJ · 5-4-12 · 19:37 · 19 pts",
-       "goles": "19:37 (19 a favor, 37 en contra)",
-       "puntos": "19 pts (0.90 por partido)",
-       "ultimos": "10 PJ · 2-1-7 · 7:18 · 7 pts",
-       "racha": [
-        "D 0-2 ✈ West Ham",
-        "D 0-3 ✈ Derby",
-        "D 2-4 🏠 Swansea",
-        "D 0-1 ✈ West Brom",
-        "E 1-1 🏠 Wrexham"
-       ],
-       "forma": "1 pts, 3:11 · 0.20 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Cardiff",
-       "sede": "10 PJ · 0-3-7 · 8:20 · 3 pts (fuera)",
-       "temporada": "21 PJ · 6-7-8 · 36:40 · 25 pts",
-       "goles": "36:40 (36 a favor, 40 en contra)",
-       "puntos": "25 pts (1.19 por partido)",
-       "ultimos": "10 PJ · 0-3-7 · 8:20 · 3 pts",
-       "racha": [
-        "V 4-1 🏠 Southampton",
-        "E 1-1 ✈ West Brom",
-        "V 3-2 🏠 Lincoln",
-        "D 0-3 ✈ Swansea",
-        "D 0-4 🏠 Preston"
-       ],
-       "forma": "7 pts, 8:11 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "⚠ sede extrema: 10 partidos en fuera, 0 victorias",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         44.5,
-         22.1,
-         33.4
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         31.3,
-         23.1,
-         45.6
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         41.2,
-         24.4,
-         34.4
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         37.8,
-         21.6,
-         40.6
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.43,
-       "visitante": 1.76,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.4,
-        30.1
-       ],
-       "partidos": 252
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.428668,
-       1.764629
-      ],
-      "fuentes": {
-       "A": [
-        0.444898,
-        0.221369,
-        0.333733
-       ],
-       "D": [
-        0.412334,
-        0.24379,
-        0.343876
-       ],
-       "E": [
-        0.378358,
-        0.215687,
-        0.405955
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 21,
-       "visitante": 21
-      },
-      "igualdad": {
-       "local": [
-        21,
-        5,
-        4
-       ],
-       "visitante": [
-        21,
-        6,
-        7
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "SP1",
-     "liga_nombre": "LaLiga",
-     "jornada": 21,
-     "local": "Sevilla",
-     "visitante": "Santander",
-     "fecha": "sáb 19/12 14:00",
-     "fecha_iso": "2026-12-19T13:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      57.4,
-      19.3,
-      23.3
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      75,
-      25
-     ],
-     "reparto_texto": "1 75 / X 25",
-     "forzada": false,
-     "regla": "x_dobles",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Sevilla",
-       "sede": "8 PJ · 4-2-2 · 14:9 · 14 pts (casa)",
-       "temporada": "16 PJ · 7-5-4 · 28:23 · 26 pts",
-       "goles": "28:23 (28 a favor, 23 en contra)",
-       "puntos": "26 pts (1.62 por partido)",
-       "ultimos": "8 PJ · 4-2-2 · 14:9 · 14 pts",
-       "racha": [
-        "E 0-0 ✈ Elche",
-        "V 6-1 🏠 Malaga",
-        "V 4-2 ✈ Sociedad",
-        "E 1-1 🏠 Betis",
-        "E 0-0 🏠 Alaves"
-       ],
-       "forma": "9 pts, 11:4 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Santander",
-       "sede": "7 PJ · 2-0-5 · 9:20 · 6 pts (fuera)",
-       "temporada": "15 PJ · 6-2-7 · 24:35 · 20 pts",
-       "goles": "24:35 (24 a favor, 35 en contra)",
-       "puntos": "20 pts (1.33 por partido)",
-       "ultimos": "7 PJ · 2-0-5 · 9:20 · 6 pts",
-       "racha": [
-        "D 1-2 🏠 La Coruna",
-        "V 3-1 ✈ Levante",
-        "V 3-2 🏠 Sociedad",
-        "V 2-1 ✈ Malaga",
-        "D 0-3 🏠 Real Madrid"
-       ],
-       "forma": "9 pts, 9:9 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         53.3,
-         17.9,
-         28.8
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         63.7,
-         17.4,
-         18.9
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         46.2,
-         23.6,
-         30.2
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         48.3,
-         22.5,
-         29.2
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 2.65,
-       "visitante": 1.42,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        42.7,
-        25.5,
-        31.8
-       ],
-       "partidos": 154
-      }
-     },
-     "recalculo": {
-      "lam": [
-       2.650432,
-       1.421405
-      ],
-      "fuentes": {
-       "A": [
-        0.533336,
-        0.179101,
-        0.287563
-       ],
-       "D": [
-        0.462099,
-        0.236184,
-        0.301717
-       ],
-       "E": [
-        0.482821,
-        0.225282,
-        0.291897
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 15
-      },
-      "igualdad": {
-       "local": [
-        16,
-        7,
-        5
-       ],
-       "visitante": [
-        15,
-        6,
-        2
        ]
       },
       "bajas": {
@@ -52229,9 +48649,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      68.4,
+      68.5,
       17.2,
-      14.4
+      14.3
      ],
      "favorito": "1",
      "tipo": "fijo",
@@ -52276,7 +48696,6 @@
         "Zadok Yohanna (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - Unknown return date)",
         "Stefanos Tzimas (8 % de los goles por defecto, sin datos de goleadores; Lack of match fitness - 50% chance of playing, en duda)",
         "Evan Ferguson (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - Unknown return date)",
-        "Pascal Struijk (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
         "Malick Yalcouyé (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Unknown return date)",
         "Amario Cozier-Duberry (8 % de los goles por defecto, sin datos de goleadores; Has joined Middlesbrough on loan for the rest of the season)"
        ],
@@ -52330,9 +48749,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         76.2,
-         15.4,
-         8.4
+         76.4,
+         15.3,
+         8.3
         ]
        },
        {
@@ -52355,7 +48774,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.44,
+       "local": 2.45,
        "visitante": 0.68,
        "media": 1.41,
        "sin_bajas": [
@@ -52540,20 +48959,6 @@
          "goles": 0,
          "duda": false,
          "motivo": "Ankle injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Pascal Struijk",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Unspecified injury - 75% chance of playing",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -52824,16 +49229,6 @@
         "estado": "fuera",
         "desde": "",
         "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Pascal Struijk",
-        "motivo": "Unspecified injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -53210,11 +49605,11 @@
         "Arthur Masuaku (8 % de los goles por defecto, sin datos de goleadores; Has joined Konyaspor permanently)",
         "Enzo Le Fée (8 % de los goles por defecto, sin datos de goleadores; Knee injury - 50% chance of playing, en duda)",
         "Granit Xhaka (8 % de los goles por defecto, sin datos de goleadores; Calf injury - Unknown return date)",
-        "Noah Sadiki (8 % de los goles por defecto, sin datos de goleadores; Calf injury - 75% chance of playing, en duda)",
         "Simon Adingra (8 % de los goles por defecto, sin datos de goleadores; Has joined Ajax on loan for the rest of the season)",
         "Romaine Mundle (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Expected back 2 Jan)",
         "Chris Rigg (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
         "Chemsdine Talbi (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Expected back 16 Jan)",
+        "Brian Brobbey (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - 75% chance of playing, en duda)",
         "Wilson Isidor (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - 75% chance of playing, en duda)",
         "Alan Browne (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - Unknown return date)"
        ],
@@ -53476,20 +49871,6 @@
          "partidos_equipo": 15
         },
         {
-         "nombre": "Noah Sadiki",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Calf injury - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
          "nombre": "Simon Adingra",
          "parte": 0.08,
          "goles": 0,
@@ -53537,6 +49918,20 @@
          "goles": 0,
          "duda": false,
          "motivo": "Hamstring injury - Expected back 16 Jan",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 15
+        },
+        {
+         "nombre": "Brian Brobbey",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": true,
+         "motivo": "Hamstring injury - 75% chance of playing",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -53844,16 +50239,6 @@
         "cuenta": true
        },
        {
-        "nombre": "Noah Sadiki",
-        "motivo": "Calf injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
         "nombre": "Simon Adingra",
         "motivo": "Has joined Ajax on loan for the rest of the season",
         "estado": "fuera",
@@ -53889,6 +50274,16 @@
         "estado": "fuera",
         "desde": "",
         "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "Brian Brobbey",
+        "motivo": "Hamstring injury - 75% chance of playing",
+        "estado": "duda",
+        "desde": "",
+        "duda": true,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -54247,7 +50642,7 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      39.8,
+      39.7,
       28.5,
       31.8
      ],
@@ -54324,7 +50719,6 @@
         "Christian Nørgaard (8 % de los goles por defecto, sin datos de goleadores; Achilles injury - Unknown return date)",
         "Nathan Patterson (8 % de los goles por defecto, sin datos de goleadores; Has joined Torino permanently)",
         "Adam Aznou (8 % de los goles por defecto, sin datos de goleadores; Has joined Malaga on loan for the rest of the season)",
-        "Hayden Hackney (8 % de los goles por defecto, sin datos de goleadores; Knock - 75% chance of playing, en duda)",
         "Norberto Bercique Gomes Betuncal (8 % de los goles por defecto, sin datos de goleadores; Has joined Fiorentina permanently)"
        ],
        "aviso": "",
@@ -54345,9 +50739,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         38.6,
-         29.5,
-         31.9
+         38.5,
+         29.4,
+         32.0
         ]
        },
        {
@@ -54622,20 +51016,6 @@
          "partidos_equipo": 15
         },
         {
-         "nombre": "Hayden Hackney",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Knock - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
          "nombre": "Norberto Bercique Gomes Betuncal",
          "parte": 0.08,
          "goles": 0,
@@ -54783,16 +51163,6 @@
         "estado": "fuera",
         "desde": "",
         "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Hayden Hackney",
-        "motivo": "Knock - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -60675,7 +57045,7 @@
    }
   }
  },
- "lesionados_cuando": "2026-12-20T12:22:19+00:00",
+ "lesionados_cuando": "2026-12-20T13:58:15+00:00",
  "partidos": [
   {
    "n": 1,
@@ -70724,1746 +67094,6 @@
   },
   {
    "n": null,
-   "liga": "E1",
-   "liga_nombre": "Championship",
-   "jornada": 24,
-   "local": "Swansea",
-   "visitante": "Preston",
-   "fecha": "sáb 19/12 13:30",
-   "fecha_iso": "2026-12-19T12:30+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    61.1,
-    20.6,
-    18.2
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
-   "signos": [
-    "1",
-    "X"
-   ],
-   "reparto": [
-    75,
-    25
-   ],
-   "reparto_texto": "1 75 / X 25",
-   "forzada": false,
-   "regla": "",
-   "signos_a_mano": false,
-   "dudoso": true,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Swansea",
-     "sede": "10 PJ · 5-3-2 · 17:7 · 18 pts (casa)",
-     "temporada": "21 PJ · 10-4-7 · 34:27 · 34 pts",
-     "goles": "34:27 (34 a favor, 27 en contra)",
-     "puntos": "34 pts (1.62 por partido)",
-     "ultimos": "10 PJ · 5-3-2 · 17:7 · 18 pts",
-     "racha": [
-      "E 1-1 ✈ Charlton",
-      "D 1-2 🏠 Bolton",
-      "V 4-2 ✈ Bristol City",
-      "V 3-0 🏠 Cardiff",
-      "D 1-2 ✈ Middlesbrough"
-     ],
-     "forma": "7 pts, 10:7 · 1.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Preston",
-     "sede": "10 PJ · 1-3-6 · 11:19 · 6 pts (fuera)",
-     "temporada": "21 PJ · 3-5-13 · 21:37 · 14 pts",
-     "goles": "21:37 (21 a favor, 37 en contra)",
-     "puntos": "14 pts (0.67 por partido)",
-     "ultimos": "10 PJ · 1-3-6 · 11:19 · 6 pts",
-     "racha": [
-      "D 1-3 🏠 Middlesbrough",
-      "D 0-1 🏠 Portsmouth",
-      "E 1-1 ✈ Burnley",
-      "E 1-1 🏠 Norwich",
-      "V 4-0 ✈ Cardiff"
-     ],
-     "forma": "5 pts, 7:6 · 1.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       51.2,
-       28.8,
-       20.0
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       65.4,
-       19.8,
-       14.8
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       55.9,
-       19.6,
-       24.5
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       46.6,
-       24.6,
-       28.8
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 2.11,
-     "visitante": 0.89,
-     "media": 1.41,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.5,
-      26.4,
-      30.1
-     ],
-     "partidos": 252
-    }
-   },
-   "recalculo": {
-    "lam": [
-     2.107467,
-     0.888953
-    ],
-    "fuentes": {
-     "A": [
-      0.511565,
-      0.288035,
-      0.2004
-     ],
-     "D": [
-      0.559034,
-      0.196387,
-      0.244579
-     ],
-     "E": [
-      0.465655,
-      0.246499,
-      0.287846
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 21,
-     "visitante": 21
-    },
-    "igualdad": {
-     "local": [
-      21,
-      10,
-      4
-     ],
-     "visitante": [
-      21,
-      3,
-      5
-     ]
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
-   "liga": "E0",
-   "liga_nombre": "Premier League",
-   "jornada": 16,
-   "local": "Brentford",
-   "visitante": "Newcastle",
-   "fecha": "sáb 19/12 13:30",
-   "fecha_iso": "2026-12-19T12:30+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    53.4,
-    24.2,
-    22.5
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
-   "signos": [
-    "1",
-    "X"
-   ],
-   "reparto": [
-    69,
-    31
-   ],
-   "reparto_texto": "1 69 / X 31",
-   "forzada": false,
-   "regla": "",
-   "signos_a_mano": false,
-   "dudoso": true,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Brentford",
-     "sede": "8 PJ · 4-3-1 · 16:5 · 15 pts (casa)",
-     "temporada": "15 PJ · 6-7-2 · 28:13 · 25 pts",
-     "goles": "28:13 (28 a favor, 13 en contra)",
-     "puntos": "25 pts (1.67 por partido)",
-     "ultimos": "8 PJ · 4-3-1 · 16:5 · 15 pts",
-     "racha": [
-      "V 2-0 ✈ Fulham",
-      "E 1-1 🏠 Man City",
-      "E 1-1 🏠 Arsenal",
-      "V 4-0 ✈ Man United",
-      "V 4-0 🏠 Everton"
-     ],
-     "forma": "11 pts, 12:2 · 2.20 por partido",
-     "goleadores": [],
-     "bajas": [
-      "Caoimhín Kelleher (8 % de los goles por defecto, sin datos de goleadores; Suspended until 30 Dec)",
-      "Nathan Collins (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Expected back 26 Dec)",
-      "Rico Henry (8 % de los goles por defecto, sin datos de goleadores; Hip injury - Unknown return date)",
-      "Aaron Hickey (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
-      "Jannik Schuster (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - Unknown return date)",
-      "Kaye Furo (8 % de los goles por defecto, sin datos de goleadores; Foot injury - Expected back 26 Dec)",
-      "Callum Wilson (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)"
-     ],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Newcastle",
-     "sede": "7 PJ · 4-1-2 · 11:9 · 13 pts (fuera)",
-     "temporada": "15 PJ · 6-4-5 · 21:20 · 22 pts",
-     "goles": "21:20 (21 a favor, 20 en contra)",
-     "puntos": "22 pts (1.47 por partido)",
-     "ultimos": "7 PJ · 4-1-2 · 11:9 · 13 pts",
-     "racha": [
-      "V 3-0 ✈ Ipswich",
-      "D 0-1 🏠 Sunderland",
-      "V 2-1 🏠 Man United",
-      "V 1-0 ✈ Brighton",
-      "E 2-2 🏠 Arsenal"
-     ],
-     "forma": "10 pts, 8:4 · 2.00 por partido",
-     "goleadores": [],
-     "bajas": [
-      "Ewen Jaouen (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
-      "Sven Botman (8 % de los goles por defecto, sin datos de goleadores; Back injury - 75% chance of playing, en duda)",
-      "Dan Burn (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - 75% chance of playing, en duda)",
-      "Tino Livramento (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
-      "Alex Murphy (8 % de los goles por defecto, sin datos de goleadores; Has joined FC Kaiserslautern on loan for the rest of the season)",
-      "Nick Woltemade (8 % de los goles por defecto, sin datos de goleadores; Has joined Juventus on loan for the rest of the season)",
-      "Yoane Wissa (8 % de los goles por defecto, sin datos de goleadores; Suspended until 30 Dec)",
-      "Sean Neave (8 % de los goles por defecto, sin datos de goleadores; Has joined Wolves on loan for the rest of the season)",
-      "Amar Dedic (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - 75% chance of playing, en duda)",
-      "Leo Shahar (8 % de los goles por defecto, sin datos de goleadores; has joined Arouca on loan for the rest of the seaon.)"
-     ],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       41.0,
-       26.5,
-       32.5
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       59.4,
-       23.0,
-       17.6
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       45.4,
-       25.7,
-       28.9
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       48.6,
-       23.9,
-       27.5
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.78,
-     "visitante": 0.85,
-     "media": 1.41,
-     "sin_bajas": [
-      1.86,
-      0.9
-     ]
-    },
-    "sin_bajas": [
-     53.7,
-     23.8,
-     22.5
-    ],
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.1,
-      27.1,
-      29.8
-     ],
-     "partidos": 150
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.855538,
-     0.895782
-    ],
-    "fuentes": {
-     "A": [
-      0.409857,
-      0.265479,
-      0.324664
-     ],
-     "D": [
-      0.454194,
-      0.257105,
-      0.288701
-     ],
-     "E": [
-      0.485977,
-      0.239062,
-      0.274961
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 15,
-     "visitante": 15
-    },
-    "igualdad": {
-     "local": [
-      15,
-      6,
-      7
-     ],
-     "visitante": [
-      15,
-      6,
-      4
-     ]
-    },
-    "bajas": {
-     "local": [
-      {
-       "nombre": "Caoimhín Kelleher",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Suspended until 30 Dec",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Nathan Collins",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Knee injury - Expected back 26 Dec",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Rico Henry",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Hip injury - Unknown return date",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Aaron Hickey",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Hamstring injury - Unknown return date",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Jannik Schuster",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Ankle injury - Unknown return date",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Kaye Furo",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Foot injury - Expected back 26 Dec",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Callum Wilson",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Hamstring injury - Unknown return date",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      }
-     ],
-     "visitante": [
-      {
-       "nombre": "Ewen Jaouen",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Hamstring injury - Unknown return date",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Sven Botman",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": true,
-       "motivo": "Back injury - 75% chance of playing",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Dan Burn",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": true,
-       "motivo": "Ankle injury - 75% chance of playing",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Tino Livramento",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Hamstring injury - Unknown return date",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Alex Murphy",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Has joined FC Kaiserslautern on loan for the rest of the season",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Nick Woltemade",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Has joined Juventus on loan for the rest of the season",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Yoane Wissa",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Suspended until 30 Dec",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Sean Neave",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Has joined Wolves on loan for the rest of the season",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Amar Dedic",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": true,
-       "motivo": "Hamstring injury - 75% chance of playing",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Leo Shahar",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "has joined Arouca on loan for the rest of the seaon.",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      }
-     ]
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [
-     {
-      "nombre": "Caoimhín Kelleher",
-      "motivo": "Suspended until 30 Dec",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Nathan Collins",
-      "motivo": "Knee injury - Expected back 26 Dec",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Rico Henry",
-      "motivo": "Hip injury - Unknown return date",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Aaron Hickey",
-      "motivo": "Hamstring injury - Unknown return date",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Jannik Schuster",
-      "motivo": "Ankle injury - Unknown return date",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Kaye Furo",
-      "motivo": "Foot injury - Expected back 26 Dec",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Callum Wilson",
-      "motivo": "Hamstring injury - Unknown return date",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     }
-    ],
-    "visitante": [
-     {
-      "nombre": "Ewen Jaouen",
-      "motivo": "Hamstring injury - Unknown return date",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Sven Botman",
-      "motivo": "Back injury - 75% chance of playing",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Dan Burn",
-      "motivo": "Ankle injury - 75% chance of playing",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Tino Livramento",
-      "motivo": "Hamstring injury - Unknown return date",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Alex Murphy",
-      "motivo": "Has joined FC Kaiserslautern on loan for the rest of the season",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Nick Woltemade",
-      "motivo": "Has joined Juventus on loan for the rest of the season",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Yoane Wissa",
-      "motivo": "Suspended until 30 Dec",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Sean Neave",
-      "motivo": "Has joined Wolves on loan for the rest of the season",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Amar Dedic",
-      "motivo": "Hamstring injury - 75% chance of playing",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Leo Shahar",
-      "motivo": "has joined Arouca on loan for the rest of the seaon.",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     }
-    ]
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
-   "liga": "E1",
-   "liga_nombre": "Championship",
-   "jornada": 24,
-   "local": "Millwall",
-   "visitante": "Charlton",
-   "fecha": "sáb 19/12 13:30",
-   "fecha_iso": "2026-12-19T12:30+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    46.5,
-    25.5,
-    28.0
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
-   "signos": [
-    "1",
-    "X"
-   ],
-   "reparto": [
-    65,
-    35
-   ],
-   "reparto_texto": "1 65 / X 35",
-   "forzada": false,
-   "regla": "x_dobles",
-   "signos_a_mano": false,
-   "dudoso": true,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Millwall",
-     "sede": "10 PJ · 3-3-4 · 17:13 · 12 pts (casa)",
-     "temporada": "21 PJ · 6-5-10 · 29:35 · 23 pts",
-     "goles": "29:35 (29 a favor, 35 en contra)",
-     "puntos": "23 pts (1.10 por partido)",
-     "ultimos": "10 PJ · 3-3-4 · 17:13 · 12 pts",
-     "racha": [
-      "E 1-1 ✈ Wolves",
-      "E 2-2 🏠 Sheffield United",
-      "V 2-1 ✈ Watford",
-      "D 0-1 🏠 Burnley",
-      "D 1-2 ✈ Stoke"
-     ],
-     "forma": "5 pts, 6:7 · 1.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Charlton",
-     "sede": "10 PJ · 1-2-7 · 7:21 · 5 pts (fuera)",
-     "temporada": "21 PJ · 6-6-9 · 21:30 · 24 pts",
-     "goles": "21:30 (21 a favor, 30 en contra)",
-     "puntos": "24 pts (1.14 por partido)",
-     "ultimos": "10 PJ · 1-2-7 · 7:21 · 5 pts",
-     "racha": [
-      "E 1-1 🏠 Swansea",
-      "D 0-2 ✈ Wrexham",
-      "V 2-1 🏠 Birmingham",
-      "D 0-1 ✈ Blackburn",
-      "V 4-0 🏠 Lincoln"
-     ],
-     "forma": "7 pts, 7:5 · 1.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       47.8,
-       25.5,
-       26.7
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       47.9,
-       25.3,
-       26.8
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       43.1,
-       26.1,
-       30.8
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       41.0,
-       24.2,
-       34.8
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.56,
-     "visitante": 1.1,
-     "media": 1.41,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.5,
-      26.4,
-      30.1
-     ],
-     "partidos": 252
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.556801,
-     1.097741
-    ],
-    "fuentes": {
-     "A": [
-      0.478231,
-      0.254702,
-      0.267067
-     ],
-     "D": [
-      0.431096,
-      0.26072,
-      0.308184
-     ],
-     "E": [
-      0.410387,
-      0.242097,
-      0.347516
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 21,
-     "visitante": 21
-    },
-    "igualdad": {
-     "local": [
-      21,
-      6,
-      5
-     ],
-     "visitante": [
-      21,
-      6,
-      6
-     ]
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
-   "liga": "E1",
-   "liga_nombre": "Championship",
-   "jornada": 24,
-   "local": "Birmingham",
-   "visitante": "West Ham",
-   "fecha": "sáb 19/12 13:30",
-   "fecha_iso": "2026-12-19T12:30+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    45.4,
-    25.4,
-    29.3
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
-   "signos": [
-    "1",
-    "X"
-   ],
-   "reparto": [
-    64,
-    36
-   ],
-   "reparto_texto": "1 64 / X 36",
-   "forzada": false,
-   "regla": "x_dobles",
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Birmingham",
-     "sede": "10 PJ · 4-5-1 · 24:15 · 17 pts (casa)",
-     "temporada": "21 PJ · 10-6-5 · 37:24 · 36 pts",
-     "goles": "37:24 (37 a favor, 24 en contra)",
-     "puntos": "36 pts (1.71 por partido)",
-     "ultimos": "10 PJ · 4-5-1 · 24:15 · 17 pts",
-     "racha": [
-      "V 1-0 ✈ Portsmouth",
-      "E 3-3 🏠 Watford",
-      "D 1-2 ✈ Charlton",
-      "D 2-4 🏠 Bolton",
-      "V 2-0 ✈ Burnley"
-     ],
-     "forma": "7 pts, 9:9 · 1.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "West Ham",
-     "sede": "10 PJ · 3-5-2 · 20:14 · 14 pts (fuera)",
-     "temporada": "21 PJ · 8-7-6 · 42:28 · 31 pts",
-     "goles": "42:28 (42 a favor, 28 en contra)",
-     "puntos": "31 pts (1.48 por partido)",
-     "ultimos": "10 PJ · 3-5-2 · 20:14 · 14 pts",
-     "racha": [
-      "V 2-0 🏠 Bristol City",
-      "D 0-2 🏠 Middlesbrough",
-      "E 1-1 ✈ Sheffield United",
-      "V 1-0 🏠 Stoke",
-      "D 0-1 ✈ Portsmouth"
-     ],
-     "forma": "7 pts, 4:4 · 1.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       34.5,
-       42.1,
-       23.4
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       46.6,
-       22.9,
-       30.4
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       46.4,
-       24.7,
-       28.8
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       43.5,
-       26.4,
-       30.1
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.8,
-     "visitante": 1.42,
-     "media": 1.41,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.5,
-      26.4,
-      30.1
-     ],
-     "partidos": 252
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.799518,
-     1.41732
-    ],
-    "fuentes": {
-     "A": [
-      0.344898,
-      0.421369,
-      0.233733
-     ],
-     "D": [
-      0.464447,
-      0.247176,
-      0.288377
-     ],
-     "E": [
-      0.434694,
-      0.264106,
-      0.3012
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 21,
-     "visitante": 21
-    },
-    "igualdad": {
-     "local": [
-      21,
-      10,
-      6
-     ],
-     "visitante": [
-      21,
-      8,
-      7
-     ]
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
-   "liga": "E1",
-   "liga_nombre": "Championship",
-   "jornada": 24,
-   "local": "Watford",
-   "visitante": "Bolton",
-   "fecha": "sáb 19/12 13:30",
-   "fecha_iso": "2026-12-19T12:30+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    34.9,
-    23.6,
-    41.5
-   ],
-   "favorito": "2",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 21",
-   "signos": [
-    "2",
-    "1"
-   ],
-   "reparto": [
-    54,
-    46
-   ],
-   "reparto_texto": "2 54 / 1 46",
-   "forzada": false,
-   "regla": "triples_igualados",
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Watford",
-     "sede": "10 PJ · 4-2-4 · 10:12 · 14 pts (casa)",
-     "temporada": "21 PJ · 4-5-12 · 19:36 · 17 pts",
-     "goles": "19:36 (19 a favor, 36 en contra)",
-     "puntos": "17 pts (0.81 por partido)",
-     "ultimos": "10 PJ · 4-2-4 · 10:12 · 14 pts",
-     "racha": [
-      "D 2-3 ✈ QPR",
-      "E 3-3 ✈ Birmingham",
-      "D 1-2 🏠 Millwall",
-      "E 0-0 ✈ Derby",
-      "D 0-1 🏠 Blackburn"
-     ],
-     "forma": "2 pts, 6:9 · 0.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Bolton",
-     "sede": "10 PJ · 5-2-3 · 17:17 · 17 pts (fuera)",
-     "temporada": "21 PJ · 9-3-9 · 32:37 · 30 pts",
-     "goles": "32:37 (32 a favor, 37 en contra)",
-     "puntos": "30 pts (1.43 por partido)",
-     "ultimos": "10 PJ · 5-2-3 · 17:17 · 17 pts",
-     "racha": [
-      "V 1-0 🏠 Wrexham",
-      "V 2-1 ✈ Swansea",
-      "V 3-1 🏠 Blackburn",
-      "V 4-2 ✈ Birmingham",
-      "D 1-3 🏠 West Brom"
-     ],
-     "forma": "12 pts, 11:7 · 2.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       37.8,
-       22.1,
-       40.0
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       32.7,
-       24.6,
-       42.8
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       38.4,
-       22.0,
-       39.6
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       34.3,
-       18.9,
-       46.8
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.34,
-     "visitante": 1.56,
-     "media": 1.41,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.5,
-      26.4,
-      30.1
-     ],
-     "partidos": 252
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.337595,
-     1.564382
-    ],
-    "fuentes": {
-     "A": [
-      0.378231,
-      0.221369,
-      0.4004
-     ],
-     "D": [
-      0.383913,
-      0.220088,
-      0.395999
-     ],
-     "E": [
-      0.343209,
-      0.189276,
-      0.467515
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 21,
-     "visitante": 21
-    },
-    "igualdad": {
-     "local": [
-      21,
-      4,
-      5
-     ],
-     "visitante": [
-      21,
-      9,
-      3
-     ]
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
-   "liga": "E1",
-   "liga_nombre": "Championship",
-   "jornada": 24,
-   "local": "Bristol City",
-   "visitante": "Cardiff",
-   "fecha": "sáb 19/12 13:30",
-   "fecha_iso": "2026-12-19T12:30+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    35.6,
-    23.4,
-    41.0
-   ],
-   "favorito": "2",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 21",
-   "signos": [
-    "2",
-    "1"
-   ],
-   "reparto": [
-    54,
-    46
-   ],
-   "reparto_texto": "2 54 / 1 46",
-   "forzada": false,
-   "regla": "triples_igualados",
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Bristol City",
-     "sede": "10 PJ · 2-1-7 · 7:18 · 7 pts (casa)",
-     "temporada": "21 PJ · 5-4-12 · 19:37 · 19 pts",
-     "goles": "19:37 (19 a favor, 37 en contra)",
-     "puntos": "19 pts (0.90 por partido)",
-     "ultimos": "10 PJ · 2-1-7 · 7:18 · 7 pts",
-     "racha": [
-      "D 0-2 ✈ West Ham",
-      "D 0-3 ✈ Derby",
-      "D 2-4 🏠 Swansea",
-      "D 0-1 ✈ West Brom",
-      "E 1-1 🏠 Wrexham"
-     ],
-     "forma": "1 pts, 3:11 · 0.20 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Cardiff",
-     "sede": "10 PJ · 0-3-7 · 8:20 · 3 pts (fuera)",
-     "temporada": "21 PJ · 6-7-8 · 36:40 · 25 pts",
-     "goles": "36:40 (36 a favor, 40 en contra)",
-     "puntos": "25 pts (1.19 por partido)",
-     "ultimos": "10 PJ · 0-3-7 · 8:20 · 3 pts",
-     "racha": [
-      "V 4-1 🏠 Southampton",
-      "E 1-1 ✈ West Brom",
-      "V 3-2 🏠 Lincoln",
-      "D 0-3 ✈ Swansea",
-      "D 0-4 🏠 Preston"
-     ],
-     "forma": "7 pts, 8:11 · 1.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "⚠ sede extrema: 10 partidos en fuera, 0 victorias",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       44.5,
-       22.1,
-       33.4
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       31.3,
-       23.1,
-       45.6
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       41.2,
-       24.4,
-       34.4
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       37.8,
-       21.6,
-       40.6
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.43,
-     "visitante": 1.76,
-     "media": 1.41,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.5,
-      26.4,
-      30.1
-     ],
-     "partidos": 252
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.428668,
-     1.764629
-    ],
-    "fuentes": {
-     "A": [
-      0.444898,
-      0.221369,
-      0.333733
-     ],
-     "D": [
-      0.412334,
-      0.24379,
-      0.343876
-     ],
-     "E": [
-      0.378358,
-      0.215687,
-      0.405955
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 21,
-     "visitante": 21
-    },
-    "igualdad": {
-     "local": [
-      21,
-      5,
-      4
-     ],
-     "visitante": [
-      21,
-      6,
-      7
-     ]
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
-   "liga": "SP1",
-   "liga_nombre": "LaLiga",
-   "jornada": 21,
-   "local": "Sevilla",
-   "visitante": "Santander",
-   "fecha": "sáb 19/12 14:00",
-   "fecha_iso": "2026-12-19T13:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    57.4,
-    19.3,
-    23.3
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
-   "signos": [
-    "1",
-    "X"
-   ],
-   "reparto": [
-    75,
-    25
-   ],
-   "reparto_texto": "1 75 / X 25",
-   "forzada": false,
-   "regla": "x_dobles",
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Sevilla",
-     "sede": "8 PJ · 4-2-2 · 14:9 · 14 pts (casa)",
-     "temporada": "16 PJ · 7-5-4 · 28:23 · 26 pts",
-     "goles": "28:23 (28 a favor, 23 en contra)",
-     "puntos": "26 pts (1.62 por partido)",
-     "ultimos": "8 PJ · 4-2-2 · 14:9 · 14 pts",
-     "racha": [
-      "E 0-0 ✈ Elche",
-      "V 6-1 🏠 Malaga",
-      "V 4-2 ✈ Sociedad",
-      "E 1-1 🏠 Betis",
-      "E 0-0 🏠 Alaves"
-     ],
-     "forma": "9 pts, 11:4 · 1.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Santander",
-     "sede": "7 PJ · 2-0-5 · 9:20 · 6 pts (fuera)",
-     "temporada": "15 PJ · 6-2-7 · 24:35 · 20 pts",
-     "goles": "24:35 (24 a favor, 35 en contra)",
-     "puntos": "20 pts (1.33 por partido)",
-     "ultimos": "7 PJ · 2-0-5 · 9:20 · 6 pts",
-     "racha": [
-      "D 1-2 🏠 La Coruna",
-      "V 3-1 ✈ Levante",
-      "V 3-2 🏠 Sociedad",
-      "V 2-1 ✈ Malaga",
-      "D 0-3 🏠 Real Madrid"
-     ],
-     "forma": "9 pts, 9:9 · 1.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       53.3,
-       17.9,
-       28.8
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       63.7,
-       17.4,
-       18.9
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       46.2,
-       23.6,
-       30.2
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       48.3,
-       22.5,
-       29.2
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 2.65,
-     "visitante": 1.42,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      42.7,
-      25.5,
-      31.8
-     ],
-     "partidos": 154
-    }
-   },
-   "recalculo": {
-    "lam": [
-     2.650432,
-     1.421405
-    ],
-    "fuentes": {
-     "A": [
-      0.533336,
-      0.179101,
-      0.287563
-     ],
-     "D": [
-      0.462099,
-      0.236184,
-      0.301717
-     ],
-     "E": [
-      0.482821,
-      0.225282,
-      0.291897
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 16,
-     "visitante": 15
-    },
-    "igualdad": {
-     "local": [
-      16,
-      7,
-      5
-     ],
-     "visitante": [
-      15,
-      6,
-      2
-     ]
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
    "liga": "BL3",
    "liga_nombre": "3. Liga",
    "jornada": 18,
@@ -80952,9 +75582,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    68.4,
+    68.5,
     17.2,
-    14.4
+    14.3
    ],
    "favorito": "1",
    "tipo": "fijo",
@@ -80999,7 +75629,6 @@
       "Zadok Yohanna (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - Unknown return date)",
       "Stefanos Tzimas (8 % de los goles por defecto, sin datos de goleadores; Lack of match fitness - 50% chance of playing, en duda)",
       "Evan Ferguson (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - Unknown return date)",
-      "Pascal Struijk (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
       "Malick Yalcouyé (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Unknown return date)",
       "Amario Cozier-Duberry (8 % de los goles por defecto, sin datos de goleadores; Has joined Middlesbrough on loan for the rest of the season)"
      ],
@@ -81053,9 +75682,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       76.2,
-       15.4,
-       8.4
+       76.4,
+       15.3,
+       8.3
       ]
      },
      {
@@ -81078,7 +75707,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.44,
+     "local": 2.45,
      "visitante": 0.68,
      "media": 1.41,
      "sin_bajas": [
@@ -81263,20 +75892,6 @@
        "goles": 0,
        "duda": false,
        "motivo": "Ankle injury - Unknown return date",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Pascal Struijk",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": true,
-       "motivo": "Unspecified injury - 75% chance of playing",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -81547,16 +76162,6 @@
       "estado": "fuera",
       "desde": "",
       "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Pascal Struijk",
-      "motivo": "Unspecified injury - 75% chance of playing",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
@@ -81933,11 +76538,11 @@
       "Arthur Masuaku (8 % de los goles por defecto, sin datos de goleadores; Has joined Konyaspor permanently)",
       "Enzo Le Fée (8 % de los goles por defecto, sin datos de goleadores; Knee injury - 50% chance of playing, en duda)",
       "Granit Xhaka (8 % de los goles por defecto, sin datos de goleadores; Calf injury - Unknown return date)",
-      "Noah Sadiki (8 % de los goles por defecto, sin datos de goleadores; Calf injury - 75% chance of playing, en duda)",
       "Simon Adingra (8 % de los goles por defecto, sin datos de goleadores; Has joined Ajax on loan for the rest of the season)",
       "Romaine Mundle (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Expected back 2 Jan)",
       "Chris Rigg (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
       "Chemsdine Talbi (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Expected back 16 Jan)",
+      "Brian Brobbey (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - 75% chance of playing, en duda)",
       "Wilson Isidor (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - 75% chance of playing, en duda)",
       "Alan Browne (8 % de los goles por defecto, sin datos de goleadores; Ankle injury - Unknown return date)"
      ],
@@ -82199,20 +76804,6 @@
        "partidos_equipo": 15
       },
       {
-       "nombre": "Noah Sadiki",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": true,
-       "motivo": "Calf injury - 75% chance of playing",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
        "nombre": "Simon Adingra",
        "parte": 0.08,
        "goles": 0,
@@ -82260,6 +76851,20 @@
        "goles": 0,
        "duda": false,
        "motivo": "Hamstring injury - Expected back 16 Jan",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 15
+      },
+      {
+       "nombre": "Brian Brobbey",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": true,
+       "motivo": "Hamstring injury - 75% chance of playing",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -82567,16 +77172,6 @@
       "cuenta": true
      },
      {
-      "nombre": "Noah Sadiki",
-      "motivo": "Calf injury - 75% chance of playing",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
       "nombre": "Simon Adingra",
       "motivo": "Has joined Ajax on loan for the rest of the season",
       "estado": "fuera",
@@ -82612,6 +77207,16 @@
       "estado": "fuera",
       "desde": "",
       "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "Brian Brobbey",
+      "motivo": "Hamstring injury - 75% chance of playing",
+      "estado": "duda",
+      "desde": "",
+      "duda": true,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
@@ -82970,7 +77575,7 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    39.8,
+    39.7,
     28.5,
     31.8
    ],
@@ -83047,7 +77652,6 @@
       "Christian Nørgaard (8 % de los goles por defecto, sin datos de goleadores; Achilles injury - Unknown return date)",
       "Nathan Patterson (8 % de los goles por defecto, sin datos de goleadores; Has joined Torino permanently)",
       "Adam Aznou (8 % de los goles por defecto, sin datos de goleadores; Has joined Malaga on loan for the rest of the season)",
-      "Hayden Hackney (8 % de los goles por defecto, sin datos de goleadores; Knock - 75% chance of playing, en duda)",
       "Norberto Bercique Gomes Betuncal (8 % de los goles por defecto, sin datos de goleadores; Has joined Fiorentina permanently)"
      ],
      "aviso": "",
@@ -83068,9 +77672,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       38.6,
-       29.5,
-       31.9
+       38.5,
+       29.4,
+       32.0
       ]
      },
      {
@@ -83345,20 +77949,6 @@
        "partidos_equipo": 15
       },
       {
-       "nombre": "Hayden Hackney",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": true,
-       "motivo": "Knock - 75% chance of playing",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
        "nombre": "Norberto Bercique Gomes Betuncal",
        "parte": 0.08,
        "goles": 0,
@@ -83506,16 +78096,6 @@
       "estado": "fuera",
       "desde": "",
       "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Hayden Hackney",
-      "motivo": "Knock - 75% chance of playing",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
