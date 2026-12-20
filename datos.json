@@ -1,6 +1,6 @@
 {
  "version": 6,
- "generado": "2026-12-20T12:25:31+00:00",
+ "generado": "2026-12-20T13:53:28+00:00",
  "actualizado": "2026-12-20T12:22:31+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
@@ -615,7 +615,10 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": [
+      "📈 movimiento +10 pp en el 1"
+     ]
     },
     {
      "n": 2,
@@ -1166,7 +1169,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 3,
@@ -1649,7 +1653,10 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": [
+      "📈 movimiento +11 pp en el 1"
+     ]
     },
     {
      "n": 4,
@@ -2198,7 +2205,10 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": [
+      "📈 movimiento -7 pp en el 1"
+     ]
     },
     {
      "n": 5,
@@ -2682,7 +2692,10 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": [
+      "📈 movimiento +9 pp en el 1"
+     ]
     },
     {
      "n": 6,
@@ -3223,7 +3236,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 7,
@@ -4007,7 +4021,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 8,
@@ -4663,7 +4678,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 9,
@@ -5044,7 +5060,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 10,
@@ -5432,7 +5449,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 11,
@@ -5792,7 +5810,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 12,
@@ -6117,7 +6136,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 13,
@@ -7015,7 +7035,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -7396,7 +7417,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -7730,7 +7752,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -8137,7 +8160,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -8880,7 +8904,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -9254,7 +9279,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -9649,7 +9675,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -10030,7 +10057,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -10215,7 +10243,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -10838,7 +10867,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -11023,7 +11053,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -11208,7 +11239,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -11393,7 +11425,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -11578,7 +11611,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -11763,7 +11797,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -12109,7 +12144,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -12511,7 +12547,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -12899,7 +12936,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -13238,7 +13276,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -13619,7 +13658,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -13804,7 +13844,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -14427,7 +14468,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -14612,7 +14654,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -14797,7 +14840,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -15470,7 +15514,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -15655,7 +15700,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -16478,7 +16524,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -16663,7 +16710,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -16850,7 +16898,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -17035,7 +17084,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -17222,7 +17272,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -17407,7 +17458,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -17788,7 +17840,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -17973,7 +18026,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -18160,7 +18214,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -18345,7 +18400,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -18530,7 +18586,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -18713,7 +18770,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -18898,7 +18956,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -19083,7 +19142,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -19268,7 +19328,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -19656,7 +19717,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -19841,7 +19903,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -20026,7 +20089,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -20211,7 +20275,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -20957,7 +21022,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -21142,7 +21208,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -22040,7 +22107,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -22225,7 +22293,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -22800,7 +22869,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -22985,7 +23055,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -23338,7 +23409,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -23523,7 +23595,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -24169,7 +24242,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -24354,7 +24428,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -24539,7 +24614,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -24726,7 +24802,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -25093,7 +25170,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -25276,7 +25354,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -25461,7 +25540,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -25646,7 +25726,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -25831,7 +25912,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -26579,7 +26661,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     }
    ]
   },
@@ -27265,7 +27348,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 2,
@@ -27963,7 +28047,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 3,
@@ -28711,7 +28796,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 4,
@@ -29334,7 +29420,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 5,
@@ -30059,7 +30146,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 6,
@@ -31009,7 +31097,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 7,
@@ -31657,7 +31746,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 8,
@@ -32430,7 +32520,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 9,
@@ -33153,7 +33244,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": 10,
@@ -33851,7 +33943,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -34232,7 +34325,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -34566,7 +34660,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -34973,7 +35068,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -35716,7 +35812,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -36090,7 +36187,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -36485,7 +36583,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -36866,7 +36965,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -37051,7 +37151,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -37674,7 +37775,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -37859,7 +37961,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -38044,7 +38147,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -38229,7 +38333,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -38414,7 +38519,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -38599,7 +38705,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -38945,7 +39052,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -39347,7 +39455,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -39735,7 +39844,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -40074,7 +40184,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -40455,7 +40566,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -40640,7 +40752,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -41191,7 +41304,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -41675,7 +41789,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -42158,7 +42273,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -42707,7 +42823,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -43330,7 +43447,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -43515,7 +43633,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -43700,7 +43819,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -44373,7 +44493,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -44558,7 +44679,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -45381,7 +45503,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -45566,7 +45689,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -45753,7 +45877,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -45938,7 +46063,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -46125,7 +46251,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -46310,7 +46437,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -46691,7 +46819,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -46876,7 +47005,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -47774,7 +47904,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -48376,7 +48507,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -48563,7 +48695,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -48748,7 +48881,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -49129,7 +49263,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -49314,7 +49449,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -49497,7 +49633,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -49682,7 +49819,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -49867,7 +50005,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -50052,7 +50191,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -50440,7 +50580,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -50765,7 +50906,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -51153,7 +51295,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -51513,7 +51656,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -51698,7 +51842,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -51883,7 +52028,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -52068,7 +52214,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -52814,7 +52961,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -52999,7 +53147,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -53897,7 +54046,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -54082,7 +54232,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -54657,7 +54808,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -55198,7 +55350,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -55383,7 +55536,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -55736,7 +55890,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -55921,7 +56076,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -56567,7 +56723,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -57351,7 +57508,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -57536,7 +57694,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -57721,7 +57880,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -57908,7 +58068,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -58275,7 +58436,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -58931,7 +59093,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -59114,7 +59277,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -59299,7 +59463,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -59484,7 +59649,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -59669,7 +59835,8 @@
      "lesionados": {
       "local": [],
       "visitante": []
-     }
+     },
+     "avisos_mercado": []
     },
     {
      "n": null,
@@ -60417,7 +60584,8 @@
         "cuenta": true
        }
       ]
-     }
+     },
+     "avisos_mercado": []
     }
    ]
   }
@@ -61109,7 +61277,10 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": [
+    "📈 movimiento +10 pp en el 1"
+   ]
   },
   {
    "n": 2,
@@ -61660,7 +61831,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": 3,
@@ -62143,7 +62315,10 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": [
+    "📈 movimiento +11 pp en el 1"
+   ]
   },
   {
    "n": 4,
@@ -62692,7 +62867,10 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": [
+    "📈 movimiento -7 pp en el 1"
+   ]
   },
   {
    "n": 5,
@@ -63176,7 +63354,10 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": [
+    "📈 movimiento +9 pp en el 1"
+   ]
   },
   {
    "n": 6,
@@ -63717,7 +63898,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": 7,
@@ -64501,7 +64683,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": 8,
@@ -65157,7 +65340,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": 9,
@@ -65538,7 +65722,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": 10,
@@ -65926,7 +66111,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": 11,
@@ -66286,7 +66472,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": 12,
@@ -66611,7 +66798,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": 13,
@@ -67509,7 +67697,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -67890,7 +68079,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -68224,7 +68414,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -68631,7 +68822,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -69374,7 +69566,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -69748,7 +69941,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -70143,7 +70337,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -70524,7 +70719,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -70709,7 +70905,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -71332,7 +71529,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -71517,7 +71715,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -71702,7 +71901,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -71887,7 +72087,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -72072,7 +72273,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -72257,7 +72459,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -72603,7 +72806,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -73005,7 +73209,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -73393,7 +73598,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -73732,7 +73938,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -74113,7 +74320,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -74298,7 +74506,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -74921,7 +75130,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -75106,7 +75316,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -75291,7 +75502,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -75964,7 +76176,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -76149,7 +76362,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -76972,7 +77186,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -77157,7 +77372,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -77344,7 +77560,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -77529,7 +77746,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -77716,7 +77934,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -77901,7 +78120,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -78282,7 +78502,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -78467,7 +78688,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -78654,7 +78876,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -78839,7 +79062,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -79024,7 +79248,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -79207,7 +79432,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -79392,7 +79618,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -79577,7 +79804,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -79762,7 +79990,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -80150,7 +80379,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -80335,7 +80565,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -80520,7 +80751,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -80705,7 +80937,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -81451,7 +81684,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -81636,7 +81870,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -82534,7 +82769,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -82719,7 +82955,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -83294,7 +83531,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -83479,7 +83717,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -83832,7 +84071,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -84017,7 +84257,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -84663,7 +84904,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -84848,7 +85090,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -85033,7 +85276,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -85220,7 +85464,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -85587,7 +85832,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -85770,7 +86016,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -85955,7 +86202,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -86140,7 +86388,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -86325,7 +86574,8 @@
    "lesionados": {
     "local": [],
     "visitante": []
-   }
+   },
+   "avisos_mercado": []
   },
   {
    "n": null,
@@ -87073,7 +87323,8 @@
       "cuenta": true
      }
     ]
-   }
+   },
+   "avisos_mercado": []
   }
  ],
  "aciertos": {
