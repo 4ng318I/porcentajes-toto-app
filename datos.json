@@ -1,6 +1,6 @@
 {
- "version": 8,
- "generado": "2026-12-20T20:46:30+00:00",
+ "version": 9,
+ "generado": "2026-12-20T20:49:33+00:00",
  "actualizado": "2026-12-20T20:46:12+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
@@ -27,9 +27,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      43.4,
-      21.7,
-      34.9
+      42.7,
+      21.6,
+      35.7
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -39,10 +39,10 @@
       "2"
      ],
      "reparto": [
-      55,
-      45
+      54,
+      46
      ],
-     "reparto_texto": "1 55 / 2 45",
+     "reparto_texto": "1 54 / 2 46",
      "forzada": false,
      "regla": "",
      "motivo": "",
@@ -138,9 +138,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         44.9,
-         22.3,
-         32.8
+         43.8,
+         22.1,
+         34.1
         ]
        },
        {
@@ -164,7 +164,7 @@
       ],
       "goles_esperados": {
        "local": 1.87,
-       "visitante": 1.57,
+       "visitante": 1.63,
        "media": 1.51,
        "sin_bajas": [
         1.87,
@@ -585,9 +585,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      62.1,
-      18.2,
-      19.7
+      62.3,
+      18.1,
+      19.6
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -604,7 +604,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.2 %) está a 1.5 puntos del 2 (19.7 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.1 %) está a 1.4 puntos del 2 (19.6 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "4-1",
@@ -695,9 +695,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         69.0,
-         15.4,
-         15.5
+         69.3,
+         15.3,
+         15.4
         ]
        },
        {
@@ -720,7 +720,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.95,
+       "local": 2.97,
        "visitante": 1.4,
        "media": 1.5,
        "sin_bajas": [
@@ -1549,9 +1549,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      43.1,
-      22.8,
-      34.1
+      43.4,
+      22.7,
+      34.0
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -1660,9 +1660,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         42.3,
-         21.8,
-         35.9
+         42.7,
+         21.7,
+         35.7
         ]
        },
        {
@@ -1685,8 +1685,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.89,
-       "visitante": 1.73,
+       "local": 1.92,
+       "visitante": 1.74,
        "media": 1.5,
        "sin_bajas": [
         1.92,
@@ -2104,9 +2104,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      61.8,
+      61.5,
       17.6,
-      20.6
+      20.9
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -2123,7 +2123,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.6 %) está a 3.1 puntos del 2 (20.6 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.6 %) está a 3.3 puntos del 2 (20.9 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-1",
@@ -2214,9 +2214,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         69.4,
-         16.0,
-         14.6
+         68.8,
+         16.1,
+         15.1
         ]
        },
        {
@@ -2240,7 +2240,7 @@
       ],
       "goles_esperados": {
        "local": 2.76,
-       "visitante": 1.23,
+       "visitante": 1.26,
        "media": 1.5,
        "sin_bajas": [
         2.76,
@@ -2584,9 +2584,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      62.5,
+      62.4,
       18.6,
-      18.9
+      19.0
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -2603,7 +2603,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.6 %) está a 0.3 puntos del 2 (18.9 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.6 %) está a 0.4 puntos del 2 (19.0 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "2-1",
@@ -2699,9 +2699,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         68.4,
-         17.3,
-         14.3
+         68.3,
+         17.2,
+         14.5
         ]
        },
        {
@@ -2724,8 +2724,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.48,
-       "visitante": 1.06,
+       "local": 2.5,
+       "visitante": 1.08,
        "media": 1.51,
        "sin_bajas": [
         2.51,
@@ -3124,9 +3124,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      32.8,
-      22.7,
-      44.5
+      32.5,
+      22.3,
+      45.2
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -3250,9 +3250,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         27.7,
-         22.9,
-         49.4
+         27.1,
+         22.3,
+         50.5
         ]
        },
        {
@@ -3275,8 +3275,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.31,
-       "visitante": 1.82,
+       "local": 1.34,
+       "visitante": 1.9,
        "media": 1.51,
        "sin_bajas": [
         1.35,
@@ -3926,9 +3926,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      44.6,
-      24.7,
-      30.7
+      45.0,
+      24.4,
+      30.6
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -3938,14 +3938,14 @@
       "X"
      ],
      "reparto": [
-      64,
-      36
+      65,
+      35
      ],
-     "reparto_texto": "1 64 / X 36",
+     "reparto_texto": "1 65 / X 35",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.7 %) está a 6.1 puntos del 2 (30.7 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.4 %) está a 6.1 puntos del 2 (30.6 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-1",
@@ -4048,9 +4048,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         43.2,
-         25.1,
-         31.8
+         43.8,
+         24.7,
+         31.5
         ]
        },
        {
@@ -4073,8 +4073,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.53,
-       "visitante": 1.27,
+       "local": 1.57,
+       "visitante": 1.29,
        "media": 1.51,
        "sin_bajas": [
         1.58,
@@ -6111,9 +6111,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      45.2,
-      29.2,
-      25.6
+      45.6,
+      28.6,
+      25.9
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -6132,7 +6132,7 @@
      "motivo": "",
      "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
-     "dudoso": false,
+     "dudoso": true,
      "marcador": "",
      "marca": "",
      "detalle": {
@@ -6222,9 +6222,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         44.5,
-         31.4,
-         24.1
+         45.2,
+         30.3,
+         24.5
         ]
        },
        {
@@ -6247,8 +6247,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.12,
-       "visitante": 0.74,
+       "local": 1.18,
+       "visitante": 0.79,
        "media": 1.41,
        "sin_bajas": [
         1.21,
@@ -7958,9 +7958,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      68.5,
-      17.2,
-      14.3
+      69.1,
+      16.7,
+      14.2
      ],
      "favorito": "1",
      "tipo": "fijo",
@@ -8061,9 +8061,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         76.4,
-         15.3,
-         8.3
+         77.4,
+         14.6,
+         8.1
         ]
        },
        {
@@ -8086,8 +8086,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.45,
-       "visitante": 0.68,
+       "local": 2.56,
+       "visitante": 0.71,
        "media": 1.41,
        "sin_bajas": [
         2.61,
@@ -8897,9 +8897,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      44.2,
-      25.9,
-      29.8
+      44.6,
+      25.4,
+      30.0
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -8909,14 +8909,14 @@
       "X"
      ],
      "reparto": [
-      63,
-      37
+      64,
+      36
      ],
-     "reparto_texto": "1 63 / X 37",
+     "reparto_texto": "1 64 / X 36",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.9 %) está a 3.9 puntos del 2 (29.8 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.4 %) está a 4.6 puntos del 2 (30.0 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -9011,9 +9011,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         43.9,
-         25.7,
-         30.4
+         44.5,
+         24.8,
+         30.7
         ]
        },
        {
@@ -9036,8 +9036,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.48,
-       "visitante": 1.19,
+       "local": 1.57,
+       "visitante": 1.26,
        "media": 1.41,
        "sin_bajas": [
         1.6,
@@ -10063,9 +10063,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      39.9,
-      28.4,
-      31.6
+      40.4,
+      28.1,
+      31.5
      ],
      "favorito": "1",
      "tipo": "triple",
@@ -10162,9 +10162,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         38.9,
-         29.4,
-         31.7
+         39.6,
+         28.9,
+         31.5
         ]
        },
        {
@@ -10187,8 +10187,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.15,
-       "visitante": 1.01,
+       "local": 1.19,
+       "visitante": 1.03,
        "media": 1.41,
        "sin_bajas": [
         1.21,
@@ -10995,8 +10995,8 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      68.9,
-      17.6,
+      69.1,
+      17.4,
       13.5
      ],
      "favorito": "1",
@@ -11092,9 +11092,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         73.4,
-         16.6,
-         10.0
+         73.7,
+         16.2,
+         10.1
         ]
        },
        {
@@ -11117,8 +11117,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.36,
-       "visitante": 0.75,
+       "local": 2.42,
+       "visitante": 0.78,
        "media": 1.41,
        "sin_bajas": [
         2.45,
@@ -12719,195 +12719,6 @@
     },
     {
      "n": null,
-     "liga": "SP1",
-     "liga_nombre": "LaLiga",
-     "jornada": 21,
-     "local": "Ath Bilbao",
-     "visitante": "Betis",
-     "fecha": "lun 21/12 21:00",
-     "fecha_iso": "2026-12-21T20:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      44.5,
-      24.1,
-      31.4
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      65,
-      35
-     ],
-     "reparto_texto": "1 65 / X 35",
-     "forzada": false,
-     "regla": "x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.1 %) está a 7.3 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Ath Bilbao",
-       "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
-       "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
-       "goles": "25:16 (25 a favor, 16 en contra)",
-       "puntos": "23 pts (1.53 por partido)",
-       "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
-       "racha": [
-        "E 1-1 🏠 Real Madrid",
-        "V 4-3 ✈ Malaga",
-        "D 0-1 🏠 Espanol",
-        "E 1-1 ✈ Osasuna",
-        "V 2-1 🏠 Sociedad"
-       ],
-       "forma": "8 pts, 8:7 · 1.60 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Betis",
-       "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
-       "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
-       "goles": "27:22 (27 a favor, 22 en contra)",
-       "puntos": "30 pts (2.00 por partido)",
-       "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
-       "racha": [
-        "V 6-5 ✈ Ath Madrid",
-        "D 0-1 🏠 Vallecano",
-        "E 1-1 ✈ Sevilla",
-        "V 2-0 ✈ Elche",
-        "V 2-1 🏠 Malaga"
-       ],
-       "forma": "10 pts, 11:8 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         31.8,
-         32.9,
-         35.3
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         49.3,
-         23.4,
-         27.3
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         39.2,
-         22.5,
-         38.2
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         40.8,
-         23.8,
-         35.4
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.76,
-       "visitante": 1.26,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        42.7,
-        25.5,
-        31.8
-       ],
-       "partidos": 154
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.76276,
-       1.257259
-      ],
-      "fuentes": {
-       "A": [
-        0.318156,
-        0.32886,
-        0.352984
-       ],
-       "D": [
-        0.392437,
-        0.225282,
-        0.382281
-       ],
-       "E": [
-        0.407825,
-        0.238034,
-        0.354141
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 15
-      },
-      "igualdad": {
-       "local": [
-        15,
-        6,
-        5
-       ],
-       "visitante": [
-        15,
-        9,
-        3
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
      "liga": "E0",
      "liga_nombre": "Premier League",
      "jornada": 16,
@@ -12918,9 +12729,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      44.3,
-      23.4,
-      32.3
+      44.7,
+      23.1,
+      32.2
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -13023,9 +12834,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         45.2,
-         21.2,
-         33.6
+         45.9,
+         20.6,
+         33.5
         ]
        },
        {
@@ -13048,8 +12859,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.03,
-       "visitante": 1.74,
+       "local": 2.13,
+       "visitante": 1.81,
        "media": 1.41,
        "sin_bajas": [
         2.18,
@@ -13660,6 +13471,195 @@
     },
     {
      "n": null,
+     "liga": "SP1",
+     "liga_nombre": "LaLiga",
+     "jornada": 21,
+     "local": "Ath Bilbao",
+     "visitante": "Betis",
+     "fecha": "lun 21/12 21:00",
+     "fecha_iso": "2026-12-21T20:00+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      44.5,
+      24.1,
+      31.4
+     ],
+     "favorito": "1",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 1X",
+     "signos": [
+      "1",
+      "X"
+     ],
+     "reparto": [
+      65,
+      35
+     ],
+     "reparto_texto": "1 65 / X 35",
+     "forzada": false,
+     "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.1 %) está a 7.3 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Ath Bilbao",
+       "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
+       "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
+       "goles": "25:16 (25 a favor, 16 en contra)",
+       "puntos": "23 pts (1.53 por partido)",
+       "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
+       "racha": [
+        "E 1-1 🏠 Real Madrid",
+        "V 4-3 ✈ Malaga",
+        "D 0-1 🏠 Espanol",
+        "E 1-1 ✈ Osasuna",
+        "V 2-1 🏠 Sociedad"
+       ],
+       "forma": "8 pts, 8:7 · 1.60 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Betis",
+       "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
+       "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
+       "goles": "27:22 (27 a favor, 22 en contra)",
+       "puntos": "30 pts (2.00 por partido)",
+       "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
+       "racha": [
+        "V 6-5 ✈ Ath Madrid",
+        "D 0-1 🏠 Vallecano",
+        "E 1-1 ✈ Sevilla",
+        "V 2-0 ✈ Elche",
+        "V 2-1 🏠 Malaga"
+       ],
+       "forma": "10 pts, 11:8 · 2.00 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         31.8,
+         32.9,
+         35.3
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         49.3,
+         23.4,
+         27.3
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         39.2,
+         22.5,
+         38.2
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         40.8,
+         23.8,
+         35.4
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 1.76,
+       "visitante": 1.26,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        42.7,
+        25.5,
+        31.8
+       ],
+       "partidos": 154
+      }
+     },
+     "recalculo": {
+      "lam": [
+       1.76276,
+       1.257259
+      ],
+      "fuentes": {
+       "A": [
+        0.318156,
+        0.32886,
+        0.352984
+       ],
+       "D": [
+        0.392437,
+        0.225282,
+        0.382281
+       ],
+       "E": [
+        0.407825,
+        0.238034,
+        0.354141
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 15,
+       "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        5
+       ],
+       "visitante": [
+        15,
+        9,
+        3
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": []
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": null,
      "liga": "BL1",
      "liga_nombre": "1. Bundesliga",
      "jornada": 15,
@@ -13670,9 +13670,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      59.4,
-      18.9,
-      21.6
+      60.3,
+      18.4,
+      21.3
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -13682,14 +13682,14 @@
       "X"
      ],
      "reparto": [
-      76,
-      24
+      77,
+      23
      ],
-     "reparto_texto": "1 76 / X 24",
+     "reparto_texto": "1 77 / X 23",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.9 %) está a 2.7 puntos del 2 (21.6 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.4 %) está a 2.9 puntos del 2 (21.3 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -13796,9 +13796,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         62.6,
-         19.7,
-         17.7
+         64.1,
+         18.8,
+         17.1
         ]
        },
        {
@@ -13821,8 +13821,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.2,
-       "visitante": 1.09,
+       "local": 2.32,
+       "visitante": 1.12,
        "media": 1.51,
        "sin_bajas": [
         2.37,
@@ -14444,8 +14444,8 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      53.5,
-      22.4,
+      53.9,
+      22.0,
       24.0
      ],
      "favorito": "1",
@@ -14456,14 +14456,14 @@
       "X"
      ],
      "reparto": [
-      70,
-      30
+      71,
+      29
      ],
-     "reparto_texto": "1 70 / X 30",
+     "reparto_texto": "1 71 / X 29",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.4 %) está a 1.6 puntos del 2 (24.0 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.0 %) está a 2.0 puntos del 2 (24.0 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -14570,8 +14570,8 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         54.5,
-         23.5,
+         55.2,
+         22.8,
          22.0
         ]
        },
@@ -14595,8 +14595,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.76,
-       "visitante": 1.03,
+       "local": 1.83,
+       "visitante": 1.07,
        "media": 1.51,
        "sin_bajas": [
         1.87,
@@ -15211,9 +15211,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      48.1,
-      20.6,
-      31.2
+      49.2,
+      20.4,
+      30.4
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -15223,10 +15223,10 @@
       "2"
      ],
      "reparto": [
-      61,
-      39
+      62,
+      38
      ],
-     "reparto_texto": "1 61 / 2 39",
+     "reparto_texto": "1 62 / 2 38",
      "forzada": false,
      "regla": "",
      "motivo": "",
@@ -15331,9 +15331,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         49.0,
-         20.1,
-         30.9
+         50.7,
+         19.6,
+         29.6
         ]
        },
        {
@@ -15356,8 +15356,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.27,
-       "visitante": 1.79,
+       "local": 2.36,
+       "visitante": 1.8,
        "media": 1.51,
        "sin_bajas": [
         2.39,
@@ -15891,9 +15891,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      32.4,
-      19.7,
-      47.9
+      33.0,
+      19.6,
+      47.4
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -15903,10 +15903,10 @@
       "1"
      ],
      "reparto": [
-      60,
-      40
+      59,
+      41
      ],
-     "reparto_texto": "2 60 / 1 40",
+     "reparto_texto": "2 59 / 1 41",
      "forzada": false,
      "regla": "",
      "motivo": "",
@@ -16007,9 +16007,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         26.8,
-         20.1,
-         53.1
+         27.8,
+         20.0,
+         52.2
         ]
        },
        {
@@ -16032,8 +16032,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.59,
-       "visitante": 2.27,
+       "local": 1.65,
+       "visitante": 2.29,
        "media": 1.51,
        "sin_bajas": [
         1.68,
@@ -16450,9 +16450,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      33.7,
-      22.7,
-      43.6
+      34.4,
+      22.4,
+      43.2
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -16573,9 +16573,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         30.5,
-         24.4,
-         45.1
+         31.6,
+         24.1,
+         44.4
         ]
        },
        {
@@ -16598,8 +16598,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.28,
-       "visitante": 1.61,
+       "local": 1.35,
+       "visitante": 1.64,
        "media": 1.51,
        "sin_bajas": [
         1.38,
@@ -17156,9 +17156,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      41.0,
-      20.5,
-      38.5
+      41.4,
+      20.4,
+      38.2
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -17273,9 +17273,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         37.9,
-         20.2,
-         41.9
+         38.6,
+         20.0,
+         41.3
         ]
        },
        {
@@ -17298,8 +17298,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.03,
-       "visitante": 2.14,
+       "local": 2.08,
+       "visitante": 2.16,
        "media": 1.51,
        "sin_bajas": [
         2.11,
@@ -17761,9 +17761,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      19.4,
-      17.0,
-      63.7
+      19.0,
+      16.5,
+      64.5
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -17773,14 +17773,14 @@
       "X"
      ],
      "reparto": [
-      79,
-      21
+      80,
+      20
      ],
-     "reparto_texto": "2 79 / X 21",
+     "reparto_texto": "2 80 / X 20",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.0 %) está a 2.4 puntos del 1 (19.4 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.5 %) está a 2.4 puntos del 1 (19.0 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -17884,9 +17884,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         12.9,
-         15.6,
-         71.4
+         12.2,
+         14.9,
+         72.9
         ]
        },
        {
@@ -17909,8 +17909,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.11,
-       "visitante": 2.73,
+       "local": 1.13,
+       "visitante": 2.85,
        "media": 1.51,
        "sin_bajas": [
         1.13,
@@ -18488,9 +18488,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      68.1,
-      16.5,
-      15.4
+      68.6,
+      16.2,
+      15.2
      ],
      "favorito": "1",
      "tipo": "fijo",
@@ -18612,9 +18612,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         75.9,
-         14.0,
-         10.1
+         76.8,
+         13.4,
+         9.7
         ]
        },
        {
@@ -18637,8 +18637,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.86,
-       "visitante": 0.98,
+       "local": 2.96,
+       "visitante": 1.01,
        "media": 1.51,
        "sin_bajas": [
         3.0,
@@ -19260,9 +19260,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      24.8,
+      25.2,
       18.0,
-      57.2
+      56.8
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -19279,7 +19279,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.0 %) está a 6.9 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.0 %) está a 7.2 puntos del 1 (25.2 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -19379,9 +19379,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         15.9,
+         16.5,
          17.5,
-         66.6
+         66.0
         ]
        },
        {
@@ -19404,8 +19404,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.16,
-       "visitante": 2.51,
+       "local": 1.21,
+       "visitante": 2.53,
        "media": 1.51,
        "sin_bajas": [
         1.23,
@@ -27085,9 +27085,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      38.1,
-      28.3,
-      33.6
+      38.3,
+      27.9,
+      33.7
      ],
      "favorito": "1",
      "tipo": "triple",
@@ -27189,9 +27189,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         36.4,
-         27.8,
-         35.8
+         36.9,
+         27.2,
+         35.9
         ]
        },
        {
@@ -27214,8 +27214,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.2,
-       "visitante": 1.18,
+       "local": 1.24,
+       "visitante": 1.22,
        "media": 1.41,
        "sin_bajas": [
         1.27,
@@ -27764,9 +27764,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      49.4,
-      27.2,
-      23.3
+      49.2,
+      27.0,
+      23.8
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -27776,10 +27776,10 @@
       "X"
      ],
      "reparto": [
-      64,
-      36
+      65,
+      35
      ],
-     "reparto_texto": "1 64 / X 36",
+     "reparto_texto": "1 65 / X 35",
      "forzada": false,
      "regla": "",
      "motivo": "",
@@ -27867,9 +27867,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         50.7,
-         27.8,
-         21.5
+         50.3,
+         27.4,
+         22.3
         ]
        },
        {
@@ -27892,8 +27892,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.37,
-       "visitante": 0.79,
+       "local": 1.4,
+       "visitante": 0.83,
        "media": 1.41,
        "sin_bajas": [
         1.41,
@@ -28467,8 +28467,8 @@
      "toto": true,
      "pct": [
       25.7,
-      25.3,
-      49.0
+      24.8,
+      49.5
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -28478,14 +28478,14 @@
       "X"
      ],
      "reparto": [
-      66,
-      34
+      67,
+      33
      ],
-     "reparto_texto": "2 66 / X 34",
+     "reparto_texto": "2 67 / X 33",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.3 %) está a 0.5 puntos del 1 (25.7 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.8 %) está a 0.9 puntos del 1 (25.7 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -28571,8 +28571,8 @@
         "peso": 60,
         "pct": [
          19.4,
-         27.3,
-         53.3
+         26.4,
+         54.2
         ]
        },
        {
@@ -28595,8 +28595,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 0.74,
-       "visitante": 1.42,
+       "local": 0.77,
+       "visitante": 1.48,
        "media": 1.41,
        "sin_bajas": [
         0.78,
@@ -29193,9 +29193,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      23.7,
-      22.3,
-      54.0
+      23.8,
+      22.1,
+      54.1
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -29212,7 +29212,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.3 %) está a 1.4 puntos del 1 (23.7 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.1 %) está a 1.7 puntos del 1 (23.8 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -29294,9 +29294,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         16.2,
-         20.6,
-         63.2
+         16.4,
+         20.2,
+         63.4
         ]
        },
        {
@@ -29319,8 +29319,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 0.92,
-       "visitante": 2.04,
+       "local": 0.96,
+       "visitante": 2.1,
        "media": 1.41,
        "sin_bajas": [
         0.98,
@@ -29845,9 +29845,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      41.0,
-      28.3,
-      30.7
+      41.9,
+      27.8,
+      30.3
      ],
      "favorito": "1",
      "tipo": "triple",
@@ -29858,11 +29858,11 @@
       "X"
      ],
      "reparto": [
-      41,
-      31,
+      42,
+      30,
       28
      ],
-     "reparto_texto": "1 41 / 2 31 / X 28",
+     "reparto_texto": "1 42 / 2 30 / X 28",
      "forzada": false,
      "regla": "",
      "motivo": "",
@@ -29951,9 +29951,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         40.4,
-         29.7,
-         30.0
+         41.9,
+         28.8,
+         29.3
         ]
        },
        {
@@ -29976,8 +29976,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.16,
-       "visitante": 0.95,
+       "local": 1.23,
+       "visitante": 0.97,
        "media": 1.41,
        "sin_bajas": [
         1.27,
@@ -30574,24 +30574,24 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      40.2,
-      30.2,
-      29.6
+      40.9,
+      29.5,
+      29.5
      ],
      "favorito": "1",
      "tipo": "triple",
-     "propuesta": "🎲 Triple 1X2",
+     "propuesta": "🎲 Triple 12X",
      "signos": [
       "1",
-      "X",
-      "2"
+      "2",
+      "X"
      ],
      "reparto": [
-      40,
+      41,
       30,
-      30
+      29
      ],
-     "reparto_texto": "1 40 / X 30 / 2 30",
+     "reparto_texto": "1 41 / 2 30 / X 29",
      "forzada": false,
      "regla": "",
      "motivo": "",
@@ -30689,9 +30689,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         40.4,
-         30.9,
-         28.7
+         41.6,
+         29.7,
+         28.6
         ]
        },
        {
@@ -30714,8 +30714,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.09,
-       "visitante": 0.87,
+       "local": 1.17,
+       "visitante": 0.92,
        "media": 1.41,
        "sin_bajas": [
         1.21,
@@ -31528,8 +31528,8 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      36.5,
-      25.1,
+      36.7,
+      24.8,
       38.4
      ],
      "favorito": "2",
@@ -31547,7 +31547,7 @@
      "forzada": false,
      "regla": "triples_igualados",
      "motivo": "",
-     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 25.1 a 38.4 (13.2 puntos) y los puntos por partido son 1.47 y 1.87 (diferencia 0.40). Sale doble con los dos más probables.",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.8 a 38.4 (13.6 puntos) y los puntos por partido son 1.47 y 1.87 (diferencia 0.40). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -31629,9 +31629,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         35.2,
-         24.6,
-         40.3
+         35.5,
+         24.1,
+         40.4
         ]
        },
        {
@@ -31654,8 +31654,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.41,
-       "visitante": 1.52,
+       "local": 1.46,
+       "visitante": 1.57,
        "media": 1.41,
        "sin_bajas": [
         1.48,
@@ -32180,9 +32180,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      31.5,
-      20.7,
-      47.8
+      31.4,
+      20.4,
+      48.2
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -32192,10 +32192,10 @@
       "1"
      ],
      "reparto": [
-      60,
-      40
+      61,
+      39
      ],
-     "reparto_texto": "2 60 / 1 40",
+     "reparto_texto": "2 61 / 1 39",
      "forzada": false,
      "regla": "",
      "motivo": "",
@@ -32286,9 +32286,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         24.7,
-         20.3,
-         55.0
+         24.5,
+         19.7,
+         55.7
         ]
        },
        {
@@ -32311,8 +32311,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.44,
-       "visitante": 2.2,
+       "local": 1.5,
+       "visitante": 2.31,
        "media": 1.41,
        "sin_bajas": [
         1.54,
@@ -32957,9 +32957,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      38.2,
-      26.9,
-      34.9
+      38.4,
+      26.5,
+      35.0
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -32976,7 +32976,7 @@
      "forzada": false,
      "regla": "triples_igualados",
      "motivo": "",
-     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.9 a 38.2 (11.4 puntos) y los puntos por partido son 0.73 y 1.00 (diferencia 0.27). Sale doble con los dos más probables.",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.5 a 38.4 (11.9 puntos) y los puntos por partido son 0.73 y 1.00 (diferencia 0.27). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -33059,9 +33059,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         36.9,
-         26.4,
-         36.7
+         37.3,
+         25.8,
+         36.9
         ]
        },
        {
@@ -33084,8 +33084,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.3,
-       "visitante": 1.3,
+       "local": 1.36,
+       "visitante": 1.35,
        "media": 1.41,
        "sin_bajas": [
         1.38,
@@ -33634,9 +33634,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      21.3,
-      19.1,
-      59.6
+      21.6,
+      19.0,
+      59.4
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -33653,7 +33653,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.1 %) está a 2.2 puntos del 1 (21.3 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.0 %) está a 2.7 puntos del 1 (21.6 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -33739,9 +33739,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         15.4,
-         19.8,
-         64.8
+         16.0,
+         19.5,
+         64.5
         ]
        },
        {
@@ -33764,8 +33764,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 0.93,
-       "visitante": 2.12,
+       "local": 0.98,
+       "visitante": 2.17,
        "media": 1.41,
        "sin_bajas": [
         1.01,
@@ -35331,9 +35331,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      68.5,
-      17.2,
-      14.3
+      69.1,
+      16.7,
+      14.2
      ],
      "favorito": "1",
      "tipo": "fijo",
@@ -35434,9 +35434,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         76.4,
-         15.3,
-         8.3
+         77.4,
+         14.6,
+         8.1
         ]
        },
        {
@@ -35459,8 +35459,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.45,
-       "visitante": 0.68,
+       "local": 2.56,
+       "visitante": 0.71,
        "media": 1.41,
        "sin_bajas": [
         2.61,
@@ -36270,9 +36270,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      44.2,
-      25.9,
-      29.8
+      44.6,
+      25.4,
+      30.0
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -36282,14 +36282,14 @@
       "X"
      ],
      "reparto": [
-      63,
-      37
+      64,
+      36
      ],
-     "reparto_texto": "1 63 / X 37",
+     "reparto_texto": "1 64 / X 36",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.9 %) está a 3.9 puntos del 2 (29.8 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.4 %) está a 4.6 puntos del 2 (30.0 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -36384,9 +36384,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         43.9,
-         25.7,
-         30.4
+         44.5,
+         24.8,
+         30.7
         ]
        },
        {
@@ -36409,8 +36409,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.48,
-       "visitante": 1.19,
+       "local": 1.57,
+       "visitante": 1.26,
        "media": 1.41,
        "sin_bajas": [
         1.6,
@@ -37436,9 +37436,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      39.9,
-      28.4,
-      31.6
+      40.4,
+      28.1,
+      31.5
      ],
      "favorito": "1",
      "tipo": "triple",
@@ -37535,9 +37535,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         38.9,
-         29.4,
-         31.7
+         39.6,
+         28.9,
+         31.5
         ]
        },
        {
@@ -37560,8 +37560,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.15,
-       "visitante": 1.01,
+       "local": 1.19,
+       "visitante": 1.03,
        "media": 1.41,
        "sin_bajas": [
         1.21,
@@ -38368,8 +38368,8 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      68.9,
-      17.6,
+      69.1,
+      17.4,
       13.5
      ],
      "favorito": "1",
@@ -38465,9 +38465,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         73.4,
-         16.6,
-         10.0
+         73.7,
+         16.2,
+         10.1
         ]
        },
        {
@@ -38490,8 +38490,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.36,
-       "visitante": 0.75,
+       "local": 2.42,
+       "visitante": 0.78,
        "media": 1.41,
        "sin_bajas": [
         2.45,
@@ -40092,195 +40092,6 @@
     },
     {
      "n": null,
-     "liga": "SP1",
-     "liga_nombre": "LaLiga",
-     "jornada": 21,
-     "local": "Ath Bilbao",
-     "visitante": "Betis",
-     "fecha": "lun 21/12 21:00",
-     "fecha_iso": "2026-12-21T20:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      44.5,
-      24.1,
-      31.4
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      65,
-      35
-     ],
-     "reparto_texto": "1 65 / X 35",
-     "forzada": false,
-     "regla": "x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.1 %) está a 7.3 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Ath Bilbao",
-       "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
-       "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
-       "goles": "25:16 (25 a favor, 16 en contra)",
-       "puntos": "23 pts (1.53 por partido)",
-       "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
-       "racha": [
-        "E 1-1 🏠 Real Madrid",
-        "V 4-3 ✈ Malaga",
-        "D 0-1 🏠 Espanol",
-        "E 1-1 ✈ Osasuna",
-        "V 2-1 🏠 Sociedad"
-       ],
-       "forma": "8 pts, 8:7 · 1.60 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Betis",
-       "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
-       "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
-       "goles": "27:22 (27 a favor, 22 en contra)",
-       "puntos": "30 pts (2.00 por partido)",
-       "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
-       "racha": [
-        "V 6-5 ✈ Ath Madrid",
-        "D 0-1 🏠 Vallecano",
-        "E 1-1 ✈ Sevilla",
-        "V 2-0 ✈ Elche",
-        "V 2-1 🏠 Malaga"
-       ],
-       "forma": "10 pts, 11:8 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         31.8,
-         32.9,
-         35.3
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         49.3,
-         23.4,
-         27.3
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         39.2,
-         22.5,
-         38.2
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         40.8,
-         23.8,
-         35.4
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.76,
-       "visitante": 1.26,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        42.7,
-        25.5,
-        31.8
-       ],
-       "partidos": 154
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.76276,
-       1.257259
-      ],
-      "fuentes": {
-       "A": [
-        0.318156,
-        0.32886,
-        0.352984
-       ],
-       "D": [
-        0.392437,
-        0.225282,
-        0.382281
-       ],
-       "E": [
-        0.407825,
-        0.238034,
-        0.354141
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 15
-      },
-      "igualdad": {
-       "local": [
-        15,
-        6,
-        5
-       ],
-       "visitante": [
-        15,
-        9,
-        3
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
      "liga": "E0",
      "liga_nombre": "Premier League",
      "jornada": 16,
@@ -40291,9 +40102,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      44.3,
-      23.4,
-      32.3
+      44.7,
+      23.1,
+      32.2
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -40396,9 +40207,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         45.2,
-         21.2,
-         33.6
+         45.9,
+         20.6,
+         33.5
         ]
        },
        {
@@ -40421,8 +40232,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.03,
-       "visitante": 1.74,
+       "local": 2.13,
+       "visitante": 1.81,
        "media": 1.41,
        "sin_bajas": [
         2.18,
@@ -41033,6 +40844,195 @@
     },
     {
      "n": null,
+     "liga": "SP1",
+     "liga_nombre": "LaLiga",
+     "jornada": 21,
+     "local": "Ath Bilbao",
+     "visitante": "Betis",
+     "fecha": "lun 21/12 21:00",
+     "fecha_iso": "2026-12-21T20:00+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      44.5,
+      24.1,
+      31.4
+     ],
+     "favorito": "1",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 1X",
+     "signos": [
+      "1",
+      "X"
+     ],
+     "reparto": [
+      65,
+      35
+     ],
+     "reparto_texto": "1 65 / X 35",
+     "forzada": false,
+     "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.1 %) está a 7.3 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Ath Bilbao",
+       "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
+       "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
+       "goles": "25:16 (25 a favor, 16 en contra)",
+       "puntos": "23 pts (1.53 por partido)",
+       "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
+       "racha": [
+        "E 1-1 🏠 Real Madrid",
+        "V 4-3 ✈ Malaga",
+        "D 0-1 🏠 Espanol",
+        "E 1-1 ✈ Osasuna",
+        "V 2-1 🏠 Sociedad"
+       ],
+       "forma": "8 pts, 8:7 · 1.60 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Betis",
+       "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
+       "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
+       "goles": "27:22 (27 a favor, 22 en contra)",
+       "puntos": "30 pts (2.00 por partido)",
+       "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
+       "racha": [
+        "V 6-5 ✈ Ath Madrid",
+        "D 0-1 🏠 Vallecano",
+        "E 1-1 ✈ Sevilla",
+        "V 2-0 ✈ Elche",
+        "V 2-1 🏠 Malaga"
+       ],
+       "forma": "10 pts, 11:8 · 2.00 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         31.8,
+         32.9,
+         35.3
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         49.3,
+         23.4,
+         27.3
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         39.2,
+         22.5,
+         38.2
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         40.8,
+         23.8,
+         35.4
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 1.76,
+       "visitante": 1.26,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        42.7,
+        25.5,
+        31.8
+       ],
+       "partidos": 154
+      }
+     },
+     "recalculo": {
+      "lam": [
+       1.76276,
+       1.257259
+      ],
+      "fuentes": {
+       "A": [
+        0.318156,
+        0.32886,
+        0.352984
+       ],
+       "D": [
+        0.392437,
+        0.225282,
+        0.382281
+       ],
+       "E": [
+        0.407825,
+        0.238034,
+        0.354141
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 15,
+       "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        5
+       ],
+       "visitante": [
+        15,
+        9,
+        3
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": []
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": null,
      "liga": "BL1",
      "liga_nombre": "1. Bundesliga",
      "jornada": 15,
@@ -41043,9 +41043,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      59.4,
-      18.9,
-      21.6
+      60.3,
+      18.4,
+      21.3
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -41055,14 +41055,14 @@
       "X"
      ],
      "reparto": [
-      76,
-      24
+      77,
+      23
      ],
-     "reparto_texto": "1 76 / X 24",
+     "reparto_texto": "1 77 / X 23",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.9 %) está a 2.7 puntos del 2 (21.6 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.4 %) está a 2.9 puntos del 2 (21.3 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -41169,9 +41169,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         62.6,
-         19.7,
-         17.7
+         64.1,
+         18.8,
+         17.1
         ]
        },
        {
@@ -41194,8 +41194,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.2,
-       "visitante": 1.09,
+       "local": 2.32,
+       "visitante": 1.12,
        "media": 1.51,
        "sin_bajas": [
         2.37,
@@ -41817,8 +41817,8 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      53.5,
-      22.4,
+      53.9,
+      22.0,
       24.0
      ],
      "favorito": "1",
@@ -41829,14 +41829,14 @@
       "X"
      ],
      "reparto": [
-      70,
-      30
+      71,
+      29
      ],
-     "reparto_texto": "1 70 / X 30",
+     "reparto_texto": "1 71 / X 29",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.4 %) está a 1.6 puntos del 2 (24.0 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.0 %) está a 2.0 puntos del 2 (24.0 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -41943,8 +41943,8 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         54.5,
-         23.5,
+         55.2,
+         22.8,
          22.0
         ]
        },
@@ -41968,8 +41968,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.76,
-       "visitante": 1.03,
+       "local": 1.83,
+       "visitante": 1.07,
        "media": 1.51,
        "sin_bajas": [
         1.87,
@@ -42584,9 +42584,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      48.1,
-      20.6,
-      31.2
+      49.2,
+      20.4,
+      30.4
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -42596,10 +42596,10 @@
       "2"
      ],
      "reparto": [
-      61,
-      39
+      62,
+      38
      ],
-     "reparto_texto": "1 61 / 2 39",
+     "reparto_texto": "1 62 / 2 38",
      "forzada": false,
      "regla": "",
      "motivo": "",
@@ -42704,9 +42704,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         49.0,
-         20.1,
-         30.9
+         50.7,
+         19.6,
+         29.6
         ]
        },
        {
@@ -42729,8 +42729,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.27,
-       "visitante": 1.79,
+       "local": 2.36,
+       "visitante": 1.8,
        "media": 1.51,
        "sin_bajas": [
         2.39,
@@ -43264,9 +43264,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      32.4,
-      19.7,
-      47.9
+      33.0,
+      19.6,
+      47.4
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -43276,10 +43276,10 @@
       "1"
      ],
      "reparto": [
-      60,
-      40
+      59,
+      41
      ],
-     "reparto_texto": "2 60 / 1 40",
+     "reparto_texto": "2 59 / 1 41",
      "forzada": false,
      "regla": "",
      "motivo": "",
@@ -43380,9 +43380,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         26.8,
-         20.1,
-         53.1
+         27.8,
+         20.0,
+         52.2
         ]
        },
        {
@@ -43405,8 +43405,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.59,
-       "visitante": 2.27,
+       "local": 1.65,
+       "visitante": 2.29,
        "media": 1.51,
        "sin_bajas": [
         1.68,
@@ -43823,9 +43823,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      33.7,
-      22.7,
-      43.6
+      34.4,
+      22.4,
+      43.2
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -43946,9 +43946,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         30.5,
-         24.4,
-         45.1
+         31.6,
+         24.1,
+         44.4
         ]
        },
        {
@@ -43971,8 +43971,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.28,
-       "visitante": 1.61,
+       "local": 1.35,
+       "visitante": 1.64,
        "media": 1.51,
        "sin_bajas": [
         1.38,
@@ -44529,9 +44529,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      41.0,
-      20.5,
-      38.5
+      41.4,
+      20.4,
+      38.2
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -44646,9 +44646,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         37.9,
-         20.2,
-         41.9
+         38.6,
+         20.0,
+         41.3
         ]
        },
        {
@@ -44671,8 +44671,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.03,
-       "visitante": 2.14,
+       "local": 2.08,
+       "visitante": 2.16,
        "media": 1.51,
        "sin_bajas": [
         2.11,
@@ -45134,9 +45134,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      19.4,
-      17.0,
-      63.7
+      19.0,
+      16.5,
+      64.5
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -45146,14 +45146,14 @@
       "X"
      ],
      "reparto": [
-      79,
-      21
+      80,
+      20
      ],
-     "reparto_texto": "2 79 / X 21",
+     "reparto_texto": "2 80 / X 20",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.0 %) está a 2.4 puntos del 1 (19.4 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.5 %) está a 2.4 puntos del 1 (19.0 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -45257,9 +45257,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         12.9,
-         15.6,
-         71.4
+         12.2,
+         14.9,
+         72.9
         ]
        },
        {
@@ -45282,8 +45282,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.11,
-       "visitante": 2.73,
+       "local": 1.13,
+       "visitante": 2.85,
        "media": 1.51,
        "sin_bajas": [
         1.13,
@@ -45861,9 +45861,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      68.1,
-      16.5,
-      15.4
+      68.6,
+      16.2,
+      15.2
      ],
      "favorito": "1",
      "tipo": "fijo",
@@ -45985,9 +45985,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         75.9,
-         14.0,
-         10.1
+         76.8,
+         13.4,
+         9.7
         ]
        },
        {
@@ -46010,8 +46010,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.86,
-       "visitante": 0.98,
+       "local": 2.96,
+       "visitante": 1.01,
        "media": 1.51,
        "sin_bajas": [
         3.0,
@@ -46633,9 +46633,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      24.8,
+      25.2,
       18.0,
-      57.2
+      56.8
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -46652,7 +46652,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.0 %) está a 6.9 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.0 %) está a 7.2 puntos del 1 (25.2 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -46752,9 +46752,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         15.9,
+         16.5,
          17.5,
-         66.6
+         66.0
         ]
        },
        {
@@ -46777,8 +46777,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.16,
-       "visitante": 2.51,
+       "local": 1.21,
+       "visitante": 2.53,
        "media": 1.51,
        "sin_bajas": [
         1.23,
@@ -54466,8 +54466,8 @@
    "E"
   ],
   "bajas_activas": true,
-  "factor_sustitucion": 0.15,
-  "factor_duda": 0.65,
+  "factor_sustitucion": 0.05,
+  "factor_duda": 0.35,
   "sin_suplente_activa": true,
   "sin_suplente_minimo": 2,
   "factor_sin_suplente": 1.0,
@@ -54489,6 +54489,7 @@
    "fijos_desde_jornada": 6,
    "regla_x_dobles_activa": true,
    "regla_x_dobles_distx_max": 8.0,
+   "umbral_regla_x": 8.0,
    "regla_x_dobles_desde_jornada": 6,
    "triples_igualados_activa": true,
    "triples_igualados_pct_max": 15.0,
@@ -54538,9 +54539,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    43.4,
-    21.7,
-    34.9
+    42.7,
+    21.6,
+    35.7
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -54550,10 +54551,10 @@
     "2"
    ],
    "reparto": [
-    55,
-    45
+    54,
+    46
    ],
-   "reparto_texto": "1 55 / 2 45",
+   "reparto_texto": "1 54 / 2 46",
    "forzada": false,
    "regla": "",
    "motivo": "",
@@ -54649,9 +54650,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       44.9,
-       22.3,
-       32.8
+       43.8,
+       22.1,
+       34.1
       ]
      },
      {
@@ -54675,7 +54676,7 @@
     ],
     "goles_esperados": {
      "local": 1.87,
-     "visitante": 1.57,
+     "visitante": 1.63,
      "media": 1.51,
      "sin_bajas": [
       1.87,
@@ -55096,9 +55097,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    62.1,
-    18.2,
-    19.7
+    62.3,
+    18.1,
+    19.6
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -55115,7 +55116,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.2 %) está a 1.5 puntos del 2 (19.7 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.1 %) está a 1.4 puntos del 2 (19.6 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "4-1",
@@ -55206,9 +55207,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       69.0,
-       15.4,
-       15.5
+       69.3,
+       15.3,
+       15.4
       ]
      },
      {
@@ -55231,7 +55232,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.95,
+     "local": 2.97,
      "visitante": 1.4,
      "media": 1.5,
      "sin_bajas": [
@@ -56060,9 +56061,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    43.1,
-    22.8,
-    34.1
+    43.4,
+    22.7,
+    34.0
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -56171,9 +56172,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       42.3,
-       21.8,
-       35.9
+       42.7,
+       21.7,
+       35.7
       ]
      },
      {
@@ -56196,8 +56197,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.89,
-     "visitante": 1.73,
+     "local": 1.92,
+     "visitante": 1.74,
      "media": 1.5,
      "sin_bajas": [
       1.92,
@@ -56615,9 +56616,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    61.8,
+    61.5,
     17.6,
-    20.6
+    20.9
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -56634,7 +56635,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.6 %) está a 3.1 puntos del 2 (20.6 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.6 %) está a 3.3 puntos del 2 (20.9 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-1",
@@ -56725,9 +56726,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       69.4,
-       16.0,
-       14.6
+       68.8,
+       16.1,
+       15.1
       ]
      },
      {
@@ -56751,7 +56752,7 @@
     ],
     "goles_esperados": {
      "local": 2.76,
-     "visitante": 1.23,
+     "visitante": 1.26,
      "media": 1.5,
      "sin_bajas": [
       2.76,
@@ -57095,9 +57096,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    62.5,
+    62.4,
     18.6,
-    18.9
+    19.0
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -57114,7 +57115,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.6 %) está a 0.3 puntos del 2 (18.9 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.6 %) está a 0.4 puntos del 2 (19.0 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "2-1",
@@ -57210,9 +57211,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       68.4,
-       17.3,
-       14.3
+       68.3,
+       17.2,
+       14.5
       ]
      },
      {
@@ -57235,8 +57236,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.48,
-     "visitante": 1.06,
+     "local": 2.5,
+     "visitante": 1.08,
      "media": 1.51,
      "sin_bajas": [
       2.51,
@@ -57635,9 +57636,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    32.8,
-    22.7,
-    44.5
+    32.5,
+    22.3,
+    45.2
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -57761,9 +57762,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       27.7,
-       22.9,
-       49.4
+       27.1,
+       22.3,
+       50.5
       ]
      },
      {
@@ -57786,8 +57787,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.31,
-     "visitante": 1.82,
+     "local": 1.34,
+     "visitante": 1.9,
      "media": 1.51,
      "sin_bajas": [
       1.35,
@@ -58437,9 +58438,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    44.6,
-    24.7,
-    30.7
+    45.0,
+    24.4,
+    30.6
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -58449,14 +58450,14 @@
     "X"
    ],
    "reparto": [
-    64,
-    36
+    65,
+    35
    ],
-   "reparto_texto": "1 64 / X 36",
+   "reparto_texto": "1 65 / X 35",
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.7 %) está a 6.1 puntos del 2 (30.7 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.4 %) está a 6.1 puntos del 2 (30.6 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "2-1",
@@ -58559,9 +58560,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       43.2,
-       25.1,
-       31.8
+       43.8,
+       24.7,
+       31.5
       ]
      },
      {
@@ -58584,8 +58585,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.53,
-     "visitante": 1.27,
+     "local": 1.57,
+     "visitante": 1.29,
      "media": 1.51,
      "sin_bajas": [
       1.58,
@@ -60622,9 +60623,9 @@
    "del_boleto": true,
    "toto": true,
    "pct": [
-    45.2,
-    29.2,
-    25.6
+    45.6,
+    28.6,
+    25.9
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -60643,7 +60644,7 @@
    "motivo": "",
    "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
-   "dudoso": false,
+   "dudoso": true,
    "marcador": "",
    "marca": "",
    "detalle": {
@@ -60733,9 +60734,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       44.5,
-       31.4,
-       24.1
+       45.2,
+       30.3,
+       24.5
       ]
      },
      {
@@ -60758,8 +60759,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.12,
-     "visitante": 0.74,
+     "local": 1.18,
+     "visitante": 0.79,
      "media": 1.41,
      "sin_bajas": [
       1.21,
@@ -62469,9 +62470,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    68.5,
-    17.2,
-    14.3
+    69.1,
+    16.7,
+    14.2
    ],
    "favorito": "1",
    "tipo": "fijo",
@@ -62572,9 +62573,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       76.4,
-       15.3,
-       8.3
+       77.4,
+       14.6,
+       8.1
       ]
      },
      {
@@ -62597,8 +62598,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.45,
-     "visitante": 0.68,
+     "local": 2.56,
+     "visitante": 0.71,
      "media": 1.41,
      "sin_bajas": [
       2.61,
@@ -63408,9 +63409,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    44.2,
-    25.9,
-    29.8
+    44.6,
+    25.4,
+    30.0
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -63420,14 +63421,14 @@
     "X"
    ],
    "reparto": [
-    63,
-    37
+    64,
+    36
    ],
-   "reparto_texto": "1 63 / X 37",
+   "reparto_texto": "1 64 / X 36",
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.9 %) está a 3.9 puntos del 2 (29.8 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.4 %) está a 4.6 puntos del 2 (30.0 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -63522,9 +63523,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       43.9,
-       25.7,
-       30.4
+       44.5,
+       24.8,
+       30.7
       ]
      },
      {
@@ -63547,8 +63548,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.48,
-     "visitante": 1.19,
+     "local": 1.57,
+     "visitante": 1.26,
      "media": 1.41,
      "sin_bajas": [
       1.6,
@@ -64574,9 +64575,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    39.9,
-    28.4,
-    31.6
+    40.4,
+    28.1,
+    31.5
    ],
    "favorito": "1",
    "tipo": "triple",
@@ -64673,9 +64674,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       38.9,
-       29.4,
-       31.7
+       39.6,
+       28.9,
+       31.5
       ]
      },
      {
@@ -64698,8 +64699,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.15,
-     "visitante": 1.01,
+     "local": 1.19,
+     "visitante": 1.03,
      "media": 1.41,
      "sin_bajas": [
       1.21,
@@ -65506,8 +65507,8 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    68.9,
-    17.6,
+    69.1,
+    17.4,
     13.5
    ],
    "favorito": "1",
@@ -65603,9 +65604,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       73.4,
-       16.6,
-       10.0
+       73.7,
+       16.2,
+       10.1
       ]
      },
      {
@@ -65628,8 +65629,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.36,
-     "visitante": 0.75,
+     "local": 2.42,
+     "visitante": 0.78,
      "media": 1.41,
      "sin_bajas": [
       2.45,
@@ -67230,195 +67231,6 @@
   },
   {
    "n": null,
-   "liga": "SP1",
-   "liga_nombre": "LaLiga",
-   "jornada": 21,
-   "local": "Ath Bilbao",
-   "visitante": "Betis",
-   "fecha": "lun 21/12 21:00",
-   "fecha_iso": "2026-12-21T20:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    44.5,
-    24.1,
-    31.4
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
-   "signos": [
-    "1",
-    "X"
-   ],
-   "reparto": [
-    65,
-    35
-   ],
-   "reparto_texto": "1 65 / X 35",
-   "forzada": false,
-   "regla": "x_dobles",
-   "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.1 %) está a 7.3 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.",
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Ath Bilbao",
-     "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
-     "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
-     "goles": "25:16 (25 a favor, 16 en contra)",
-     "puntos": "23 pts (1.53 por partido)",
-     "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
-     "racha": [
-      "E 1-1 🏠 Real Madrid",
-      "V 4-3 ✈ Malaga",
-      "D 0-1 🏠 Espanol",
-      "E 1-1 ✈ Osasuna",
-      "V 2-1 🏠 Sociedad"
-     ],
-     "forma": "8 pts, 8:7 · 1.60 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Betis",
-     "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
-     "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
-     "goles": "27:22 (27 a favor, 22 en contra)",
-     "puntos": "30 pts (2.00 por partido)",
-     "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
-     "racha": [
-      "V 6-5 ✈ Ath Madrid",
-      "D 0-1 🏠 Vallecano",
-      "E 1-1 ✈ Sevilla",
-      "V 2-0 ✈ Elche",
-      "V 2-1 🏠 Malaga"
-     ],
-     "forma": "10 pts, 11:8 · 2.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       31.8,
-       32.9,
-       35.3
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       49.3,
-       23.4,
-       27.3
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       39.2,
-       22.5,
-       38.2
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       40.8,
-       23.8,
-       35.4
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.76,
-     "visitante": 1.26,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      42.7,
-      25.5,
-      31.8
-     ],
-     "partidos": 154
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.76276,
-     1.257259
-    ],
-    "fuentes": {
-     "A": [
-      0.318156,
-      0.32886,
-      0.352984
-     ],
-     "D": [
-      0.392437,
-      0.225282,
-      0.382281
-     ],
-     "E": [
-      0.407825,
-      0.238034,
-      0.354141
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 15,
-     "visitante": 15
-    },
-    "igualdad": {
-     "local": [
-      15,
-      6,
-      5
-     ],
-     "visitante": [
-      15,
-      9,
-      3
-     ]
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    },
-    "mercado": null
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
    "liga": "E0",
    "liga_nombre": "Premier League",
    "jornada": 16,
@@ -67429,9 +67241,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    44.3,
-    23.4,
-    32.3
+    44.7,
+    23.1,
+    32.2
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -67534,9 +67346,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       45.2,
-       21.2,
-       33.6
+       45.9,
+       20.6,
+       33.5
       ]
      },
      {
@@ -67559,8 +67371,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.03,
-     "visitante": 1.74,
+     "local": 2.13,
+     "visitante": 1.81,
      "media": 1.41,
      "sin_bajas": [
       2.18,
@@ -68171,6 +67983,195 @@
   },
   {
    "n": null,
+   "liga": "SP1",
+   "liga_nombre": "LaLiga",
+   "jornada": 21,
+   "local": "Ath Bilbao",
+   "visitante": "Betis",
+   "fecha": "lun 21/12 21:00",
+   "fecha_iso": "2026-12-21T20:00+00:00",
+   "del_boleto": false,
+   "toto": false,
+   "pct": [
+    44.5,
+    24.1,
+    31.4
+   ],
+   "favorito": "1",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 1X",
+   "signos": [
+    "1",
+    "X"
+   ],
+   "reparto": [
+    65,
+    35
+   ],
+   "reparto_texto": "1 65 / X 35",
+   "forzada": false,
+   "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.1 %) está a 7.3 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.",
+   "signos_a_mano": false,
+   "dudoso": false,
+   "marcador": "",
+   "marca": "",
+   "detalle": {
+    "local": {
+     "nombre": "Ath Bilbao",
+     "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
+     "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
+     "goles": "25:16 (25 a favor, 16 en contra)",
+     "puntos": "23 pts (1.53 por partido)",
+     "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
+     "racha": [
+      "E 1-1 🏠 Real Madrid",
+      "V 4-3 ✈ Malaga",
+      "D 0-1 🏠 Espanol",
+      "E 1-1 ✈ Osasuna",
+      "V 2-1 🏠 Sociedad"
+     ],
+     "forma": "8 pts, 8:7 · 1.60 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "visitante": {
+     "nombre": "Betis",
+     "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
+     "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
+     "goles": "27:22 (27 a favor, 22 en contra)",
+     "puntos": "30 pts (2.00 por partido)",
+     "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
+     "racha": [
+      "V 6-5 ✈ Ath Madrid",
+      "D 0-1 🏠 Vallecano",
+      "E 1-1 ✈ Sevilla",
+      "V 2-0 ✈ Elche",
+      "V 2-1 🏠 Malaga"
+     ],
+     "forma": "10 pts, 11:8 · 2.00 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "fuentes": [
+     {
+      "nombre": "A",
+      "peso": 10,
+      "pct": [
+       31.8,
+       32.9,
+       35.3
+      ]
+     },
+     {
+      "nombre": "C",
+      "peso": 60,
+      "pct": [
+       49.3,
+       23.4,
+       27.3
+      ]
+     },
+     {
+      "nombre": "D",
+      "peso": 30,
+      "pct": [
+       39.2,
+       22.5,
+       38.2
+      ]
+     },
+     {
+      "nombre": "E",
+      "peso": 0,
+      "pct": [
+       40.8,
+       23.8,
+       35.4
+      ]
+     }
+    ],
+    "goles_esperados": {
+     "local": 1.76,
+     "visitante": 1.26,
+     "media": 1.45,
+     "sin_bajas": null
+    },
+    "sin_bajas": null,
+    "recalibracion": null,
+    "base": {
+     "pct": [
+      42.7,
+      25.5,
+      31.8
+     ],
+     "partidos": 154
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.76276,
+     1.257259
+    ],
+    "fuentes": {
+     "A": [
+      0.318156,
+      0.32886,
+      0.352984
+     ],
+     "D": [
+      0.392437,
+      0.225282,
+      0.382281
+     ],
+     "E": [
+      0.407825,
+      0.238034,
+      0.354141
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
+    },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      6,
+      5
+     ],
+     "visitante": [
+      15,
+      9,
+      3
+     ]
+    },
+    "bajas": {
+     "local": [],
+     "visitante": []
+    },
+    "mercado": null
+   },
+   "sugerencias_x": [],
+   "lesionados": {
+    "local": [],
+    "visitante": []
+   },
+   "avisos_mercado": []
+  },
+  {
+   "n": null,
    "liga": "BL1",
    "liga_nombre": "1. Bundesliga",
    "jornada": 15,
@@ -68181,9 +68182,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    59.4,
-    18.9,
-    21.6
+    60.3,
+    18.4,
+    21.3
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -68193,14 +68194,14 @@
     "X"
    ],
    "reparto": [
-    76,
-    24
+    77,
+    23
    ],
-   "reparto_texto": "1 76 / X 24",
+   "reparto_texto": "1 77 / X 23",
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.9 %) está a 2.7 puntos del 2 (21.6 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.4 %) está a 2.9 puntos del 2 (21.3 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -68307,9 +68308,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       62.6,
-       19.7,
-       17.7
+       64.1,
+       18.8,
+       17.1
       ]
      },
      {
@@ -68332,8 +68333,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.2,
-     "visitante": 1.09,
+     "local": 2.32,
+     "visitante": 1.12,
      "media": 1.51,
      "sin_bajas": [
       2.37,
@@ -68955,8 +68956,8 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    53.5,
-    22.4,
+    53.9,
+    22.0,
     24.0
    ],
    "favorito": "1",
@@ -68967,14 +68968,14 @@
     "X"
    ],
    "reparto": [
-    70,
-    30
+    71,
+    29
    ],
-   "reparto_texto": "1 70 / X 30",
+   "reparto_texto": "1 71 / X 29",
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.4 %) está a 1.6 puntos del 2 (24.0 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.0 %) está a 2.0 puntos del 2 (24.0 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -69081,8 +69082,8 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       54.5,
-       23.5,
+       55.2,
+       22.8,
        22.0
       ]
      },
@@ -69106,8 +69107,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.76,
-     "visitante": 1.03,
+     "local": 1.83,
+     "visitante": 1.07,
      "media": 1.51,
      "sin_bajas": [
       1.87,
@@ -69722,9 +69723,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    48.1,
-    20.6,
-    31.2
+    49.2,
+    20.4,
+    30.4
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -69734,10 +69735,10 @@
     "2"
    ],
    "reparto": [
-    61,
-    39
+    62,
+    38
    ],
-   "reparto_texto": "1 61 / 2 39",
+   "reparto_texto": "1 62 / 2 38",
    "forzada": false,
    "regla": "",
    "motivo": "",
@@ -69842,9 +69843,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       49.0,
-       20.1,
-       30.9
+       50.7,
+       19.6,
+       29.6
       ]
      },
      {
@@ -69867,8 +69868,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.27,
-     "visitante": 1.79,
+     "local": 2.36,
+     "visitante": 1.8,
      "media": 1.51,
      "sin_bajas": [
       2.39,
@@ -70402,9 +70403,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    32.4,
-    19.7,
-    47.9
+    33.0,
+    19.6,
+    47.4
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -70414,10 +70415,10 @@
     "1"
    ],
    "reparto": [
-    60,
-    40
+    59,
+    41
    ],
-   "reparto_texto": "2 60 / 1 40",
+   "reparto_texto": "2 59 / 1 41",
    "forzada": false,
    "regla": "",
    "motivo": "",
@@ -70518,9 +70519,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       26.8,
-       20.1,
-       53.1
+       27.8,
+       20.0,
+       52.2
       ]
      },
      {
@@ -70543,8 +70544,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.59,
-     "visitante": 2.27,
+     "local": 1.65,
+     "visitante": 2.29,
      "media": 1.51,
      "sin_bajas": [
       1.68,
@@ -70961,9 +70962,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    33.7,
-    22.7,
-    43.6
+    34.4,
+    22.4,
+    43.2
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -71084,9 +71085,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       30.5,
-       24.4,
-       45.1
+       31.6,
+       24.1,
+       44.4
       ]
      },
      {
@@ -71109,8 +71110,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.28,
-     "visitante": 1.61,
+     "local": 1.35,
+     "visitante": 1.64,
      "media": 1.51,
      "sin_bajas": [
       1.38,
@@ -71667,9 +71668,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    41.0,
-    20.5,
-    38.5
+    41.4,
+    20.4,
+    38.2
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -71784,9 +71785,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       37.9,
-       20.2,
-       41.9
+       38.6,
+       20.0,
+       41.3
       ]
      },
      {
@@ -71809,8 +71810,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.03,
-     "visitante": 2.14,
+     "local": 2.08,
+     "visitante": 2.16,
      "media": 1.51,
      "sin_bajas": [
       2.11,
@@ -72272,9 +72273,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    19.4,
-    17.0,
-    63.7
+    19.0,
+    16.5,
+    64.5
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -72284,14 +72285,14 @@
     "X"
    ],
    "reparto": [
-    79,
-    21
+    80,
+    20
    ],
-   "reparto_texto": "2 79 / X 21",
+   "reparto_texto": "2 80 / X 20",
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.0 %) está a 2.4 puntos del 1 (19.4 %), menos de 8: se cambia el 1 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.5 %) está a 2.4 puntos del 1 (19.0 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -72395,9 +72396,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       12.9,
-       15.6,
-       71.4
+       12.2,
+       14.9,
+       72.9
       ]
      },
      {
@@ -72420,8 +72421,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.11,
-     "visitante": 2.73,
+     "local": 1.13,
+     "visitante": 2.85,
      "media": 1.51,
      "sin_bajas": [
       1.13,
@@ -72999,9 +73000,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    68.1,
-    16.5,
-    15.4
+    68.6,
+    16.2,
+    15.2
    ],
    "favorito": "1",
    "tipo": "fijo",
@@ -73123,9 +73124,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       75.9,
-       14.0,
-       10.1
+       76.8,
+       13.4,
+       9.7
       ]
      },
      {
@@ -73148,8 +73149,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.86,
-     "visitante": 0.98,
+     "local": 2.96,
+     "visitante": 1.01,
      "media": 1.51,
      "sin_bajas": [
       3.0,
@@ -73771,9 +73772,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    24.8,
+    25.2,
     18.0,
-    57.2
+    56.8
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -73790,7 +73791,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.0 %) está a 6.9 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.0 %) está a 7.2 puntos del 1 (25.2 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -73890,9 +73891,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       15.9,
+       16.5,
        17.5,
-       66.6
+       66.0
       ]
      },
      {
@@ -73915,8 +73916,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.16,
-     "visitante": 2.51,
+     "local": 1.21,
+     "visitante": 2.53,
      "media": 1.51,
      "sin_bajas": [
       1.23,

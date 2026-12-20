@@ -163,6 +163,12 @@ function tipoPropuesto(t, umbrales, jornada) {
 // está a menos de regla_x_dobles_distx_max puntos del más débil de 1 y 2, se cambia el débil
 // por la X (12 -> 1X o X2). Desde la jornada regla_x_dobles_desde_jornada; sin jornada, siempre.
 // Medida en 9 ligas y dos temporadas: +52 aciertos netos sin añadir ninguna casilla.
+// El umbral N de la regla (config.json "umbral_regla_x" del PC; antes regla_x_dobles_distx_max).
+function umbralReglaX(umbrales) {
+  const n = umbrales.umbral_regla_x;
+  return n === undefined || n === null ? umbrales.regla_x_dobles_distx_max : n;
+}
+
 function reglaXDobles(signos, t, umbrales, jornada) {
   if (!umbrales || !umbrales.regla_x_dobles_activa) return signos;
   if (signos.length !== 2 || signos.indexOf('1') === -1 || signos.indexOf('2') === -1) return signos;
@@ -173,7 +179,7 @@ function reglaXDobles(signos, t, umbrales, jornada) {
   }
   const p1 = t[0] * 100, pX = t[1] * 100, p2 = t[2] * 100;
   const debil = p1 <= p2 ? '1' : '2';
-  if (Math.abs(pX - Math.min(p1, p2)) >= umbrales.regla_x_dobles_distx_max) return signos;
+  if (Math.abs(pX - Math.min(p1, p2)) >= umbralReglaX(umbrales)) return signos;
   const quedan = signos.filter(s => s !== debil).concat(['X']);
   return orden(t).filter(s => quedan.indexOf(s) !== -1);
 }
@@ -255,7 +261,7 @@ function porQue(t, propuesta, umbrales, igualdad, mercado, forzada) {
     const valor = p1 <= p2 ? p1 : p2;
     textos.push(`<b>Regla de la X (20-12-2026)</b>: era 12, y la X (${fijo(pX, 1)} %) está a `
       + `${fijo(Math.abs(pX - valor), 1)} puntos del ${debil} (${fijo(valor, 1)} %), menos de `
-      + `${u.regla_x_dobles_distx_max}: se cambia el ${debil} por la X.`);
+      + `${umbralReglaX(u)}: se cambia el ${debil} por la X.`);
   }
   if (reglas.indexOf('triples_igualados') !== -1) {
     const l = ppgDe(igualdad && igualdad.local), v = ppgDe(igualdad && igualdad.visitante);
