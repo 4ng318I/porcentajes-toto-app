@@ -1,6 +1,6 @@
 {
  "version": 6,
- "generado": "2026-12-20T11:37:37+00:00",
+ "generado": "2026-12-20T11:57:02+00:00",
  "actualizado": "2026-12-20T11:37:24+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-19_2026-12-20",
@@ -44,6 +44,7 @@
      ],
      "reparto_texto": "1 58 / 2 42",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-0",
@@ -348,6 +349,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        7,
+        1
+       ],
+       "visitante": [
+        13,
+        9,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": [
@@ -630,6 +643,7 @@
      ],
      "reparto_texto": "1 77 / X 23",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "4-1",
@@ -947,6 +961,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        9,
+        1
+       ],
+       "visitante": [
+        13,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [
         {
@@ -1166,6 +1192,7 @@
      ],
      "reparto_texto": "1 73 / X 27",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "3-2",
@@ -1494,6 +1521,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        5,
+        3
+       ],
+       "visitante": [
+        13,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -1636,6 +1675,7 @@
      ],
      "reparto_texto": "1 55 / 2 45",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-2",
@@ -1940,6 +1980,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        5,
+        1
+       ],
+       "visitante": [
+        13,
+        4,
+        4
+       ]
+      },
       "bajas": {
        "local": [
         {
@@ -2170,6 +2222,7 @@
      ],
      "reparto_texto": "1 78 / X 22",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "1-1",
@@ -2480,6 +2533,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        6,
+        1
+       ],
+       "visitante": [
+        13,
+        5,
+        1
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": [
@@ -2639,6 +2704,7 @@
      ],
      "reparto_texto": "1 76 / X 24",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -2955,6 +3021,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        8,
+        3
+       ],
+       "visitante": [
+        13,
+        5,
+        2
+       ]
+      },
       "bajas": {
        "local": [
         {
@@ -3160,6 +3238,7 @@
      ],
      "reparto_texto": "2 56 / 1 44",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -3478,6 +3557,18 @@
       "partidos": {
        "local": 13,
        "visitante": 13
+      },
+      "igualdad": {
+       "local": [
+        13,
+        1,
+        4
+       ],
+       "visitante": [
+        13,
+        5,
+        1
+       ]
       },
       "bajas": {
        "local": [
@@ -3914,6 +4005,7 @@
      ],
      "reparto_texto": "1 63 / X 37",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -4200,6 +4292,18 @@
       "partidos": {
        "local": 13,
        "visitante": 13
+      },
+      "igualdad": {
+       "local": [
+        13,
+        2,
+        4
+       ],
+       "visitante": [
+        13,
+        1,
+        3
+       ]
       },
       "bajas": {
        "local": [
@@ -4532,20 +4636,19 @@
       40.2
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      40,
-      35,
-      25
+      53,
+      47
      ],
-     "reparto_texto": "2 40 / 1 35 / X 25",
+     "reparto_texto": "2 53 / 1 47",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-3",
@@ -4874,6 +4977,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        7,
+        2
+       ],
+       "visitante": [
+        15,
+        9,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -4914,6 +5029,7 @@
      ],
      "reparto_texto": "1 60 / 2 40",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -5249,6 +5365,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        4
+       ],
+       "visitante": [
+        15,
+        5,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -5277,20 +5405,19 @@
       36.2
      ],
      "favorito": "1",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 12X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "2",
-      "X"
+      "2"
      ],
      "reparto": [
-      37,
-      36,
-      27
+      50,
+      50
      ],
-     "reparto_texto": "1 37 / 2 36 / X 27",
+     "reparto_texto": "1 50 / 2 50",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -5598,6 +5725,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        4
+       ],
+       "visitante": [
+        15,
+        7,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -5638,6 +5777,7 @@
      ],
      "reparto_texto": "1 63 / X 37",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -5910,6 +6050,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        4,
+        4
+       ],
+       "visitante": [
+        15,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -5950,6 +6102,7 @@
      ],
      "reparto_texto": "1 58 / X 42",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -6118,6 +6271,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        7,
+        5
+       ],
+       "visitante": [
+        15,
+        5,
+        5
+       ]
       },
       "bajas": {
        "local": [
@@ -6807,6 +6972,7 @@
      ],
      "reparto_texto": "1 74 / X 26",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "2-2",
@@ -7135,6 +7301,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        7,
+        4
+       ],
+       "visitante": [
+        15,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -7177,6 +7355,7 @@
      ],
      "reparto_texto": "1 38 / 2 37 / X 25",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -7456,6 +7635,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        5
+       ],
+       "visitante": [
+        15,
+        4,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -7494,6 +7685,7 @@
      ],
      "reparto_texto": "100 %",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -7850,6 +8042,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        13,
+        2
+       ],
+       "visitante": [
+        17,
+        7,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -7890,6 +8094,7 @@
      ],
      "reparto_texto": "1 75 / X 25",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "2-0",
@@ -8213,6 +8418,18 @@
       "partidos": {
        "local": 13,
        "visitante": 13
+      },
+      "igualdad": {
+       "local": [
+        13,
+        7,
+        5
+       ],
+       "visitante": [
+        13,
+        5,
+        4
+       ]
       },
       "bajas": {
        "local": [
@@ -8612,6 +8829,7 @@
      ],
      "reparto_texto": "1 72 / X 28",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "1-1",
@@ -8933,6 +9151,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        7,
+        5
+       ],
+       "visitante": [
+        15,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -8973,6 +9203,7 @@
      ],
      "reparto_texto": "2 71 / X 29",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-4",
@@ -9315,6 +9546,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        4,
+        7
+       ],
+       "visitante": [
+        15,
+        12,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -9343,20 +9586,19 @@
       40.9
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      41,
-      35,
-      24
+      54,
+      46
      ],
-     "reparto_texto": "2 41 / 1 35 / X 24",
+     "reparto_texto": "2 54 / 1 46",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "3-4",
@@ -9685,6 +9927,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        3
+       ],
+       "visitante": [
+        15,
+        5,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -9725,6 +9979,7 @@
      ],
      "reparto_texto": "1 75 / X 25",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -9857,6 +10112,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        10,
+        4
+       ],
+       "visitante": [
+        21,
+        3,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -9897,6 +10164,7 @@
      ],
      "reparto_texto": "1 68 / X 32",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -10054,6 +10322,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        7
+       ],
+       "visitante": [
+        15,
+        6,
+        4
+       ]
       },
       "bajas": {
        "local": [
@@ -10490,6 +10770,7 @@
      ],
      "reparto_texto": "1 65 / X 35",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -10622,6 +10903,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        6,
+        5
+       ],
+       "visitante": [
+        21,
+        6,
+        6
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -10662,6 +10955,7 @@
      ],
      "reparto_texto": "1 64 / X 36",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -10794,6 +11088,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        10,
+        6
+       ],
+       "visitante": [
+        21,
+        8,
+        7
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -10822,20 +11128,19 @@
       41.5
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      41,
-      35,
-      24
+      54,
+      46
      ],
-     "reparto_texto": "2 41 / 1 35 / X 24",
+     "reparto_texto": "2 54 / 1 46",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -10968,6 +11273,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        4,
+        5
+       ],
+       "visitante": [
+        21,
+        9,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -10996,20 +11313,19 @@
       41.0
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      41,
-      36,
-      23
+      54,
+      46
      ],
-     "reparto_texto": "2 41 / 1 36 / X 23",
+     "reparto_texto": "2 54 / 1 46",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -11142,6 +11458,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        5,
+        4
+       ],
+       "visitante": [
+        21,
+        6,
+        7
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -11182,6 +11510,7 @@
      ],
      "reparto_texto": "1 75 / X 25",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -11314,6 +11643,18 @@
        "local": 16,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        16,
+        7,
+        5
+       ],
+       "visitante": [
+        15,
+        6,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -11354,6 +11695,7 @@
      ],
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "1-3",
@@ -11647,6 +11989,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        4,
+        6
+       ],
+       "visitante": [
+        17,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -11687,6 +12041,7 @@
      ],
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "3-3",
@@ -12036,6 +12391,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        12,
+        2
+       ],
+       "visitante": [
+        17,
+        10,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -12076,6 +12443,7 @@
      ],
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "0-1",
@@ -12411,6 +12779,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        7,
+        5
+       ],
+       "visitante": [
+        17,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -12451,6 +12831,7 @@
      ],
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-3",
@@ -12737,6 +13118,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        5,
+        2
+       ],
+       "visitante": [
+        17,
+        4,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -12765,20 +13158,19 @@
       35.1
      ],
      "favorito": "1",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 12X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "2",
-      "X"
+      "2"
      ],
      "reparto": [
-      41,
-      35,
-      24
+      54,
+      46
      ],
-     "reparto_texto": "1 41 / 2 35 / X 24",
+     "reparto_texto": "1 54 / 2 46",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -13107,6 +13499,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        8,
+        1
+       ],
+       "visitante": [
+        17,
+        7,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -13147,6 +13551,7 @@
      ],
      "reparto_texto": "1 67 / X 33",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -13279,6 +13684,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        3
+       ],
+       "visitante": [
+        15,
+        3,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -13319,6 +13736,7 @@
      ],
      "reparto_texto": "1 73 / X 27",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -13476,6 +13894,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        4
+       ],
+       "visitante": [
+        15,
+        5,
+        0
+       ]
       },
       "bajas": {
        "local": [
@@ -13912,6 +14342,7 @@
      ],
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -14044,6 +14475,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        10,
+        6
+       ],
+       "visitante": [
+        21,
+        8,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -14084,6 +14527,7 @@
      ],
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -14216,6 +14660,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        12,
+        6
+       ],
+       "visitante": [
+        21,
+        8,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -14256,6 +14712,7 @@
      ],
      "reparto_texto": "1 63 / X 37",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -14415,6 +14872,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        6
+       ],
+       "visitante": [
+        15,
+        2,
+        7
+       ]
       },
       "bajas": {
        "local": [
@@ -14897,6 +15366,7 @@
      ],
      "reparto_texto": "2 66 / X 34",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -15029,6 +15499,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        2,
+        10
+       ],
+       "visitante": [
+        21,
+        13,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -15069,6 +15551,7 @@
      ],
      "reparto_texto": "1 64 / X 36",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -15234,6 +15717,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        8,
+        4
+       ],
+       "visitante": [
+        15,
+        6,
+        6
+       ]
       },
       "bajas": {
        "local": [
@@ -15842,20 +16337,19 @@
       32.3
      ],
      "favorito": "1",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 12X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "2",
-      "X"
+      "2"
      ],
      "reparto": [
-      42,
-      32,
-      26
+      56,
+      44
      ],
-     "reparto_texto": "1 42 / 2 32 / X 26",
+     "reparto_texto": "1 56 / 2 44",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -15988,6 +16482,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        4,
+        6
+       ],
+       "visitante": [
+        21,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -16030,6 +16536,7 @@
      ],
      "reparto_texto": "1 39 / 2 32 / X 29",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -16162,6 +16669,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        7,
+        8
+       ],
+       "visitante": [
+        21,
+        8,
+        8
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -16190,20 +16709,19 @@
       39.2
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      39,
-      38,
-      23
+      51,
+      49
      ],
-     "reparto_texto": "2 39 / 1 38 / X 23",
+     "reparto_texto": "2 51 / 1 49",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -16336,6 +16854,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        8,
+        5
+       ],
+       "visitante": [
+        21,
+        12,
+        6
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -16378,6 +16908,7 @@
      ],
      "reparto_texto": "2 37 / 1 34 / X 29",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -16510,6 +17041,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        4,
+        4
+       ],
+       "visitante": [
+        15,
+        4,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -16550,6 +17093,7 @@
      ],
      "reparto_texto": "2 70 / X 30",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -16682,6 +17226,18 @@
        "local": 15,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        2
+       ],
+       "visitante": [
+        16,
+        8,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -16722,6 +17278,7 @@
      ],
      "reparto_texto": "1 57 / 2 43",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "0-2",
@@ -17050,6 +17607,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        5,
+        4
+       ],
+       "visitante": [
+        17,
+        7,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -17090,6 +17659,7 @@
      ],
      "reparto_texto": "1 66 / X 34",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -17222,6 +17792,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        10,
+        4
+       ],
+       "visitante": [
+        15,
+        10,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -17264,6 +17846,7 @@
      ],
      "reparto_texto": "2 40 / 1 34 / X 26",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -17396,6 +17979,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        4
+       ],
+       "visitante": [
+        15,
+        6,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -17436,6 +18031,7 @@
      ],
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -17568,6 +18164,18 @@
        "local": 16,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        16,
+        6,
+        6
+       ],
+       "visitante": [
+        15,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -17608,6 +18216,7 @@
      ],
      "reparto_texto": "1 75 / X 25",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -17740,6 +18349,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        10,
+        3
+       ],
+       "visitante": [
+        15,
+        7,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -17778,6 +18399,7 @@
      ],
      "reparto_texto": "100 %",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -17910,6 +18532,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        15,
+        0
+       ],
+       "visitante": [
+        16,
+        7,
+        1
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -17950,6 +18584,7 @@
      ],
      "reparto_texto": "2 77 / X 23",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -18082,6 +18717,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        5,
+        3
+       ],
+       "visitante": [
+        16,
+        10,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -18122,6 +18769,7 @@
      ],
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -18254,6 +18902,18 @@
        "local": 16,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        16,
+        5,
+        5
+       ],
+       "visitante": [
+        15,
+        2,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -18294,6 +18954,7 @@
      ],
      "reparto_texto": "2 56 / 1 44",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -18426,6 +19087,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        3
+       ],
+       "visitante": [
+        15,
+        6,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -18466,6 +19139,7 @@
      ],
      "reparto_texto": "1 52 / 2 48",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -18801,6 +19475,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        6,
+        4
+       ],
+       "visitante": [
+        17,
+        8,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -18841,6 +19527,7 @@
      ],
      "reparto_texto": "1 72 / X 28",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -18973,6 +19660,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        3
+       ],
+       "visitante": [
+        15,
+        0,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -19013,6 +19712,7 @@
      ],
      "reparto_texto": "2 54 / 1 46",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -19145,6 +19845,18 @@
        "local": 16,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        16,
+        7,
+        5
+       ],
+       "visitante": [
+        15,
+        9,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -19185,6 +19897,7 @@
      ],
      "reparto_texto": "1 52 / 2 48",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -19317,6 +20030,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        5,
+        4
+       ],
+       "visitante": [
+        16,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -19355,6 +20080,7 @@
      ],
      "reparto_texto": "100 %",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -19517,6 +20243,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        8,
+        3
+       ],
+       "visitante": [
+        15,
+        3,
+        3
+       ]
       },
       "bajas": {
        "local": [
@@ -20068,6 +20806,7 @@
      ],
      "reparto_texto": "1 67 / X 33",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -20200,6 +20939,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        4,
+        4
+       ],
+       "visitante": [
+        15,
+        5,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -20240,6 +20991,7 @@
      ],
      "reparto_texto": "1 61 / X 39",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -20408,6 +21160,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        4
+       ],
+       "visitante": [
+        15,
+        3,
+        2
+       ]
       },
       "bajas": {
        "local": [
@@ -21097,6 +21861,7 @@
      ],
      "reparto_texto": "2 54 / 1 46",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -21229,6 +21994,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        2
+       ],
+       "visitante": [
+        15,
+        5,
+        1
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -21271,6 +22048,7 @@
      ],
      "reparto_texto": "1 38 / 2 32 / X 30",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -21426,6 +22204,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        6
+       ],
+       "visitante": [
+        15,
+        4,
+        6
+       ]
       },
       "bajas": {
        "local": [
@@ -21816,6 +22606,7 @@
      ],
      "reparto_texto": "2 70 / X 30",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -21948,6 +22739,18 @@
        "local": 15,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        15,
+        2,
+        7
+       ],
+       "visitante": [
+        16,
+        11,
+        1
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -21988,6 +22791,7 @@
      ],
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -22288,6 +23092,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        4,
+        5
+       ],
+       "visitante": [
+        17,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -22328,6 +23144,7 @@
      ],
      "reparto_texto": "2 78 / X 22",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -22460,6 +23277,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        5,
+        5
+       ],
+       "visitante": [
+        16,
+        10,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -22498,6 +23327,7 @@
      ],
      "reparto_texto": "100 %",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -22656,6 +23486,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        10,
+        4
+       ],
+       "visitante": [
+        15,
+        2,
+        5
+       ]
       },
       "bajas": {
        "local": [
@@ -23115,6 +23957,7 @@
      ],
      "reparto_texto": "1 68 / X 32",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -23247,6 +24090,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        2
+       ],
+       "visitante": [
+        15,
+        2,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -23287,6 +24142,7 @@
      ],
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -23419,6 +24275,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        5,
+        6
+       ],
+       "visitante": [
+        16,
+        2,
+        6
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -23461,6 +24329,7 @@
      ],
      "reparto_texto": "2 39 / 1 34 / X 27",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -23593,6 +24462,18 @@
        "local": 15,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        4
+       ],
+       "visitante": [
+        16,
+        2,
+        7
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -23633,6 +24514,7 @@
      ],
      "reparto_texto": "2 65 / X 35",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -23947,6 +24829,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        5,
+        5
+       ],
+       "visitante": [
+        17,
+        12,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -23985,6 +24879,7 @@
      ],
      "reparto_texto": "100 %",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -24117,6 +25012,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        12,
+        2
+       ],
+       "visitante": [
+        16,
+        4,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -24157,6 +25064,7 @@
      ],
      "reparto_texto": "1 56 / 2 44",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -24289,6 +25197,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        4
+       ],
+       "visitante": [
+        15,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -24329,6 +25249,7 @@
      ],
      "reparto_texto": "2 74 / X 26",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -24461,6 +25382,203 @@
        "local": 15,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        15,
+        4,
+        6
+       ],
+       "visitante": [
+        16,
+        12,
+        1
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      }
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": []
+     }
+    },
+    {
+     "n": null,
+     "liga": "SP1",
+     "liga_nombre": "LaLiga",
+     "jornada": 21,
+     "local": "Ath Bilbao",
+     "visitante": "Betis",
+     "fecha": "lun 21/12 21:00",
+     "fecha_iso": "2026-12-21T20:00+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      44.5,
+      24.1,
+      31.4
+     ],
+     "favorito": "1",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 1X",
+     "signos": [
+      "1",
+      "X"
+     ],
+     "reparto": [
+      65,
+      35
+     ],
+     "reparto_texto": "1 65 / X 35",
+     "forzada": false,
+     "regla": "x_dobles",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Ath Bilbao",
+       "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
+       "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
+       "goles": "25:16 (25 a favor, 16 en contra)",
+       "puntos": "23 pts (1.53 por partido)",
+       "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
+       "racha": [
+        "E 1-1 🏠 Real Madrid",
+        "V 4-3 ✈ Malaga",
+        "D 0-1 🏠 Espanol",
+        "E 1-1 ✈ Osasuna",
+        "V 2-1 🏠 Sociedad"
+       ],
+       "forma": "8 pts, 8:7 · 1.60 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Betis",
+       "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
+       "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
+       "goles": "27:22 (27 a favor, 22 en contra)",
+       "puntos": "30 pts (2.00 por partido)",
+       "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
+       "racha": [
+        "V 6-5 ✈ Ath Madrid",
+        "D 0-1 🏠 Vallecano",
+        "E 1-1 ✈ Sevilla",
+        "V 2-0 ✈ Elche",
+        "V 2-1 🏠 Malaga"
+       ],
+       "forma": "10 pts, 11:8 · 2.00 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         31.8,
+         32.9,
+         35.3
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         49.3,
+         23.4,
+         27.3
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         39.2,
+         22.5,
+         38.2
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         40.8,
+         23.8,
+         35.4
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 1.76,
+       "visitante": 1.26,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        42.7,
+        25.5,
+        31.8
+       ],
+       "partidos": 154
+      }
+     },
+     "recalculo": {
+      "lam": [
+       1.76276,
+       1.257259
+      ],
+      "fuentes": {
+       "A": [
+        0.318156,
+        0.32886,
+        0.352984
+       ],
+       "D": [
+        0.392437,
+        0.225282,
+        0.382281
+       ],
+       "E": [
+        0.407825,
+        0.238034,
+        0.354141
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 15,
+       "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        5
+       ],
+       "visitante": [
+        15,
+        9,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -24501,6 +25619,7 @@
      ],
      "reparto_texto": "1 64 / X 36",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -24663,6 +25782,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        7,
+        2
+       ],
+       "visitante": [
+        15,
+        5,
+        7
+       ]
       },
       "bajas": {
        "local": [
@@ -25184,178 +26315,6 @@
        }
       ]
      }
-    },
-    {
-     "n": null,
-     "liga": "SP1",
-     "liga_nombre": "LaLiga",
-     "jornada": 21,
-     "local": "Ath Bilbao",
-     "visitante": "Betis",
-     "fecha": "lun 21/12 21:00",
-     "fecha_iso": "2026-12-21T20:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      44.5,
-      24.1,
-      31.4
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      65,
-      35
-     ],
-     "reparto_texto": "1 65 / X 35",
-     "forzada": false,
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Ath Bilbao",
-       "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
-       "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
-       "goles": "25:16 (25 a favor, 16 en contra)",
-       "puntos": "23 pts (1.53 por partido)",
-       "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
-       "racha": [
-        "E 1-1 🏠 Real Madrid",
-        "V 4-3 ✈ Malaga",
-        "D 0-1 🏠 Espanol",
-        "E 1-1 ✈ Osasuna",
-        "V 2-1 🏠 Sociedad"
-       ],
-       "forma": "8 pts, 8:7 · 1.60 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Betis",
-       "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
-       "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
-       "goles": "27:22 (27 a favor, 22 en contra)",
-       "puntos": "30 pts (2.00 por partido)",
-       "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
-       "racha": [
-        "V 6-5 ✈ Ath Madrid",
-        "D 0-1 🏠 Vallecano",
-        "E 1-1 ✈ Sevilla",
-        "V 2-0 ✈ Elche",
-        "V 2-1 🏠 Malaga"
-       ],
-       "forma": "10 pts, 11:8 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         31.8,
-         32.9,
-         35.3
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         49.3,
-         23.4,
-         27.3
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         39.2,
-         22.5,
-         38.2
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         40.8,
-         23.8,
-         35.4
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.76,
-       "visitante": 1.26,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        42.7,
-        25.5,
-        31.8
-       ],
-       "partidos": 154
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.76276,
-       1.257259
-      ],
-      "fuentes": {
-       "A": [
-        0.318156,
-        0.32886,
-        0.352984
-       ],
-       "D": [
-        0.392437,
-        0.225282,
-        0.382281
-       ],
-       "E": [
-        0.407825,
-        0.238034,
-        0.354141
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 15
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      }
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     }
     }
    ]
   },
@@ -25399,6 +26358,7 @@
      ],
      "reparto_texto": "1 37 / 2 33 / X 30",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -25558,6 +26518,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        7
+       ],
+       "visitante": [
+        15,
+        6,
+        6
+       ]
       },
       "bajas": {
        "local": [
@@ -26040,6 +27012,7 @@
      ],
      "reparto_texto": "1 64 / X 36",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -26200,6 +27173,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        4,
+        6
+       ],
+       "visitante": [
+        15,
+        3,
+        4
+       ]
       },
       "bajas": {
        "local": [
@@ -26705,6 +27690,7 @@
      ],
      "reparto_texto": "2 64 / X 36",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -26867,6 +27853,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        2,
+        7
+       ],
+       "visitante": [
+        15,
+        8,
+        3
+       ]
       },
       "bajas": {
        "local": [
@@ -27418,6 +28416,7 @@
      ],
      "reparto_texto": "2 70 / X 30",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -27575,6 +28574,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        3
+       ],
+       "visitante": [
+        15,
+        6,
+        7
+       ]
       },
       "bajas": {
        "local": [
@@ -28013,6 +29024,7 @@
      ],
      "reparto_texto": "1 38 / 2 32 / X 30",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -28174,6 +29186,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        5
+       ],
+       "visitante": [
+        15,
+        6,
+        4
+       ]
       },
       "bajas": {
        "local": [
@@ -28704,6 +29728,7 @@
      ],
      "reparto_texto": "1 38 / X 32 / 2 30",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -28874,6 +29899,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        6
+       ],
+       "visitante": [
+        15,
+        7,
+        5
+       ]
       },
       "bajas": {
        "local": [
@@ -29597,20 +30634,19 @@
       38.1
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      38,
-      36,
-      26
+      51,
+      49
      ],
-     "reparto_texto": "2 38 / 1 36 / X 26",
+     "reparto_texto": "2 51 / 1 49",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -29769,6 +30805,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        4
+       ],
+       "visitante": [
+        15,
+        8,
+        4
+       ]
       },
       "bajas": {
        "local": [
@@ -30228,6 +31276,7 @@
      ],
      "reparto_texto": "2 59 / 1 41",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -30391,6 +31440,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        0
+       ],
+       "visitante": [
+        15,
+        7,
+        2
+       ]
       },
       "bajas": {
        "local": [
@@ -30953,20 +32014,19 @@
       34.3
      ],
      "favorito": "1",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 12X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "2",
-      "X"
+      "2"
      ],
      "reparto": [
-      38,
-      34,
-      28
+      52,
+      48
      ],
-     "reparto_texto": "1 38 / 2 34 / X 28",
+     "reparto_texto": "1 52 / 2 48",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -31128,6 +32188,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        2,
+        5
+       ],
+       "visitante": [
+        15,
+        3,
+        6
+       ]
       },
       "bajas": {
        "local": [
@@ -31656,6 +32728,7 @@
      ],
      "reparto_texto": "2 75 / X 25",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -31816,6 +32889,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        2
+       ],
+       "visitante": [
+        15,
+        10,
+        4
+       ]
       },
       "bajas": {
        "local": [
@@ -32321,6 +33406,7 @@
      ],
      "reparto_texto": "1 74 / X 26",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "2-2",
@@ -32649,6 +33735,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        7,
+        4
+       ],
+       "visitante": [
+        15,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -32691,6 +33789,7 @@
      ],
      "reparto_texto": "1 38 / 2 37 / X 25",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -32970,6 +34069,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        5
+       ],
+       "visitante": [
+        15,
+        4,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -33008,6 +34119,7 @@
      ],
      "reparto_texto": "100 %",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -33364,6 +34476,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        13,
+        2
+       ],
+       "visitante": [
+        17,
+        7,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -33404,6 +34528,7 @@
      ],
      "reparto_texto": "1 75 / X 25",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "2-0",
@@ -33727,6 +34852,18 @@
       "partidos": {
        "local": 13,
        "visitante": 13
+      },
+      "igualdad": {
+       "local": [
+        13,
+        7,
+        5
+       ],
+       "visitante": [
+        13,
+        5,
+        4
+       ]
       },
       "bajas": {
        "local": [
@@ -34126,6 +35263,7 @@
      ],
      "reparto_texto": "1 72 / X 28",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "1-1",
@@ -34447,6 +35585,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        7,
+        5
+       ],
+       "visitante": [
+        15,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -34487,6 +35637,7 @@
      ],
      "reparto_texto": "2 71 / X 29",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-4",
@@ -34829,6 +35980,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        4,
+        7
+       ],
+       "visitante": [
+        15,
+        12,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -34857,20 +36020,19 @@
       40.9
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      41,
-      35,
-      24
+      54,
+      46
      ],
-     "reparto_texto": "2 41 / 1 35 / X 24",
+     "reparto_texto": "2 54 / 1 46",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "3-4",
@@ -35199,6 +36361,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        3
+       ],
+       "visitante": [
+        15,
+        5,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -35239,6 +36413,7 @@
      ],
      "reparto_texto": "1 75 / X 25",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -35371,6 +36546,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        10,
+        4
+       ],
+       "visitante": [
+        21,
+        3,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -35411,6 +36598,7 @@
      ],
      "reparto_texto": "1 68 / X 32",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -35568,6 +36756,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        7
+       ],
+       "visitante": [
+        15,
+        6,
+        4
+       ]
       },
       "bajas": {
        "local": [
@@ -36004,6 +37204,7 @@
      ],
      "reparto_texto": "1 65 / X 35",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -36136,6 +37337,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        6,
+        5
+       ],
+       "visitante": [
+        21,
+        6,
+        6
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -36176,6 +37389,7 @@
      ],
      "reparto_texto": "1 64 / X 36",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -36308,6 +37522,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        10,
+        6
+       ],
+       "visitante": [
+        21,
+        8,
+        7
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -36336,20 +37562,19 @@
       41.5
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      41,
-      35,
-      24
+      54,
+      46
      ],
-     "reparto_texto": "2 41 / 1 35 / X 24",
+     "reparto_texto": "2 54 / 1 46",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -36482,6 +37707,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        4,
+        5
+       ],
+       "visitante": [
+        21,
+        9,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -36510,20 +37747,19 @@
       41.0
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      41,
-      36,
-      23
+      54,
+      46
      ],
-     "reparto_texto": "2 41 / 1 36 / X 23",
+     "reparto_texto": "2 54 / 1 46",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -36656,6 +37892,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        5,
+        4
+       ],
+       "visitante": [
+        21,
+        6,
+        7
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -36696,6 +37944,7 @@
      ],
      "reparto_texto": "1 75 / X 25",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -36828,6 +38077,18 @@
        "local": 16,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        16,
+        7,
+        5
+       ],
+       "visitante": [
+        15,
+        6,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -36868,6 +38129,7 @@
      ],
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "1-3",
@@ -37161,6 +38423,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        4,
+        6
+       ],
+       "visitante": [
+        17,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -37201,6 +38475,7 @@
      ],
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "3-3",
@@ -37550,6 +38825,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        12,
+        2
+       ],
+       "visitante": [
+        17,
+        10,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -37590,6 +38877,7 @@
      ],
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "0-1",
@@ -37925,6 +39213,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        7,
+        5
+       ],
+       "visitante": [
+        17,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -37965,6 +39265,7 @@
      ],
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-3",
@@ -38251,6 +39552,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        5,
+        2
+       ],
+       "visitante": [
+        17,
+        4,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -38279,20 +39592,19 @@
       35.1
      ],
      "favorito": "1",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 12X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "2",
-      "X"
+      "2"
      ],
      "reparto": [
-      41,
-      35,
-      24
+      54,
+      46
      ],
-     "reparto_texto": "1 41 / 2 35 / X 24",
+     "reparto_texto": "1 54 / 2 46",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "1-0",
@@ -38621,6 +39933,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        8,
+        1
+       ],
+       "visitante": [
+        17,
+        7,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -38661,6 +39985,7 @@
      ],
      "reparto_texto": "1 67 / X 33",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -38793,6 +40118,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        3
+       ],
+       "visitante": [
+        15,
+        3,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -38833,6 +40170,7 @@
      ],
      "reparto_texto": "1 78 / X 22",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "1-1",
@@ -39143,6 +40481,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        6,
+        1
+       ],
+       "visitante": [
+        13,
+        5,
+        1
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": [
@@ -39302,6 +40652,7 @@
      ],
      "reparto_texto": "1 77 / X 23",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "4-1",
@@ -39619,6 +40970,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        9,
+        1
+       ],
+       "visitante": [
+        13,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [
         {
@@ -39838,6 +41201,7 @@
      ],
      "reparto_texto": "1 73 / X 27",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "3-2",
@@ -40166,6 +41530,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        5,
+        3
+       ],
+       "visitante": [
+        13,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -40308,6 +41684,7 @@
      ],
      "reparto_texto": "1 55 / 2 45",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-2",
@@ -40612,6 +41989,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        5,
+        1
+       ],
+       "visitante": [
+        13,
+        4,
+        4
+       ]
+      },
       "bajas": {
        "local": [
         {
@@ -40842,6 +42231,7 @@
      ],
      "reparto_texto": "1 73 / X 27",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -40999,6 +42389,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        4
+       ],
+       "visitante": [
+        15,
+        5,
+        0
+       ]
       },
       "bajas": {
        "local": [
@@ -41435,6 +42837,7 @@
      ],
      "reparto_texto": "1 70 / X 30",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -41567,6 +42970,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        10,
+        6
+       ],
+       "visitante": [
+        21,
+        8,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -41607,6 +43022,7 @@
      ],
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -41739,6 +43155,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        12,
+        6
+       ],
+       "visitante": [
+        21,
+        8,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -41779,6 +43207,7 @@
      ],
      "reparto_texto": "1 63 / X 37",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -41938,6 +43367,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        6
+       ],
+       "visitante": [
+        15,
+        2,
+        7
+       ]
       },
       "bajas": {
        "local": [
@@ -42420,6 +43861,7 @@
      ],
      "reparto_texto": "2 66 / X 34",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -42552,6 +43994,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        2,
+        10
+       ],
+       "visitante": [
+        21,
+        13,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -42592,6 +44046,7 @@
      ],
      "reparto_texto": "1 64 / X 36",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -42757,6 +44212,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        8,
+        4
+       ],
+       "visitante": [
+        15,
+        6,
+        6
+       ]
       },
       "bajas": {
        "local": [
@@ -43365,20 +44832,19 @@
       32.3
      ],
      "favorito": "1",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 12X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "2",
-      "X"
+      "2"
      ],
      "reparto": [
-      42,
-      32,
-      26
+      56,
+      44
      ],
-     "reparto_texto": "1 42 / 2 32 / X 26",
+     "reparto_texto": "1 56 / 2 44",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -43511,6 +44977,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        4,
+        6
+       ],
+       "visitante": [
+        21,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -43553,6 +45031,7 @@
      ],
      "reparto_texto": "1 39 / 2 32 / X 29",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -43685,6 +45164,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        7,
+        8
+       ],
+       "visitante": [
+        21,
+        8,
+        8
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -43713,20 +45204,19 @@
       39.2
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      39,
-      38,
-      23
+      51,
+      49
      ],
-     "reparto_texto": "2 39 / 1 38 / X 23",
+     "reparto_texto": "2 51 / 1 49",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -43859,6 +45349,18 @@
        "local": 21,
        "visitante": 21
       },
+      "igualdad": {
+       "local": [
+        21,
+        8,
+        5
+       ],
+       "visitante": [
+        21,
+        12,
+        6
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -43901,6 +45403,7 @@
      ],
      "reparto_texto": "2 37 / 1 34 / X 29",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -44033,6 +45536,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        4,
+        4
+       ],
+       "visitante": [
+        15,
+        4,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -44073,6 +45588,7 @@
      ],
      "reparto_texto": "2 70 / X 30",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -44205,6 +45721,18 @@
        "local": 15,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        2
+       ],
+       "visitante": [
+        16,
+        8,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -44245,6 +45773,7 @@
      ],
      "reparto_texto": "1 57 / 2 43",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "0-2",
@@ -44573,6 +46102,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        5,
+        4
+       ],
+       "visitante": [
+        17,
+        7,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -44613,6 +46154,7 @@
      ],
      "reparto_texto": "1 66 / X 34",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -44745,6 +46287,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        10,
+        4
+       ],
+       "visitante": [
+        15,
+        10,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -44785,6 +46339,7 @@
      ],
      "reparto_texto": "1 58 / 2 42",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-0",
@@ -45089,6 +46644,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        7,
+        1
+       ],
+       "visitante": [
+        13,
+        9,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": [
@@ -45371,6 +46938,7 @@
      ],
      "reparto_texto": "1 58 / X 42",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -45539,6 +47107,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        7,
+        5
+       ],
+       "visitante": [
+        15,
+        5,
+        5
+       ]
       },
       "bajas": {
        "local": [
@@ -46230,6 +47810,7 @@
      ],
      "reparto_texto": "2 40 / 1 34 / X 26",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -46362,6 +47943,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        4
+       ],
+       "visitante": [
+        15,
+        6,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -46402,6 +47995,7 @@
      ],
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -46534,6 +48128,18 @@
        "local": 16,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        16,
+        6,
+        6
+       ],
+       "visitante": [
+        15,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -46562,20 +48168,19 @@
       40.2
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      40,
-      35,
-      25
+      53,
+      47
      ],
-     "reparto_texto": "2 40 / 1 35 / X 25",
+     "reparto_texto": "2 53 / 1 47",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "2-3",
@@ -46904,6 +48509,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        7,
+        2
+       ],
+       "visitante": [
+        15,
+        9,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -46944,6 +48561,7 @@
      ],
      "reparto_texto": "1 75 / X 25",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -47076,6 +48694,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        10,
+        3
+       ],
+       "visitante": [
+        15,
+        7,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -47114,6 +48744,7 @@
      ],
      "reparto_texto": "100 %",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -47246,6 +48877,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        15,
+        0
+       ],
+       "visitante": [
+        16,
+        7,
+        1
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -47286,6 +48929,7 @@
      ],
      "reparto_texto": "2 77 / X 23",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -47418,6 +49062,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        5,
+        3
+       ],
+       "visitante": [
+        16,
+        10,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -47458,6 +49114,7 @@
      ],
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -47590,6 +49247,18 @@
        "local": 16,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        16,
+        5,
+        5
+       ],
+       "visitante": [
+        15,
+        2,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -47630,6 +49299,7 @@
      ],
      "reparto_texto": "2 56 / 1 44",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -47762,6 +49432,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        3
+       ],
+       "visitante": [
+        15,
+        6,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -47802,6 +49484,7 @@
      ],
      "reparto_texto": "1 60 / 2 40",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -48137,6 +49820,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        4
+       ],
+       "visitante": [
+        15,
+        5,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -48177,6 +49872,7 @@
      ],
      "reparto_texto": "1 63 / X 37",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -48449,6 +50145,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        4,
+        4
+       ],
+       "visitante": [
+        15,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -48489,6 +50197,7 @@
      ],
      "reparto_texto": "1 52 / 2 48",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -48824,6 +50533,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        6,
+        4
+       ],
+       "visitante": [
+        17,
+        8,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -48852,20 +50573,19 @@
       36.2
      ],
      "favorito": "1",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 12X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "2",
-      "X"
+      "2"
      ],
      "reparto": [
-      37,
-      36,
-      27
+      50,
+      50
      ],
-     "reparto_texto": "1 37 / 2 36 / X 27",
+     "reparto_texto": "1 50 / 2 50",
      "forzada": false,
+     "regla": "triples_igualados",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -49173,6 +50893,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        4
+       ],
+       "visitante": [
+        15,
+        7,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -49213,6 +50945,7 @@
      ],
      "reparto_texto": "1 72 / X 28",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -49345,6 +51078,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        3
+       ],
+       "visitante": [
+        15,
+        0,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -49385,6 +51130,7 @@
      ],
      "reparto_texto": "2 54 / 1 46",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -49517,6 +51263,18 @@
        "local": 16,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        16,
+        7,
+        5
+       ],
+       "visitante": [
+        15,
+        9,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -49557,6 +51315,7 @@
      ],
      "reparto_texto": "1 52 / 2 48",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -49689,6 +51448,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        5,
+        4
+       ],
+       "visitante": [
+        16,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -49727,6 +51498,7 @@
      ],
      "reparto_texto": "100 %",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -49889,6 +51661,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        8,
+        3
+       ],
+       "visitante": [
+        15,
+        3,
+        3
+       ]
       },
       "bajas": {
        "local": [
@@ -50440,6 +52224,7 @@
      ],
      "reparto_texto": "1 67 / X 33",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -50572,6 +52357,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        4,
+        4
+       ],
+       "visitante": [
+        15,
+        5,
+        2
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -50612,6 +52409,7 @@
      ],
      "reparto_texto": "1 61 / X 39",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -50780,6 +52578,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        4
+       ],
+       "visitante": [
+        15,
+        3,
+        2
+       ]
       },
       "bajas": {
        "local": [
@@ -51469,6 +53279,7 @@
      ],
      "reparto_texto": "2 54 / 1 46",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -51601,6 +53412,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        2
+       ],
+       "visitante": [
+        15,
+        5,
+        1
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -51643,6 +53466,7 @@
      ],
      "reparto_texto": "1 38 / 2 32 / X 30",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -51798,6 +53622,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        6
+       ],
+       "visitante": [
+        15,
+        4,
+        6
+       ]
       },
       "bajas": {
        "local": [
@@ -52188,6 +54024,7 @@
      ],
      "reparto_texto": "1 76 / X 24",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -52504,6 +54341,18 @@
        "local": 13,
        "visitante": 13
       },
+      "igualdad": {
+       "local": [
+        13,
+        8,
+        3
+       ],
+       "visitante": [
+        13,
+        5,
+        2
+       ]
+      },
       "bajas": {
        "local": [
         {
@@ -52709,6 +54558,7 @@
      ],
      "reparto_texto": "2 70 / X 30",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -52841,6 +54691,18 @@
        "local": 15,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        15,
+        2,
+        7
+       ],
+       "visitante": [
+        16,
+        11,
+        1
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -52881,6 +54743,7 @@
      ],
      "reparto_texto": "1 71 / X 29",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -53181,6 +55044,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        4,
+        5
+       ],
+       "visitante": [
+        17,
+        3,
+        4
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -53221,6 +55096,7 @@
      ],
      "reparto_texto": "2 78 / X 22",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -53353,6 +55229,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        5,
+        5
+       ],
+       "visitante": [
+        16,
+        10,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -53391,6 +55279,7 @@
      ],
      "reparto_texto": "100 %",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -53549,6 +55438,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        10,
+        4
+       ],
+       "visitante": [
+        15,
+        2,
+        5
+       ]
       },
       "bajas": {
        "local": [
@@ -54008,6 +55909,7 @@
      ],
      "reparto_texto": "2 56 / 1 44",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -54326,6 +56228,18 @@
       "partidos": {
        "local": 13,
        "visitante": 13
+      },
+      "igualdad": {
+       "local": [
+        13,
+        1,
+        4
+       ],
+       "visitante": [
+        13,
+        5,
+        1
+       ]
       },
       "bajas": {
        "local": [
@@ -54762,6 +56676,7 @@
      ],
      "reparto_texto": "1 68 / X 32",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -54894,6 +56809,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        5,
+        2
+       ],
+       "visitante": [
+        15,
+        2,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -54934,6 +56861,7 @@
      ],
      "reparto_texto": "1 69 / X 31",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -55066,6 +56994,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        5,
+        6
+       ],
+       "visitante": [
+        16,
+        2,
+        6
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -55108,6 +57048,7 @@
      ],
      "reparto_texto": "2 39 / 1 34 / X 27",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -55240,6 +57181,18 @@
        "local": 15,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        15,
+        3,
+        4
+       ],
+       "visitante": [
+        16,
+        2,
+        7
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -55280,6 +57233,7 @@
      ],
      "reparto_texto": "2 65 / X 35",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -55594,6 +57548,18 @@
        "local": 17,
        "visitante": 17
       },
+      "igualdad": {
+       "local": [
+        17,
+        5,
+        5
+       ],
+       "visitante": [
+        17,
+        12,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -55634,6 +57600,7 @@
      ],
      "reparto_texto": "1 63 / X 37",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -55920,6 +57887,18 @@
       "partidos": {
        "local": 13,
        "visitante": 13
+      },
+      "igualdad": {
+       "local": [
+        13,
+        2,
+        4
+       ],
+       "visitante": [
+        13,
+        1,
+        3
+       ]
       },
       "bajas": {
        "local": [
@@ -56262,6 +58241,7 @@
      ],
      "reparto_texto": "100 %",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -56394,6 +58374,18 @@
        "local": 16,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        16,
+        12,
+        2
+       ],
+       "visitante": [
+        16,
+        4,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -56434,6 +58426,7 @@
      ],
      "reparto_texto": "1 56 / 2 44",
      "forzada": false,
+     "regla": "",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -56566,6 +58559,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        4
+       ],
+       "visitante": [
+        15,
+        5,
+        5
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -56606,6 +58611,7 @@
      ],
      "reparto_texto": "2 74 / X 26",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -56738,6 +58744,18 @@
        "local": 15,
        "visitante": 16
       },
+      "igualdad": {
+       "local": [
+        15,
+        4,
+        6
+       ],
+       "visitante": [
+        16,
+        12,
+        1
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -56778,6 +58796,7 @@
      ],
      "reparto_texto": "1 65 / X 35",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -56910,6 +58929,18 @@
        "local": 15,
        "visitante": 15
       },
+      "igualdad": {
+       "local": [
+        15,
+        6,
+        5
+       ],
+       "visitante": [
+        15,
+        9,
+        3
+       ]
+      },
       "bajas": {
        "local": [],
        "visitante": []
@@ -56950,6 +58981,7 @@
      ],
      "reparto_texto": "1 64 / X 36",
      "forzada": false,
+     "regla": "x_dobles",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -57112,6 +59144,18 @@
       "partidos": {
        "local": 15,
        "visitante": 15
+      },
+      "igualdad": {
+       "local": [
+        15,
+        7,
+        2
+       ],
+       "visitante": [
+        15,
+        5,
+        7
+       ]
       },
       "bajas": {
        "local": [
@@ -57685,7 +59729,11 @@
    "fijos_desde_jornada": 6,
    "regla_x_dobles_activa": true,
    "regla_x_dobles_distx_max": 8.0,
-   "regla_x_dobles_desde_jornada": 6
+   "regla_x_dobles_desde_jornada": 6,
+   "triples_igualados_activa": true,
+   "triples_igualados_pct_max": 15.0,
+   "triples_igualados_ppg_max": 0.25,
+   "triples_igualados_desde_jornada": 6
   },
   "empates": {
    "sugerencias": true,
@@ -57746,6 +59794,7 @@
    ],
    "reparto_texto": "1 58 / 2 42",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "2-0",
@@ -58050,6 +60099,18 @@
      "local": 13,
      "visitante": 13
     },
+    "igualdad": {
+     "local": [
+      13,
+      7,
+      1
+     ],
+     "visitante": [
+      13,
+      9,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": [
@@ -58332,6 +60393,7 @@
    ],
    "reparto_texto": "1 77 / X 23",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "4-1",
@@ -58649,6 +60711,18 @@
      "local": 13,
      "visitante": 13
     },
+    "igualdad": {
+     "local": [
+      13,
+      9,
+      1
+     ],
+     "visitante": [
+      13,
+      5,
+      5
+     ]
+    },
     "bajas": {
      "local": [
       {
@@ -58868,6 +60942,7 @@
    ],
    "reparto_texto": "1 73 / X 27",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "3-2",
@@ -59196,6 +61271,18 @@
      "local": 13,
      "visitante": 13
     },
+    "igualdad": {
+     "local": [
+      13,
+      5,
+      3
+     ],
+     "visitante": [
+      13,
+      3,
+      4
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -59338,6 +61425,7 @@
    ],
    "reparto_texto": "1 55 / 2 45",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "2-2",
@@ -59642,6 +61730,18 @@
      "local": 13,
      "visitante": 13
     },
+    "igualdad": {
+     "local": [
+      13,
+      5,
+      1
+     ],
+     "visitante": [
+      13,
+      4,
+      4
+     ]
+    },
     "bajas": {
      "local": [
       {
@@ -59872,6 +61972,7 @@
    ],
    "reparto_texto": "1 78 / X 22",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "1-1",
@@ -60182,6 +62283,18 @@
      "local": 13,
      "visitante": 13
     },
+    "igualdad": {
+     "local": [
+      13,
+      6,
+      1
+     ],
+     "visitante": [
+      13,
+      5,
+      1
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": [
@@ -60341,6 +62454,7 @@
    ],
    "reparto_texto": "1 76 / X 24",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -60657,6 +62771,18 @@
      "local": 13,
      "visitante": 13
     },
+    "igualdad": {
+     "local": [
+      13,
+      8,
+      3
+     ],
+     "visitante": [
+      13,
+      5,
+      2
+     ]
+    },
     "bajas": {
      "local": [
       {
@@ -60862,6 +62988,7 @@
    ],
    "reparto_texto": "2 56 / 1 44",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -61180,6 +63307,18 @@
     "partidos": {
      "local": 13,
      "visitante": 13
+    },
+    "igualdad": {
+     "local": [
+      13,
+      1,
+      4
+     ],
+     "visitante": [
+      13,
+      5,
+      1
+     ]
     },
     "bajas": {
      "local": [
@@ -61616,6 +63755,7 @@
    ],
    "reparto_texto": "1 63 / X 37",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -61902,6 +64042,18 @@
     "partidos": {
      "local": 13,
      "visitante": 13
+    },
+    "igualdad": {
+     "local": [
+      13,
+      2,
+      4
+     ],
+     "visitante": [
+      13,
+      1,
+      3
+     ]
     },
     "bajas": {
      "local": [
@@ -62234,20 +64386,19 @@
     40.2
    ],
    "favorito": "2",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 21X",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 21",
    "signos": [
     "2",
-    "1",
-    "X"
+    "1"
    ],
    "reparto": [
-    40,
-    35,
-    25
+    53,
+    47
    ],
-   "reparto_texto": "2 40 / 1 35 / X 25",
+   "reparto_texto": "2 53 / 1 47",
    "forzada": false,
+   "regla": "triples_igualados",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "2-3",
@@ -62576,6 +64727,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      7,
+      2
+     ],
+     "visitante": [
+      15,
+      9,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -62616,6 +64779,7 @@
    ],
    "reparto_texto": "1 60 / 2 40",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -62951,6 +65115,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      5,
+      4
+     ],
+     "visitante": [
+      15,
+      5,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -62979,20 +65155,19 @@
     36.2
    ],
    "favorito": "1",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 12X",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 12",
    "signos": [
     "1",
-    "2",
-    "X"
+    "2"
    ],
    "reparto": [
-    37,
-    36,
-    27
+    50,
+    50
    ],
-   "reparto_texto": "1 37 / 2 36 / X 27",
+   "reparto_texto": "1 50 / 2 50",
    "forzada": false,
+   "regla": "triples_igualados",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -63300,6 +65475,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      5,
+      4
+     ],
+     "visitante": [
+      15,
+      7,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -63340,6 +65527,7 @@
    ],
    "reparto_texto": "1 63 / X 37",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -63612,6 +65800,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      4,
+      4
+     ],
+     "visitante": [
+      15,
+      3,
+      4
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -63652,6 +65852,7 @@
    ],
    "reparto_texto": "1 58 / X 42",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -63820,6 +66021,18 @@
     "partidos": {
      "local": 15,
      "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      7,
+      5
+     ],
+     "visitante": [
+      15,
+      5,
+      5
+     ]
     },
     "bajas": {
      "local": [
@@ -64509,6 +66722,7 @@
    ],
    "reparto_texto": "1 74 / X 26",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "2-2",
@@ -64837,6 +67051,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      7,
+      4
+     ],
+     "visitante": [
+      15,
+      3,
+      4
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -64879,6 +67105,7 @@
    ],
    "reparto_texto": "1 38 / 2 37 / X 25",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-0",
@@ -65158,6 +67385,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      3,
+      5
+     ],
+     "visitante": [
+      15,
+      4,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -65196,6 +67435,7 @@
    ],
    "reparto_texto": "100 %",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-0",
@@ -65552,6 +67792,18 @@
      "local": 17,
      "visitante": 17
     },
+    "igualdad": {
+     "local": [
+      17,
+      13,
+      2
+     ],
+     "visitante": [
+      17,
+      7,
+      2
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -65592,6 +67844,7 @@
    ],
    "reparto_texto": "1 75 / X 25",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "2-0",
@@ -65915,6 +68168,18 @@
     "partidos": {
      "local": 13,
      "visitante": 13
+    },
+    "igualdad": {
+     "local": [
+      13,
+      7,
+      5
+     ],
+     "visitante": [
+      13,
+      5,
+      4
+     ]
     },
     "bajas": {
      "local": [
@@ -66314,6 +68579,7 @@
    ],
    "reparto_texto": "1 72 / X 28",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "1-1",
@@ -66635,6 +68901,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      7,
+      5
+     ],
+     "visitante": [
+      15,
+      5,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -66675,6 +68953,7 @@
    ],
    "reparto_texto": "2 71 / X 29",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-4",
@@ -67017,6 +69296,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      4,
+      7
+     ],
+     "visitante": [
+      15,
+      12,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -67045,20 +69336,19 @@
     40.9
    ],
    "favorito": "2",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 21X",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 21",
    "signos": [
     "2",
-    "1",
-    "X"
+    "1"
    ],
    "reparto": [
-    41,
-    35,
-    24
+    54,
+    46
    ],
-   "reparto_texto": "2 41 / 1 35 / X 24",
+   "reparto_texto": "2 54 / 1 46",
    "forzada": false,
+   "regla": "triples_igualados",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "3-4",
@@ -67387,6 +69677,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      3,
+      3
+     ],
+     "visitante": [
+      15,
+      5,
+      4
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -67427,6 +69729,7 @@
    ],
    "reparto_texto": "1 75 / X 25",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -67559,6 +69862,18 @@
      "local": 21,
      "visitante": 21
     },
+    "igualdad": {
+     "local": [
+      21,
+      10,
+      4
+     ],
+     "visitante": [
+      21,
+      3,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -67599,6 +69914,7 @@
    ],
    "reparto_texto": "1 68 / X 32",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -67756,6 +70072,18 @@
     "partidos": {
      "local": 15,
      "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      6,
+      7
+     ],
+     "visitante": [
+      15,
+      6,
+      4
+     ]
     },
     "bajas": {
      "local": [
@@ -68192,6 +70520,7 @@
    ],
    "reparto_texto": "1 65 / X 35",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -68324,6 +70653,18 @@
      "local": 21,
      "visitante": 21
     },
+    "igualdad": {
+     "local": [
+      21,
+      6,
+      5
+     ],
+     "visitante": [
+      21,
+      6,
+      6
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -68364,6 +70705,7 @@
    ],
    "reparto_texto": "1 64 / X 36",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -68496,6 +70838,18 @@
      "local": 21,
      "visitante": 21
     },
+    "igualdad": {
+     "local": [
+      21,
+      10,
+      6
+     ],
+     "visitante": [
+      21,
+      8,
+      7
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -68524,20 +70878,19 @@
     41.5
    ],
    "favorito": "2",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 21X",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 21",
    "signos": [
     "2",
-    "1",
-    "X"
+    "1"
    ],
    "reparto": [
-    41,
-    35,
-    24
+    54,
+    46
    ],
-   "reparto_texto": "2 41 / 1 35 / X 24",
+   "reparto_texto": "2 54 / 1 46",
    "forzada": false,
+   "regla": "triples_igualados",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -68670,6 +71023,18 @@
      "local": 21,
      "visitante": 21
     },
+    "igualdad": {
+     "local": [
+      21,
+      4,
+      5
+     ],
+     "visitante": [
+      21,
+      9,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -68698,20 +71063,19 @@
     41.0
    ],
    "favorito": "2",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 21X",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 21",
    "signos": [
     "2",
-    "1",
-    "X"
+    "1"
    ],
    "reparto": [
-    41,
-    36,
-    23
+    54,
+    46
    ],
-   "reparto_texto": "2 41 / 1 36 / X 23",
+   "reparto_texto": "2 54 / 1 46",
    "forzada": false,
+   "regla": "triples_igualados",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -68844,6 +71208,18 @@
      "local": 21,
      "visitante": 21
     },
+    "igualdad": {
+     "local": [
+      21,
+      5,
+      4
+     ],
+     "visitante": [
+      21,
+      6,
+      7
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -68884,6 +71260,7 @@
    ],
    "reparto_texto": "1 75 / X 25",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -69016,6 +71393,18 @@
      "local": 16,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      16,
+      7,
+      5
+     ],
+     "visitante": [
+      15,
+      6,
+      2
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -69056,6 +71445,7 @@
    ],
    "reparto_texto": "1 70 / X 30",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "1-3",
@@ -69349,6 +71739,18 @@
      "local": 17,
      "visitante": 17
     },
+    "igualdad": {
+     "local": [
+      17,
+      4,
+      6
+     ],
+     "visitante": [
+      17,
+      3,
+      4
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -69389,6 +71791,7 @@
    ],
    "reparto_texto": "1 71 / X 29",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "3-3",
@@ -69738,6 +72141,18 @@
      "local": 17,
      "visitante": 17
     },
+    "igualdad": {
+     "local": [
+      17,
+      12,
+      2
+     ],
+     "visitante": [
+      17,
+      10,
+      2
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -69778,6 +72193,7 @@
    ],
    "reparto_texto": "1 70 / X 30",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "0-1",
@@ -70113,6 +72529,18 @@
      "local": 17,
      "visitante": 17
     },
+    "igualdad": {
+     "local": [
+      17,
+      7,
+      5
+     ],
+     "visitante": [
+      17,
+      5,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -70153,6 +72581,7 @@
    ],
    "reparto_texto": "1 70 / X 30",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-3",
@@ -70439,6 +72868,18 @@
      "local": 17,
      "visitante": 17
     },
+    "igualdad": {
+     "local": [
+      17,
+      5,
+      2
+     ],
+     "visitante": [
+      17,
+      4,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -70467,20 +72908,19 @@
     35.1
    ],
    "favorito": "1",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 12X",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 12",
    "signos": [
     "1",
-    "2",
-    "X"
+    "2"
    ],
    "reparto": [
-    41,
-    35,
-    24
+    54,
+    46
    ],
-   "reparto_texto": "1 41 / 2 35 / X 24",
+   "reparto_texto": "1 54 / 2 46",
    "forzada": false,
+   "regla": "triples_igualados",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "1-0",
@@ -70809,6 +73249,18 @@
      "local": 17,
      "visitante": 17
     },
+    "igualdad": {
+     "local": [
+      17,
+      8,
+      1
+     ],
+     "visitante": [
+      17,
+      7,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -70849,6 +73301,7 @@
    ],
    "reparto_texto": "1 67 / X 33",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -70981,6 +73434,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      3,
+      3
+     ],
+     "visitante": [
+      15,
+      3,
+      2
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -71021,6 +73486,7 @@
    ],
    "reparto_texto": "1 73 / X 27",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -71178,6 +73644,18 @@
     "partidos": {
      "local": 15,
      "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      6,
+      4
+     ],
+     "visitante": [
+      15,
+      5,
+      0
+     ]
     },
     "bajas": {
      "local": [
@@ -71614,6 +74092,7 @@
    ],
    "reparto_texto": "1 70 / X 30",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -71746,6 +74225,18 @@
      "local": 21,
      "visitante": 21
     },
+    "igualdad": {
+     "local": [
+      21,
+      10,
+      6
+     ],
+     "visitante": [
+      21,
+      8,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -71786,6 +74277,7 @@
    ],
    "reparto_texto": "1 69 / X 31",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -71918,6 +74410,18 @@
      "local": 21,
      "visitante": 21
     },
+    "igualdad": {
+     "local": [
+      21,
+      12,
+      6
+     ],
+     "visitante": [
+      21,
+      8,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -71958,6 +74462,7 @@
    ],
    "reparto_texto": "1 63 / X 37",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -72117,6 +74622,18 @@
     "partidos": {
      "local": 15,
      "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      6,
+      6
+     ],
+     "visitante": [
+      15,
+      2,
+      7
+     ]
     },
     "bajas": {
      "local": [
@@ -72599,6 +75116,7 @@
    ],
    "reparto_texto": "2 66 / X 34",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -72731,6 +75249,18 @@
      "local": 21,
      "visitante": 21
     },
+    "igualdad": {
+     "local": [
+      21,
+      2,
+      10
+     ],
+     "visitante": [
+      21,
+      13,
+      2
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -72771,6 +75301,7 @@
    ],
    "reparto_texto": "1 64 / X 36",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -72936,6 +75467,18 @@
     "partidos": {
      "local": 15,
      "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      8,
+      4
+     ],
+     "visitante": [
+      15,
+      6,
+      6
+     ]
     },
     "bajas": {
      "local": [
@@ -73544,20 +76087,19 @@
     32.3
    ],
    "favorito": "1",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 12X",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 12",
    "signos": [
     "1",
-    "2",
-    "X"
+    "2"
    ],
    "reparto": [
-    42,
-    32,
-    26
+    56,
+    44
    ],
-   "reparto_texto": "1 42 / 2 32 / X 26",
+   "reparto_texto": "1 56 / 2 44",
    "forzada": false,
+   "regla": "triples_igualados",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -73690,6 +76232,18 @@
      "local": 21,
      "visitante": 21
     },
+    "igualdad": {
+     "local": [
+      21,
+      4,
+      6
+     ],
+     "visitante": [
+      21,
+      5,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -73732,6 +76286,7 @@
    ],
    "reparto_texto": "1 39 / 2 32 / X 29",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -73864,6 +76419,18 @@
      "local": 21,
      "visitante": 21
     },
+    "igualdad": {
+     "local": [
+      21,
+      7,
+      8
+     ],
+     "visitante": [
+      21,
+      8,
+      8
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -73892,20 +76459,19 @@
     39.2
    ],
    "favorito": "2",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 21X",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 21",
    "signos": [
     "2",
-    "1",
-    "X"
+    "1"
    ],
    "reparto": [
-    39,
-    38,
-    23
+    51,
+    49
    ],
-   "reparto_texto": "2 39 / 1 38 / X 23",
+   "reparto_texto": "2 51 / 1 49",
    "forzada": false,
+   "regla": "triples_igualados",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -74038,6 +76604,18 @@
      "local": 21,
      "visitante": 21
     },
+    "igualdad": {
+     "local": [
+      21,
+      8,
+      5
+     ],
+     "visitante": [
+      21,
+      12,
+      6
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -74080,6 +76658,7 @@
    ],
    "reparto_texto": "2 37 / 1 34 / X 29",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -74212,6 +76791,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      4,
+      4
+     ],
+     "visitante": [
+      15,
+      4,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -74252,6 +76843,7 @@
    ],
    "reparto_texto": "2 70 / X 30",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -74384,6 +76976,18 @@
      "local": 15,
      "visitante": 16
     },
+    "igualdad": {
+     "local": [
+      15,
+      6,
+      2
+     ],
+     "visitante": [
+      16,
+      8,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -74424,6 +77028,7 @@
    ],
    "reparto_texto": "1 57 / 2 43",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "0-2",
@@ -74752,6 +77357,18 @@
      "local": 17,
      "visitante": 17
     },
+    "igualdad": {
+     "local": [
+      17,
+      5,
+      4
+     ],
+     "visitante": [
+      17,
+      7,
+      4
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -74792,6 +77409,7 @@
    ],
    "reparto_texto": "1 66 / X 34",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -74924,6 +77542,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      10,
+      4
+     ],
+     "visitante": [
+      15,
+      10,
+      2
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -74966,6 +77596,7 @@
    ],
    "reparto_texto": "2 40 / 1 34 / X 26",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -75098,6 +77729,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      5,
+      4
+     ],
+     "visitante": [
+      15,
+      6,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -75138,6 +77781,7 @@
    ],
    "reparto_texto": "1 71 / X 29",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -75270,6 +77914,18 @@
      "local": 16,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      16,
+      6,
+      6
+     ],
+     "visitante": [
+      15,
+      3,
+      4
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -75310,6 +77966,7 @@
    ],
    "reparto_texto": "1 75 / X 25",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -75442,6 +78099,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      10,
+      3
+     ],
+     "visitante": [
+      15,
+      7,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -75480,6 +78149,7 @@
    ],
    "reparto_texto": "100 %",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -75612,6 +78282,18 @@
      "local": 16,
      "visitante": 16
     },
+    "igualdad": {
+     "local": [
+      16,
+      15,
+      0
+     ],
+     "visitante": [
+      16,
+      7,
+      1
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -75652,6 +78334,7 @@
    ],
    "reparto_texto": "2 77 / X 23",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -75784,6 +78467,18 @@
      "local": 16,
      "visitante": 16
     },
+    "igualdad": {
+     "local": [
+      16,
+      5,
+      3
+     ],
+     "visitante": [
+      16,
+      10,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -75824,6 +78519,7 @@
    ],
    "reparto_texto": "1 69 / X 31",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -75956,6 +78652,18 @@
      "local": 16,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      16,
+      5,
+      5
+     ],
+     "visitante": [
+      15,
+      2,
+      4
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -75996,6 +78704,7 @@
    ],
    "reparto_texto": "2 56 / 1 44",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -76128,6 +78837,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      3,
+      3
+     ],
+     "visitante": [
+      15,
+      6,
+      4
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -76168,6 +78889,7 @@
    ],
    "reparto_texto": "1 52 / 2 48",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -76503,6 +79225,18 @@
      "local": 17,
      "visitante": 17
     },
+    "igualdad": {
+     "local": [
+      17,
+      6,
+      4
+     ],
+     "visitante": [
+      17,
+      8,
+      2
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -76543,6 +79277,7 @@
    ],
    "reparto_texto": "1 72 / X 28",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -76675,6 +79410,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      5,
+      3
+     ],
+     "visitante": [
+      15,
+      0,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -76715,6 +79462,7 @@
    ],
    "reparto_texto": "2 54 / 1 46",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -76847,6 +79595,18 @@
      "local": 16,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      16,
+      7,
+      5
+     ],
+     "visitante": [
+      15,
+      9,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -76887,6 +79647,7 @@
    ],
    "reparto_texto": "1 52 / 2 48",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -77019,6 +79780,18 @@
      "local": 16,
      "visitante": 16
     },
+    "igualdad": {
+     "local": [
+      16,
+      5,
+      4
+     ],
+     "visitante": [
+      16,
+      5,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -77057,6 +79830,7 @@
    ],
    "reparto_texto": "100 %",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -77219,6 +79993,18 @@
     "partidos": {
      "local": 15,
      "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      8,
+      3
+     ],
+     "visitante": [
+      15,
+      3,
+      3
+     ]
     },
     "bajas": {
      "local": [
@@ -77770,6 +80556,7 @@
    ],
    "reparto_texto": "1 67 / X 33",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -77902,6 +80689,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      4,
+      4
+     ],
+     "visitante": [
+      15,
+      5,
+      2
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -77942,6 +80741,7 @@
    ],
    "reparto_texto": "1 61 / X 39",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -78110,6 +80910,18 @@
     "partidos": {
      "local": 15,
      "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      3,
+      4
+     ],
+     "visitante": [
+      15,
+      3,
+      2
+     ]
     },
     "bajas": {
      "local": [
@@ -78799,6 +81611,7 @@
    ],
    "reparto_texto": "2 54 / 1 46",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -78931,6 +81744,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      3,
+      2
+     ],
+     "visitante": [
+      15,
+      5,
+      1
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -78973,6 +81798,7 @@
    ],
    "reparto_texto": "1 38 / 2 32 / X 30",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -79128,6 +81954,18 @@
     "partidos": {
      "local": 15,
      "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      3,
+      6
+     ],
+     "visitante": [
+      15,
+      4,
+      6
+     ]
     },
     "bajas": {
      "local": [
@@ -79518,6 +82356,7 @@
    ],
    "reparto_texto": "2 70 / X 30",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -79650,6 +82489,18 @@
      "local": 15,
      "visitante": 16
     },
+    "igualdad": {
+     "local": [
+      15,
+      2,
+      7
+     ],
+     "visitante": [
+      16,
+      11,
+      1
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -79690,6 +82541,7 @@
    ],
    "reparto_texto": "1 71 / X 29",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -79990,6 +82842,18 @@
      "local": 17,
      "visitante": 17
     },
+    "igualdad": {
+     "local": [
+      17,
+      4,
+      5
+     ],
+     "visitante": [
+      17,
+      3,
+      4
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -80030,6 +82894,7 @@
    ],
    "reparto_texto": "2 78 / X 22",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -80162,6 +83027,18 @@
      "local": 16,
      "visitante": 16
     },
+    "igualdad": {
+     "local": [
+      16,
+      5,
+      5
+     ],
+     "visitante": [
+      16,
+      10,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -80200,6 +83077,7 @@
    ],
    "reparto_texto": "100 %",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -80358,6 +83236,18 @@
     "partidos": {
      "local": 15,
      "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      10,
+      4
+     ],
+     "visitante": [
+      15,
+      2,
+      5
+     ]
     },
     "bajas": {
      "local": [
@@ -80817,6 +83707,7 @@
    ],
    "reparto_texto": "1 68 / X 32",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -80949,6 +83840,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      5,
+      2
+     ],
+     "visitante": [
+      15,
+      2,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -80989,6 +83892,7 @@
    ],
    "reparto_texto": "1 69 / X 31",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -81121,6 +84025,18 @@
      "local": 16,
      "visitante": 16
     },
+    "igualdad": {
+     "local": [
+      16,
+      5,
+      6
+     ],
+     "visitante": [
+      16,
+      2,
+      6
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -81163,6 +84079,7 @@
    ],
    "reparto_texto": "2 39 / 1 34 / X 27",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -81295,6 +84212,18 @@
      "local": 15,
      "visitante": 16
     },
+    "igualdad": {
+     "local": [
+      15,
+      3,
+      4
+     ],
+     "visitante": [
+      16,
+      2,
+      7
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -81335,6 +84264,7 @@
    ],
    "reparto_texto": "2 65 / X 35",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -81649,6 +84579,18 @@
      "local": 17,
      "visitante": 17
     },
+    "igualdad": {
+     "local": [
+      17,
+      5,
+      5
+     ],
+     "visitante": [
+      17,
+      12,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -81687,6 +84629,7 @@
    ],
    "reparto_texto": "100 %",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -81819,6 +84762,18 @@
      "local": 16,
      "visitante": 16
     },
+    "igualdad": {
+     "local": [
+      16,
+      12,
+      2
+     ],
+     "visitante": [
+      16,
+      4,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -81859,6 +84814,7 @@
    ],
    "reparto_texto": "1 56 / 2 44",
    "forzada": false,
+   "regla": "",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -81991,6 +84947,18 @@
      "local": 15,
      "visitante": 15
     },
+    "igualdad": {
+     "local": [
+      15,
+      6,
+      4
+     ],
+     "visitante": [
+      15,
+      5,
+      5
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -82031,6 +84999,7 @@
    ],
    "reparto_texto": "2 74 / X 26",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -82163,6 +85132,203 @@
      "local": 15,
      "visitante": 16
     },
+    "igualdad": {
+     "local": [
+      15,
+      4,
+      6
+     ],
+     "visitante": [
+      16,
+      12,
+      1
+     ]
+    },
+    "bajas": {
+     "local": [],
+     "visitante": []
+    }
+   },
+   "sugerencias_x": [],
+   "lesionados": {
+    "local": [],
+    "visitante": []
+   }
+  },
+  {
+   "n": null,
+   "liga": "SP1",
+   "liga_nombre": "LaLiga",
+   "jornada": 21,
+   "local": "Ath Bilbao",
+   "visitante": "Betis",
+   "fecha": "lun 21/12 21:00",
+   "fecha_iso": "2026-12-21T20:00+00:00",
+   "del_boleto": false,
+   "toto": false,
+   "pct": [
+    44.5,
+    24.1,
+    31.4
+   ],
+   "favorito": "1",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 1X",
+   "signos": [
+    "1",
+    "X"
+   ],
+   "reparto": [
+    65,
+    35
+   ],
+   "reparto_texto": "1 65 / X 35",
+   "forzada": false,
+   "regla": "x_dobles",
+   "signos_a_mano": false,
+   "dudoso": false,
+   "marcador": "",
+   "marca": "",
+   "detalle": {
+    "local": {
+     "nombre": "Ath Bilbao",
+     "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
+     "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
+     "goles": "25:16 (25 a favor, 16 en contra)",
+     "puntos": "23 pts (1.53 por partido)",
+     "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
+     "racha": [
+      "E 1-1 🏠 Real Madrid",
+      "V 4-3 ✈ Malaga",
+      "D 0-1 🏠 Espanol",
+      "E 1-1 ✈ Osasuna",
+      "V 2-1 🏠 Sociedad"
+     ],
+     "forma": "8 pts, 8:7 · 1.60 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "visitante": {
+     "nombre": "Betis",
+     "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
+     "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
+     "goles": "27:22 (27 a favor, 22 en contra)",
+     "puntos": "30 pts (2.00 por partido)",
+     "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
+     "racha": [
+      "V 6-5 ✈ Ath Madrid",
+      "D 0-1 🏠 Vallecano",
+      "E 1-1 ✈ Sevilla",
+      "V 2-0 ✈ Elche",
+      "V 2-1 🏠 Malaga"
+     ],
+     "forma": "10 pts, 11:8 · 2.00 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "fuentes": [
+     {
+      "nombre": "A",
+      "peso": 10,
+      "pct": [
+       31.8,
+       32.9,
+       35.3
+      ]
+     },
+     {
+      "nombre": "C",
+      "peso": 60,
+      "pct": [
+       49.3,
+       23.4,
+       27.3
+      ]
+     },
+     {
+      "nombre": "D",
+      "peso": 30,
+      "pct": [
+       39.2,
+       22.5,
+       38.2
+      ]
+     },
+     {
+      "nombre": "E",
+      "peso": 0,
+      "pct": [
+       40.8,
+       23.8,
+       35.4
+      ]
+     }
+    ],
+    "goles_esperados": {
+     "local": 1.76,
+     "visitante": 1.26,
+     "media": 1.45,
+     "sin_bajas": null
+    },
+    "sin_bajas": null,
+    "recalibracion": null,
+    "base": {
+     "pct": [
+      42.7,
+      25.5,
+      31.8
+     ],
+     "partidos": 154
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.76276,
+     1.257259
+    ],
+    "fuentes": {
+     "A": [
+      0.318156,
+      0.32886,
+      0.352984
+     ],
+     "D": [
+      0.392437,
+      0.225282,
+      0.382281
+     ],
+     "E": [
+      0.407825,
+      0.238034,
+      0.354141
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
+    },
+    "partidos": {
+     "local": 15,
+     "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      6,
+      5
+     ],
+     "visitante": [
+      15,
+      9,
+      3
+     ]
+    },
     "bajas": {
      "local": [],
      "visitante": []
@@ -82203,6 +85369,7 @@
    ],
    "reparto_texto": "1 64 / X 36",
    "forzada": false,
+   "regla": "x_dobles",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -82365,6 +85532,18 @@
     "partidos": {
      "local": 15,
      "visitante": 15
+    },
+    "igualdad": {
+     "local": [
+      15,
+      7,
+      2
+     ],
+     "visitante": [
+      15,
+      5,
+      7
+     ]
     },
     "bajas": {
      "local": [
@@ -82886,178 +86065,6 @@
      }
     ]
    }
-  },
-  {
-   "n": null,
-   "liga": "SP1",
-   "liga_nombre": "LaLiga",
-   "jornada": 21,
-   "local": "Ath Bilbao",
-   "visitante": "Betis",
-   "fecha": "lun 21/12 21:00",
-   "fecha_iso": "2026-12-21T20:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    44.5,
-    24.1,
-    31.4
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
-   "signos": [
-    "1",
-    "X"
-   ],
-   "reparto": [
-    65,
-    35
-   ],
-   "reparto_texto": "1 65 / X 35",
-   "forzada": false,
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Ath Bilbao",
-     "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
-     "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
-     "goles": "25:16 (25 a favor, 16 en contra)",
-     "puntos": "23 pts (1.53 por partido)",
-     "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
-     "racha": [
-      "E 1-1 🏠 Real Madrid",
-      "V 4-3 ✈ Malaga",
-      "D 0-1 🏠 Espanol",
-      "E 1-1 ✈ Osasuna",
-      "V 2-1 🏠 Sociedad"
-     ],
-     "forma": "8 pts, 8:7 · 1.60 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Betis",
-     "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
-     "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
-     "goles": "27:22 (27 a favor, 22 en contra)",
-     "puntos": "30 pts (2.00 por partido)",
-     "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
-     "racha": [
-      "V 6-5 ✈ Ath Madrid",
-      "D 0-1 🏠 Vallecano",
-      "E 1-1 ✈ Sevilla",
-      "V 2-0 ✈ Elche",
-      "V 2-1 🏠 Malaga"
-     ],
-     "forma": "10 pts, 11:8 · 2.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       31.8,
-       32.9,
-       35.3
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       49.3,
-       23.4,
-       27.3
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       39.2,
-       22.5,
-       38.2
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       40.8,
-       23.8,
-       35.4
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.76,
-     "visitante": 1.26,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      42.7,
-      25.5,
-      31.8
-     ],
-     "partidos": 154
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.76276,
-     1.257259
-    ],
-    "fuentes": {
-     "A": [
-      0.318156,
-      0.32886,
-      0.352984
-     ],
-     "D": [
-      0.392437,
-      0.225282,
-      0.382281
-     ],
-     "E": [
-      0.407825,
-      0.238034,
-      0.354141
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 15,
-     "visitante": 15
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    }
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   }
   }
  ],
  "aciertos": {
@@ -83078,23 +86085,23 @@
      "pct": 65.2
     },
     "dobles": {
-     "propuestos": 1053,
-     "acertados": 810,
-     "pct": 76.9
+     "propuestos": 1211,
+     "acertados": 925,
+     "pct": 76.4
     },
     "triples": {
-     "propuestos": 304,
-     "acertados": 304,
+     "propuestos": 146,
+     "acertados": 146,
      "pct": 100.0
     },
     "triples_detalle": {
-     "n": 304,
-     "con_doble": 226,
+     "n": 146,
+     "con_doble": 111,
      "boletos": [
       {
        "jornada": "19-09",
-       "triples": 3,
-       "con_doble": 2
+       "triples": 2,
+       "con_doble": 1
       },
       {
        "jornada": "10-10",
@@ -83103,48 +86110,48 @@
       },
       {
        "jornada": "17-10",
-       "triples": 3,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "24-10",
-       "triples": 2,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "31-10",
-       "triples": 4,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "07-11",
-       "triples": 1,
-       "con_doble": 1
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "21-11",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "28-11",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "05-12",
-       "triples": 2,
-       "con_doble": 2
+       "triples": 1,
+       "con_doble": 1
       },
       {
        "jornada": "12-12",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "19-12",
-       "triples": 1,
-       "con_doble": 1
+       "triples": 0,
+       "con_doble": 0
       }
      ]
     }
@@ -83163,23 +86170,23 @@
      "pct": 57.1
     },
     "dobles": {
-     "propuestos": 102,
-     "acertados": 84,
-     "pct": 82.4
+     "propuestos": 118,
+     "acertados": 94,
+     "pct": 79.7
     },
     "triples": {
-     "propuestos": 19,
-     "acertados": 19,
+     "propuestos": 3,
+     "acertados": 3,
      "pct": 100.0
     },
     "triples_detalle": {
-     "n": 19,
-     "con_doble": 12,
+     "n": 3,
+     "con_doble": 2,
      "boletos": [
       {
        "jornada": "19-09",
-       "triples": 3,
-       "con_doble": 2
+       "triples": 2,
+       "con_doble": 1
       },
       {
        "jornada": "10-10",
@@ -83188,48 +86195,48 @@
       },
       {
        "jornada": "17-10",
-       "triples": 3,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "24-10",
-       "triples": 2,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "31-10",
-       "triples": 4,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "07-11",
-       "triples": 1,
-       "con_doble": 1
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "21-11",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "28-11",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "05-12",
-       "triples": 2,
-       "con_doble": 2
+       "triples": 1,
+       "con_doble": 1
       },
       {
        "jornada": "12-12",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "19-12",
-       "triples": 1,
-       "con_doble": 1
+       "triples": 0,
+       "con_doble": 0
       }
      ]
     }
@@ -83247,9 +86254,9 @@
      24.5,
      40.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 40 / 1 35 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 53 / 1 47",
     "marcador": "2-3",
     "signo": "2",
     "acierta": true,
@@ -83399,9 +86406,9 @@
      23.9,
      35.1
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 35 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 54 / 2 46",
     "marcador": "1-0",
     "signo": "1",
     "acierta": true,
@@ -83494,9 +86501,9 @@
      23.6,
      40.9
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 41 / 1 35 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 54 / 1 46",
     "marcador": "3-4",
     "signo": "2",
     "acierta": true,
@@ -83836,9 +86843,9 @@
      23.1,
      39.9
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 40 / 1 37 / X 23",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 52 / 1 48",
     "marcador": "1-0",
     "signo": "1",
     "acierta": true,
@@ -83874,9 +86881,9 @@
      24.1,
      38.7
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 39 / 1 37 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 51 / 1 49",
     "marcador": "0-6",
     "signo": "2",
     "acierta": true,
@@ -84178,12 +87185,12 @@
      26.8,
      34.5
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 39 / 2 34 / X 27",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 53 / 2 47",
     "marcador": "0-0",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": 12
    },
    {
@@ -84235,9 +87242,9 @@
      23.5,
      34.7
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 42 / 2 35 / X 23",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 55 / 2 45",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
@@ -84292,9 +87299,9 @@
      23.9,
      35.5
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 35 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 53 / 2 47",
     "marcador": "0-2",
     "signo": "2",
     "acierta": true,
@@ -84672,12 +87679,12 @@
      24.4,
      41.5
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 42 / 1 34 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 55 / 1 45",
     "marcador": "1-1",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
@@ -84748,9 +87755,9 @@
      24.2,
      38.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 38 / 1 38 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 50 / 1 50",
     "marcador": "0-3",
     "signo": "2",
     "acierta": true,
@@ -84976,12 +87983,12 @@
      24.3,
      40.3
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 40 / 1 36 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 53 / 1 47",
     "marcador": "3-3",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
@@ -85223,12 +88230,12 @@
      27.6,
      30.8
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 31 / X 28",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 57 / 2 43",
     "marcador": "2-2",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
@@ -85280,9 +88287,9 @@
      26.3,
      40.0
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 40 / 1 34 / X 26",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 54 / 1 46",
     "marcador": "0-1",
     "signo": "2",
     "acierta": true,
@@ -85318,9 +88325,9 @@
      26.7,
      37.0
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 37 / 1 36 / X 27",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 51 / 1 49",
     "marcador": "3-0",
     "signo": "1",
     "acierta": true,
@@ -85432,9 +88439,9 @@
      26.3,
      36.5
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 37 / 2 37 / X 26",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 51 / 2 49",
     "marcador": "0-1",
     "signo": "2",
     "acierta": true,
@@ -85451,12 +88458,12 @@
      24.9,
      39.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 39 / 1 36 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 52 / 1 48",
     "marcador": "2-2",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
@@ -85508,9 +88515,9 @@
      24.1,
      34.9
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 35 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 54 / 2 46",
     "marcador": "3-1",
     "signo": "1",
     "acierta": true,
@@ -85527,9 +88534,9 @@
      23.7,
      36.9
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 39 / 2 37 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 52 / 2 48",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
@@ -85679,12 +88686,12 @@
      28.0,
      38.3
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 38 / 1 34 / X 28",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 53 / 1 47",
     "marcador": "1-1",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
@@ -85888,9 +88895,9 @@
      26.4,
      33.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 33 / X 26",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 55 / 2 45",
     "marcador": "2-0",
     "signo": "1",
     "acierta": true,
@@ -86002,12 +89009,12 @@
      24.8,
      33.9
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 34 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 55 / 2 45",
     "marcador": "2-2",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
@@ -86116,9 +89123,9 @@
      25.5,
      33.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 33 / X 26",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 55 / 2 45",
     "marcador": "0-2",
     "signo": "2",
     "acierta": true,
@@ -86325,9 +89332,9 @@
      23.0,
      36.0
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 36 / X 23",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 53 / 2 47",
     "marcador": "3-1",
     "signo": "1",
     "acierta": true,
@@ -86401,9 +89408,9 @@
      24.7,
      34.1
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 34 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 55 / 2 45",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
@@ -86458,9 +89465,9 @@
      26.0,
      37.7
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 38 / 1 36 / X 26",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 51 / 1 49",
     "marcador": "0-2",
     "signo": "2",
     "acierta": true,
@@ -86667,9 +89674,9 @@
      23.8,
      34.8
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 35 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 54 / 2 46",
     "marcador": "1-2",
     "signo": "2",
     "acierta": true,
@@ -86781,9 +89788,9 @@
      24.7,
      40.0
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 40 / 1 35 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 53 / 1 47",
     "marcador": "1-2",
     "signo": "2",
     "acierta": true,
@@ -86876,9 +89883,9 @@
      23.7,
      38.7
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 39 / 1 37 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 51 / 1 49",
     "marcador": "3-1",
     "signo": "1",
     "acierta": true,
@@ -86895,9 +89902,9 @@
      23.6,
      41.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 41 / 1 35 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 54 / 1 46",
     "marcador": "3-0",
     "signo": "1",
     "acierta": true,
@@ -86914,9 +89921,9 @@
      25.1,
      34.9
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 40 / 2 35 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 53 / 2 47",
     "marcador": "0-1",
     "signo": "2",
     "acierta": true,
@@ -86990,12 +89997,12 @@
      25.3,
      33.8
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 34 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 55 / 2 45",
     "marcador": "1-1",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
