@@ -250,6 +250,9 @@ const MERCADO_SIN_CAMBIO = '⚠ mercado: sin cambio (no se quita la X)';
 
 function reglaMercado(tipo, signos, t, umbrales, jornada, igualdad, mercado) {
   if (!umbrales || !umbrales.regla_mercado_activa || !mercado || tipo === 'triple') return null;
+  // el PC ya manda el aviso recalculado con umbral_mercado_pp; por debajo de él no cuenta
+  if (umbrales.umbral_mercado_pp !== undefined
+      && Math.abs(Number(mercado.pp)) < umbrales.umbral_mercado_pp) return null;
   const fav = mercado.favorito;
   if (SIGNOS.indexOf(fav) === -1 || signos.indexOf(fav) !== -1) return null;
   const dif = `(diferencia ${fijo(Math.abs(Number(mercado.pp)), 1).replace('.', ',')} pp)`;
@@ -630,6 +633,18 @@ function filaJugada(r) {
   };
 }
 
+// la tabla del umbral de «⚠ mercado» (estado_reglas.filas_umbral_mercado)
+function filasUmbralMercado(m) {
+  return ((m && m.filas) || []).map(f => ({
+    umbral: numeroTexto(f.umbral) + ' pp',
+    avisos: numeroTexto(f.avisos), cambian: numeroTexto(f.cambios),
+    sin: numeroTexto(f.aciertos_sin), con: numeroTexto(f.aciertos_con),
+    neto: netoTexto(f.neto),
+    columnas_sin: numeroTexto(f.columnas_sin), columnas_con: numeroTexto(f.columnas_con),
+    elegido: f.umbral === m.elegido ? 'elegido' : ''
+  }));
+}
+
 function filasReglas(estado) {
   return ((estado && estado.reglas) || []).map(r => {
     if (r.metrica === 'jugada') return filaJugada(r);
@@ -650,7 +665,7 @@ function filasReglas(estado) {
 }
 
 window.Modelo = {
-  aplicarEstadoReglas, filasReglas, numeroTexto, netoTexto, ppTexto,
+  aplicarEstadoReglas, filasReglas, filasUmbralMercado, numeroTexto, netoTexto, ppTexto,
   conBajas, fuenteC, combinar, conFactores, xPorIgualdad, proponer, repartoEnteros, porQue, fijo,
   factorDeBajas, factorDuracion, sinSuplente, terceroGoleador, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX
 };

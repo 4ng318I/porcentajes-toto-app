@@ -202,6 +202,23 @@ function pintarEstadoReglas() {
       + (j.config_texto ? ` (${j.config_texto}) en las ${j.n} jornadas del Toto de ${td} con resultado` : '')
       + `, con la regla frente a sin ella; se apaga sola si baja más de ${window.Modelo.ppTexto(r.tolerancia_pp, false, 2)} pp.`));
   });
+  // la medida del umbral de «⚠ mercado» (herramientas/medir_umbral_mercado.py del PC)
+  const um = e.umbral_mercado;
+  if (um) {
+    caja.appendChild(crear('p', null, `Umbral de «⚠ mercado» (medido el ${um.fecha}; jornadas del Toto cerradas de ${td}, J6+, ${um.partidos} partidos, solo datos anteriores): elegido ${window.Modelo.numeroTexto(um.elegido)} pp (${um.motivo}).`));
+    const t = crear('table', 'tabla-reglas');
+    const tr = crear('tr');
+    ['Umbral', 'Avisos', 'Cambian', 'Aciertos sin', 'Con', 'Neto', 'Columnas sin', 'Con']
+      .forEach(x => tr.appendChild(crear('th', null, x)));
+    t.appendChild(tr);
+    window.Modelo.filasUmbralMercado(um).forEach(f => {
+      const fila = crear('tr', f.elegido || null);
+      [f.umbral + (f.elegido ? ' ⟵' : ''), f.avisos, f.cambian, f.sin, f.con, f.neto,
+        f.columnas_sin, f.columnas_con].forEach(x => fila.appendChild(crear('td', null, x)));
+      t.appendChild(fila);
+    });
+    caja.appendChild(t);
+  }
   const avisos = e.avisos || [];
   caja.appendChild(crear('p', null, avisos.length ? 'Avisos:' : 'Sin avisos.'));
   if (avisos.length) {

@@ -1,6 +1,6 @@
 {
- "version": 12,
- "generado": "2026-12-21T17:49:54+00:00",
+ "version": 13,
+ "generado": "2026-12-21T18:27:36+00:00",
  "actualizado": "2026-12-21T16:03:47+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
@@ -23181,7 +23181,8 @@
    "triples_igualados_pct_max": 15.0,
    "triples_igualados_ppg_max": 0.25,
    "triples_igualados_desde_jornada": 6,
-   "regla_mercado_activa": true
+   "regla_mercado_activa": true,
+   "umbral_mercado_pp": 6.0
   },
   "empates": {
    "sugerencias": true,
@@ -23222,8 +23223,8 @@
   "reglas": [
    {
     "clave": "regla_x",
-    "nombre": "Regla de la X",
     "interruptor": "umbrales.regla_x_dobles_activa",
+    "nombre": "Regla de la X",
     "campo": "regla_x_dobles_activa",
     "activa": true,
     "decide": {
@@ -23256,8 +23257,8 @@
    },
    {
     "clave": "regla_x_ampliada",
-    "nombre": "Regla de la X ampliada",
     "interruptor": "regla_x_ampliada",
+    "nombre": "Regla de la X ampliada",
     "campo": "regla_x_ampliada",
     "activa": true,
     "decide": {
@@ -23290,8 +23291,8 @@
    },
    {
     "clave": "triples_igualados",
-    "nombre": "Triples igualados",
     "interruptor": "umbrales.triples_igualados_activa",
+    "nombre": "Triples igualados",
     "campo": "triples_igualados_activa",
     "activa": true,
     "decide": {
@@ -23556,8 +23557,8 @@
    },
    {
     "clave": "mercado",
-    "nombre": "Regla «⚠ mercado»",
     "interruptor": "regla_mercado",
+    "nombre": "Regla «⚠ mercado» (≥ 6 pp)",
     "campo": "regla_mercado_activa",
     "activa": true,
     "decide": {
@@ -23570,7 +23571,7 @@
       0,
       0
      ],
-     "avisos": 17
+     "avisos": 75
     },
     "consulta": null,
     "motivo_decide": "",
@@ -23581,8 +23582,8 @@
    },
    {
     "clave": "bajas",
-    "nombre": "Bajas (sustitución, duda, sin suplente)",
     "interruptor": "bajas.activas",
+    "nombre": "Bajas (sustitución, duda, sin suplente)",
     "campo": "bajas_activas",
     "activa": true,
     "decide": {
@@ -23618,8 +23619,85 @@
     "tipo": "encendida",
     "cifra": null,
     "texto": "21-12-2026 · Triples igualados encendida de nuevo: se mide por la jugada (P(≥12)), no por aciertos sueltos"
+   },
+   {
+    "fecha": "21-12-2026",
+    "regla": "mercado",
+    "tipo": "umbral",
+    "cifra": 6.0,
+    "texto": "21-12-2026 · Umbral de «⚠ mercado»: 15 → 6 pp (el más bajo con neto ≥ 0). 6 pp: 75 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560; 7 pp: 68 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560; 8 pp: 61 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560; 10 pp: 42 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560; 12 pp: 28 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560; 15 pp: 17 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560"
    }
-  ]
+  ],
+  "umbral_mercado": {
+   "fecha": "21-12-2026",
+   "elegido": 6.0,
+   "anterior": 15.0,
+   "motivo": "el más bajo con neto ≥ 0",
+   "partidos": 124,
+   "jornadas": 14,
+   "filas": [
+    {
+     "umbral": 6.0,
+     "avisos": 75,
+     "cambios": 0,
+     "aciertos_sin": 101,
+     "aciertos_con": 101,
+     "neto": 0,
+     "columnas_sin": 42560,
+     "columnas_con": 42560
+    },
+    {
+     "umbral": 7.0,
+     "avisos": 68,
+     "cambios": 0,
+     "aciertos_sin": 101,
+     "aciertos_con": 101,
+     "neto": 0,
+     "columnas_sin": 42560,
+     "columnas_con": 42560
+    },
+    {
+     "umbral": 8.0,
+     "avisos": 61,
+     "cambios": 0,
+     "aciertos_sin": 101,
+     "aciertos_con": 101,
+     "neto": 0,
+     "columnas_sin": 42560,
+     "columnas_con": 42560
+    },
+    {
+     "umbral": 10.0,
+     "avisos": 42,
+     "cambios": 0,
+     "aciertos_sin": 101,
+     "aciertos_con": 101,
+     "neto": 0,
+     "columnas_sin": 42560,
+     "columnas_con": 42560
+    },
+    {
+     "umbral": 12.0,
+     "avisos": 28,
+     "cambios": 0,
+     "aciertos_sin": 101,
+     "aciertos_con": 101,
+     "neto": 0,
+     "columnas_sin": 42560,
+     "columnas_con": 42560
+    },
+    {
+     "umbral": 15.0,
+     "avisos": 17,
+     "cambios": 0,
+     "aciertos_sin": 101,
+     "aciertos_con": 101,
+     "neto": 0,
+     "columnas_sin": 42560,
+     "columnas_con": 42560
+    }
+   ]
+  }
  },
  "lesionados_cuando": "2026-12-21T16:03:30+00:00",
  "partidos": [
