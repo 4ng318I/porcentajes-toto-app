@@ -6,7 +6,8 @@
 // El origen 4ng318i.github.io lo comparten todos los proyectos de Pages: por eso el caché
 // lleva su propio prefijo y solo se borran los suyos.
 const PREFIJO = 'toto1x2-';
-const VERSION = 17;  // 17: umbral de la regla de la X desde config.json ("umbral_regla_x")
+const VERSION = 18;  // 18: regla de la X ampliada (triples 1X2, doble de un triple no igualado)
+// 17: umbral de la regla de la X desde config.json ("umbral_regla_x")
 // 16: regla «⚠ mercado» corregida (un doble con X nunca pierde la X)
 // 15: regla «⚠ mercado» en la propuesta y «🔍 ¿Por qué?» en el detalle
 // 14: avisos de toto_odds en el detalle («⚠ mercado» / «📈 movimiento»)

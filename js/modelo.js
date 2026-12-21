@@ -192,6 +192,23 @@ function ppgDe(r) {
   return r && r[0] ? (3 * r[1] + r[2]) / r[0] : 0;
 }
 
+// Regla de la X ampliada (modelo._x_antes_del_segundo del PC, 21-12-2026): en un triple, la
+// X va antes que el segundo signo si está a menos de umbral_regla_x de él (12X -> 1X2). Solo
+// cambia el orden (y el del texto del reparto). A igualdad, la X. Interruptor regla_x_ampliada.
+function xAntesDelSegundo(signos, t, umbrales, jornada) {
+  if (!umbrales || !umbrales.regla_x_ampliada || !umbrales.regla_x_dobles_activa) return signos;
+  if (signos.length !== 3 || signos[2] !== 'X') return signos;
+  const desde = umbrales.regla_x_dobles_desde_jornada;
+  if (jornada !== undefined && jornada !== null && desde !== undefined && desde !== null
+      && jornada < desde) {
+    return signos;
+  }
+  const segundo = signos[1];
+  const distancia = Math.abs(t[1] * 100 - t[SIGNOS.indexOf(segundo)] * 100);
+  if (distancia >= umbralReglaX(umbrales)) return signos;
+  return [signos[0], 'X', segundo];
+}
+
 function tripleIgualado(t, umbrales, jornada, igualdad) {
   if (!umbrales || !umbrales.triples_igualados_activa) return true;
   const desde = umbrales.triples_igualados_desde_jornada;
@@ -242,7 +259,7 @@ function reglaMercado(tipo, signos, t, umbrales, jornada, igualdad, mercado) {
     return { tipo: 'triple', signos: orden(t), motivo: `⚠ mercado: añadido ${fav} ${dif}` };
   }
   if (signos.indexOf('X') !== -1) return { tipo, signos, motivo: MERCADO_SIN_CAMBIO };
-  const debil = signos[signos.length - 1];   // de más a menos probable con mis %
+  const debil = orden(t).filter(s => signos.indexOf(s) !== -1).pop();   // el de menos % mío
   const quedan = signos.filter(s => s !== debil).concat([fav]);
   return { tipo: 'doble', signos: orden(t).filter(s => quedan.indexOf(s) !== -1),
     motivo: `⚠ mercado: sustituido ${debil} por ${fav} ${dif}` };
@@ -308,6 +325,14 @@ function proponer(t, umbrales, signosForzados, opciones) {
       tipo = 'doble';
       signos = orden(t).slice(0, 2);
       regla = 'triples_igualados';
+      // con la regla de la X ampliada, ese doble también pasa por la regla de la X
+      if (umbrales && umbrales.regla_x_ampliada) {
+        const conX = reglaXDobles(signos, t, umbrales, op.jornada);
+        if (conX.join('') !== signos.join('')) {
+          signos = conX;
+          regla = 'triples_igualados+x_dobles';
+        }
+      }
     }
     // y la última, sobre la propuesta que ya ha salido: el ⚠ mercado (nada forzado)
     if (!op.tipoForzado) {
@@ -322,6 +347,8 @@ function proponer(t, umbrales, signosForzados, opciones) {
         motivo = m.motivo;
       }
     }
+    // al final, en cualquier triple sin signos a mano: la X antes del segundo si está cerca
+    signos = xAntesDelSegundo(signos, t, umbrales, op.jornada);
   }
   const reparto = signos.length === 1
     ? [100]
