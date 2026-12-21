@@ -1,6 +1,6 @@
 {
- "version": 11,
- "generado": "2026-12-21T17:28:34+00:00",
+ "version": 12,
+ "generado": "2026-12-21T17:49:54+00:00",
  "actualizado": "2026-12-21T16:03:47+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
@@ -4500,23 +4500,21 @@
       38.4
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      38,
-      37,
-      25
+      51,
+      49
      ],
-     "reparto_texto": "2 38 / 1 37 / X 25",
+     "reparto_texto": "2 51 / 1 49",
      "forzada": false,
-     "regla": "",
+     "regla": "triples_igualados",
      "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.8 a 38.4 (13.6 puntos) y los puntos por partido son 1.47 y 1.87 (diferencia 0.40). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -5931,23 +5929,21 @@
       35.0
      ],
      "favorito": "1",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 12X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "2",
-      "X"
+      "2"
      ],
      "reparto": [
-      38,
-      35,
-      27
+      52,
+      48
      ],
-     "reparto_texto": "1 38 / 2 35 / X 27",
+     "reparto_texto": "1 52 / 2 48",
      "forzada": false,
-     "regla": "",
+     "regla": "triples_igualados",
      "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.5 a 38.4 (11.9 puntos) y los puntos por partido son 0.73 y 1.00 (diferencia 0.27). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -21615,23 +21611,21 @@
       38.8
      ],
      "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 21X",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 21",
      "signos": [
       "2",
-      "1",
-      "X"
+      "1"
      ],
      "reparto": [
-      39,
-      38,
-      23
+      51,
+      49
      ],
-     "reparto_texto": "2 39 / 1 38 / X 23",
+     "reparto_texto": "2 51 / 1 49",
      "forzada": false,
-     "regla": "",
+     "regla": "triples_igualados",
      "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.3 a 38.8 (15.5 puntos) y los puntos por partido son 1.00 y 1.00 (diferencia 0.00). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -23183,7 +23177,7 @@
    "umbral_regla_x": 8.0,
    "regla_x_ampliada": true,
    "regla_x_dobles_desde_jornada": 6,
-   "triples_igualados_activa": false,
+   "triples_igualados_activa": true,
    "triples_igualados_pct_max": 15.0,
    "triples_igualados_ppg_max": 0.25,
    "triples_igualados_desde_jornada": 6,
@@ -23234,8 +23228,8 @@
     "activa": true,
     "decide": {
      "partidos": 1006,
-     "con": 821,
-     "sin": 815,
+     "con": 776,
+     "sin": 770,
      "neto": 6,
      "afectados": 408,
      "aciertos_afectados": [
@@ -23245,8 +23239,8 @@
     },
     "consulta": {
      "partidos": 2864,
-     "con": 2359,
-     "sin": 2314,
+     "con": 2227,
+     "sin": 2182,
      "neto": 45,
      "afectados": 1151,
      "aciertos_afectados": [
@@ -23257,7 +23251,8 @@
     "motivo_decide": "",
     "motivo_consulta": "",
     "tolerancia": 5.0,
-    "fuera": false
+    "fuera": false,
+    "metrica": "aciertos"
    },
    {
     "clave": "regla_x_ampliada",
@@ -23267,37 +23262,38 @@
     "activa": true,
     "decide": {
      "partidos": 1006,
-     "con": 821,
-     "sin": 821,
-     "neto": 0,
-     "afectados": 0,
+     "con": 776,
+     "sin": 778,
+     "neto": -2,
+     "afectados": 36,
      "aciertos_afectados": [
-      0,
-      0
+      25,
+      23
      ]
     },
     "consulta": {
      "partidos": 2864,
-     "con": 2359,
-     "sin": 2359,
-     "neto": 0,
-     "afectados": 0,
+     "con": 2227,
+     "sin": 2248,
+     "neto": -21,
+     "afectados": 142,
      "aciertos_afectados": [
-      0,
-      0
+      115,
+      94
      ]
     },
     "motivo_decide": "",
     "motivo_consulta": "",
     "tolerancia": 5.0,
-    "fuera": false
+    "fuera": false,
+    "metrica": "aciertos"
    },
    {
     "clave": "triples_igualados",
     "nombre": "Triples igualados",
     "interruptor": "umbrales.triples_igualados_activa",
     "campo": "triples_igualados_activa",
-    "activa": false,
+    "activa": true,
     "decide": {
      "partidos": 1006,
      "con": 776,
@@ -23323,7 +23319,240 @@
     "motivo_decide": "",
     "motivo_consulta": "",
     "tolerancia": 5.0,
-    "fuera": true
+    "fuera": false,
+    "metrica": "jugada",
+    "jugada": {
+     "n": 11,
+     "media_on": 0.008989598244646556,
+     "media_off": 0.008546947783443627,
+     "diferencia_pp": 0.044265,
+     "reales_on": {
+      "13": 0,
+      "12": 0,
+      "11": 2,
+      "10": 7
+     },
+     "reales_off": {
+      "13": 0,
+      "12": 0,
+      "11": 3,
+      "10": 3
+     },
+     "config_texto": "sin filtros · 24 filas · dif. mín. 2 · mín. 7 favoritos · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 4 (boleto 51-001-KI-2026)",
+     "jornadas": [
+      {
+       "id": "2026-09-19_2026-09-20",
+       "cubiertos": 12,
+       "cambia": 1,
+       "on": {
+        "p12": 0.0047127920043381465,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.004374181694713155,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-10-10_2026-10-11",
+       "cubiertos": 12,
+       "cambia": 0,
+       "on": {
+        "p12": 0.012961237699152132,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 1
+       },
+       "off": {
+        "p12": 0.012961237699152132,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 1
+       }
+      },
+      {
+       "id": "2026-10-17_2026-10-18",
+       "cubiertos": 13,
+       "cambia": 3,
+       "on": {
+        "p12": 0.005636202653737016,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 1
+       },
+       "off": {
+        "p12": 0.004871307100328296,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-10-24_2026-10-25",
+       "cubiertos": 12,
+       "cambia": 2,
+       "on": {
+        "p12": 0.008811265769212965,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.008516292155513198,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-10-31_2026-11-01",
+       "cubiertos": 13,
+       "cambia": 4,
+       "on": {
+        "p12": 0.004148147220768929,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.003129823681365073,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-11-07_2026-11-08",
+       "cubiertos": 12,
+       "cambia": 1,
+       "on": {
+        "p12": 0.012968436551250455,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 2,
+        "con_10": 3
+       },
+       "off": {
+        "p12": 0.012629919883114371,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 3,
+        "con_10": 1
+       }
+      },
+      {
+       "id": "2026-11-21_2026-11-22",
+       "cubiertos": 12,
+       "cambia": 1,
+       "on": {
+        "p12": 0.0097867740453263,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.009250776084525432,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 1
+       }
+      },
+      {
+       "id": "2026-11-28_2026-11-29",
+       "cubiertos": 12,
+       "cambia": 1,
+       "on": {
+        "p12": 0.009953107104005356,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.00952905579909586,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-12-05_2026-12-06",
+       "cubiertos": 12,
+       "cambia": 1,
+       "on": {
+        "p12": 0.016398651992542174,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.015995434298762098,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-12-12_2026-12-13",
+       "cubiertos": 12,
+       "cambia": 1,
+       "on": {
+        "p12": 0.005934955508243639,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.006040908882500069,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-12-19_2026-12-20",
+       "cubiertos": 12,
+       "cambia": 2,
+       "on": {
+        "p12": 0.007574010142534995,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 2
+       },
+       "off": {
+        "p12": 0.006717488338810198,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      }
+     ]
+    },
+    "tolerancia_pp": 0.05,
+    "motivo_jugada": ""
    },
    {
     "clave": "mercado",
@@ -23333,13 +23562,13 @@
     "activa": true,
     "decide": {
      "partidos": 124,
-     "con": 105,
-     "sin": 105,
+     "con": 101,
+     "sin": 101,
      "neto": 0,
-     "afectados": 3,
+     "afectados": 0,
      "aciertos_afectados": [
-      3,
-      3
+      0,
+      0
      ],
      "avisos": 17
     },
@@ -23347,7 +23576,8 @@
     "motivo_decide": "",
     "motivo_consulta": "toto_odds no tiene jornadas cerradas de esta temporada",
     "tolerancia": 5.0,
-    "fuera": false
+    "fuera": false,
+    "metrica": "aciertos"
    },
    {
     "clave": "bajas",
@@ -23370,7 +23600,8 @@
     "motivo_decide": "",
     "motivo_consulta": "no hay bajas guardadas de partidos jugados (J6+)",
     "tolerancia": 5.0,
-    "fuera": false
+    "fuera": false,
+    "metrica": "aciertos"
    }
   ],
   "avisos": [
@@ -23380,6 +23611,13 @@
     "tipo": "apagada",
     "cifra": -45,
     "texto": "21-12-2026 · Triples igualados apagada: −45 en 2026/27, tolerancia 5"
+   },
+   {
+    "fecha": "21-12-2026",
+    "regla": "triples_igualados",
+    "tipo": "encendida",
+    "cifra": null,
+    "texto": "21-12-2026 · Triples igualados encendida de nuevo: se mide por la jugada (P(≥12)), no por aciertos sueltos"
    }
   ]
  },
@@ -27870,23 +28108,21 @@
     38.4
    ],
    "favorito": "2",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 21X",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 21",
    "signos": [
     "2",
-    "1",
-    "X"
+    "1"
    ],
    "reparto": [
-    38,
-    37,
-    25
+    51,
+    49
    ],
-   "reparto_texto": "2 38 / 1 37 / X 25",
+   "reparto_texto": "2 51 / 1 49",
    "forzada": false,
-   "regla": "",
+   "regla": "triples_igualados",
    "motivo": "",
-   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+   "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.8 a 38.4 (13.6 puntos) y los puntos por partido son 1.47 y 1.87 (diferencia 0.40). Sale doble con los dos más probables.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -29301,23 +29537,21 @@
     35.0
    ],
    "favorito": "1",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 12X",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 12",
    "signos": [
     "1",
-    "2",
-    "X"
+    "2"
    ],
    "reparto": [
-    38,
-    35,
-    27
+    52,
+    48
    ],
-   "reparto_texto": "1 38 / 2 35 / X 27",
+   "reparto_texto": "1 52 / 2 48",
    "forzada": false,
-   "regla": "",
+   "regla": "triples_igualados",
    "motivo": "",
-   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+   "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.5 a 38.4 (11.9 puntos) y los puntos por partido son 0.73 y 1.00 (diferencia 0.27). Sale doble con los dos más probables.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -44985,23 +45219,21 @@
     38.8
    ],
    "favorito": "2",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 21X",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 21",
    "signos": [
     "2",
-    "1",
-    "X"
+    "1"
    ],
    "reparto": [
-    39,
-    38,
-    23
+    51,
+    49
    ],
-   "reparto_texto": "2 39 / 1 38 / X 23",
+   "reparto_texto": "2 51 / 1 49",
    "forzada": false,
-   "regla": "",
+   "regla": "triples_igualados",
    "motivo": "",
-   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+   "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.3 a 38.8 (15.5 puntos) y los puntos por partido son 1.00 y 1.00 (diferencia 0.00). Sale doble con los dos más probables.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -46515,23 +46747,23 @@
      "pct": 65.2
     },
     "dobles": {
-     "propuestos": 1061,
-     "acertados": 817,
-     "pct": 77.0
+     "propuestos": 1220,
+     "acertados": 931,
+     "pct": 76.3
     },
     "triples": {
-     "propuestos": 305,
-     "acertados": 305,
+     "propuestos": 146,
+     "acertados": 146,
      "pct": 100.0
     },
     "triples_detalle": {
-     "n": 305,
-     "con_doble": 227,
+     "n": 146,
+     "con_doble": 111,
      "boletos": [
       {
        "jornada": "19-09",
-       "triples": 3,
-       "con_doble": 2
+       "triples": 2,
+       "con_doble": 1
       },
       {
        "jornada": "10-10",
@@ -46540,48 +46772,48 @@
       },
       {
        "jornada": "17-10",
-       "triples": 3,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "24-10",
-       "triples": 2,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "31-10",
-       "triples": 4,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "07-11",
-       "triples": 1,
-       "con_doble": 1
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "21-11",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "28-11",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "05-12",
-       "triples": 2,
-       "con_doble": 2
+       "triples": 1,
+       "con_doble": 1
       },
       {
        "jornada": "12-12",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "19-12",
-       "triples": 2,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       }
      ]
     }
@@ -46600,23 +46832,23 @@
      "pct": 57.1
     },
     "dobles": {
-     "propuestos": 107,
-     "acertados": 89,
-     "pct": 83.2
+     "propuestos": 124,
+     "acertados": 102,
+     "pct": 82.3
     },
     "triples": {
-     "propuestos": 20,
-     "acertados": 20,
+     "propuestos": 3,
+     "acertados": 3,
      "pct": 100.0
     },
     "triples_detalle": {
-     "n": 20,
-     "con_doble": 13,
+     "n": 3,
+     "con_doble": 2,
      "boletos": [
       {
        "jornada": "19-09",
-       "triples": 3,
-       "con_doble": 2
+       "triples": 2,
+       "con_doble": 1
       },
       {
        "jornada": "10-10",
@@ -46625,48 +46857,48 @@
       },
       {
        "jornada": "17-10",
-       "triples": 3,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "24-10",
-       "triples": 2,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "31-10",
-       "triples": 4,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "07-11",
-       "triples": 1,
-       "con_doble": 1
+       "triples": 0,
+       "con_doble": 0
       },
       {
        "jornada": "21-11",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "28-11",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "05-12",
-       "triples": 2,
-       "con_doble": 2
+       "triples": 1,
+       "con_doble": 1
       },
       {
        "jornada": "12-12",
-       "triples": 1,
+       "triples": 0,
        "con_doble": 0
       },
       {
        "jornada": "19-12",
-       "triples": 2,
-       "con_doble": 2
+       "triples": 0,
+       "con_doble": 0
       }
      ]
     }
@@ -46817,9 +47049,9 @@
      27.1,
      36.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 37 / 2 36 / X 27",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 50 / 2 50",
     "marcador": "3-1",
     "signo": "1",
     "acierta": true,
@@ -46855,9 +47087,9 @@
      24.5,
      40.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 40 / 1 35 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 53 / 1 47",
     "marcador": "2-3",
     "signo": "2",
     "acierta": true,
@@ -47007,9 +47239,9 @@
      23.9,
      35.1
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 35 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 54 / 2 46",
     "marcador": "1-0",
     "signo": "1",
     "acierta": true,
@@ -47102,9 +47334,9 @@
      23.6,
      40.9
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 41 / 1 35 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 54 / 1 46",
     "marcador": "3-4",
     "signo": "2",
     "acierta": true,
@@ -47444,9 +47676,9 @@
      23.1,
      39.9
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 40 / 1 37 / X 23",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 52 / 1 48",
     "marcador": "1-0",
     "signo": "1",
     "acierta": true,
@@ -47482,9 +47714,9 @@
      24.1,
      38.7
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 39 / 1 37 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 51 / 1 49",
     "marcador": "0-6",
     "signo": "2",
     "acierta": true,
@@ -47786,9 +48018,9 @@
      26.8,
      34.5
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 1X2",
-    "reparto": "1 39 / X 27 / 2 34",
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 59 / X 41",
     "marcador": "0-0",
     "signo": "X",
     "acierta": true,
@@ -47843,9 +48075,9 @@
      23.5,
      34.7
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 42 / 2 35 / X 23",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 55 / 2 45",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
@@ -47900,9 +48132,9 @@
      23.9,
      35.5
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 35 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 53 / 2 47",
     "marcador": "0-2",
     "signo": "2",
     "acierta": true,
@@ -48280,12 +48512,12 @@
      24.4,
      41.5
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 42 / 1 34 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 55 / 1 45",
     "marcador": "1-1",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
@@ -48356,9 +48588,9 @@
      24.2,
      38.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 38 / 1 38 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 50 / 1 50",
     "marcador": "0-3",
     "signo": "2",
     "acierta": true,
@@ -48584,12 +48816,12 @@
      24.3,
      40.3
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 40 / 1 36 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 53 / 1 47",
     "marcador": "3-3",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
@@ -48831,9 +49063,9 @@
      27.6,
      30.8
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 1X2",
-    "reparto": "1 41 / X 28 / 2 31",
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 60 / X 40",
     "marcador": "2-2",
     "signo": "X",
     "acierta": true,
@@ -48888,9 +49120,9 @@
      26.3,
      40.0
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 2X1",
-    "reparto": "2 40 / X 26 / 1 34",
+    "tipo": "doble",
+    "propuesta": "✌ 2X",
+    "reparto": "2 60 / X 40",
     "marcador": "0-1",
     "signo": "2",
     "acierta": true,
@@ -48926,9 +49158,9 @@
      26.7,
      37.0
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 37 / 1 36 / X 27",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 51 / 1 49",
     "marcador": "3-0",
     "signo": "1",
     "acierta": true,
@@ -49040,9 +49272,9 @@
      26.3,
      36.5
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 37 / 2 37 / X 26",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 51 / 2 49",
     "marcador": "0-1",
     "signo": "2",
     "acierta": true,
@@ -49059,12 +49291,12 @@
      24.9,
      39.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 39 / 1 36 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 52 / 1 48",
     "marcador": "2-2",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
@@ -49116,9 +49348,9 @@
      24.1,
      34.9
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 35 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 54 / 2 46",
     "marcador": "3-1",
     "signo": "1",
     "acierta": true,
@@ -49135,9 +49367,9 @@
      23.7,
      36.9
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 39 / 2 37 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 52 / 2 48",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
@@ -49287,9 +49519,9 @@
      28.0,
      38.3
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 2X1",
-    "reparto": "2 38 / X 28 / 1 34",
+    "tipo": "doble",
+    "propuesta": "✌ 2X",
+    "reparto": "2 58 / X 42",
     "marcador": "1-1",
     "signo": "X",
     "acierta": true,
@@ -49496,9 +49728,9 @@
      26.4,
      33.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 1X2",
-    "reparto": "1 41 / X 26 / 2 33",
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 61 / X 39",
     "marcador": "2-0",
     "signo": "1",
     "acierta": true,
@@ -49610,12 +49842,12 @@
      24.8,
      33.9
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 34 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 55 / 2 45",
     "marcador": "2-2",
     "signo": "X",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
@@ -49724,12 +49956,12 @@
      25.5,
      33.2
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 1X2",
-    "reparto": "1 41 / X 26 / 2 33",
+    "tipo": "doble",
+    "propuesta": "✌ 1X",
+    "reparto": "1 62 / X 38",
     "marcador": "0-2",
     "signo": "2",
-    "acierta": true,
+    "acierta": false,
     "n": null
    },
    {
@@ -49933,9 +50165,9 @@
      23.0,
      36.0
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 36 / X 23",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 53 / 2 47",
     "marcador": "3-1",
     "signo": "1",
     "acierta": true,
@@ -50009,9 +50241,9 @@
      24.7,
      34.1
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 34 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 55 / 2 45",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
@@ -50066,9 +50298,9 @@
      26.0,
      37.7
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 38 / 1 36 / X 26",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 51 / 1 49",
     "marcador": "0-2",
     "signo": "2",
     "acierta": true,
@@ -50275,9 +50507,9 @@
      23.8,
      34.8
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 12X",
-    "reparto": "1 41 / 2 35 / X 24",
+    "tipo": "doble",
+    "propuesta": "✌ 12",
+    "reparto": "1 54 / 2 46",
     "marcador": "1-2",
     "signo": "2",
     "acierta": true,
@@ -50389,9 +50621,9 @@
      24.7,
      40.0
     ],
-    "tipo": "triple",
-    "propuesta": "🎲 21X",
-    "reparto": "2 40 / 1 35 / X 25",
+    "tipo": "doble",
+    "propuesta": "✌ 21",
+    "reparto": "2 53 / 1 47",
     "marcador": "1-2",
     "signo": "2",
     "acierta": true,

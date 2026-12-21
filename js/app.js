@@ -185,7 +185,23 @@ function pintarEstadoReglas() {
   window.Modelo.filasReglas(e).forEach(f => fila([[f.regla], [f.estado, f.estado], [f.con],
     [f.sin], [f.neto], [f.tolerancia], [f.consulta_con, 'consulta'],
     [f.consulta_sin, 'consulta'], [f.consulta_neto, 'consulta']], 'td'));
+  // la fila de la jugada (triples igualados): debajo de la P(≥12), las filas con 12/11/10 reales
+  window.Modelo.filasReglas(e).forEach((f, i) => {
+    if (f.metrica !== 'jugada') return;
+    const celdas = tabla.querySelectorAll('tr')[i + 2].children;
+    celdas[0].appendChild(crear('small', 'suave', ' (P(≥12) de la jugada de 24 filas)'));
+    [[2, f.reales_con], [3, f.reales_sin]].forEach(([k, texto]) => {
+      celdas[k].appendChild(crear('br'));
+      celdas[k].appendChild(crear('small', 'suave', `12/11/10: ${texto}`));
+    });
+  });
   caja.appendChild(tabla);
+  (e.reglas || []).filter(r => r.metrica === 'jugada').forEach(r => {
+    const j = r.jugada || {};
+    caja.appendChild(crear('p', null, `${r.nombre} no se mide por aciertos sueltos (un triple siempre acierta) sino por la jugada: P(≥12) media de las 24 filas «Mejores filas con mi reparto» del selector`
+      + (j.config_texto ? ` (${j.config_texto}) en las ${j.n} jornadas del Toto de ${td} con resultado` : '')
+      + `, con la regla frente a sin ella; se apaga sola si baja más de ${window.Modelo.ppTexto(r.tolerancia_pp, false, 2)} pp.`));
+  });
   const avisos = e.avisos || [];
   caja.appendChild(crear('p', null, avisos.length ? 'Avisos:' : 'Sin avisos.'));
   if (avisos.length) {

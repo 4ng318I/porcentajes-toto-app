@@ -595,10 +595,47 @@ function netoTexto(neto) {
   return neto > 0 ? '+' + neto : (neto < 0 ? '\u2212' + (-neto) : '0');
 }
 
+// puntos porcentuales (estado_reglas.pp_texto): -0.06 -> «−0,060»; sin signo, 0.05 -> «0,05»
+function ppTexto(valor, signo, decimales) {
+  const d = decimales === undefined ? 3 : decimales;
+  const escala = Math.pow(10, d);
+  const v = Math.floor(Math.abs(Number(valor)) * escala + 0.5) / escala;
+  const texto = v.toFixed(d).replace('.', ',');
+  if (signo === false) return texto;
+  return v ? (valor > 0 ? '+' : '\u2212') + texto : '0,' + '0'.repeat(d);
+}
+
+function realesTexto(d) {
+  if (!d) return '\u2013';
+  return [12, 11, 10].map(k => String(d[String(k)] !== undefined ? d[String(k)] : 0)).join('/');
+}
+
+// la fila de una regla que se decide por la jugada (estado_reglas._fila_jugada)
+function filaJugada(r) {
+  const j = r.jugada || {};
+  const hay = j.media_on !== undefined && j.media_on !== null
+    && j.media_off !== undefined && j.media_off !== null;
+  const raya = '\u2013';
+  return {
+    metrica: 'jugada',
+    regla: r.nombre,
+    estado: r.activa ? 'encendida' : 'apagada',
+    con: hay ? ppTexto(j.media_on * 100, false) + ' %' : raya,
+    sin: hay ? ppTexto(j.media_off * 100, false) + ' %' : raya,
+    neto: hay ? ppTexto(j.diferencia_pp) + ' pp' : raya,
+    tolerancia: ppTexto(r.tolerancia_pp === undefined ? 0.05 : r.tolerancia_pp, false, 2) + ' pp',
+    reales_con: hay ? realesTexto(j.reales_on) : raya,
+    reales_sin: hay ? realesTexto(j.reales_off) : raya,
+    consulta_con: raya, consulta_sin: raya, consulta_neto: raya
+  };
+}
+
 function filasReglas(estado) {
   return ((estado && estado.reglas) || []).map(r => {
+    if (r.metrica === 'jugada') return filaJugada(r);
     const d = r.decide, c = r.consulta;
     return {
+      metrica: 'aciertos', reales_con: '', reales_sin: '',
       regla: r.nombre,
       estado: r.activa ? 'encendida' : 'apagada',
       con: d ? numeroTexto(d.con) : '\u2013',
@@ -613,7 +650,7 @@ function filasReglas(estado) {
 }
 
 window.Modelo = {
-  aplicarEstadoReglas, filasReglas, numeroTexto, netoTexto,
+  aplicarEstadoReglas, filasReglas, numeroTexto, netoTexto, ppTexto,
   conBajas, fuenteC, combinar, conFactores, xPorIgualdad, proponer, repartoEnteros, porQue, fijo,
   factorDeBajas, factorDuracion, sinSuplente, terceroGoleador, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX
 };
