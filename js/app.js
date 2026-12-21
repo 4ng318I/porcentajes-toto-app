@@ -138,6 +138,10 @@ function textoDeLaFecha() {
 }
 
 function pintarTodo() {
+  // los interruptores de las reglas que manda el PC (estado_reglas, datos.json v11)
+  if (window.Modelo && DATOS && DATOS.modelo) {
+    window.Modelo.aplicarEstadoReglas(DATOS.modelo, DATOS.estado_reglas);
+  }
   const horas = horasDesde(DATOS.actualizado);
   $('#cuando').textContent = textoDeLaFecha();
   $('#cuando').classList.toggle('viejos', horas !== null && horas > HORAS_VIEJAS);
@@ -150,8 +154,50 @@ function pintarTodo() {
   pintarAciertos();
 }
 
+// El estado de las reglas (estado_reglas.py del PC): la misma tabla que «ⓘ Cambios» del PC
+function pintarEstadoReglas() {
+  const caja = $('#estado-reglas');
+  if (!caja) return;
+  caja.textContent = '';
+  const e = DATOS && DATOS.estado_reglas;
+  if (!e || !window.Modelo) return;
+  const temp = t => `${t}/${String(t + 1).slice(-2)}`;
+  const td = temp(e.temporada_decide), tc = temp(e.temporada_consulta);
+  const tol = e.tolerancia || {};
+  caja.appendChild(crear('p', null, e.fecha
+    ? `Estado de las reglas (medido el ${e.fecha}). Decide solo ${td}: una regla sigue encendida mientras no reste más que max(${tol.aciertos}, ${tol.pct_afectados} % de los partidos afectados) aciertos con ella frente a sin ella (9 ligas, J6+, solo con datos anteriores). ${tc} se enseña como consulta y no decide.`
+    : 'Estado de las reglas: aún no se ha medido en el PC.'));
+  const tabla = crear('table', 'tabla-reglas');
+  const fila = (celdas, etiqueta) => {
+    const tr = crear('tr');
+    celdas.forEach(([texto, clase, extra]) => {
+      const c = crear(etiqueta, clase, texto);
+      if (extra) Object.keys(extra).forEach(k => c.setAttribute(k, extra[k]));
+      tr.appendChild(c);
+    });
+    tabla.appendChild(tr);
+  };
+  fila([['Regla', null, { rowspan: 2 }], ['Estado', null, { rowspan: 2 }],
+    [td, null, { colspan: 3 }], ['Tol.', null, { rowspan: 2 }],
+    [`${tc} (consulta)`, 'consulta', { colspan: 3 }]], 'th');
+  fila([['Con'], ['Sin'], ['Neto'], ['Con', 'consulta'], ['Sin', 'consulta'],
+    ['Neto', 'consulta']], 'th');
+  window.Modelo.filasReglas(e).forEach(f => fila([[f.regla], [f.estado, f.estado], [f.con],
+    [f.sin], [f.neto], [f.tolerancia], [f.consulta_con, 'consulta'],
+    [f.consulta_sin, 'consulta'], [f.consulta_neto, 'consulta']], 'td'));
+  caja.appendChild(tabla);
+  const avisos = e.avisos || [];
+  caja.appendChild(crear('p', null, avisos.length ? 'Avisos:' : 'Sin avisos.'));
+  if (avisos.length) {
+    const ul = crear('ul', 'avisos-reglas');
+    avisos.forEach(a => ul.appendChild(crear('li', null, a.texto)));
+    caja.appendChild(ul);
+  }
+}
+
 // Los factores de las bajas en uso: el PC los recalcula en cada actualización (con tope)
 function pintarCambios() {
+  pintarEstadoReglas();
   const m = DATOS.modelo;
   const caja = $('#cambios-factores');
   if (!caja) return;

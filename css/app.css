@@ -102,6 +102,13 @@ details#cambios {
 }
 details#cambios summary { cursor: pointer; }
 details#cambios p { margin: 0.4rem 0; }
+/* el estado de las reglas (estado_reglas, datos.json v11) */
+.tabla-reglas { border-collapse: collapse; width: 100%; font-size: 0.78rem; margin: 0.3rem 0; }
+.tabla-reglas th, .tabla-reglas td { border: 1px solid var(--borde); padding: 0.15rem 0.3rem; text-align: right; }
+.tabla-reglas td:first-child { text-align: left; }
+.tabla-reglas .consulta { color: var(--suave); }
+.tabla-reglas td.apagada { color: var(--aviso); }
+.avisos-reglas { margin: 0.2rem 0 0.4rem 1.1rem; padding: 0; }
 details#avisos ul { margin: 0.4rem 0 0.2rem; padding-left: 1.1rem; }
 
 /* ---------------------------------------------------------------- partidos */

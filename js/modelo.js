@@ -169,8 +169,11 @@ function umbralReglaX(umbrales) {
   return n === undefined || n === null ? umbrales.regla_x_dobles_distx_max : n;
 }
 
-function reglaXDobles(signos, t, umbrales, jornada) {
-  if (!umbrales || !umbrales.regla_x_dobles_activa) return signos;
+// `activa` (opcional): el doble que sale de un triple no igualado pasa por la regla con el
+// interruptor de la ampliada, no con el de la regla de la X (como el PC, 21-12-2026)
+function reglaXDobles(signos, t, umbrales, jornada, activa) {
+  if (!umbrales) return signos;
+  if (!(activa === undefined ? umbrales.regla_x_dobles_activa : activa)) return signos;
   if (signos.length !== 2 || signos.indexOf('1') === -1 || signos.indexOf('2') === -1) return signos;
   const desde = umbrales.regla_x_dobles_desde_jornada;
   if (jornada !== undefined && jornada !== null && desde !== undefined && desde !== null
@@ -196,7 +199,7 @@ function ppgDe(r) {
 // X va antes que el segundo signo si está a menos de umbral_regla_x de él (12X -> 1X2). Solo
 // cambia el orden (y el del texto del reparto). A igualdad, la X. Interruptor regla_x_ampliada.
 function xAntesDelSegundo(signos, t, umbrales, jornada) {
-  if (!umbrales || !umbrales.regla_x_ampliada || !umbrales.regla_x_dobles_activa) return signos;
+  if (!umbrales || !umbrales.regla_x_ampliada) return signos;
   if (signos.length !== 3 || signos[2] !== 'X') return signos;
   const desde = umbrales.regla_x_dobles_desde_jornada;
   if (jornada !== undefined && jornada !== null && desde !== undefined && desde !== null
@@ -327,7 +330,7 @@ function proponer(t, umbrales, signosForzados, opciones) {
       regla = 'triples_igualados';
       // con la regla de la X ampliada, ese doble también pasa por la regla de la X
       if (umbrales && umbrales.regla_x_ampliada) {
-        const conX = reglaXDobles(signos, t, umbrales, op.jornada);
+        const conX = reglaXDobles(signos, t, umbrales, op.jornada, true);
         if (conX.join('') !== signos.join('')) {
           signos = conX;
           regla = 'triples_igualados+x_dobles';
@@ -566,7 +569,51 @@ function conBajas(recalculo, modelo, bajas, signosForzados, info) {
   };
 }
 
+// ---------------------------------------------------------------- estado de las reglas
+// (estado_reglas.py del PC, datos.json v11): los interruptores que manda el PC y la tabla de
+// «ⓘ Cambios», con los mismos textos que el PC (estado_reglas.filas)
+
+function aplicarEstadoReglas(modelo, estado) {
+  if (!modelo || !estado || !estado.reglas) return modelo;
+  modelo.umbrales = modelo.umbrales || {};
+  estado.reglas.forEach(r => {
+    if (!r.campo || typeof r.activa !== 'boolean') return;
+    if (r.campo === 'bajas_activas') modelo.bajas_activas = r.activa;
+    else modelo.umbrales[r.campo] = r.activa;
+  });
+  return modelo;
+}
+
+// 8 -> «8», 8.25 -> «8,3», 2248 -> «2.248» (estado_reglas.numero_texto)
+function numeroTexto(valor) {
+  const v = Math.floor(Number(valor) * 10 + 0.5) / 10;
+  if (Number.isInteger(v)) return String(v).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  return v.toFixed(1).replace('.', ',');
+}
+
+function netoTexto(neto) {
+  return neto > 0 ? '+' + neto : (neto < 0 ? '\u2212' + (-neto) : '0');
+}
+
+function filasReglas(estado) {
+  return ((estado && estado.reglas) || []).map(r => {
+    const d = r.decide, c = r.consulta;
+    return {
+      regla: r.nombre,
+      estado: r.activa ? 'encendida' : 'apagada',
+      con: d ? numeroTexto(d.con) : '\u2013',
+      sin: d ? numeroTexto(d.sin) : '\u2013',
+      neto: d ? netoTexto(d.neto) : '\u2013',
+      tolerancia: d ? numeroTexto(r.tolerancia) : '\u2013',
+      consulta_con: c ? numeroTexto(c.con) : '\u2013',
+      consulta_sin: c ? numeroTexto(c.sin) : '\u2013',
+      consulta_neto: c ? netoTexto(c.neto) : '\u2013'
+    };
+  });
+}
+
 window.Modelo = {
+  aplicarEstadoReglas, filasReglas, numeroTexto, netoTexto,
   conBajas, fuenteC, combinar, conFactores, xPorIgualdad, proponer, repartoEnteros, porQue, fijo,
   factorDeBajas, factorDuracion, sinSuplente, terceroGoleador, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX
 };
