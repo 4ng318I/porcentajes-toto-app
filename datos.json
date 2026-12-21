@@ -1,18 +1,18 @@
 {
  "version": 14,
- "generado": "2026-12-21T18:52:31+00:00",
- "actualizado": "2026-12-21T16:03:47+00:00",
+ "generado": "2026-12-21T19:37:25+00:00",
+ "actualizado": "2026-12-21T19:37:17+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
- "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 16, LaLiga · jornada 20, Serie A · jornada 16, Eredivisie · jornada 18",
+ "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 16, LaLiga · jornada 21, Serie A · jornada 16",
  "boletos": [
   {
    "clave": "actual",
    "nombre": "🎫 Toto actual",
    "jornada": "2026-12-26_2026-12-27",
-   "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 16, LaLiga · jornada 20, Serie A · jornada 16, Eredivisie · jornada 18",
+   "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 16, LaLiga · jornada 21, Serie A · jornada 16",
    "avisos": [
-    "Championship, Ligue 1: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
+    "Championship, Ligue 1, Eredivisie: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
    ],
    "partidos": [
     {
@@ -5229,8 +5229,8 @@
         "Benoît Badiashile Mukinayi (8 % de los goles por defecto, sin datos de goleadores; Has joined Napoli on loan for the rest of the season)",
         "Jorrel Hato (8 % de los goles por defecto, sin datos de goleadores; Back injury - Unknown return date)",
         "Mamadou Sarr (8 % de los goles por defecto, sin datos de goleadores; Has joined Real Sociedad on loan for the rest of the season)",
+        "Jamie Bynoe-Gittens (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
         "Dário Luís Essugo (8 % de los goles por defecto, sin datos de goleadores; Has joined RC Strasbourg on loan for the rest of the season)",
-        "João Pedro Junqueira de Jesus (8 % de los goles por defecto, sin datos de goleadores; Thigh injury - 75% chance of playing, en duda)",
         "Marc Guiu Paz (8 % de los goles por defecto, sin datos de goleadores; Has joined RB Leipzig permanently)",
         "Emmanuel Emegha (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
         "Aaron Anselmino (8 % de los goles por defecto, sin datos de goleadores; Thigh injury - Unknown return date)"
@@ -5600,11 +5600,11 @@
          "partidos_equipo": 15
         },
         {
-         "nombre": "Dário Luís Essugo",
+         "nombre": "Jamie Bynoe-Gittens",
          "parte": 0.08,
          "goles": 0,
-         "duda": false,
-         "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
+         "duda": true,
+         "motivo": "Unspecified injury - 75% chance of playing",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -5614,11 +5614,11 @@
          "partidos_equipo": 15
         },
         {
-         "nombre": "João Pedro Junqueira de Jesus",
+         "nombre": "Dário Luís Essugo",
          "parte": 0.08,
          "goles": 0,
-         "duda": true,
-         "motivo": "Thigh injury - 75% chance of playing",
+         "duda": false,
+         "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -5859,21 +5859,21 @@
         "cuenta": true
        },
        {
-        "nombre": "Dário Luís Essugo",
-        "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
-        "estado": "fuera",
+        "nombre": "Jamie Bynoe-Gittens",
+        "motivo": "Unspecified injury - 75% chance of playing",
+        "estado": "duda",
         "desde": "",
-        "duda": false,
+        "duda": true,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
        },
        {
-        "nombre": "João Pedro Junqueira de Jesus",
-        "motivo": "Thigh injury - 75% chance of playing",
-        "estado": "duda",
+        "nombre": "Dário Luís Essugo",
+        "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
+        "estado": "fuera",
         "desde": "",
-        "duda": true,
+        "duda": false,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -7343,1362 +7343,6 @@
     },
     {
      "n": null,
-     "liga": "E0",
-     "liga_nombre": "Premier League",
-     "jornada": 16,
-     "local": "Arsenal",
-     "visitante": "Man United",
-     "fecha": "dom 20/12 17:30",
-     "fecha_iso": "2026-12-20T16:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      69.1,
-      17.4,
-      13.5
-     ],
-     "favorito": "1",
-     "tipo": "fijo",
-     "propuesta": "📌 Fijo 1",
-     "signos": [
-      "1"
-     ],
-     "reparto": [
-      100
-     ],
-     "reparto_texto": "100 %",
-     "forzada": false,
-     "regla": "",
-     "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Arsenal",
-       "sede": "7 PJ · 6-1-0 · 16:5 · 19 pts (casa)",
-       "temporada": "15 PJ · 10-4-1 · 25:12 · 34 pts",
-       "goles": "25:12 (25 a favor, 12 en contra)",
-       "puntos": "34 pts (2.27 por partido)",
-       "ultimos": "7 PJ · 6-1-0 · 16:5 · 19 pts",
-       "racha": [
-        "V 4-1 🏠 Bournemouth",
-        "E 1-1 ✈ Tottenham",
-        "E 1-1 ✈ Brentford",
-        "E 2-2 🏠 Man City",
-        "E 2-2 ✈ Newcastle"
-       ],
-       "forma": "7 pts, 10:7 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Bukayo Saka (8 % de los goles por defecto, sin datos de goleadores; Thigh injury - Expected back 27 Dec)",
-        "Gabriel Martinelli Silva (8 % de los goles por defecto, sin datos de goleadores; Has joined Al Hilal permanently)",
-        "Ethan Nwaneri (8 % de los goles por defecto, sin datos de goleadores; Has joined Borussia Dortmund on loan for the rest of the season)",
-        "Fábio Ferreira Vieira (8 % de los goles por defecto, sin datos de goleadores; Has joined Hamburger SV permanently)",
-        "Reiss Nelson (8 % de los goles por defecto, sin datos de goleadores; has departed the club as a free agent.)",
-        "Gabriel Fernando de Jesus (8 % de los goles por defecto, sin datos de goleadores; Has joined FC Barcelona permanently)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Man United",
-       "sede": "8 PJ · 0-3-5 · 6:16 · 3 pts (fuera)",
-       "temporada": "15 PJ · 2-5-8 · 19:32 · 11 pts",
-       "goles": "19:32 (19 a favor, 32 en contra)",
-       "puntos": "11 pts (0.73 por partido)",
-       "ultimos": "8 PJ · 0-3-5 · 6:16 · 3 pts",
-       "racha": [
-        "D 1-2 ✈ Crystal Palace",
-        "V 3-1 🏠 Coventry",
-        "D 1-2 ✈ Newcastle",
-        "D 0-4 🏠 Brentford",
-        "D 0-4 ✈ Liverpool"
-       ],
-       "forma": "3 pts, 5:13 · 0.60 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Carlos Baleba (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Expected back 1 Feb)",
-        "Altay Bayındır (8 % de los goles por defecto, sin datos de goleadores; Has joined Celta Vigo on loan for the rest of the season)",
-        "Matthijs de Ligt (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
-        "Lisandro Martínez (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 50% chance of playing, en duda)",
-        "Leny Yoro (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
-        "Tyler Fredricson (8 % de los goles por defecto, sin datos de goleadores; Has joined Lausanne-Sport permanently)",
-        "Manuel Ugarte Ribeiro (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Unknown return date)",
-        "Toby Collyer (8 % de los goles por defecto, sin datos de goleadores; Has joined West Brom permanently)",
-        "Benjamin Sesko (8 % de los goles por defecto, sin datos de goleadores; Shin injury - Unknown return date)",
-        "Chido Obi (8 % de los goles por defecto, sin datos de goleadores; Has joined Willem II on loan for the rest of the season)"
-       ],
-       "aviso": "",
-       "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         61.5,
-         26.5,
-         12.0
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         73.7,
-         16.2,
-         10.1
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         62.3,
-         16.7,
-         21.0
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         55.2,
-         20.3,
-         24.5
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 2.42,
-       "visitante": 0.78,
-       "media": 1.41,
-       "sin_bajas": [
-        2.45,
-        0.79
-       ]
-      },
-      "sin_bajas": [
-       69.2,
-       17.3,
-       13.5
-      ],
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.1,
-        27.1,
-        29.8
-       ],
-       "partidos": 150
-      }
-     },
-     "recalculo": {
-      "lam": [
-       2.449759,
-       0.790353
-      ],
-      "fuentes": {
-       "A": [
-        0.614985,
-        0.265479,
-        0.119535
-       ],
-       "D": [
-        0.622948,
-        0.166893,
-        0.210159
-       ],
-       "E": [
-        0.552494,
-        0.202978,
-        0.244528
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 15
-      },
-      "igualdad": {
-       "local": [
-        15,
-        10,
-        4
-       ],
-       "visitante": [
-        15,
-        2,
-        5
-       ]
-      },
-      "bajas": {
-       "local": [
-        {
-         "nombre": "Bukayo Saka",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Thigh injury - Expected back 27 Dec",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Gabriel Martinelli Silva",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined Al Hilal permanently",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Ethan Nwaneri",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined Borussia Dortmund on loan for the rest of the season",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Fábio Ferreira Vieira",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined Hamburger SV permanently",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Reiss Nelson",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "has departed the club as a free agent.",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Gabriel Fernando de Jesus",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined FC Barcelona permanently",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        }
-       ],
-       "visitante": [
-        {
-         "nombre": "Carlos Baleba",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hamstring injury - Expected back 1 Feb",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Altay Bayındır",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined Celta Vigo on loan for the rest of the season",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Matthijs de Ligt",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Unspecified injury - 75% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Lisandro Martínez",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": true,
-         "motivo": "Unspecified injury - 50% chance of playing",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Leny Yoro",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Tyler Fredricson",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined Lausanne-Sport permanently",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Manuel Ugarte Ribeiro",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Knee injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Toby Collyer",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined West Brom permanently",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Benjamin Sesko",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Shin injury - Unknown return date",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        },
-        {
-         "nombre": "Chido Obi",
-         "parte": 0.08,
-         "goles": 0,
-         "duda": false,
-         "motivo": "Has joined Willem II on loan for the rest of the season",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": true,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 15
-        }
-       ]
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [
-       {
-        "nombre": "Bukayo Saka",
-        "motivo": "Thigh injury - Expected back 27 Dec",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Gabriel Martinelli Silva",
-        "motivo": "Has joined Al Hilal permanently",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Ethan Nwaneri",
-        "motivo": "Has joined Borussia Dortmund on loan for the rest of the season",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Fábio Ferreira Vieira",
-        "motivo": "Has joined Hamburger SV permanently",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Reiss Nelson",
-        "motivo": "has departed the club as a free agent.",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Gabriel Fernando de Jesus",
-        "motivo": "Has joined FC Barcelona permanently",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       }
-      ],
-      "visitante": [
-       {
-        "nombre": "Carlos Baleba",
-        "motivo": "Hamstring injury - Expected back 1 Feb",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Altay Bayındır",
-        "motivo": "Has joined Celta Vigo on loan for the rest of the season",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Matthijs de Ligt",
-        "motivo": "Unspecified injury - 75% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Lisandro Martínez",
-        "motivo": "Unspecified injury - 50% chance of playing",
-        "estado": "duda",
-        "desde": "",
-        "duda": true,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Leny Yoro",
-        "motivo": "Hamstring injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Tyler Fredricson",
-        "motivo": "Has joined Lausanne-Sport permanently",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Manuel Ugarte Ribeiro",
-        "motivo": "Knee injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Toby Collyer",
-        "motivo": "Has joined West Brom permanently",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Benjamin Sesko",
-        "motivo": "Shin injury - Unknown return date",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       },
-       {
-        "nombre": "Chido Obi",
-        "motivo": "Has joined Willem II on loan for the rest of the season",
-        "estado": "fuera",
-        "desde": "",
-        "duda": false,
-        "parte": 0.08,
-        "goles": 0,
-        "cuenta": true
-       }
-      ]
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "I1",
-     "liga_nombre": "Serie A",
-     "jornada": 16,
-     "local": "Genoa",
-     "visitante": "Udinese",
-     "fecha": "dom 20/12 18:00",
-     "fecha_iso": "2026-12-20T17:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      49.9,
-      23.1,
-      27.1
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      68,
-      32
-     ],
-     "reparto_texto": "1 68 / X 32",
-     "forzada": false,
-     "regla": "x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.1 %) está a 4.0 puntos del 2 (27.1 %), menos de 8: se cambia el 2 por la X.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Genoa",
-       "sede": "8 PJ · 3-2-3 · 10:12 · 11 pts (casa)",
-       "temporada": "15 PJ · 5-2-8 · 15:25 · 17 pts",
-       "goles": "15:25 (15 a favor, 25 en contra)",
-       "puntos": "17 pts (1.13 por partido)",
-       "ultimos": "8 PJ · 3-2-3 · 10:12 · 11 pts",
-       "racha": [
-        "D 0-3 ✈ Atalanta",
-        "E 2-2 🏠 Torino",
-        "D 0-4 ✈ Inter",
-        "V 2-0 ✈ Sassuolo",
-        "D 1-2 🏠 Milan"
-       ],
-       "forma": "4 pts, 5:11 · 0.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Udinese",
-       "sede": "7 PJ · 1-2-4 · 9:16 · 5 pts (fuera)",
-       "temporada": "15 PJ · 2-3-10 · 16:33 · 9 pts",
-       "goles": "16:33 (16 a favor, 33 en contra)",
-       "puntos": "9 pts (0.60 por partido)",
-       "ultimos": "7 PJ · 1-2-4 · 9:16 · 5 pts",
-       "racha": [
-        "D 2-3 🏠 Frosinone",
-        "D 0-4 ✈ Juventus",
-        "V 1-0 🏠 Fiorentina",
-        "E 1-1 ✈ Bologna",
-        "D 1-2 ✈ Venezia"
-       ],
-       "forma": "4 pts, 5:10 · 0.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         46.3,
-         25.4,
-         28.3
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         49.8,
-         24.0,
-         26.2
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         51.3,
-         20.4,
-         28.3
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         44.6,
-         23.1,
-         32.3
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.69,
-       "visitante": 1.16,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        45.1,
-        23.5,
-        31.4
-       ],
-       "partidos": 150
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.694777,
-       1.164557
-      ],
-      "fuentes": {
-       "A": [
-        0.462742,
-        0.25444,
-        0.282819
-       ],
-       "D": [
-        0.513054,
-        0.203737,
-        0.283209
-       ],
-       "E": [
-        0.445758,
-        0.231163,
-        0.323079
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 15
-      },
-      "igualdad": {
-       "local": [
-        15,
-        5,
-        2
-       ],
-       "visitante": [
-        15,
-        2,
-        3
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "SP1",
-     "liga_nombre": "LaLiga",
-     "jornada": 20,
-     "local": "Alaves",
-     "visitante": "Elche",
-     "fecha": "dom 20/12 18:30",
-     "fecha_iso": "2026-12-20T17:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      51.5,
-      23.6,
-      24.8
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      69,
-      31
-     ],
-     "reparto_texto": "1 69 / X 31",
-     "forzada": false,
-     "regla": "x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.6 %) está a 1.2 puntos del 2 (24.8 %), menos de 8: se cambia el 2 por la X.",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Alaves",
-       "sede": "8 PJ · 4-2-2 · 16:9 · 14 pts (casa)",
-       "temporada": "16 PJ · 5-6-5 · 25:24 · 21 pts",
-       "goles": "25:24 (25 a favor, 24 en contra)",
-       "puntos": "21 pts (1.31 por partido)",
-       "ultimos": "8 PJ · 4-2-2 · 16:9 · 14 pts",
-       "racha": [
-        "E 3-3 ✈ Levante",
-        "E 2-2 🏠 Espanol",
-        "V 2-1 ✈ Real Madrid",
-        "V 3-1 🏠 La Coruna",
-        "E 0-0 ✈ Sevilla"
-       ],
-       "forma": "9 pts, 10:7 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Elche",
-       "sede": "8 PJ · 2-4-2 · 11:9 · 10 pts (fuera)",
-       "temporada": "16 PJ · 2-6-8 · 17:26 · 12 pts",
-       "goles": "17:26 (17 a favor, 26 en contra)",
-       "puntos": "12 pts (0.75 por partido)",
-       "ultimos": "8 PJ · 2-4-2 · 11:9 · 10 pts",
-       "racha": [
-        "E 0-0 🏠 Sevilla",
-        "D 0-2 ✈ Osasuna",
-        "D 2-3 🏠 Ath Madrid",
-        "E 1-1 ✈ Levante",
-        "D 0-2 🏠 Betis"
-       ],
-       "forma": "2 pts, 3:8 · 0.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         39.5,
-         32.9,
-         27.6
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         54.5,
-         23.0,
-         22.5
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         49.6,
-         21.9,
-         28.6
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         55.0,
-         19.1,
-         25.9
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.82,
-       "visitante": 1.09,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        42.7,
-        25.5,
-        31.8
-       ],
-       "partidos": 154
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.817502,
-       1.08524
-      ],
-      "fuentes": {
-       "A": [
-        0.395079,
-        0.32886,
-        0.276061
-       ],
-       "D": [
-        0.495713,
-        0.218603,
-        0.285685
-       ],
-       "E": [
-        0.550007,
-        0.191277,
-        0.258716
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 16
-      },
-      "igualdad": {
-       "local": [
-        16,
-        5,
-        6
-       ],
-       "visitante": [
-        16,
-        2,
-        6
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "SP1",
-     "liga_nombre": "LaLiga",
-     "jornada": 21,
-     "local": "Getafe",
-     "visitante": "Levante",
-     "fecha": "dom 20/12 18:30",
-     "fecha_iso": "2026-12-20T17:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      33.9,
-      27.5,
-      38.5
-     ],
-     "favorito": "2",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 2X1",
-     "signos": [
-      "2",
-      "X",
-      "1"
-     ],
-     "reparto": [
-      39,
-      27,
-      34
-     ],
-     "reparto_texto": "2 39 / X 27 / 1 34",
-     "forzada": false,
-     "regla": "",
-     "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Getafe",
-       "sede": "8 PJ · 3-3-2 · 8:10 · 12 pts (casa)",
-       "temporada": "15 PJ · 3-4-8 · 8:24 · 13 pts",
-       "goles": "8:24 (8 a favor, 24 en contra)",
-       "puntos": "13 pts (0.87 por partido)",
-       "ultimos": "8 PJ · 3-3-2 · 8:10 · 12 pts",
-       "racha": [
-        "D 0-3 🏠 Valencia",
-        "E 0-0 ✈ Espanol",
-        "D 0-3 🏠 Ath Madrid",
-        "D 0-2 ✈ Villarreal",
-        "V 3-1 🏠 Sevilla"
-       ],
-       "forma": "4 pts, 3:9 · 0.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": "🥵 Conference League hace 3 días"
-      },
-      "visitante": {
-       "nombre": "Levante",
-       "sede": "8 PJ · 0-4-4 · 4:11 · 4 pts (fuera)",
-       "temporada": "16 PJ · 2-7-7 · 22:30 · 13 pts",
-       "goles": "22:30 (22 a favor, 30 en contra)",
-       "puntos": "13 pts (0.81 por partido)",
-       "ultimos": "8 PJ · 0-4-4 · 4:11 · 4 pts",
-       "racha": [
-        "E 3-3 🏠 Alaves",
-        "D 1-2 ✈ Vallecano",
-        "D 1-3 🏠 Santander",
-        "E 1-1 🏠 Elche",
-        "E 0-0 ✈ Celta"
-       ],
-       "forma": "3 pts, 6:9 · 0.60 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         43.4,
-         36.7,
-         19.9
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         27.6,
-         27.2,
-         45.2
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         43.5,
-         25.1,
-         31.4
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         41.8,
-         24.7,
-         33.6
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.01,
-       "visitante": 1.37,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        42.7,
-        25.5,
-        31.8
-       ],
-       "partidos": 154
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.011069,
-       1.374421
-      ],
-      "fuentes": {
-       "A": [
-        0.433541,
-        0.367322,
-        0.199138
-       ],
-       "D": [
-        0.434547,
-        0.251016,
-        0.314437
-       ],
-       "E": [
-        0.417678,
-        0.246535,
-        0.335787
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 15,
-       "visitante": 16
-      },
-      "igualdad": {
-       "local": [
-        15,
-        3,
-        4
-       ],
-       "visitante": [
-        16,
-        2,
-        7
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "N1",
-     "liga_nombre": "Eredivisie",
-     "jornada": 18,
-     "local": "PSV Eindhoven",
-     "visitante": "Zwolle",
-     "fecha": "dom 20/12 20:00",
-     "fecha_iso": "2026-12-20T19:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      72.3,
-      14.5,
-      13.2
-     ],
-     "favorito": "1",
-     "tipo": "fijo",
-     "propuesta": "📌 Fijo 1",
-     "signos": [
-      "1"
-     ],
-     "reparto": [
-      100
-     ],
-     "reparto_texto": "100 %",
-     "forzada": false,
-     "regla": "",
-     "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "PSV Eindhoven",
-       "sede": "8 PJ · 6-2-0 · 29:6 · 20 pts (casa)",
-       "temporada": "16 PJ · 12-2-2 · 54:18 · 38 pts",
-       "goles": "54:18 (54 a favor, 18 en contra)",
-       "puntos": "38 pts (2.38 por partido)",
-       "ultimos": "8 PJ · 6-2-0 · 29:6 · 20 pts",
-       "racha": [
-        "V 4-1 🏠 Telstar",
-        "V 2-1 ✈ AZ Alkmaar",
-        "V 4-0 🏠 Go Ahead Eagles",
-        "V 4-1 ✈ Nijmegen",
-        "V 5-2 ✈ Cambuur"
-       ],
-       "forma": "15 pts, 19:5 · 3.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Zwolle",
-       "sede": "8 PJ · 2-4-2 · 10:11 · 10 pts (fuera)",
-       "temporada": "16 PJ · 4-5-7 · 17:28 · 17 pts",
-       "goles": "17:28 (17 a favor, 28 en contra)",
-       "puntos": "17 pts (1.06 por partido)",
-       "ultimos": "8 PJ · 2-4-2 · 10:11 · 10 pts",
-       "racha": [
-        "D 0-2 🏠 Excelsior",
-        "E 0-0 ✈ For Sittard",
-        "E 1-1 🏠 AZ Alkmaar",
-        "V 3-1 ✈ Telstar",
-        "E 1-1 ✈ Willem II"
-       ],
-       "forma": "6 pts, 5:5 · 1.20 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         46.5,
-         33.0,
-         20.5
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         83.8,
-         10.1,
-         6.1
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         58.1,
-         17.2,
-         24.8
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         60.8,
-         15.9,
-         23.3
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 3.37,
-       "visitante": 0.89,
-       "media": 1.56,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        40.9,
-        25.7,
-        33.3
-       ],
-       "partidos": 142
-      }
-     },
-     "recalculo": {
-      "lam": [
-       3.369546,
-       0.887683
-      ],
-      "fuentes": {
-       "A": [
-        0.465151,
-        0.329783,
-        0.205066
-       ],
-       "D": [
-        0.580593,
-        0.171624,
-        0.247783
-       ],
-       "E": [
-        0.608488,
-        0.158752,
-        0.232761
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 16
-      },
-      "igualdad": {
-       "local": [
-        16,
-        12,
-        2
-       ],
-       "visitante": [
-        16,
-        4,
-        5
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": []
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
      "liga": "I1",
      "liga_nombre": "Serie A",
      "jornada": 16,
@@ -8898,9 +7542,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      23.4,
-      20.2,
-      56.3
+      21.9,
+      19.8,
+      58.2
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -8910,34 +7554,34 @@
       "X"
      ],
      "reparto": [
-      74,
-      26
+      75,
+      25
      ],
-     "reparto_texto": "2 74 / X 26",
+     "reparto_texto": "2 75 / X 25",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.2 %) está a 3.2 puntos del 1 (23.4 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.8 %) está a 2.1 puntos del 1 (21.9 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
-     "dudoso": false,
+     "dudoso": true,
      "marcador": "",
      "marca": "",
      "detalle": {
       "local": {
        "nombre": "La Coruna",
-       "sede": "7 PJ · 2-3-2 · 9:11 · 9 pts (casa)",
-       "temporada": "15 PJ · 4-6-5 · 19:23 · 18 pts",
-       "goles": "19:23 (19 a favor, 23 en contra)",
-       "puntos": "18 pts (1.20 por partido)",
-       "ultimos": "7 PJ · 2-3-2 · 9:11 · 9 pts",
+       "sede": "8 PJ · 2-4-2 · 10:12 · 10 pts (casa)",
+       "temporada": "16 PJ · 4-7-5 · 20:24 · 19 pts",
+       "goles": "20:24 (20 a favor, 24 en contra)",
+       "puntos": "19 pts (1.19 por partido)",
+       "ultimos": "8 PJ · 2-4-2 · 10:12 · 10 pts",
        "racha": [
+        "E 1-1 🏠 Ath Bilbao",
         "V 2-1 ✈ Santander",
         "D 1-5 🏠 Barcelona",
         "D 1-3 ✈ Alaves",
-        "E 0-0 ✈ Espanol",
-        "V 2-1 🏠 Osasuna"
+        "E 0-0 ✈ Espanol"
        ],
-       "forma": "7 pts, 6:10 · 1.40 por partido",
+       "forma": "5 pts, 5:10 · 1.00 por partido",
        "goleadores": [],
        "bajas": [],
        "aviso": "",
@@ -8947,18 +7591,18 @@
       "visitante": {
        "nombre": "Real Madrid",
        "sede": "9 PJ · 6-1-2 · 19:8 · 19 pts (fuera)",
-       "temporada": "16 PJ · 12-1-3 · 39:14 · 37 pts",
-       "goles": "39:14 (39 a favor, 14 en contra)",
-       "puntos": "37 pts (2.31 por partido)",
+       "temporada": "17 PJ · 13-1-3 · 44:14 · 40 pts",
+       "goles": "44:14 (44 a favor, 14 en contra)",
+       "puntos": "40 pts (2.35 por partido)",
        "ultimos": "9 PJ · 6-1-2 · 19:8 · 19 pts",
        "racha": [
+        "V 5-0 🏠 Osasuna",
         "E 1-1 ✈ Ath Bilbao",
         "V 4-0 ✈ Sociedad",
         "D 1-2 🏠 Alaves",
-        "V 2-1 🏠 Celta",
-        "V 3-0 ✈ Valencia"
+        "V 2-1 🏠 Celta"
        ],
-       "forma": "10 pts, 11:4 · 2.00 por partido",
+       "forma": "10 pts, 13:4 · 2.00 por partido",
        "goleadores": [],
        "bajas": [],
        "aviso": "",
@@ -8970,42 +7614,42 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         32.0,
-         25.9,
-         42.1
+         30.6,
+         28.6,
+         40.8
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         16.9,
-         20.2,
-         62.9
+         14.9,
+         19.2,
+         65.8
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         33.6,
-         18.3,
-         48.0
+         33.0,
+         18.2,
+         48.8
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         35.4,
-         19.6,
-         45.1
+         32.4,
+         17.7,
+         49.9
         ]
        }
       ],
       "goles_esperados": {
-       "local": 0.99,
-       "visitante": 2.1,
+       "local": 0.94,
+       "visitante": 2.19,
        "media": 1.45,
        "sin_bajas": null
       },
@@ -9013,33 +7657,33 @@
       "recalibracion": null,
       "base": {
        "pct": [
-        42.7,
-        25.5,
-        31.8
+        42.6,
+        25.9,
+        31.4
        ],
-       "partidos": 154
+       "partidos": 162
       }
      },
      "recalculo": {
       "lam": [
-       0.992803,
-       2.103613
+       0.937014,
+       2.185724
       ],
       "fuentes": {
        "A": [
-        0.32005,
-        0.259389,
-        0.420561
+        0.306458,
+        0.285721,
+        0.407821
        ],
        "D": [
-        0.336399,
-        0.183153,
-        0.480448
+        0.32992,
+        0.181617,
+        0.488464
        ],
        "E": [
-        0.353687,
-        0.195528,
-        0.450785
+        0.323596,
+        0.177173,
+        0.499231
        ]
       },
       "goleadores": {
@@ -9047,18 +7691,18 @@
        "visitante": []
       },
       "partidos": {
-       "local": 15,
-       "visitante": 16
+       "local": 16,
+       "visitante": 17
       },
       "igualdad": {
        "local": [
-        15,
+        16,
         4,
-        6
+        7
        ],
        "visitante": [
-        16,
-        12,
+        17,
+        13,
         1
        ]
       },
@@ -9136,8 +7780,8 @@
         "Benoît Badiashile Mukinayi (8 % de los goles por defecto, sin datos de goleadores; Has joined Napoli on loan for the rest of the season)",
         "Jorrel Hato (8 % de los goles por defecto, sin datos de goleadores; Back injury - Unknown return date)",
         "Mamadou Sarr (8 % de los goles por defecto, sin datos de goleadores; Has joined Real Sociedad on loan for the rest of the season)",
+        "Jamie Bynoe-Gittens (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
         "Dário Luís Essugo (8 % de los goles por defecto, sin datos de goleadores; Has joined RC Strasbourg on loan for the rest of the season)",
-        "João Pedro Junqueira de Jesus (8 % de los goles por defecto, sin datos de goleadores; Thigh injury - 75% chance of playing, en duda)",
         "Marc Guiu Paz (8 % de los goles por defecto, sin datos de goleadores; Has joined RB Leipzig permanently)",
         "Emmanuel Emegha (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
         "Aaron Anselmino (8 % de los goles por defecto, sin datos de goleadores; Thigh injury - Unknown return date)"
@@ -9383,11 +8027,11 @@
          "partidos_equipo": 15
         },
         {
-         "nombre": "Dário Luís Essugo",
+         "nombre": "Jamie Bynoe-Gittens",
          "parte": 0.08,
          "goles": 0,
-         "duda": false,
-         "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
+         "duda": true,
+         "motivo": "Unspecified injury - 75% chance of playing",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -9397,11 +8041,11 @@
          "partidos_equipo": 15
         },
         {
-         "nombre": "João Pedro Junqueira de Jesus",
+         "nombre": "Dário Luís Essugo",
          "parte": 0.08,
          "goles": 0,
-         "duda": true,
-         "motivo": "Thigh injury - 75% chance of playing",
+         "duda": false,
+         "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -9672,21 +8316,21 @@
         "cuenta": true
        },
        {
-        "nombre": "Dário Luís Essugo",
-        "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
-        "estado": "fuera",
+        "nombre": "Jamie Bynoe-Gittens",
+        "motivo": "Unspecified injury - 75% chance of playing",
+        "estado": "duda",
         "desde": "",
-        "duda": false,
+        "duda": true,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
        },
        {
-        "nombre": "João Pedro Junqueira de Jesus",
-        "motivo": "Thigh injury - 75% chance of playing",
-        "estado": "duda",
+        "nombre": "Dário Luís Essugo",
+        "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
+        "estado": "fuera",
         "desde": "",
-        "duda": true,
+        "duda": false,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -9839,9 +8483,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      44.5,
-      24.1,
-      31.4
+      44.2,
+      24.5,
+      31.3
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -9851,14 +8495,14 @@
       "X"
      ],
      "reparto": [
-      65,
-      35
+      64,
+      36
      ],
-     "reparto_texto": "1 65 / X 35",
+     "reparto_texto": "1 64 / X 36",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.1 %) está a 7.3 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.5 %) está a 6.7 puntos del 2 (31.3 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -9867,18 +8511,18 @@
       "local": {
        "nombre": "Ath Bilbao",
        "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
-       "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
-       "goles": "25:16 (25 a favor, 16 en contra)",
-       "puntos": "23 pts (1.53 por partido)",
+       "temporada": "16 PJ · 6-6-4 · 26:17 · 24 pts",
+       "goles": "26:17 (26 a favor, 17 en contra)",
+       "puntos": "24 pts (1.50 por partido)",
        "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
        "racha": [
+        "E 1-1 ✈ La Coruna",
         "E 1-1 🏠 Real Madrid",
         "V 4-3 ✈ Malaga",
         "D 0-1 🏠 Espanol",
-        "E 1-1 ✈ Osasuna",
-        "V 2-1 🏠 Sociedad"
+        "E 1-1 ✈ Osasuna"
        ],
-       "forma": "8 pts, 8:7 · 1.60 por partido",
+       "forma": "6 pts, 7:7 · 1.20 por partido",
        "goleadores": [],
        "bajas": [],
        "aviso": "",
@@ -9888,18 +8532,18 @@
       "visitante": {
        "nombre": "Betis",
        "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
-       "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
-       "goles": "27:22 (27 a favor, 22 en contra)",
-       "puntos": "30 pts (2.00 por partido)",
+       "temporada": "16 PJ · 9-4-3 · 28:23 · 31 pts",
+       "goles": "28:23 (28 a favor, 23 en contra)",
+       "puntos": "31 pts (1.94 por partido)",
        "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
        "racha": [
+        "E 1-1 🏠 Santander",
         "V 6-5 ✈ Ath Madrid",
         "D 0-1 🏠 Vallecano",
         "E 1-1 ✈ Sevilla",
-        "V 2-0 ✈ Elche",
-        "V 2-1 🏠 Malaga"
+        "V 2-0 ✈ Elche"
        ],
-       "forma": "10 pts, 11:8 · 2.00 por partido",
+       "forma": "8 pts, 10:8 · 1.60 por partido",
        "goleadores": [],
        "bajas": [],
        "aviso": "",
@@ -9912,41 +8556,41 @@
         "peso": 10,
         "pct": [
          31.8,
-         32.9,
-         35.3
+         33.0,
+         35.2
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         49.3,
-         23.4,
-         27.3
+         48.7,
+         23.9,
+         27.4
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         39.2,
-         22.5,
-         38.2
+         39.4,
+         23.0,
+         37.6
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         40.8,
-         23.8,
-         35.4
+         40.7,
+         24.2,
+         35.1
         ]
        }
       ],
       "goles_esperados": {
-       "local": 1.76,
-       "visitante": 1.26,
+       "local": 1.7,
+       "visitante": 1.22,
        "media": 1.45,
        "sin_bajas": null
       },
@@ -9954,33 +8598,33 @@
       "recalibracion": null,
       "base": {
        "pct": [
-        42.7,
-        25.5,
-        31.8
+        42.6,
+        25.9,
+        31.4
        ],
-       "partidos": 154
+       "partidos": 162
       }
      },
      "recalculo": {
       "lam": [
-       1.76276,
-       1.257259
+       1.704618,
+       1.222435
       ],
       "fuentes": {
        "A": [
-        0.318156,
-        0.32886,
-        0.352984
+        0.317808,
+        0.330492,
+        0.3517
        ],
        "D": [
-        0.392437,
-        0.225282,
-        0.382281
+        0.393672,
+        0.23047,
+        0.375858
        ],
        "E": [
-        0.407825,
-        0.238034,
-        0.354141
+        0.407166,
+        0.241993,
+        0.350841
        ]
       },
       "goleadores": {
@@ -9988,19 +8632,19 @@
        "visitante": []
       },
       "partidos": {
-       "local": 15,
-       "visitante": 15
+       "local": 16,
+       "visitante": 16
       },
       "igualdad": {
        "local": [
-        15,
+        16,
         6,
-        5
+        6
        ],
        "visitante": [
-        15,
+        16,
         9,
-        3
+        4
        ]
       },
       "bajas": {
@@ -10131,7 +8775,7 @@
        ],
        "bajas": [
         "A. Caci (4 goles, 15 % de los goles; Erkrankung)",
-        "D. Kohr (8 % de los goles por defecto, sin datos de goleadores; Krank)",
+        "D. Kohr (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
         "K. Potulski (8 % de los goles por defecto, sin datos de goleadores; Oberschenkelverletzung (Beuger))",
         "K. Sano (8 % de los goles por defecto, sin datos de goleadores; Verletzung (Details offen))",
         "Silas (8 % de los goles por defecto, sin datos de goleadores; Trainingsrückstand)"
@@ -10556,7 +9200,7 @@
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "Krank",
+         "motivo": "Erkrankung",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -10748,7 +9392,7 @@
        },
        {
         "nombre": "D. Kohr",
-        "motivo": "Krank",
+        "motivo": "Erkrankung",
         "estado": "fuera",
         "desde": "",
         "duda": false,
@@ -23135,7 +21779,7 @@
   "Eredivisie"
  ],
  "avisos": [
-  "Championship, Ligue 1: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
+  "Championship, Ligue 1, Eredivisie: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
  ],
  "modelo": {
   "pesos": {
@@ -23977,7 +22621,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-21T16:03:30+00:00",
+ "lesionados_cuando": "2026-12-21T19:36:54+00:00",
  "partidos": [
   {
    "n": 1,
@@ -29193,8 +27837,8 @@
       "Benoît Badiashile Mukinayi (8 % de los goles por defecto, sin datos de goleadores; Has joined Napoli on loan for the rest of the season)",
       "Jorrel Hato (8 % de los goles por defecto, sin datos de goleadores; Back injury - Unknown return date)",
       "Mamadou Sarr (8 % de los goles por defecto, sin datos de goleadores; Has joined Real Sociedad on loan for the rest of the season)",
+      "Jamie Bynoe-Gittens (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
       "Dário Luís Essugo (8 % de los goles por defecto, sin datos de goleadores; Has joined RC Strasbourg on loan for the rest of the season)",
-      "João Pedro Junqueira de Jesus (8 % de los goles por defecto, sin datos de goleadores; Thigh injury - 75% chance of playing, en duda)",
       "Marc Guiu Paz (8 % de los goles por defecto, sin datos de goleadores; Has joined RB Leipzig permanently)",
       "Emmanuel Emegha (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
       "Aaron Anselmino (8 % de los goles por defecto, sin datos de goleadores; Thigh injury - Unknown return date)"
@@ -29564,11 +28208,11 @@
        "partidos_equipo": 15
       },
       {
-       "nombre": "Dário Luís Essugo",
+       "nombre": "Jamie Bynoe-Gittens",
        "parte": 0.08,
        "goles": 0,
-       "duda": false,
-       "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
+       "duda": true,
+       "motivo": "Unspecified injury - 75% chance of playing",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -29578,11 +28222,11 @@
        "partidos_equipo": 15
       },
       {
-       "nombre": "João Pedro Junqueira de Jesus",
+       "nombre": "Dário Luís Essugo",
        "parte": 0.08,
        "goles": 0,
-       "duda": true,
-       "motivo": "Thigh injury - 75% chance of playing",
+       "duda": false,
+       "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -29823,21 +28467,21 @@
       "cuenta": true
      },
      {
-      "nombre": "Dário Luís Essugo",
-      "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
-      "estado": "fuera",
+      "nombre": "Jamie Bynoe-Gittens",
+      "motivo": "Unspecified injury - 75% chance of playing",
+      "estado": "duda",
       "desde": "",
-      "duda": false,
+      "duda": true,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
      },
      {
-      "nombre": "João Pedro Junqueira de Jesus",
-      "motivo": "Thigh injury - 75% chance of playing",
-      "estado": "duda",
+      "nombre": "Dário Luís Essugo",
+      "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
+      "estado": "fuera",
       "desde": "",
-      "duda": true,
+      "duda": false,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
@@ -31307,1362 +29951,6 @@
   },
   {
    "n": null,
-   "liga": "E0",
-   "liga_nombre": "Premier League",
-   "jornada": 16,
-   "local": "Arsenal",
-   "visitante": "Man United",
-   "fecha": "dom 20/12 17:30",
-   "fecha_iso": "2026-12-20T16:30+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    69.1,
-    17.4,
-    13.5
-   ],
-   "favorito": "1",
-   "tipo": "fijo",
-   "propuesta": "📌 Fijo 1",
-   "signos": [
-    "1"
-   ],
-   "reparto": [
-    100
-   ],
-   "reparto_texto": "100 %",
-   "forzada": false,
-   "regla": "",
-   "motivo": "",
-   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Arsenal",
-     "sede": "7 PJ · 6-1-0 · 16:5 · 19 pts (casa)",
-     "temporada": "15 PJ · 10-4-1 · 25:12 · 34 pts",
-     "goles": "25:12 (25 a favor, 12 en contra)",
-     "puntos": "34 pts (2.27 por partido)",
-     "ultimos": "7 PJ · 6-1-0 · 16:5 · 19 pts",
-     "racha": [
-      "V 4-1 🏠 Bournemouth",
-      "E 1-1 ✈ Tottenham",
-      "E 1-1 ✈ Brentford",
-      "E 2-2 🏠 Man City",
-      "E 2-2 ✈ Newcastle"
-     ],
-     "forma": "7 pts, 10:7 · 1.40 por partido",
-     "goleadores": [],
-     "bajas": [
-      "Bukayo Saka (8 % de los goles por defecto, sin datos de goleadores; Thigh injury - Expected back 27 Dec)",
-      "Gabriel Martinelli Silva (8 % de los goles por defecto, sin datos de goleadores; Has joined Al Hilal permanently)",
-      "Ethan Nwaneri (8 % de los goles por defecto, sin datos de goleadores; Has joined Borussia Dortmund on loan for the rest of the season)",
-      "Fábio Ferreira Vieira (8 % de los goles por defecto, sin datos de goleadores; Has joined Hamburger SV permanently)",
-      "Reiss Nelson (8 % de los goles por defecto, sin datos de goleadores; has departed the club as a free agent.)",
-      "Gabriel Fernando de Jesus (8 % de los goles por defecto, sin datos de goleadores; Has joined FC Barcelona permanently)"
-     ],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Man United",
-     "sede": "8 PJ · 0-3-5 · 6:16 · 3 pts (fuera)",
-     "temporada": "15 PJ · 2-5-8 · 19:32 · 11 pts",
-     "goles": "19:32 (19 a favor, 32 en contra)",
-     "puntos": "11 pts (0.73 por partido)",
-     "ultimos": "8 PJ · 0-3-5 · 6:16 · 3 pts",
-     "racha": [
-      "D 1-2 ✈ Crystal Palace",
-      "V 3-1 🏠 Coventry",
-      "D 1-2 ✈ Newcastle",
-      "D 0-4 🏠 Brentford",
-      "D 0-4 ✈ Liverpool"
-     ],
-     "forma": "3 pts, 5:13 · 0.60 por partido",
-     "goleadores": [],
-     "bajas": [
-      "Carlos Baleba (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Expected back 1 Feb)",
-      "Altay Bayındır (8 % de los goles por defecto, sin datos de goleadores; Has joined Celta Vigo on loan for the rest of the season)",
-      "Matthijs de Ligt (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
-      "Lisandro Martínez (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 50% chance of playing, en duda)",
-      "Leny Yoro (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
-      "Tyler Fredricson (8 % de los goles por defecto, sin datos de goleadores; Has joined Lausanne-Sport permanently)",
-      "Manuel Ugarte Ribeiro (8 % de los goles por defecto, sin datos de goleadores; Knee injury - Unknown return date)",
-      "Toby Collyer (8 % de los goles por defecto, sin datos de goleadores; Has joined West Brom permanently)",
-      "Benjamin Sesko (8 % de los goles por defecto, sin datos de goleadores; Shin injury - Unknown return date)",
-      "Chido Obi (8 % de los goles por defecto, sin datos de goleadores; Has joined Willem II on loan for the rest of the season)"
-     ],
-     "aviso": "",
-     "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       61.5,
-       26.5,
-       12.0
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       73.7,
-       16.2,
-       10.1
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       62.3,
-       16.7,
-       21.0
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       55.2,
-       20.3,
-       24.5
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 2.42,
-     "visitante": 0.78,
-     "media": 1.41,
-     "sin_bajas": [
-      2.45,
-      0.79
-     ]
-    },
-    "sin_bajas": [
-     69.2,
-     17.3,
-     13.5
-    ],
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.1,
-      27.1,
-      29.8
-     ],
-     "partidos": 150
-    }
-   },
-   "recalculo": {
-    "lam": [
-     2.449759,
-     0.790353
-    ],
-    "fuentes": {
-     "A": [
-      0.614985,
-      0.265479,
-      0.119535
-     ],
-     "D": [
-      0.622948,
-      0.166893,
-      0.210159
-     ],
-     "E": [
-      0.552494,
-      0.202978,
-      0.244528
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 15,
-     "visitante": 15
-    },
-    "igualdad": {
-     "local": [
-      15,
-      10,
-      4
-     ],
-     "visitante": [
-      15,
-      2,
-      5
-     ]
-    },
-    "bajas": {
-     "local": [
-      {
-       "nombre": "Bukayo Saka",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Thigh injury - Expected back 27 Dec",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Gabriel Martinelli Silva",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Has joined Al Hilal permanently",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Ethan Nwaneri",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Has joined Borussia Dortmund on loan for the rest of the season",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Fábio Ferreira Vieira",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Has joined Hamburger SV permanently",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Reiss Nelson",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "has departed the club as a free agent.",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Gabriel Fernando de Jesus",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Has joined FC Barcelona permanently",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      }
-     ],
-     "visitante": [
-      {
-       "nombre": "Carlos Baleba",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Hamstring injury - Expected back 1 Feb",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Altay Bayındır",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Has joined Celta Vigo on loan for the rest of the season",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Matthijs de Ligt",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": true,
-       "motivo": "Unspecified injury - 75% chance of playing",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Lisandro Martínez",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": true,
-       "motivo": "Unspecified injury - 50% chance of playing",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Leny Yoro",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Hamstring injury - Unknown return date",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Tyler Fredricson",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Has joined Lausanne-Sport permanently",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Manuel Ugarte Ribeiro",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Knee injury - Unknown return date",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Toby Collyer",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Has joined West Brom permanently",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Benjamin Sesko",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Shin injury - Unknown return date",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      },
-      {
-       "nombre": "Chido Obi",
-       "parte": 0.08,
-       "goles": 0,
-       "duda": false,
-       "motivo": "Has joined Willem II on loan for the rest of the season",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": true,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 15
-      }
-     ]
-    },
-    "mercado": null
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [
-     {
-      "nombre": "Bukayo Saka",
-      "motivo": "Thigh injury - Expected back 27 Dec",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Gabriel Martinelli Silva",
-      "motivo": "Has joined Al Hilal permanently",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Ethan Nwaneri",
-      "motivo": "Has joined Borussia Dortmund on loan for the rest of the season",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Fábio Ferreira Vieira",
-      "motivo": "Has joined Hamburger SV permanently",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Reiss Nelson",
-      "motivo": "has departed the club as a free agent.",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Gabriel Fernando de Jesus",
-      "motivo": "Has joined FC Barcelona permanently",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     }
-    ],
-    "visitante": [
-     {
-      "nombre": "Carlos Baleba",
-      "motivo": "Hamstring injury - Expected back 1 Feb",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Altay Bayındır",
-      "motivo": "Has joined Celta Vigo on loan for the rest of the season",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Matthijs de Ligt",
-      "motivo": "Unspecified injury - 75% chance of playing",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Lisandro Martínez",
-      "motivo": "Unspecified injury - 50% chance of playing",
-      "estado": "duda",
-      "desde": "",
-      "duda": true,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Leny Yoro",
-      "motivo": "Hamstring injury - Unknown return date",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Tyler Fredricson",
-      "motivo": "Has joined Lausanne-Sport permanently",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Manuel Ugarte Ribeiro",
-      "motivo": "Knee injury - Unknown return date",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Toby Collyer",
-      "motivo": "Has joined West Brom permanently",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Benjamin Sesko",
-      "motivo": "Shin injury - Unknown return date",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     },
-     {
-      "nombre": "Chido Obi",
-      "motivo": "Has joined Willem II on loan for the rest of the season",
-      "estado": "fuera",
-      "desde": "",
-      "duda": false,
-      "parte": 0.08,
-      "goles": 0,
-      "cuenta": true
-     }
-    ]
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
-   "liga": "I1",
-   "liga_nombre": "Serie A",
-   "jornada": 16,
-   "local": "Genoa",
-   "visitante": "Udinese",
-   "fecha": "dom 20/12 18:00",
-   "fecha_iso": "2026-12-20T17:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    49.9,
-    23.1,
-    27.1
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
-   "signos": [
-    "1",
-    "X"
-   ],
-   "reparto": [
-    68,
-    32
-   ],
-   "reparto_texto": "1 68 / X 32",
-   "forzada": false,
-   "regla": "x_dobles",
-   "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.1 %) está a 4.0 puntos del 2 (27.1 %), menos de 8: se cambia el 2 por la X.",
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Genoa",
-     "sede": "8 PJ · 3-2-3 · 10:12 · 11 pts (casa)",
-     "temporada": "15 PJ · 5-2-8 · 15:25 · 17 pts",
-     "goles": "15:25 (15 a favor, 25 en contra)",
-     "puntos": "17 pts (1.13 por partido)",
-     "ultimos": "8 PJ · 3-2-3 · 10:12 · 11 pts",
-     "racha": [
-      "D 0-3 ✈ Atalanta",
-      "E 2-2 🏠 Torino",
-      "D 0-4 ✈ Inter",
-      "V 2-0 ✈ Sassuolo",
-      "D 1-2 🏠 Milan"
-     ],
-     "forma": "4 pts, 5:11 · 0.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Udinese",
-     "sede": "7 PJ · 1-2-4 · 9:16 · 5 pts (fuera)",
-     "temporada": "15 PJ · 2-3-10 · 16:33 · 9 pts",
-     "goles": "16:33 (16 a favor, 33 en contra)",
-     "puntos": "9 pts (0.60 por partido)",
-     "ultimos": "7 PJ · 1-2-4 · 9:16 · 5 pts",
-     "racha": [
-      "D 2-3 🏠 Frosinone",
-      "D 0-4 ✈ Juventus",
-      "V 1-0 🏠 Fiorentina",
-      "E 1-1 ✈ Bologna",
-      "D 1-2 ✈ Venezia"
-     ],
-     "forma": "4 pts, 5:10 · 0.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       46.3,
-       25.4,
-       28.3
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       49.8,
-       24.0,
-       26.2
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       51.3,
-       20.4,
-       28.3
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       44.6,
-       23.1,
-       32.3
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.69,
-     "visitante": 1.16,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      45.1,
-      23.5,
-      31.4
-     ],
-     "partidos": 150
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.694777,
-     1.164557
-    ],
-    "fuentes": {
-     "A": [
-      0.462742,
-      0.25444,
-      0.282819
-     ],
-     "D": [
-      0.513054,
-      0.203737,
-      0.283209
-     ],
-     "E": [
-      0.445758,
-      0.231163,
-      0.323079
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 15,
-     "visitante": 15
-    },
-    "igualdad": {
-     "local": [
-      15,
-      5,
-      2
-     ],
-     "visitante": [
-      15,
-      2,
-      3
-     ]
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    },
-    "mercado": null
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
-   "liga": "SP1",
-   "liga_nombre": "LaLiga",
-   "jornada": 20,
-   "local": "Alaves",
-   "visitante": "Elche",
-   "fecha": "dom 20/12 18:30",
-   "fecha_iso": "2026-12-20T17:30+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    51.5,
-    23.6,
-    24.8
-   ],
-   "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
-   "signos": [
-    "1",
-    "X"
-   ],
-   "reparto": [
-    69,
-    31
-   ],
-   "reparto_texto": "1 69 / X 31",
-   "forzada": false,
-   "regla": "x_dobles",
-   "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.6 %) está a 1.2 puntos del 2 (24.8 %), menos de 8: se cambia el 2 por la X.",
-   "signos_a_mano": false,
-   "dudoso": true,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Alaves",
-     "sede": "8 PJ · 4-2-2 · 16:9 · 14 pts (casa)",
-     "temporada": "16 PJ · 5-6-5 · 25:24 · 21 pts",
-     "goles": "25:24 (25 a favor, 24 en contra)",
-     "puntos": "21 pts (1.31 por partido)",
-     "ultimos": "8 PJ · 4-2-2 · 16:9 · 14 pts",
-     "racha": [
-      "E 3-3 ✈ Levante",
-      "E 2-2 🏠 Espanol",
-      "V 2-1 ✈ Real Madrid",
-      "V 3-1 🏠 La Coruna",
-      "E 0-0 ✈ Sevilla"
-     ],
-     "forma": "9 pts, 10:7 · 1.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Elche",
-     "sede": "8 PJ · 2-4-2 · 11:9 · 10 pts (fuera)",
-     "temporada": "16 PJ · 2-6-8 · 17:26 · 12 pts",
-     "goles": "17:26 (17 a favor, 26 en contra)",
-     "puntos": "12 pts (0.75 por partido)",
-     "ultimos": "8 PJ · 2-4-2 · 11:9 · 10 pts",
-     "racha": [
-      "E 0-0 🏠 Sevilla",
-      "D 0-2 ✈ Osasuna",
-      "D 2-3 🏠 Ath Madrid",
-      "E 1-1 ✈ Levante",
-      "D 0-2 🏠 Betis"
-     ],
-     "forma": "2 pts, 3:8 · 0.40 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       39.5,
-       32.9,
-       27.6
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       54.5,
-       23.0,
-       22.5
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       49.6,
-       21.9,
-       28.6
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       55.0,
-       19.1,
-       25.9
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.82,
-     "visitante": 1.09,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      42.7,
-      25.5,
-      31.8
-     ],
-     "partidos": 154
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.817502,
-     1.08524
-    ],
-    "fuentes": {
-     "A": [
-      0.395079,
-      0.32886,
-      0.276061
-     ],
-     "D": [
-      0.495713,
-      0.218603,
-      0.285685
-     ],
-     "E": [
-      0.550007,
-      0.191277,
-      0.258716
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 16,
-     "visitante": 16
-    },
-    "igualdad": {
-     "local": [
-      16,
-      5,
-      6
-     ],
-     "visitante": [
-      16,
-      2,
-      6
-     ]
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    },
-    "mercado": null
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
-   "liga": "SP1",
-   "liga_nombre": "LaLiga",
-   "jornada": 21,
-   "local": "Getafe",
-   "visitante": "Levante",
-   "fecha": "dom 20/12 18:30",
-   "fecha_iso": "2026-12-20T17:30+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    33.9,
-    27.5,
-    38.5
-   ],
-   "favorito": "2",
-   "tipo": "triple",
-   "propuesta": "🎲 Triple 2X1",
-   "signos": [
-    "2",
-    "X",
-    "1"
-   ],
-   "reparto": [
-    39,
-    27,
-    34
-   ],
-   "reparto_texto": "2 39 / X 27 / 1 34",
-   "forzada": false,
-   "regla": "",
-   "motivo": "",
-   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Getafe",
-     "sede": "8 PJ · 3-3-2 · 8:10 · 12 pts (casa)",
-     "temporada": "15 PJ · 3-4-8 · 8:24 · 13 pts",
-     "goles": "8:24 (8 a favor, 24 en contra)",
-     "puntos": "13 pts (0.87 por partido)",
-     "ultimos": "8 PJ · 3-3-2 · 8:10 · 12 pts",
-     "racha": [
-      "D 0-3 🏠 Valencia",
-      "E 0-0 ✈ Espanol",
-      "D 0-3 🏠 Ath Madrid",
-      "D 0-2 ✈ Villarreal",
-      "V 3-1 🏠 Sevilla"
-     ],
-     "forma": "4 pts, 3:9 · 0.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": "🥵 Conference League hace 3 días"
-    },
-    "visitante": {
-     "nombre": "Levante",
-     "sede": "8 PJ · 0-4-4 · 4:11 · 4 pts (fuera)",
-     "temporada": "16 PJ · 2-7-7 · 22:30 · 13 pts",
-     "goles": "22:30 (22 a favor, 30 en contra)",
-     "puntos": "13 pts (0.81 por partido)",
-     "ultimos": "8 PJ · 0-4-4 · 4:11 · 4 pts",
-     "racha": [
-      "E 3-3 🏠 Alaves",
-      "D 1-2 ✈ Vallecano",
-      "D 1-3 🏠 Santander",
-      "E 1-1 🏠 Elche",
-      "E 0-0 ✈ Celta"
-     ],
-     "forma": "3 pts, 6:9 · 0.60 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "⚠ sede extrema: 8 partidos en fuera, 0 victorias",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       43.4,
-       36.7,
-       19.9
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       27.6,
-       27.2,
-       45.2
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       43.5,
-       25.1,
-       31.4
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       41.8,
-       24.7,
-       33.6
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 1.01,
-     "visitante": 1.37,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      42.7,
-      25.5,
-      31.8
-     ],
-     "partidos": 154
-    }
-   },
-   "recalculo": {
-    "lam": [
-     1.011069,
-     1.374421
-    ],
-    "fuentes": {
-     "A": [
-      0.433541,
-      0.367322,
-      0.199138
-     ],
-     "D": [
-      0.434547,
-      0.251016,
-      0.314437
-     ],
-     "E": [
-      0.417678,
-      0.246535,
-      0.335787
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 15,
-     "visitante": 16
-    },
-    "igualdad": {
-     "local": [
-      15,
-      3,
-      4
-     ],
-     "visitante": [
-      16,
-      2,
-      7
-     ]
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    },
-    "mercado": null
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
-   "liga": "N1",
-   "liga_nombre": "Eredivisie",
-   "jornada": 18,
-   "local": "PSV Eindhoven",
-   "visitante": "Zwolle",
-   "fecha": "dom 20/12 20:00",
-   "fecha_iso": "2026-12-20T19:00+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    72.3,
-    14.5,
-    13.2
-   ],
-   "favorito": "1",
-   "tipo": "fijo",
-   "propuesta": "📌 Fijo 1",
-   "signos": [
-    "1"
-   ],
-   "reparto": [
-    100
-   ],
-   "reparto_texto": "100 %",
-   "forzada": false,
-   "regla": "",
-   "motivo": "",
-   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
-   "signos_a_mano": false,
-   "dudoso": false,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "PSV Eindhoven",
-     "sede": "8 PJ · 6-2-0 · 29:6 · 20 pts (casa)",
-     "temporada": "16 PJ · 12-2-2 · 54:18 · 38 pts",
-     "goles": "54:18 (54 a favor, 18 en contra)",
-     "puntos": "38 pts (2.38 por partido)",
-     "ultimos": "8 PJ · 6-2-0 · 29:6 · 20 pts",
-     "racha": [
-      "V 4-1 🏠 Telstar",
-      "V 2-1 ✈ AZ Alkmaar",
-      "V 4-0 🏠 Go Ahead Eagles",
-      "V 4-1 ✈ Nijmegen",
-      "V 5-2 ✈ Cambuur"
-     ],
-     "forma": "15 pts, 19:5 · 3.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Zwolle",
-     "sede": "8 PJ · 2-4-2 · 10:11 · 10 pts (fuera)",
-     "temporada": "16 PJ · 4-5-7 · 17:28 · 17 pts",
-     "goles": "17:28 (17 a favor, 28 en contra)",
-     "puntos": "17 pts (1.06 por partido)",
-     "ultimos": "8 PJ · 2-4-2 · 10:11 · 10 pts",
-     "racha": [
-      "D 0-2 🏠 Excelsior",
-      "E 0-0 ✈ For Sittard",
-      "E 1-1 🏠 AZ Alkmaar",
-      "V 3-1 ✈ Telstar",
-      "E 1-1 ✈ Willem II"
-     ],
-     "forma": "6 pts, 5:5 · 1.20 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       46.5,
-       33.0,
-       20.5
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       83.8,
-       10.1,
-       6.1
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       58.1,
-       17.2,
-       24.8
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       60.8,
-       15.9,
-       23.3
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 3.37,
-     "visitante": 0.89,
-     "media": 1.56,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      40.9,
-      25.7,
-      33.3
-     ],
-     "partidos": 142
-    }
-   },
-   "recalculo": {
-    "lam": [
-     3.369546,
-     0.887683
-    ],
-    "fuentes": {
-     "A": [
-      0.465151,
-      0.329783,
-      0.205066
-     ],
-     "D": [
-      0.580593,
-      0.171624,
-      0.247783
-     ],
-     "E": [
-      0.608488,
-      0.158752,
-      0.232761
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 16,
-     "visitante": 16
-    },
-    "igualdad": {
-     "local": [
-      16,
-      12,
-      2
-     ],
-     "visitante": [
-      16,
-      4,
-      5
-     ]
-    },
-    "bajas": {
-     "local": [],
-     "visitante": []
-    },
-    "mercado": null
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": []
-   },
-   "avisos_mercado": []
-  },
-  {
-   "n": null,
    "liga": "I1",
    "liga_nombre": "Serie A",
    "jornada": 16,
@@ -32862,9 +30150,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    23.4,
-    20.2,
-    56.3
+    21.9,
+    19.8,
+    58.2
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -32874,34 +30162,34 @@
     "X"
    ],
    "reparto": [
-    74,
-    26
+    75,
+    25
    ],
-   "reparto_texto": "2 74 / X 26",
+   "reparto_texto": "2 75 / X 25",
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.2 %) está a 3.2 puntos del 1 (23.4 %), menos de 8: se cambia el 1 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.8 %) está a 2.1 puntos del 1 (21.9 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
-   "dudoso": false,
+   "dudoso": true,
    "marcador": "",
    "marca": "",
    "detalle": {
     "local": {
      "nombre": "La Coruna",
-     "sede": "7 PJ · 2-3-2 · 9:11 · 9 pts (casa)",
-     "temporada": "15 PJ · 4-6-5 · 19:23 · 18 pts",
-     "goles": "19:23 (19 a favor, 23 en contra)",
-     "puntos": "18 pts (1.20 por partido)",
-     "ultimos": "7 PJ · 2-3-2 · 9:11 · 9 pts",
+     "sede": "8 PJ · 2-4-2 · 10:12 · 10 pts (casa)",
+     "temporada": "16 PJ · 4-7-5 · 20:24 · 19 pts",
+     "goles": "20:24 (20 a favor, 24 en contra)",
+     "puntos": "19 pts (1.19 por partido)",
+     "ultimos": "8 PJ · 2-4-2 · 10:12 · 10 pts",
      "racha": [
+      "E 1-1 🏠 Ath Bilbao",
       "V 2-1 ✈ Santander",
       "D 1-5 🏠 Barcelona",
       "D 1-3 ✈ Alaves",
-      "E 0-0 ✈ Espanol",
-      "V 2-1 🏠 Osasuna"
+      "E 0-0 ✈ Espanol"
      ],
-     "forma": "7 pts, 6:10 · 1.40 por partido",
+     "forma": "5 pts, 5:10 · 1.00 por partido",
      "goleadores": [],
      "bajas": [],
      "aviso": "",
@@ -32911,18 +30199,18 @@
     "visitante": {
      "nombre": "Real Madrid",
      "sede": "9 PJ · 6-1-2 · 19:8 · 19 pts (fuera)",
-     "temporada": "16 PJ · 12-1-3 · 39:14 · 37 pts",
-     "goles": "39:14 (39 a favor, 14 en contra)",
-     "puntos": "37 pts (2.31 por partido)",
+     "temporada": "17 PJ · 13-1-3 · 44:14 · 40 pts",
+     "goles": "44:14 (44 a favor, 14 en contra)",
+     "puntos": "40 pts (2.35 por partido)",
      "ultimos": "9 PJ · 6-1-2 · 19:8 · 19 pts",
      "racha": [
+      "V 5-0 🏠 Osasuna",
       "E 1-1 ✈ Ath Bilbao",
       "V 4-0 ✈ Sociedad",
       "D 1-2 🏠 Alaves",
-      "V 2-1 🏠 Celta",
-      "V 3-0 ✈ Valencia"
+      "V 2-1 🏠 Celta"
      ],
-     "forma": "10 pts, 11:4 · 2.00 por partido",
+     "forma": "10 pts, 13:4 · 2.00 por partido",
      "goleadores": [],
      "bajas": [],
      "aviso": "",
@@ -32934,42 +30222,42 @@
       "nombre": "A",
       "peso": 10,
       "pct": [
-       32.0,
-       25.9,
-       42.1
+       30.6,
+       28.6,
+       40.8
       ]
      },
      {
       "nombre": "C",
       "peso": 60,
       "pct": [
-       16.9,
-       20.2,
-       62.9
+       14.9,
+       19.2,
+       65.8
       ]
      },
      {
       "nombre": "D",
       "peso": 30,
       "pct": [
-       33.6,
-       18.3,
-       48.0
+       33.0,
+       18.2,
+       48.8
       ]
      },
      {
       "nombre": "E",
       "peso": 0,
       "pct": [
-       35.4,
-       19.6,
-       45.1
+       32.4,
+       17.7,
+       49.9
       ]
      }
     ],
     "goles_esperados": {
-     "local": 0.99,
-     "visitante": 2.1,
+     "local": 0.94,
+     "visitante": 2.19,
      "media": 1.45,
      "sin_bajas": null
     },
@@ -32977,33 +30265,33 @@
     "recalibracion": null,
     "base": {
      "pct": [
-      42.7,
-      25.5,
-      31.8
+      42.6,
+      25.9,
+      31.4
      ],
-     "partidos": 154
+     "partidos": 162
     }
    },
    "recalculo": {
     "lam": [
-     0.992803,
-     2.103613
+     0.937014,
+     2.185724
     ],
     "fuentes": {
      "A": [
-      0.32005,
-      0.259389,
-      0.420561
+      0.306458,
+      0.285721,
+      0.407821
      ],
      "D": [
-      0.336399,
-      0.183153,
-      0.480448
+      0.32992,
+      0.181617,
+      0.488464
      ],
      "E": [
-      0.353687,
-      0.195528,
-      0.450785
+      0.323596,
+      0.177173,
+      0.499231
      ]
     },
     "goleadores": {
@@ -33011,18 +30299,18 @@
      "visitante": []
     },
     "partidos": {
-     "local": 15,
-     "visitante": 16
+     "local": 16,
+     "visitante": 17
     },
     "igualdad": {
      "local": [
-      15,
+      16,
       4,
-      6
+      7
      ],
      "visitante": [
-      16,
-      12,
+      17,
+      13,
       1
      ]
     },
@@ -33100,8 +30388,8 @@
       "Benoît Badiashile Mukinayi (8 % de los goles por defecto, sin datos de goleadores; Has joined Napoli on loan for the rest of the season)",
       "Jorrel Hato (8 % de los goles por defecto, sin datos de goleadores; Back injury - Unknown return date)",
       "Mamadou Sarr (8 % de los goles por defecto, sin datos de goleadores; Has joined Real Sociedad on loan for the rest of the season)",
+      "Jamie Bynoe-Gittens (8 % de los goles por defecto, sin datos de goleadores; Unspecified injury - 75% chance of playing, en duda)",
       "Dário Luís Essugo (8 % de los goles por defecto, sin datos de goleadores; Has joined RC Strasbourg on loan for the rest of the season)",
-      "João Pedro Junqueira de Jesus (8 % de los goles por defecto, sin datos de goleadores; Thigh injury - 75% chance of playing, en duda)",
       "Marc Guiu Paz (8 % de los goles por defecto, sin datos de goleadores; Has joined RB Leipzig permanently)",
       "Emmanuel Emegha (8 % de los goles por defecto, sin datos de goleadores; Hamstring injury - Unknown return date)",
       "Aaron Anselmino (8 % de los goles por defecto, sin datos de goleadores; Thigh injury - Unknown return date)"
@@ -33347,11 +30635,11 @@
        "partidos_equipo": 15
       },
       {
-       "nombre": "Dário Luís Essugo",
+       "nombre": "Jamie Bynoe-Gittens",
        "parte": 0.08,
        "goles": 0,
-       "duda": false,
-       "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
+       "duda": true,
+       "motivo": "Unspecified injury - 75% chance of playing",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -33361,11 +30649,11 @@
        "partidos_equipo": 15
       },
       {
-       "nombre": "João Pedro Junqueira de Jesus",
+       "nombre": "Dário Luís Essugo",
        "parte": 0.08,
        "goles": 0,
-       "duda": true,
-       "motivo": "Thigh injury - 75% chance of playing",
+       "duda": false,
+       "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -33636,21 +30924,21 @@
       "cuenta": true
      },
      {
-      "nombre": "Dário Luís Essugo",
-      "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
-      "estado": "fuera",
+      "nombre": "Jamie Bynoe-Gittens",
+      "motivo": "Unspecified injury - 75% chance of playing",
+      "estado": "duda",
       "desde": "",
-      "duda": false,
+      "duda": true,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
      },
      {
-      "nombre": "João Pedro Junqueira de Jesus",
-      "motivo": "Thigh injury - 75% chance of playing",
-      "estado": "duda",
+      "nombre": "Dário Luís Essugo",
+      "motivo": "Has joined RC Strasbourg on loan for the rest of the season",
+      "estado": "fuera",
       "desde": "",
-      "duda": true,
+      "duda": false,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
@@ -33803,9 +31091,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    44.5,
-    24.1,
-    31.4
+    44.2,
+    24.5,
+    31.3
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -33815,14 +31103,14 @@
     "X"
    ],
    "reparto": [
-    65,
-    35
+    64,
+    36
    ],
-   "reparto_texto": "1 65 / X 35",
+   "reparto_texto": "1 64 / X 36",
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.1 %) está a 7.3 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.5 %) está a 6.7 puntos del 2 (31.3 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -33831,18 +31119,18 @@
     "local": {
      "nombre": "Ath Bilbao",
      "sede": "8 PJ · 3-3-2 · 12:7 · 12 pts (casa)",
-     "temporada": "15 PJ · 6-5-4 · 25:16 · 23 pts",
-     "goles": "25:16 (25 a favor, 16 en contra)",
-     "puntos": "23 pts (1.53 por partido)",
+     "temporada": "16 PJ · 6-6-4 · 26:17 · 24 pts",
+     "goles": "26:17 (26 a favor, 17 en contra)",
+     "puntos": "24 pts (1.50 por partido)",
      "ultimos": "8 PJ · 3-3-2 · 12:7 · 12 pts",
      "racha": [
+      "E 1-1 ✈ La Coruna",
       "E 1-1 🏠 Real Madrid",
       "V 4-3 ✈ Malaga",
       "D 0-1 🏠 Espanol",
-      "E 1-1 ✈ Osasuna",
-      "V 2-1 🏠 Sociedad"
+      "E 1-1 ✈ Osasuna"
      ],
-     "forma": "8 pts, 8:7 · 1.60 por partido",
+     "forma": "6 pts, 7:7 · 1.20 por partido",
      "goleadores": [],
      "bajas": [],
      "aviso": "",
@@ -33852,18 +31140,18 @@
     "visitante": {
      "nombre": "Betis",
      "sede": "8 PJ · 4-3-1 · 15:13 · 15 pts (fuera)",
-     "temporada": "15 PJ · 9-3-3 · 27:22 · 30 pts",
-     "goles": "27:22 (27 a favor, 22 en contra)",
-     "puntos": "30 pts (2.00 por partido)",
+     "temporada": "16 PJ · 9-4-3 · 28:23 · 31 pts",
+     "goles": "28:23 (28 a favor, 23 en contra)",
+     "puntos": "31 pts (1.94 por partido)",
      "ultimos": "8 PJ · 4-3-1 · 15:13 · 15 pts",
      "racha": [
+      "E 1-1 🏠 Santander",
       "V 6-5 ✈ Ath Madrid",
       "D 0-1 🏠 Vallecano",
       "E 1-1 ✈ Sevilla",
-      "V 2-0 ✈ Elche",
-      "V 2-1 🏠 Malaga"
+      "V 2-0 ✈ Elche"
      ],
-     "forma": "10 pts, 11:8 · 2.00 por partido",
+     "forma": "8 pts, 10:8 · 1.60 por partido",
      "goleadores": [],
      "bajas": [],
      "aviso": "",
@@ -33876,41 +31164,41 @@
       "peso": 10,
       "pct": [
        31.8,
-       32.9,
-       35.3
+       33.0,
+       35.2
       ]
      },
      {
       "nombre": "C",
       "peso": 60,
       "pct": [
-       49.3,
-       23.4,
-       27.3
+       48.7,
+       23.9,
+       27.4
       ]
      },
      {
       "nombre": "D",
       "peso": 30,
       "pct": [
-       39.2,
-       22.5,
-       38.2
+       39.4,
+       23.0,
+       37.6
       ]
      },
      {
       "nombre": "E",
       "peso": 0,
       "pct": [
-       40.8,
-       23.8,
-       35.4
+       40.7,
+       24.2,
+       35.1
       ]
      }
     ],
     "goles_esperados": {
-     "local": 1.76,
-     "visitante": 1.26,
+     "local": 1.7,
+     "visitante": 1.22,
      "media": 1.45,
      "sin_bajas": null
     },
@@ -33918,33 +31206,33 @@
     "recalibracion": null,
     "base": {
      "pct": [
-      42.7,
-      25.5,
-      31.8
+      42.6,
+      25.9,
+      31.4
      ],
-     "partidos": 154
+     "partidos": 162
     }
    },
    "recalculo": {
     "lam": [
-     1.76276,
-     1.257259
+     1.704618,
+     1.222435
     ],
     "fuentes": {
      "A": [
-      0.318156,
-      0.32886,
-      0.352984
+      0.317808,
+      0.330492,
+      0.3517
      ],
      "D": [
-      0.392437,
-      0.225282,
-      0.382281
+      0.393672,
+      0.23047,
+      0.375858
      ],
      "E": [
-      0.407825,
-      0.238034,
-      0.354141
+      0.407166,
+      0.241993,
+      0.350841
      ]
     },
     "goleadores": {
@@ -33952,19 +31240,19 @@
      "visitante": []
     },
     "partidos": {
-     "local": 15,
-     "visitante": 15
+     "local": 16,
+     "visitante": 16
     },
     "igualdad": {
      "local": [
-      15,
+      16,
       6,
-      5
+      6
      ],
      "visitante": [
-      15,
+      16,
       9,
-      3
+      4
      ]
     },
     "bajas": {
@@ -34095,7 +31383,7 @@
      ],
      "bajas": [
       "A. Caci (4 goles, 15 % de los goles; Erkrankung)",
-      "D. Kohr (8 % de los goles por defecto, sin datos de goleadores; Krank)",
+      "D. Kohr (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
       "K. Potulski (8 % de los goles por defecto, sin datos de goleadores; Oberschenkelverletzung (Beuger))",
       "K. Sano (8 % de los goles por defecto, sin datos de goleadores; Verletzung (Details offen))",
       "Silas (8 % de los goles por defecto, sin datos de goleadores; Trainingsrückstand)"
@@ -34520,7 +31808,7 @@
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "Krank",
+       "motivo": "Erkrankung",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -34712,7 +32000,7 @@
      },
      {
       "nombre": "D. Kohr",
-      "motivo": "Krank",
+      "motivo": "Erkrankung",
       "estado": "fuera",
       "desde": "",
       "duda": false,
