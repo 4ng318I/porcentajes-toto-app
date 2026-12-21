@@ -198,9 +198,16 @@ function pintarEstadoReglas() {
   caja.appendChild(tabla);
   (e.reglas || []).filter(r => r.metrica === 'jugada').forEach(r => {
     const j = r.jugada || {};
-    caja.appendChild(crear('p', null, `${r.nombre} no se mide por aciertos sueltos (un triple siempre acierta) sino por la jugada: P(≥12) media de las 24 filas «Mejores filas con mi reparto» del selector`
+    const a = j.aciertos;
+    const mercado = r.clave === 'mercado_triple_x';
+    caja.appendChild(crear('p', null, r.nombre
+      + (mercado ? ' (un 1X o X2 con el favorito del mercado en el otro signo pasa a 1X2) se mide como los triples igualados, por la jugada'
+        : ' no se mide por aciertos sueltos (un triple siempre acierta) sino por la jugada')
+      + ': P(≥12) media de las 24 filas «Mejores filas con mi reparto» del selector'
       + (j.config_texto ? ` (${j.config_texto}) en las ${j.n} jornadas del Toto de ${td} con resultado` : '')
-      + `, con la regla frente a sin ella; se apaga sola si baja más de ${window.Modelo.ppTexto(r.tolerancia_pp, false, 2)} pp.`));
+      + (mercado ? ' (con el ⚠ mercado del consenso de cierre de toto_odds, solo capturas anteriores)' : '')
+      + `, con la regla frente a sin ella; se apaga sola si baja más de ${window.Modelo.ppTexto(r.tolerancia_pp, false, 2)} pp.`
+      + (mercado && a ? ` Aciertos sueltos: ${a.con} con, ${a.sin} sin; ${a.afectados} partidos afectados.` : '')));
   });
   // la medida del umbral de «⚠ mercado» (herramientas/medir_umbral_mercado.py del PC)
   const um = e.umbral_mercado;

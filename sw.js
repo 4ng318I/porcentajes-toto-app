@@ -6,7 +6,7 @@
 // El origen 4ng318i.github.io lo comparten todos los proyectos de Pages: por eso el caché
 // lleva su propio prefijo y solo se borran los suyos.
 const PREFIJO = 'toto1x2-';
-const VERSION = 21;  // 21: umbral de «⚠ mercado» (datos.json v13: umbral_mercado_pp)
+const VERSION = 22;  // 22: triple por mercado (datos.json v14: mercado_triple_x); 21: umbral de «⚠ mercado» (v13)
 // 17: umbral de la regla de la X desde config.json ("umbral_regla_x")
 // 16: regla «⚠ mercado» corregida (un doble con X nunca pierde la X)
 // 15: regla «⚠ mercado» en la propuesta y «🔍 ¿Por qué?» en el detalle

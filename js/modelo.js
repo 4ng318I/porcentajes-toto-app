@@ -264,6 +264,12 @@ function reglaMercado(tipo, signos, t, umbrales, jornada, igualdad, mercado) {
   if (tripleIgualado(t, umbrales, jornada, igualdad)) {
     return { tipo: 'triple', signos: orden(t), motivo: `⚠ mercado: añadido ${fav} ${dif}` };
   }
+  // triple por mercado (datos.json v14, umbrales.mercado_triple_x): 1X con el favorito en el 2
+  // (o X2 con el favorito en el 1) pasa a 1X2 aunque no estén igualados; la X se queda
+  if (umbrales.mercado_triple_x && signos.indexOf('X') !== -1) {
+    return { tipo: 'triple', signos: orden(t),
+      motivo: `⚠ mercado: añadido ${fav}, triple por mercado ${dif}` };
+  }
   if (signos.indexOf('X') !== -1) return { tipo, signos, motivo: MERCADO_SIN_CAMBIO };
   const debil = orden(t).filter(s => signos.indexOf(s) !== -1).pop();   // el de menos % mío
   const quedan = signos.filter(s => s !== debil).concat([fav]);

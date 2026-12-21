@@ -1,6 +1,6 @@
 {
- "version": 13,
- "generado": "2026-12-21T18:27:36+00:00",
+ "version": 14,
+ "generado": "2026-12-21T18:52:31+00:00",
  "actualizado": "2026-12-21T16:03:47+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
@@ -23182,7 +23182,8 @@
    "triples_igualados_ppg_max": 0.25,
    "triples_igualados_desde_jornada": 6,
    "regla_mercado_activa": true,
-   "umbral_mercado_pp": 6.0
+   "umbral_mercado_pp": 6.0,
+   "mercado_triple_x": true
   },
   "empates": {
    "sugerencias": true,
@@ -23340,6 +23341,13 @@
       "10": 3
      },
      "config_texto": "sin filtros · 24 filas · dif. mín. 2 · mín. 7 favoritos · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 4 (boleto 51-001-KI-2026)",
+     "aciertos": {
+      "partidos": 134,
+      "con": 109,
+      "sin": 113,
+      "neto": -4,
+      "afectados": 17
+     },
      "jornadas": [
       {
        "id": "2026-09-19_2026-09-20",
@@ -23563,13 +23571,13 @@
     "activa": true,
     "decide": {
      "partidos": 124,
-     "con": 101,
+     "con": 102,
      "sin": 101,
-     "neto": 0,
-     "afectados": 0,
+     "neto": 1,
+     "afectados": 7,
      "aciertos_afectados": [
-      0,
-      0
+      6,
+      7
      ],
      "avisos": 75
     },
@@ -23579,6 +23587,269 @@
     "tolerancia": 5.0,
     "fuera": false,
     "metrica": "aciertos"
+   },
+   {
+    "clave": "mercado_triple_x",
+    "interruptor": "mercado_triple_x",
+    "nombre": "Triple por mercado",
+    "campo": "mercado_triple_x",
+    "activa": true,
+    "decide": {
+     "partidos": 134,
+     "con": 110,
+     "sin": 109,
+     "neto": 1,
+     "afectados": 6,
+     "aciertos_afectados": [
+      5,
+      6
+     ]
+    },
+    "consulta": null,
+    "motivo_decide": "",
+    "motivo_consulta": "la jugada solo se mide en la temporada actual",
+    "tolerancia": 5.0,
+    "fuera": false,
+    "metrica": "jugada",
+    "jugada": {
+     "n": 11,
+     "media_on": 0.00891152420093768,
+     "media_off": 0.008989598244646556,
+     "diferencia_pp": -0.007807,
+     "reales_on": {
+      "13": 0,
+      "12": 0,
+      "11": 0,
+      "10": 10
+     },
+     "reales_off": {
+      "13": 0,
+      "12": 0,
+      "11": 2,
+      "10": 7
+     },
+     "config_texto": "sin filtros · 24 filas · dif. mín. 2 · mín. 7 favoritos · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 4 (boleto 51-001-KI-2026)",
+     "aciertos": {
+      "partidos": 134,
+      "con": 110,
+      "sin": 109,
+      "neto": 1,
+      "afectados": 6
+     },
+     "jornadas": [
+      {
+       "id": "2026-09-19_2026-09-20",
+       "cubiertos": 12,
+       "cambia": 1,
+       "on": {
+        "p12": 0.004367791830795405,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.0047127920043381465,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-10-10_2026-10-11",
+       "cubiertos": 12,
+       "cambia": 0,
+       "on": {
+        "p12": 0.012961237699152132,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 1
+       },
+       "off": {
+        "p12": 0.012961237699152132,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 1
+       }
+      },
+      {
+       "id": "2026-10-17_2026-10-18",
+       "cubiertos": 13,
+       "cambia": 0,
+       "on": {
+        "p12": 0.005636202653737016,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 1
+       },
+       "off": {
+        "p12": 0.005636202653737016,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 1
+       }
+      },
+      {
+       "id": "2026-10-24_2026-10-25",
+       "cubiertos": 12,
+       "cambia": 1,
+       "on": {
+        "p12": 0.008604387444335112,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.008811265769212965,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-10-31_2026-11-01",
+       "cubiertos": 13,
+       "cambia": 0,
+       "on": {
+        "p12": 0.004148147220768929,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.004148147220768929,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-11-07_2026-11-08",
+       "cubiertos": 12,
+       "cambia": 1,
+       "on": {
+        "p12": 0.013225010412690405,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 6
+       },
+       "off": {
+        "p12": 0.012968436551250455,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 2,
+        "con_10": 3
+       }
+      },
+      {
+       "id": "2026-11-21_2026-11-22",
+       "cubiertos": 12,
+       "cambia": 0,
+       "on": {
+        "p12": 0.0097867740453263,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.0097867740453263,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-11-28_2026-11-29",
+       "cubiertos": 12,
+       "cambia": 2,
+       "on": {
+        "p12": 0.009283643885931937,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.009953107104005356,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-12-05_2026-12-06",
+       "cubiertos": 12,
+       "cambia": 0,
+       "on": {
+        "p12": 0.016398651992542174,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.016398651992542174,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-12-12_2026-12-13",
+       "cubiertos": 12,
+       "cambia": 1,
+       "on": {
+        "p12": 0.006040908882500069,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.005934955508243639,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 0
+       }
+      },
+      {
+       "id": "2026-12-19_2026-12-20",
+       "cubiertos": 12,
+       "cambia": 0,
+       "on": {
+        "p12": 0.007574010142534995,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 2
+       },
+       "off": {
+        "p12": 0.007574010142534995,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 2
+       }
+      }
+     ]
+    },
+    "tolerancia_pp": 0.05,
+    "motivo_jugada": ""
    },
    {
     "clave": "bajas",
@@ -23626,6 +23897,13 @@
     "tipo": "umbral",
     "cifra": 6.0,
     "texto": "21-12-2026 · Umbral de «⚠ mercado»: 15 → 6 pp (el más bajo con neto ≥ 0). 6 pp: 75 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560; 7 pp: 68 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560; 8 pp: 61 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560; 10 pp: 42 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560; 12 pp: 28 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560; 15 pp: 17 avisos, 0 cambian, 101 → 101 (0), columnas 42.560 → 42.560"
+   },
+   {
+    "fecha": "21-12-2026",
+    "regla": "mercado_triple_x",
+    "tipo": "decision",
+    "cifra": -0.007807,
+    "texto": "21-12-2026 · Triple por mercado: P(≥12) −0,008 pp en 2026/27 (jugada de 24 filas), tolerancia 0,05 → se queda encendida"
    }
   ],
   "umbral_mercado": {
