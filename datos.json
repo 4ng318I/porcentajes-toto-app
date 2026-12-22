@@ -1,7 +1,7 @@
 {
  "version": 14,
- "generado": "2026-12-22T06:10:23+00:00",
- "actualizado": "2026-12-22T06:09:32+00:00",
+ "generado": "2026-12-22T17:32:12+00:00",
+ "actualizado": "2026-12-22T17:32:00+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17",
@@ -7402,9 +7402,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      60.4,
+      60.5,
       18.3,
-      21.3
+      21.2
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -7421,7 +7421,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.3 %) está a 2.9 puntos del 2 (21.3 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.3 %) está a 2.8 puntos del 2 (21.2 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -7460,10 +7460,11 @@
         "Julian Ryerson (8 % de los goles por defecto, sin datos de goleadores; sanción (doble amarilla))",
         "Waldemar Anton (8 % de los goles por defecto, sin datos de goleadores; sanción (roja))",
         "Emre Can (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 9 Monaten und 3 Wochen)",
-        "Giannis Konstantelias (1 gol, 5 % de los goles; lesión, lleva 3 Monaten und 3 Wochen)",
-        "Samuele Inácio (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 1 Monat und 6 Tagen)",
-        "Mussa Kaba (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Monaten und 1 Woche)",
-        "Luca Reggiani (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Wochen und 5 Tagen)"
+        "Giannis Konstantelias (1 gol, 5 % de los goles; Kreuzbandriss, lleva 3 Monaten und 3 Wochen)",
+        "Samuele Inácio (8 % de los goles por defecto, sin datos de goleadores; Meniskusverletzung, lleva 1 Monat und 6 Tagen)",
+        "Mussa Kaba (8 % de los goles por defecto, sin datos de goleadores; Bänderverletzung Schulter, lleva 2 Monaten und 1 Woche)",
+        "Luca Reggiani (8 % de los goles por defecto, sin datos de goleadores; Mittelfußfraktur, lleva 2 Wochen und 5 Tagen)",
+        "G. Kobel (8 % de los goles por defecto, sin datos de goleadores; Knie-Arthroskopie)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -7491,14 +7492,20 @@
         },
         {
          "texto": "A. Caci 4 (15 %)",
-         "baja": false
+         "baja": true
         },
         {
          "texto": "R. Königsdörffer 3 (12 %)",
          "baja": false
         }
        ],
-       "bajas": [],
+       "bajas": [
+        "A. Caci (4 goles, 15 % de los goles; Erkrankung)",
+        "D. Kohr (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+        "K. Potulski (8 % de los goles por defecto, sin datos de goleadores; Oberschenkelverletzung (Beuger))",
+        "K. Sano (8 % de los goles por defecto, sin datos de goleadores; Verletzung (Details offen))",
+        "Silas (8 % de los goles por defecto, sin datos de goleadores; Schienbeinbruch)"
+       ],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -7517,9 +7524,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         64.2,
+         64.4,
          18.7,
-         17.1
+         16.9
         ]
        },
        {
@@ -7542,8 +7549,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.34,
-       "visitante": 1.13,
+       "local": 2.33,
+       "visitante": 1.12,
        "media": 1.51,
        "sin_bajas": [
         2.37,
@@ -7777,7 +7784,7 @@
          "parte": 0.0476,
          "goles": 1,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Kreuzbandriss",
          "desde": "3 Monaten und 3 Wochen",
          "fuente": "web",
          "a_mano": false,
@@ -7791,7 +7798,7 @@
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Meniskusverletzung",
          "desde": "1 Monat und 6 Tagen",
          "fuente": "web",
          "a_mano": false,
@@ -7805,7 +7812,7 @@
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Bänderverletzung Schulter",
          "desde": "2 Monaten und 1 Woche",
          "fuente": "web",
          "a_mano": false,
@@ -7819,7 +7826,7 @@
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Mittelfußfraktur",
          "desde": "2 Wochen und 5 Tagen",
          "fuente": "web",
          "a_mano": false,
@@ -7827,9 +7834,94 @@
          "desde_fecha": "2026-12-03",
          "partidos_sin": 3,
          "partidos_equipo": 14
+        },
+        {
+         "nombre": "G. Kobel",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Knie-Arthroskopie",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
         }
        ],
-       "visitante": []
+       "visitante": [
+        {
+         "nombre": "A. Caci",
+         "parte": 0.1538,
+         "goles": 4,
+         "duda": false,
+         "motivo": "Erkrankung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "D. Kohr",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Erkrankung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "K. Potulski",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Oberschenkelverletzung (Beuger)",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "K. Sano",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Verletzung (Details offen)",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "Silas",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Schienbeinbruch",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        }
+       ]
       },
       "mercado": null
      },
@@ -7868,7 +7960,7 @@
        },
        {
         "nombre": "Giannis Konstantelias",
-        "motivo": "lesión",
+        "motivo": "Kreuzbandriss",
         "estado": "fuera",
         "desde": "3 Monaten und 3 Wochen",
         "duda": false,
@@ -7878,7 +7970,7 @@
        },
        {
         "nombre": "Samuele Inácio",
-        "motivo": "lesión",
+        "motivo": "Meniskusverletzung",
         "estado": "fuera",
         "desde": "1 Monat und 6 Tagen",
         "duda": false,
@@ -7888,7 +7980,7 @@
        },
        {
         "nombre": "Mussa Kaba",
-        "motivo": "lesión",
+        "motivo": "Bänderverletzung Schulter",
         "estado": "fuera",
         "desde": "2 Monaten und 1 Woche",
         "duda": false,
@@ -7898,16 +7990,77 @@
        },
        {
         "nombre": "Luca Reggiani",
-        "motivo": "lesión",
+        "motivo": "Mittelfußfraktur",
         "estado": "fuera",
         "desde": "2 Wochen und 5 Tagen",
         "duda": false,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
+       },
+       {
+        "nombre": "G. Kobel",
+        "motivo": "Knie-Arthroskopie",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
        }
       ],
-      "visitante": []
+      "visitante": [
+       {
+        "nombre": "A. Caci",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.1538,
+        "goles": 4,
+        "cuenta": true
+       },
+       {
+        "nombre": "D. Kohr",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "K. Potulski",
+        "motivo": "Oberschenkelverletzung (Beuger)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "K. Sano",
+        "motivo": "Verletzung (Details offen)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "Silas",
+        "motivo": "Schienbeinbruch",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       }
+      ]
      },
      "avisos_mercado": []
     },
@@ -7923,9 +8076,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      54.1,
-      21.9,
-      24.0
+      53.9,
+      22.0,
+      24.1
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -7942,7 +8095,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.0 puntos del 2 (24.0 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.0 %) está a 2.0 puntos del 2 (24.1 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -7979,7 +8132,12 @@
        ],
        "bajas": [
         "Raphael Onyedika (1 gol, 5 % de los goles; sanción (amarillas))",
-        "Elias Baum (8 % de los goles por defecto, sin datos de goleadores; sanción (roja))"
+        "Elias Baum (8 % de los goles por defecto, sin datos de goleadores; sanción (roja))",
+        "M. Gotze (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+        "N. Atubolu (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+        "O. Hojlund (8 % de los goles por defecto, sin datos de goleadores; Knieverletzung)",
+        "Koch (8 % de los goles por defecto, sin datos de goleadores; Eingriff, bis Jahresende)",
+        "Raphael Onyedika Nwadike (8 % de los goles por defecto, sin datos de goleadores; Gelbsperre (5. Gelbe Karte))"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -8015,8 +8173,11 @@
         }
        ],
        "bajas": [
-        "Junior Dina Ebimbe (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 3 Wochen und 3 Tagen)",
-        "Emil Højlund (8 % de los goles por defecto, sin datos de goleadores; Achillessehnenverletzung, lleva 1 Jahr und 3 Monaten)"
+        "Ralf Fährmann (8 % de los goles por defecto, sin datos de goleadores; Muskelfaserriss Adduktoren, lleva 3 Jahren und 8 Monaten)",
+        "Junior Dina Ebimbe (8 % de los goles por defecto, sin datos de goleadores; Muskelbündelriss Oberschenkel, lleva 3 Wochen und 3 Tagen)",
+        "Emil Højlund (8 % de los goles por defecto, sin datos de goleadores; Achillessehnenverletzung, lleva 1 Jahr und 3 Monaten)",
+        "B. Lasme (8 % de los goles por defecto, sin datos de goleadores; Oberschenkelverletzung)",
+        "M. Wober (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -8036,9 +8197,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         55.5,
-         22.6,
-         21.9
+         55.1,
+         22.8,
+         22.1
         ]
        },
        {
@@ -8061,7 +8222,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.86,
+       "local": 1.83,
        "visitante": 1.08,
        "media": 1.51,
        "sin_bajas": [
@@ -8269,15 +8430,99 @@
          "desde_fecha": "",
          "partidos_sin": 0,
          "partidos_equipo": 14
+        },
+        {
+         "nombre": "M. Gotze",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Erkrankung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "N. Atubolu",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Erkrankung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "O. Hojlund",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Knieverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "Koch",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Eingriff, bis Jahresende",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "Raphael Onyedika Nwadike",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Gelbsperre (5. Gelbe Karte)",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
         }
        ],
        "visitante": [
+        {
+         "nombre": "Ralf Fährmann",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Muskelfaserriss Adduktoren",
+         "desde": "3 Jahren und 8 Monaten",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "2023-04-27",
+         "partidos_sin": 14,
+         "partidos_equipo": 14
+        },
         {
          "nombre": "Junior Dina Ebimbe",
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Muskelbündelriss Oberschenkel",
          "desde": "3 Wochen und 3 Tagen",
          "fuente": "web",
          "a_mano": false,
@@ -8298,6 +8543,34 @@
          "por_defecto": true,
          "desde_fecha": "2025-09-23",
          "partidos_sin": 14,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "B. Lasme",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Oberschenkelverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "M. Wober",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Muskelverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14
         }
        ]
@@ -8326,12 +8599,72 @@
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
+       },
+       {
+        "nombre": "M. Gotze",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "N. Atubolu",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "O. Hojlund",
+        "motivo": "Knieverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "Koch",
+        "motivo": "Eingriff, bis Jahresende",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "Raphael Onyedika Nwadike",
+        "motivo": "Gelbsperre (5. Gelbe Karte)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
        }
       ],
       "visitante": [
        {
+        "nombre": "Ralf Fährmann",
+        "motivo": "Muskelfaserriss Adduktoren",
+        "estado": "fuera",
+        "desde": "3 Jahren und 8 Monaten",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
         "nombre": "Junior Dina Ebimbe",
-        "motivo": "lesión",
+        "motivo": "Muskelbündelriss Oberschenkel",
         "estado": "fuera",
         "desde": "3 Wochen und 3 Tagen",
         "duda": false,
@@ -8344,6 +8677,26 @@
         "motivo": "Achillessehnenverletzung",
         "estado": "fuera",
         "desde": "1 Jahr und 3 Monaten",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "B. Lasme",
+        "motivo": "Oberschenkelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "M. Wober",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
         "duda": false,
         "parte": 0.08,
         "goles": 0,
@@ -8367,7 +8720,7 @@
      "pct": [
       49.4,
       20.3,
-      30.3
+      30.2
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -8421,9 +8774,9 @@
        ],
        "bajas": [
         "Bernardo (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung Adduktoren, lleva 1 Woche und 6 Tagen)",
-        "Albian Hajdari (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Monaten und 1 Woche)",
+        "Albian Hajdari (8 % de los goles por defecto, sin datos de goleadores; Meniskusverletzung, lleva 2 Monaten und 1 Woche)",
         "Nathan De Cat (8 % de los goles por defecto, sin datos de goleadores; Außenmeniskusverletzung, lleva 2 Monaten und 5 Tagen)",
-        "Valentin Gendrey (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 1 Monat und 3 Wochen)"
+        "Valentin Gendrey (8 % de los goles por defecto, sin datos de goleadores; Wadenbeinbruch, en duda, lleva 1 Monat und 3 Wochen)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -8458,7 +8811,10 @@
          "baja": false
         }
        ],
-       "bajas": [],
+       "bajas": [
+        "Luca Dürholtz (8 % de los goles por defecto, sin datos de goleadores; Pfeiffersches Drüsenfieber, en duda, lleva 9 Jahren und 4 Monaten)",
+        "C. Campbell (2 goles, 7 % de los goles; Sprunggelenksverletzung)"
+       ],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -8477,9 +8833,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         51.1,
+         51.2,
          19.5,
-         29.4
+         29.3
         ]
        },
        {
@@ -8503,7 +8859,7 @@
       ],
       "goles_esperados": {
        "local": 2.38,
-       "visitante": 1.8,
+       "visitante": 1.79,
        "media": 1.51,
        "sin_bajas": [
         2.39,
@@ -8765,7 +9121,7 @@
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Meniskusverletzung",
          "desde": "2 Monaten und 1 Woche",
          "fuente": "web",
          "a_mano": false,
@@ -8793,7 +9149,7 @@
          "parte": 0.08,
          "goles": 0,
          "duda": true,
-         "motivo": "entrenando aparte",
+         "motivo": "Wadenbeinbruch",
          "desde": "1 Monat und 3 Wochen",
          "fuente": "web",
          "a_mano": false,
@@ -8803,7 +9159,36 @@
          "partidos_equipo": 14
         }
        ],
-       "visitante": []
+       "visitante": [
+        {
+         "nombre": "Luca Dürholtz",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": true,
+         "motivo": "Pfeiffersches Drüsenfieber",
+         "desde": "9 Jahren und 4 Monaten",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "2017-08-26",
+         "partidos_sin": 14,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "C. Campbell",
+         "parte": 0.0741,
+         "goles": 2,
+         "duda": false,
+         "motivo": "Sprunggelenksverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        }
+       ]
       },
       "mercado": null
      },
@@ -8822,7 +9207,7 @@
        },
        {
         "nombre": "Albian Hajdari",
-        "motivo": "lesión",
+        "motivo": "Meniskusverletzung",
         "estado": "fuera",
         "desde": "2 Monaten und 1 Woche",
         "duda": false,
@@ -8842,7 +9227,7 @@
        },
        {
         "nombre": "Valentin Gendrey",
-        "motivo": "entrenando aparte",
+        "motivo": "Wadenbeinbruch",
         "estado": "duda",
         "desde": "1 Monat und 3 Wochen",
         "duda": true,
@@ -8851,7 +9236,28 @@
         "cuenta": true
        }
       ],
-      "visitante": []
+      "visitante": [
+       {
+        "nombre": "Luca Dürholtz",
+        "motivo": "Pfeiffersches Drüsenfieber",
+        "estado": "duda",
+        "desde": "9 Jahren und 4 Monaten",
+        "duda": true,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "C. Campbell",
+        "motivo": "Sprunggelenksverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0741,
+        "goles": 2,
+        "cuenta": true
+       }
+      ]
      },
      "avisos_mercado": []
     },
@@ -8869,7 +9275,7 @@
      "pct": [
       33.0,
       19.6,
-      47.5
+      47.4
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -8923,7 +9329,10 @@
        ],
        "bajas": [
         "Stefano Marino (5 goles, 26 % de los goles; sanción (doble amarilla))",
-        "Laurin Curda (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Wochen und 4 Tagen)"
+        "Dominik Bilogrevic (8 % de los goles por defecto, sin datos de goleadores; Bänderriss Sprunggelenk, lleva 7 Jahren und 3 Monaten)",
+        "Laurin Curda (8 % de los goles por defecto, sin datos de goleadores; Oberschenkelfraktur, lleva 2 Wochen und 4 Tagen)",
+        "Samúel Fridjónsson (8 % de los goles por defecto, sin datos de goleadores; Knieprobleme, en duda, lleva 6 Jahren und 7 Monaten)",
+        "M. Hansen (8 % de los goles por defecto, sin datos de goleadores; Gehirnerschütterung)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -8959,7 +9368,9 @@
         }
        ],
        "bajas": [
-        "Marc Guiu (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 3 Monaten und 1 Woche)"
+        "Marc Guiu (8 % de los goles por defecto, sin datos de goleadores; Muskelsehnenverletzung Oberschenkel, en duda, lleva 3 Monaten und 1 Woche)",
+        "A. Ouedraogo (8 % de los goles por defecto, sin datos de goleadores; Schulterverletzung)",
+        "N. Seiwald (8 % de los goles por defecto, sin datos de goleadores; Wadenverletzung)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -8979,9 +9390,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         27.7,
-         19.9,
-         52.4
+         27.8,
+         20.0,
+         52.2
         ]
        },
        {
@@ -9242,17 +9653,59 @@
          "partidos_equipo": 14
         },
         {
+         "nombre": "Dominik Bilogrevic",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Bänderriss Sprunggelenk",
+         "desde": "7 Jahren und 3 Monaten",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "2019-09-25",
+         "partidos_sin": 14,
+         "partidos_equipo": 14
+        },
+        {
          "nombre": "Laurin Curda",
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Oberschenkelfraktur",
          "desde": "2 Wochen und 4 Tagen",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": true,
          "desde_fecha": "2026-12-04",
          "partidos_sin": 3,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "Samúel Fridjónsson",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": true,
+         "motivo": "Knieprobleme",
+         "desde": "6 Jahren und 7 Monaten",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "2020-05-27",
+         "partidos_sin": 14,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "M. Hansen",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Gehirnerschütterung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14
         }
        ],
@@ -9262,13 +9715,41 @@
          "parte": 0.08,
          "goles": 0,
          "duda": true,
-         "motivo": "entrenando aparte",
+         "motivo": "Muskelsehnenverletzung Oberschenkel",
          "desde": "3 Monaten und 1 Woche",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": true,
          "desde_fecha": "2026-09-16",
          "partidos_sin": 11,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "A. Ouedraogo",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Schulterverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "N. Seiwald",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Wadenverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14
         }
        ]
@@ -9289,10 +9770,40 @@
         "cuenta": true
        },
        {
+        "nombre": "Dominik Bilogrevic",
+        "motivo": "Bänderriss Sprunggelenk",
+        "estado": "fuera",
+        "desde": "7 Jahren und 3 Monaten",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
         "nombre": "Laurin Curda",
-        "motivo": "lesión",
+        "motivo": "Oberschenkelfraktur",
         "estado": "fuera",
         "desde": "2 Wochen und 4 Tagen",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "Samúel Fridjónsson",
+        "motivo": "Knieprobleme",
+        "estado": "duda",
+        "desde": "6 Jahren und 7 Monaten",
+        "duda": true,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "M. Hansen",
+        "motivo": "Gehirnerschütterung",
+        "estado": "fuera",
+        "desde": "",
         "duda": false,
         "parte": 0.08,
         "goles": 0,
@@ -9302,10 +9813,30 @@
       "visitante": [
        {
         "nombre": "Marc Guiu",
-        "motivo": "entrenando aparte",
+        "motivo": "Muskelsehnenverletzung Oberschenkel",
         "estado": "duda",
         "desde": "3 Monaten und 1 Woche",
         "duda": true,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "A. Ouedraogo",
+        "motivo": "Schulterverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "N. Seiwald",
+        "motivo": "Wadenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -9326,9 +9857,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      34.5,
+      34.3,
       22.4,
-      43.1
+      43.3
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -9382,8 +9913,15 @@
        ],
        "bajas": [
         "Timo Hübers (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 1 Jahr und 1 Monat)",
-        "Ragnar Ache (2 goles, 11 % de los goles; lesión, lleva 3 Tagen)",
-        "Thijs Dallinga (2 goles, 20 % de los goles; lesión, lleva 2 Monaten und 2 Wochen)"
+        "Ragnar Ache (2 goles, 11 % de los goles; Muskelverletzung, lleva 3 Tagen)",
+        "Thijs Dallinga (2 goles, 20 % de los goles; Kreuzbandriss, lleva 2 Monaten und 2 Wochen)",
+        "A. Castro-Montes (8 % de los goles por defecto, sin datos de goleadores; Wadenverletzung)",
+        "E. Skhiri (8 % de los goles por defecto, sin datos de goleadores; Sprunggelenksverletzung)",
+        "I. Rondic (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+        "J. Schmied (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+        "M. Schwabe (8 % de los goles por defecto, sin datos de goleadores; Rückenverletzung)",
+        "R. van den Berg (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+        "T. Hubers (8 % de los goles por defecto, sin datos de goleadores; Knieverletzung)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -9419,7 +9957,8 @@
         }
        ],
        "bajas": [
-        "Florent Muslija (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 8 Monaten und 1 Woche)"
+        "Florent Muslija (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 2 Jahren und 4 Monaten)",
+        "D. Scherhant (2 goles, 7 % de los goles; Zehenverletzung)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -9439,9 +9978,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         31.8,
-         23.9,
-         44.2
+         31.4,
+         24.0,
+         44.6
         ]
        },
        {
@@ -9464,7 +10003,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.37,
+       "local": 1.35,
        "visitante": 1.65,
        "media": 1.51,
        "sin_bajas": [
@@ -9678,7 +10217,7 @@
          "parte": 0.1053,
          "goles": 2,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Muskelverletzung",
          "desde": "3 Tagen",
          "fuente": "web",
          "a_mano": false,
@@ -9692,13 +10231,111 @@
          "parte": 0.2,
          "goles": 2,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Kreuzbandriss",
          "desde": "2 Monaten und 2 Wochen",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
          "desde_fecha": "2026-10-09",
          "partidos_sin": 10,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "A. Castro-Montes",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Wadenverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "E. Skhiri",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Sprunggelenksverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "I. Rondic",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Muskelverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "J. Schmied",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Muskelverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "M. Schwabe",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Rückenverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "R. van den Berg",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Muskelverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "T. Hubers",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Knieverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14
         }
        ],
@@ -9709,12 +10346,26 @@
          "goles": 0,
          "duda": false,
          "motivo": "Kreuzbandriss",
-         "desde": "8 Monaten und 1 Woche",
+         "desde": "2 Jahren und 4 Monaten",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": true,
-         "desde_fecha": "2026-04-19",
+         "desde_fecha": "2024-08-24",
          "partidos_sin": 14,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "D. Scherhant",
+         "parte": 0.0714,
+         "goles": 2,
+         "duda": false,
+         "motivo": "Zehenverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14
         }
        ]
@@ -9736,7 +10387,7 @@
        },
        {
         "nombre": "Ragnar Ache",
-        "motivo": "lesión",
+        "motivo": "Muskelverletzung",
         "estado": "fuera",
         "desde": "3 Tagen",
         "duda": false,
@@ -9746,12 +10397,82 @@
        },
        {
         "nombre": "Thijs Dallinga",
-        "motivo": "lesión",
+        "motivo": "Kreuzbandriss",
         "estado": "fuera",
         "desde": "2 Monaten und 2 Wochen",
         "duda": false,
         "parte": 0.0952,
         "goles": 2,
+        "cuenta": true
+       },
+       {
+        "nombre": "A. Castro-Montes",
+        "motivo": "Wadenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "E. Skhiri",
+        "motivo": "Sprunggelenksverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "I. Rondic",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "J. Schmied",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "M. Schwabe",
+        "motivo": "Rückenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "R. van den Berg",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "T. Hubers",
+        "motivo": "Knieverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
         "cuenta": true
        }
       ],
@@ -9760,10 +10481,20 @@
         "nombre": "Florent Muslija",
         "motivo": "Kreuzbandriss",
         "estado": "fuera",
-        "desde": "8 Monaten und 1 Woche",
+        "desde": "2 Jahren und 4 Monaten",
         "duda": false,
         "parte": 0.08,
         "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "D. Scherhant",
+        "motivo": "Zehenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0714,
+        "goles": 2,
         "cuenta": true
        }
       ]
@@ -9838,7 +10569,9 @@
        ],
        "bajas": [
         "Angelo Stiller (8 % de los goles por defecto, sin datos de goleadores; sanción (doble amarilla))",
-        "Ramon Hendriks (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 1 Woche und 6 Tagen)"
+        "Ramon Hendriks (8 % de los goles por defecto, sin datos de goleadores; Fußverletzung, lleva 1 Woche und 6 Tagen)",
+        "J. Chabot (1 gol, 5 % de los goles; Muskelverletzung im Oberschenkel)",
+        "Y. Spalt (8 % de los goles por defecto, sin datos de goleadores; Hüftverletzung)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -9874,7 +10607,8 @@
         }
        ],
        "bajas": [
-        "Steve Mounié (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 4 Monaten und 3 Wochen)"
+        "Steve Mounié (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 4 Monaten und 3 Wochen)",
+        "C. Matsima (8 % de los goles por defecto, sin datos de goleadores; Verletzung (Details offen))"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -9919,7 +10653,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.1,
+       "local": 2.09,
        "visitante": 2.16,
        "media": 1.51,
        "sin_bajas": [
@@ -10182,13 +10916,41 @@
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Fußverletzung",
          "desde": "1 Woche und 6 Tagen",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": true,
          "desde_fecha": "2026-12-09",
          "partidos_sin": 2,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "J. Chabot",
+         "parte": 0.0455,
+         "goles": 1,
+         "duda": false,
+         "motivo": "Muskelverletzung im Oberschenkel",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "Y. Spalt",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Hüftverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14
         }
        ],
@@ -10205,6 +10967,20 @@
          "por_defecto": true,
          "desde_fecha": "2026-08-03",
          "partidos_sin": 14,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "C. Matsima",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Verletzung (Details offen)",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14
         }
        ]
@@ -10226,9 +11002,29 @@
        },
        {
         "nombre": "Ramon Hendriks",
-        "motivo": "lesión",
+        "motivo": "Fußverletzung",
         "estado": "fuera",
         "desde": "1 Woche und 6 Tagen",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "J. Chabot",
+        "motivo": "Muskelverletzung im Oberschenkel",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0455,
+        "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "Y. Spalt",
+        "motivo": "Hüftverletzung",
+        "estado": "fuera",
+        "desde": "",
         "duda": false,
         "parte": 0.08,
         "goles": 0,
@@ -10242,6 +11038,16 @@
         "estado": "duda",
         "desde": "4 Monaten und 3 Wochen",
         "duda": true,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "C. Matsima",
+        "motivo": "Verletzung (Details offen)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -10263,7 +11069,7 @@
      "toto": false,
      "pct": [
       18.9,
-      16.4,
+      16.5,
       64.7
      ],
      "favorito": "2",
@@ -10281,7 +11087,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.4 %) está a 2.5 puntos del 1 (18.9 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.5 %) está a 2.4 puntos del 1 (18.9 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -10317,7 +11123,9 @@
         }
        ],
        "bajas": [
-        "Enzo Leopold (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 3 Monaten und 2 Wochen)"
+        "Enzo Leopold (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 3 Monaten und 2 Wochen)",
+        "D. Hashioka (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+        "L. Ullrich (8 % de los goles por defecto, sin datos de goleadores; Verletzung (Details offen))"
        ],
        "aviso": "",
        "sede_extrema": "⚠ sede extrema: 6 partidos en casa, 0 victorias",
@@ -10353,10 +11161,12 @@
         }
        ],
        "bajas": [
-        "Harry Kane (4 goles, 14 % de los goles; lesión, lleva 1 Monat und 2 Tagen)",
+        "Harry Kane (4 goles, 14 % de los goles; Syndesmoseriss, lleva 1 Monat und 2 Tagen)",
         "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 3 Wochen und 3 Tagen)",
         "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 3 Wochen und 6 Tagen)",
-        "Ismael Saibari (2 goles, 8 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 3 Wochen)"
+        "Ismael Saibari (2 goles, 8 % de los goles; Syndesmoseriss, en duda, lleva 1 Monat und 3 Wochen)",
+        "A. Pavlovic (2 goles, 6 % de los goles; Verletzung (nicht näher bezeichnet))",
+        "M. Neuer (8 % de los goles por defecto, sin datos de goleadores; Fußverletzung)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -10377,7 +11187,7 @@
         "peso": 60,
         "pct": [
          12.1,
-         14.7,
+         14.8,
          73.1
         ]
        },
@@ -10401,8 +11211,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.13,
-       "visitante": 2.87,
+       "local": 1.12,
+       "visitante": 2.86,
        "media": 1.51,
        "sin_bajas": [
         1.13,
@@ -10622,13 +11432,41 @@
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Kreuzbandriss",
          "desde": "3 Monaten und 2 Wochen",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": true,
          "desde_fecha": "2026-09-09",
          "partidos_sin": 12,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "D. Hashioka",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Muskelverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "L. Ullrich",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Verletzung (Details offen)",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14
         }
        ],
@@ -10638,7 +11476,7 @@
          "parte": 0.1429,
          "goles": 4,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Syndesmoseriss",
          "desde": "1 Monat und 2 Tagen",
          "fuente": "web",
          "a_mano": false,
@@ -10680,13 +11518,41 @@
          "parte": 0.0769,
          "goles": 2,
          "duda": true,
-         "motivo": "entrenando aparte",
+         "motivo": "Syndesmoseriss",
          "desde": "1 Monat und 3 Wochen",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
          "desde_fecha": "2026-11-01",
          "partidos_sin": 6,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "A. Pavlovic",
+         "parte": 0.0606,
+         "goles": 2,
+         "duda": false,
+         "motivo": "Verletzung (nicht näher bezeichnet)",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "M. Neuer",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Fußverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14
         }
        ]
@@ -10698,9 +11564,29 @@
       "local": [
        {
         "nombre": "Enzo Leopold",
-        "motivo": "lesión",
+        "motivo": "Kreuzbandriss",
         "estado": "fuera",
         "desde": "3 Monaten und 2 Wochen",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "D. Hashioka",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "L. Ullrich",
+        "motivo": "Verletzung (Details offen)",
+        "estado": "fuera",
+        "desde": "",
         "duda": false,
         "parte": 0.08,
         "goles": 0,
@@ -10710,7 +11596,7 @@
       "visitante": [
        {
         "nombre": "Harry Kane",
-        "motivo": "lesión",
+        "motivo": "Syndesmoseriss",
         "estado": "fuera",
         "desde": "1 Monat und 2 Tagen",
         "duda": false,
@@ -10740,12 +11626,32 @@
        },
        {
         "nombre": "Ismael Saibari",
-        "motivo": "entrenando aparte",
+        "motivo": "Syndesmoseriss",
         "estado": "duda",
         "desde": "1 Monat und 3 Wochen",
         "duda": true,
         "parte": 0.0606,
         "goles": 2,
+        "cuenta": true
+       },
+       {
+        "nombre": "A. Pavlovic",
+        "motivo": "Verletzung (nicht näher bezeichnet)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0606,
+        "goles": 2,
+        "cuenta": true
+       },
+       {
+        "nombre": "M. Neuer",
+        "motivo": "Fußverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
         "cuenta": true
        }
       ]
@@ -10764,9 +11670,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      68.8,
-      16.1,
-      15.1
+      68.7,
+      16.2,
+      15.2
      ],
      "favorito": "1",
      "tipo": "fijo",
@@ -10817,10 +11723,15 @@
         }
        ],
        "bajas": [
-        "Salim Musah (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Monaten und 3 Wochen)",
-        "Moussa Ndiaye (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 3 Monaten und 1 Woche)",
-        "Jens Stage (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 3 Monaten und 3 Wochen)",
-        "Keke Topp (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 8 Monaten und 3 Wochen)"
+        "Keke Topp (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 8 Monaten und 3 Wochen)",
+        "Salim Musah (8 % de los goles por defecto, sin datos de goleadores; Muskelriss Oberschenkel, lleva 2 Monaten und 3 Wochen)",
+        "Moussa Ndiaye (8 % de los goles por defecto, sin datos de goleadores; Muskuläre Probleme Leiste, lleva 3 Monaten und 1 Woche)",
+        "Jens Stage (8 % de los goles por defecto, sin datos de goleadores; Muskelsehnenriss Oberschenkel, en duda, lleva 3 Monaten und 3 Wochen)",
+        "K. Quetant (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+        "M. Weiser (1 gol, 4 % de los goles; Muskelverletzung)",
+        "O. Deman (8 % de los goles por defecto, sin datos de goleadores; Fußverletzung)",
+        "S. Alvero (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+        "Y. Regeer (8 % de los goles por defecto, sin datos de goleadores; Gehirnerschütterung)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -10857,7 +11768,11 @@
        ],
        "bajas": [
         "Andrik Markgraf (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 5 Monaten und 1 Woche)",
-        "Josip Juranović (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 1 Monat und 5 Tagen)"
+        "Josip Juranović (8 % de los goles por defecto, sin datos de goleadores; Krankheit, en duda, lleva 1 Monat und 5 Tagen)",
+        "F. Uduokhai (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+        "R. Khedira (8 % de los goles por defecto, sin datos de goleadores; Verletzung (nicht näher bezeichnet))",
+        "R. Skov (8 % de los goles por defecto, sin datos de goleadores; Verletzung (nicht näher bezeichnet))",
+        "S. Nsoki (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)"
        ],
        "aviso": "",
        "sede_extrema": "⚠ sede extrema: 6 partidos en fuera, 0 victorias",
@@ -10877,9 +11792,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         77.1,
-         13.3,
-         9.6
+         76.9,
+         13.4,
+         9.7
         ]
        },
        {
@@ -10902,8 +11817,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.99,
-       "visitante": 1.02,
+       "local": 2.97,
+       "visitante": 1.01,
        "media": 1.51,
        "sin_bajas": [
         3.0,
@@ -11091,11 +12006,25 @@
       "bajas": {
        "local": [
         {
+         "nombre": "Keke Topp",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Kreuzbandriss",
+         "desde": "8 Monaten und 3 Wochen",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "2026-04-05",
+         "partidos_sin": 14,
+         "partidos_equipo": 14
+        },
+        {
          "nombre": "Salim Musah",
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Muskelriss Oberschenkel",
          "desde": "2 Monaten und 3 Wochen",
          "fuente": "web",
          "a_mano": false,
@@ -11109,7 +12038,7 @@
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Muskuläre Probleme Leiste",
          "desde": "3 Monaten und 1 Woche",
          "fuente": "web",
          "a_mano": false,
@@ -11123,7 +12052,7 @@
          "parte": 0.08,
          "goles": 0,
          "duda": true,
-         "motivo": "entrenando aparte",
+         "motivo": "Muskelsehnenriss Oberschenkel",
          "desde": "3 Monaten und 3 Wochen",
          "fuente": "web",
          "a_mano": false,
@@ -11133,17 +12062,73 @@
          "partidos_equipo": 14
         },
         {
-         "nombre": "Keke Topp",
+         "nombre": "K. Quetant",
          "parte": 0.08,
          "goles": 0,
-         "duda": true,
-         "motivo": "entrenando aparte",
-         "desde": "8 Monaten und 3 Wochen",
+         "duda": false,
+         "motivo": "Erkrankung",
+         "desde": "",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": true,
-         "desde_fecha": "2026-04-05",
-         "partidos_sin": 14,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "M. Weiser",
+         "parte": 0.04,
+         "goles": 1,
+         "duda": false,
+         "motivo": "Muskelverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "O. Deman",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Fußverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "S. Alvero",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Erkrankung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "Y. Regeer",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Gehirnerschütterung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14
         }
        ],
@@ -11167,13 +12152,69 @@
          "parte": 0.08,
          "goles": 0,
          "duda": true,
-         "motivo": "entrenando aparte",
+         "motivo": "Krankheit",
          "desde": "1 Monat und 5 Tagen",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": true,
          "desde_fecha": "2026-11-17",
          "partidos_sin": 5,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "F. Uduokhai",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Muskelverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "R. Khedira",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Verletzung (nicht näher bezeichnet)",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "R. Skov",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Verletzung (nicht näher bezeichnet)",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "S. Nsoki",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Muskelverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14
         }
        ]
@@ -11184,8 +12225,18 @@
      "lesionados": {
       "local": [
        {
+        "nombre": "Keke Topp",
+        "motivo": "Kreuzbandriss",
+        "estado": "fuera",
+        "desde": "8 Monaten und 3 Wochen",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
         "nombre": "Salim Musah",
-        "motivo": "lesión",
+        "motivo": "Muskelriss Oberschenkel",
         "estado": "fuera",
         "desde": "2 Monaten und 3 Wochen",
         "duda": false,
@@ -11195,7 +12246,7 @@
        },
        {
         "nombre": "Moussa Ndiaye",
-        "motivo": "lesión",
+        "motivo": "Muskuläre Probleme Leiste",
         "estado": "fuera",
         "desde": "3 Monaten und 1 Woche",
         "duda": false,
@@ -11205,7 +12256,7 @@
        },
        {
         "nombre": "Jens Stage",
-        "motivo": "entrenando aparte",
+        "motivo": "Muskelsehnenriss Oberschenkel",
         "estado": "duda",
         "desde": "3 Monaten und 3 Wochen",
         "duda": true,
@@ -11214,11 +12265,51 @@
         "cuenta": true
        },
        {
-        "nombre": "Keke Topp",
-        "motivo": "entrenando aparte",
-        "estado": "duda",
-        "desde": "8 Monaten und 3 Wochen",
-        "duda": true,
+        "nombre": "K. Quetant",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "M. Weiser",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.04,
+        "goles": 1,
+        "cuenta": true
+       },
+       {
+        "nombre": "O. Deman",
+        "motivo": "Fußverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "S. Alvero",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "Y. Regeer",
+        "motivo": "Gehirnerschütterung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -11237,10 +12328,50 @@
        },
        {
         "nombre": "Josip Juranović",
-        "motivo": "entrenando aparte",
+        "motivo": "Krankheit",
         "estado": "duda",
         "desde": "1 Monat und 5 Tagen",
         "duda": true,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "F. Uduokhai",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "R. Khedira",
+        "motivo": "Verletzung (nicht näher bezeichnet)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "R. Skov",
+        "motivo": "Verletzung (nicht näher bezeichnet)",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "S. Nsoki",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
@@ -11262,7 +12393,7 @@
      "toto": false,
      "pct": [
       25.2,
-      17.9,
+      18.0,
       56.8
      ],
      "favorito": "2",
@@ -11280,7 +12411,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.9 %) está a 7.3 puntos del 1 (25.2 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.0 %) está a 7.2 puntos del 1 (25.2 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -11304,7 +12435,7 @@
        "goleadores": [
         {
          "texto": "M. Muheim 3 (21 %)",
-         "baja": false
+         "baja": true
         },
         {
          "texto": "A. Grønbæk 2 (14 %)",
@@ -11316,8 +12447,12 @@
         }
        ],
        "bajas": [
-        "Warmed Omari (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Wochen)",
-        "Nicolai Remberg (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Monaten und 1 Woche)"
+        "Berkay Özcan (8 % de los goles por defecto, sin datos de goleadores; Syndesmoseverletzung, lleva 8 Jahren und 1 Monat)",
+        "Warmed Omari (8 % de los goles por defecto, sin datos de goleadores; Syndesmoseriss, lleva 2 Wochen)",
+        "Nicolai Remberg (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 2 Monaten und 1 Woche)",
+        "Jairo Samperio (8 % de los goles por defecto, sin datos de goleadores; Kapselverletzung, en duda, lleva 9 Jahren und 11 Monaten)",
+        "B. Nadir (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+        "M. Muheim (3 goles, 21 % de los goles; Wadenverletzung)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -11352,7 +12487,11 @@
          "baja": false
         }
        ],
-       "bajas": [],
+       "bajas": [
+        "K. Eichhorn (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+        "M. Terrier (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+        "R. Andrich (1 gol, 3 % de los goles; Wadenverletzung)"
+       ],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -11371,7 +12510,7 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         16.6,
+         16.5,
          17.5,
          66.0
         ]
@@ -11396,8 +12535,8 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.22,
-       "visitante": 2.54,
+       "local": 1.21,
+       "visitante": 2.53,
        "media": 1.51,
        "sin_bajas": [
         1.23,
@@ -11613,11 +12752,25 @@
       "bajas": {
        "local": [
         {
+         "nombre": "Berkay Özcan",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Syndesmoseverletzung",
+         "desde": "8 Jahren und 1 Monat",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "2018-11-24",
+         "partidos_sin": 14,
+         "partidos_equipo": 14
+        },
+        {
          "nombre": "Warmed Omari",
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Syndesmoseriss",
          "desde": "2 Wochen",
          "fuente": "web",
          "a_mano": false,
@@ -11631,7 +12784,7 @@
          "parte": 0.08,
          "goles": 0,
          "duda": false,
-         "motivo": "lesión",
+         "motivo": "Kreuzbandriss",
          "desde": "2 Monaten und 1 Woche",
          "fuente": "web",
          "a_mano": false,
@@ -11639,9 +12792,94 @@
          "desde_fecha": "2026-10-16",
          "partidos_sin": 9,
          "partidos_equipo": 14
+        },
+        {
+         "nombre": "Jairo Samperio",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": true,
+         "motivo": "Kapselverletzung",
+         "desde": "9 Jahren und 11 Monaten",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "2017-01-28",
+         "partidos_sin": 14,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "B. Nadir",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Muskelverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "M. Muheim",
+         "parte": 0.2143,
+         "goles": 3,
+         "duda": false,
+         "motivo": "Wadenverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
         }
        ],
-       "visitante": []
+       "visitante": [
+        {
+         "nombre": "K. Eichhorn",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Erkrankung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "M. Terrier",
+         "parte": 0.08,
+         "goles": 0,
+         "duda": false,
+         "motivo": "Muskelverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": true,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        },
+        {
+         "nombre": "R. Andrich",
+         "parte": 0.0278,
+         "goles": 1,
+         "duda": false,
+         "motivo": "Wadenverletzung",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14
+        }
+       ]
       },
       "mercado": null
      },
@@ -11649,8 +12887,18 @@
      "lesionados": {
       "local": [
        {
+        "nombre": "Berkay Özcan",
+        "motivo": "Syndesmoseverletzung",
+        "estado": "fuera",
+        "desde": "8 Jahren und 1 Monat",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
         "nombre": "Warmed Omari",
-        "motivo": "lesión",
+        "motivo": "Syndesmoseriss",
         "estado": "fuera",
         "desde": "2 Wochen",
         "duda": false,
@@ -11660,16 +12908,77 @@
        },
        {
         "nombre": "Nicolai Remberg",
-        "motivo": "lesión",
+        "motivo": "Kreuzbandriss",
         "estado": "fuera",
         "desde": "2 Monaten und 1 Woche",
         "duda": false,
         "parte": 0.08,
         "goles": 0,
         "cuenta": true
+       },
+       {
+        "nombre": "Jairo Samperio",
+        "motivo": "Kapselverletzung",
+        "estado": "duda",
+        "desde": "9 Jahren und 11 Monaten",
+        "duda": true,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "B. Nadir",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "M. Muheim",
+        "motivo": "Wadenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.2143,
+        "goles": 3,
+        "cuenta": true
        }
       ],
-      "visitante": []
+      "visitante": [
+       {
+        "nombre": "K. Eichhorn",
+        "motivo": "Erkrankung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "M. Terrier",
+        "motivo": "Muskelverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.08,
+        "goles": 0,
+        "cuenta": true
+       },
+       {
+        "nombre": "R. Andrich",
+        "motivo": "Wadenverletzung",
+        "estado": "fuera",
+        "desde": "",
+        "duda": false,
+        "parte": 0.0278,
+        "goles": 1,
+        "cuenta": true
+       }
+      ]
      },
      "avisos_mercado": []
     },
@@ -19718,7 +21027,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-22T06:07:11+00:00",
+ "lesionados_cuando": "2026-12-22T17:31:28+00:00",
  "partidos": [
   {
    "n": 1,
@@ -27106,9 +28415,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    60.4,
+    60.5,
     18.3,
-    21.3
+    21.2
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -27125,7 +28434,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.3 %) está a 2.9 puntos del 2 (21.3 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.3 %) está a 2.8 puntos del 2 (21.2 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -27164,10 +28473,11 @@
       "Julian Ryerson (8 % de los goles por defecto, sin datos de goleadores; sanción (doble amarilla))",
       "Waldemar Anton (8 % de los goles por defecto, sin datos de goleadores; sanción (roja))",
       "Emre Can (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 9 Monaten und 3 Wochen)",
-      "Giannis Konstantelias (1 gol, 5 % de los goles; lesión, lleva 3 Monaten und 3 Wochen)",
-      "Samuele Inácio (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 1 Monat und 6 Tagen)",
-      "Mussa Kaba (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Monaten und 1 Woche)",
-      "Luca Reggiani (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Wochen und 5 Tagen)"
+      "Giannis Konstantelias (1 gol, 5 % de los goles; Kreuzbandriss, lleva 3 Monaten und 3 Wochen)",
+      "Samuele Inácio (8 % de los goles por defecto, sin datos de goleadores; Meniskusverletzung, lleva 1 Monat und 6 Tagen)",
+      "Mussa Kaba (8 % de los goles por defecto, sin datos de goleadores; Bänderverletzung Schulter, lleva 2 Monaten und 1 Woche)",
+      "Luca Reggiani (8 % de los goles por defecto, sin datos de goleadores; Mittelfußfraktur, lleva 2 Wochen und 5 Tagen)",
+      "G. Kobel (8 % de los goles por defecto, sin datos de goleadores; Knie-Arthroskopie)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -27195,14 +28505,20 @@
       },
       {
        "texto": "A. Caci 4 (15 %)",
-       "baja": false
+       "baja": true
       },
       {
        "texto": "R. Königsdörffer 3 (12 %)",
        "baja": false
       }
      ],
-     "bajas": [],
+     "bajas": [
+      "A. Caci (4 goles, 15 % de los goles; Erkrankung)",
+      "D. Kohr (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+      "K. Potulski (8 % de los goles por defecto, sin datos de goleadores; Oberschenkelverletzung (Beuger))",
+      "K. Sano (8 % de los goles por defecto, sin datos de goleadores; Verletzung (Details offen))",
+      "Silas (8 % de los goles por defecto, sin datos de goleadores; Schienbeinbruch)"
+     ],
      "aviso": "",
      "sede_extrema": "",
      "cansancio": ""
@@ -27221,9 +28537,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       64.2,
+       64.4,
        18.7,
-       17.1
+       16.9
       ]
      },
      {
@@ -27246,8 +28562,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.34,
-     "visitante": 1.13,
+     "local": 2.33,
+     "visitante": 1.12,
      "media": 1.51,
      "sin_bajas": [
       2.37,
@@ -27481,7 +28797,7 @@
        "parte": 0.0476,
        "goles": 1,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Kreuzbandriss",
        "desde": "3 Monaten und 3 Wochen",
        "fuente": "web",
        "a_mano": false,
@@ -27495,7 +28811,7 @@
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Meniskusverletzung",
        "desde": "1 Monat und 6 Tagen",
        "fuente": "web",
        "a_mano": false,
@@ -27509,7 +28825,7 @@
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Bänderverletzung Schulter",
        "desde": "2 Monaten und 1 Woche",
        "fuente": "web",
        "a_mano": false,
@@ -27523,7 +28839,7 @@
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Mittelfußfraktur",
        "desde": "2 Wochen und 5 Tagen",
        "fuente": "web",
        "a_mano": false,
@@ -27531,9 +28847,94 @@
        "desde_fecha": "2026-12-03",
        "partidos_sin": 3,
        "partidos_equipo": 14
+      },
+      {
+       "nombre": "G. Kobel",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Knie-Arthroskopie",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
       }
      ],
-     "visitante": []
+     "visitante": [
+      {
+       "nombre": "A. Caci",
+       "parte": 0.1538,
+       "goles": 4,
+       "duda": false,
+       "motivo": "Erkrankung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "D. Kohr",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Erkrankung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "K. Potulski",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Oberschenkelverletzung (Beuger)",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "K. Sano",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Verletzung (Details offen)",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "Silas",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Schienbeinbruch",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      }
+     ]
     },
     "mercado": null
    },
@@ -27572,7 +28973,7 @@
      },
      {
       "nombre": "Giannis Konstantelias",
-      "motivo": "lesión",
+      "motivo": "Kreuzbandriss",
       "estado": "fuera",
       "desde": "3 Monaten und 3 Wochen",
       "duda": false,
@@ -27582,7 +28983,7 @@
      },
      {
       "nombre": "Samuele Inácio",
-      "motivo": "lesión",
+      "motivo": "Meniskusverletzung",
       "estado": "fuera",
       "desde": "1 Monat und 6 Tagen",
       "duda": false,
@@ -27592,7 +28993,7 @@
      },
      {
       "nombre": "Mussa Kaba",
-      "motivo": "lesión",
+      "motivo": "Bänderverletzung Schulter",
       "estado": "fuera",
       "desde": "2 Monaten und 1 Woche",
       "duda": false,
@@ -27602,16 +29003,77 @@
      },
      {
       "nombre": "Luca Reggiani",
-      "motivo": "lesión",
+      "motivo": "Mittelfußfraktur",
       "estado": "fuera",
       "desde": "2 Wochen und 5 Tagen",
       "duda": false,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
+     },
+     {
+      "nombre": "G. Kobel",
+      "motivo": "Knie-Arthroskopie",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
      }
     ],
-    "visitante": []
+    "visitante": [
+     {
+      "nombre": "A. Caci",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.1538,
+      "goles": 4,
+      "cuenta": true
+     },
+     {
+      "nombre": "D. Kohr",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "K. Potulski",
+      "motivo": "Oberschenkelverletzung (Beuger)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "K. Sano",
+      "motivo": "Verletzung (Details offen)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "Silas",
+      "motivo": "Schienbeinbruch",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     }
+    ]
    },
    "avisos_mercado": []
   },
@@ -27627,9 +29089,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    54.1,
-    21.9,
-    24.0
+    53.9,
+    22.0,
+    24.1
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -27646,7 +29108,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.0 puntos del 2 (24.0 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.0 %) está a 2.0 puntos del 2 (24.1 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -27683,7 +29145,12 @@
      ],
      "bajas": [
       "Raphael Onyedika (1 gol, 5 % de los goles; sanción (amarillas))",
-      "Elias Baum (8 % de los goles por defecto, sin datos de goleadores; sanción (roja))"
+      "Elias Baum (8 % de los goles por defecto, sin datos de goleadores; sanción (roja))",
+      "M. Gotze (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+      "N. Atubolu (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+      "O. Hojlund (8 % de los goles por defecto, sin datos de goleadores; Knieverletzung)",
+      "Koch (8 % de los goles por defecto, sin datos de goleadores; Eingriff, bis Jahresende)",
+      "Raphael Onyedika Nwadike (8 % de los goles por defecto, sin datos de goleadores; Gelbsperre (5. Gelbe Karte))"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -27719,8 +29186,11 @@
       }
      ],
      "bajas": [
-      "Junior Dina Ebimbe (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 3 Wochen und 3 Tagen)",
-      "Emil Højlund (8 % de los goles por defecto, sin datos de goleadores; Achillessehnenverletzung, lleva 1 Jahr und 3 Monaten)"
+      "Ralf Fährmann (8 % de los goles por defecto, sin datos de goleadores; Muskelfaserriss Adduktoren, lleva 3 Jahren und 8 Monaten)",
+      "Junior Dina Ebimbe (8 % de los goles por defecto, sin datos de goleadores; Muskelbündelriss Oberschenkel, lleva 3 Wochen und 3 Tagen)",
+      "Emil Højlund (8 % de los goles por defecto, sin datos de goleadores; Achillessehnenverletzung, lleva 1 Jahr und 3 Monaten)",
+      "B. Lasme (8 % de los goles por defecto, sin datos de goleadores; Oberschenkelverletzung)",
+      "M. Wober (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -27740,9 +29210,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       55.5,
-       22.6,
-       21.9
+       55.1,
+       22.8,
+       22.1
       ]
      },
      {
@@ -27765,7 +29235,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.86,
+     "local": 1.83,
      "visitante": 1.08,
      "media": 1.51,
      "sin_bajas": [
@@ -27973,15 +29443,99 @@
        "desde_fecha": "",
        "partidos_sin": 0,
        "partidos_equipo": 14
+      },
+      {
+       "nombre": "M. Gotze",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Erkrankung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "N. Atubolu",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Erkrankung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "O. Hojlund",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Knieverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "Koch",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Eingriff, bis Jahresende",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "Raphael Onyedika Nwadike",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Gelbsperre (5. Gelbe Karte)",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
       }
      ],
      "visitante": [
+      {
+       "nombre": "Ralf Fährmann",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Muskelfaserriss Adduktoren",
+       "desde": "3 Jahren und 8 Monaten",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "2023-04-27",
+       "partidos_sin": 14,
+       "partidos_equipo": 14
+      },
       {
        "nombre": "Junior Dina Ebimbe",
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Muskelbündelriss Oberschenkel",
        "desde": "3 Wochen und 3 Tagen",
        "fuente": "web",
        "a_mano": false,
@@ -28002,6 +29556,34 @@
        "por_defecto": true,
        "desde_fecha": "2025-09-23",
        "partidos_sin": 14,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "B. Lasme",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Oberschenkelverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "M. Wober",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Muskelverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14
       }
      ]
@@ -28030,12 +29612,72 @@
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
+     },
+     {
+      "nombre": "M. Gotze",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "N. Atubolu",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "O. Hojlund",
+      "motivo": "Knieverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "Koch",
+      "motivo": "Eingriff, bis Jahresende",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "Raphael Onyedika Nwadike",
+      "motivo": "Gelbsperre (5. Gelbe Karte)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
      }
     ],
     "visitante": [
      {
+      "nombre": "Ralf Fährmann",
+      "motivo": "Muskelfaserriss Adduktoren",
+      "estado": "fuera",
+      "desde": "3 Jahren und 8 Monaten",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
       "nombre": "Junior Dina Ebimbe",
-      "motivo": "lesión",
+      "motivo": "Muskelbündelriss Oberschenkel",
       "estado": "fuera",
       "desde": "3 Wochen und 3 Tagen",
       "duda": false,
@@ -28048,6 +29690,26 @@
       "motivo": "Achillessehnenverletzung",
       "estado": "fuera",
       "desde": "1 Jahr und 3 Monaten",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "B. Lasme",
+      "motivo": "Oberschenkelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "M. Wober",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
       "duda": false,
       "parte": 0.08,
       "goles": 0,
@@ -28071,7 +29733,7 @@
    "pct": [
     49.4,
     20.3,
-    30.3
+    30.2
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -28125,9 +29787,9 @@
      ],
      "bajas": [
       "Bernardo (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung Adduktoren, lleva 1 Woche und 6 Tagen)",
-      "Albian Hajdari (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Monaten und 1 Woche)",
+      "Albian Hajdari (8 % de los goles por defecto, sin datos de goleadores; Meniskusverletzung, lleva 2 Monaten und 1 Woche)",
       "Nathan De Cat (8 % de los goles por defecto, sin datos de goleadores; Außenmeniskusverletzung, lleva 2 Monaten und 5 Tagen)",
-      "Valentin Gendrey (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 1 Monat und 3 Wochen)"
+      "Valentin Gendrey (8 % de los goles por defecto, sin datos de goleadores; Wadenbeinbruch, en duda, lleva 1 Monat und 3 Wochen)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -28162,7 +29824,10 @@
        "baja": false
       }
      ],
-     "bajas": [],
+     "bajas": [
+      "Luca Dürholtz (8 % de los goles por defecto, sin datos de goleadores; Pfeiffersches Drüsenfieber, en duda, lleva 9 Jahren und 4 Monaten)",
+      "C. Campbell (2 goles, 7 % de los goles; Sprunggelenksverletzung)"
+     ],
      "aviso": "",
      "sede_extrema": "",
      "cansancio": ""
@@ -28181,9 +29846,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       51.1,
+       51.2,
        19.5,
-       29.4
+       29.3
       ]
      },
      {
@@ -28207,7 +29872,7 @@
     ],
     "goles_esperados": {
      "local": 2.38,
-     "visitante": 1.8,
+     "visitante": 1.79,
      "media": 1.51,
      "sin_bajas": [
       2.39,
@@ -28469,7 +30134,7 @@
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Meniskusverletzung",
        "desde": "2 Monaten und 1 Woche",
        "fuente": "web",
        "a_mano": false,
@@ -28497,7 +30162,7 @@
        "parte": 0.08,
        "goles": 0,
        "duda": true,
-       "motivo": "entrenando aparte",
+       "motivo": "Wadenbeinbruch",
        "desde": "1 Monat und 3 Wochen",
        "fuente": "web",
        "a_mano": false,
@@ -28507,7 +30172,36 @@
        "partidos_equipo": 14
       }
      ],
-     "visitante": []
+     "visitante": [
+      {
+       "nombre": "Luca Dürholtz",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": true,
+       "motivo": "Pfeiffersches Drüsenfieber",
+       "desde": "9 Jahren und 4 Monaten",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "2017-08-26",
+       "partidos_sin": 14,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "C. Campbell",
+       "parte": 0.0741,
+       "goles": 2,
+       "duda": false,
+       "motivo": "Sprunggelenksverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      }
+     ]
     },
     "mercado": null
    },
@@ -28526,7 +30220,7 @@
      },
      {
       "nombre": "Albian Hajdari",
-      "motivo": "lesión",
+      "motivo": "Meniskusverletzung",
       "estado": "fuera",
       "desde": "2 Monaten und 1 Woche",
       "duda": false,
@@ -28546,7 +30240,7 @@
      },
      {
       "nombre": "Valentin Gendrey",
-      "motivo": "entrenando aparte",
+      "motivo": "Wadenbeinbruch",
       "estado": "duda",
       "desde": "1 Monat und 3 Wochen",
       "duda": true,
@@ -28555,7 +30249,28 @@
       "cuenta": true
      }
     ],
-    "visitante": []
+    "visitante": [
+     {
+      "nombre": "Luca Dürholtz",
+      "motivo": "Pfeiffersches Drüsenfieber",
+      "estado": "duda",
+      "desde": "9 Jahren und 4 Monaten",
+      "duda": true,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "C. Campbell",
+      "motivo": "Sprunggelenksverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0741,
+      "goles": 2,
+      "cuenta": true
+     }
+    ]
    },
    "avisos_mercado": []
   },
@@ -28573,7 +30288,7 @@
    "pct": [
     33.0,
     19.6,
-    47.5
+    47.4
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -28627,7 +30342,10 @@
      ],
      "bajas": [
       "Stefano Marino (5 goles, 26 % de los goles; sanción (doble amarilla))",
-      "Laurin Curda (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Wochen und 4 Tagen)"
+      "Dominik Bilogrevic (8 % de los goles por defecto, sin datos de goleadores; Bänderriss Sprunggelenk, lleva 7 Jahren und 3 Monaten)",
+      "Laurin Curda (8 % de los goles por defecto, sin datos de goleadores; Oberschenkelfraktur, lleva 2 Wochen und 4 Tagen)",
+      "Samúel Fridjónsson (8 % de los goles por defecto, sin datos de goleadores; Knieprobleme, en duda, lleva 6 Jahren und 7 Monaten)",
+      "M. Hansen (8 % de los goles por defecto, sin datos de goleadores; Gehirnerschütterung)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -28663,7 +30381,9 @@
       }
      ],
      "bajas": [
-      "Marc Guiu (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 3 Monaten und 1 Woche)"
+      "Marc Guiu (8 % de los goles por defecto, sin datos de goleadores; Muskelsehnenverletzung Oberschenkel, en duda, lleva 3 Monaten und 1 Woche)",
+      "A. Ouedraogo (8 % de los goles por defecto, sin datos de goleadores; Schulterverletzung)",
+      "N. Seiwald (8 % de los goles por defecto, sin datos de goleadores; Wadenverletzung)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -28683,9 +30403,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       27.7,
-       19.9,
-       52.4
+       27.8,
+       20.0,
+       52.2
       ]
      },
      {
@@ -28946,17 +30666,59 @@
        "partidos_equipo": 14
       },
       {
+       "nombre": "Dominik Bilogrevic",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Bänderriss Sprunggelenk",
+       "desde": "7 Jahren und 3 Monaten",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "2019-09-25",
+       "partidos_sin": 14,
+       "partidos_equipo": 14
+      },
+      {
        "nombre": "Laurin Curda",
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Oberschenkelfraktur",
        "desde": "2 Wochen und 4 Tagen",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": true,
        "desde_fecha": "2026-12-04",
        "partidos_sin": 3,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "Samúel Fridjónsson",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": true,
+       "motivo": "Knieprobleme",
+       "desde": "6 Jahren und 7 Monaten",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "2020-05-27",
+       "partidos_sin": 14,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "M. Hansen",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Gehirnerschütterung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14
       }
      ],
@@ -28966,13 +30728,41 @@
        "parte": 0.08,
        "goles": 0,
        "duda": true,
-       "motivo": "entrenando aparte",
+       "motivo": "Muskelsehnenverletzung Oberschenkel",
        "desde": "3 Monaten und 1 Woche",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": true,
        "desde_fecha": "2026-09-16",
        "partidos_sin": 11,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "A. Ouedraogo",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Schulterverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "N. Seiwald",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Wadenverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14
       }
      ]
@@ -28993,10 +30783,40 @@
       "cuenta": true
      },
      {
+      "nombre": "Dominik Bilogrevic",
+      "motivo": "Bänderriss Sprunggelenk",
+      "estado": "fuera",
+      "desde": "7 Jahren und 3 Monaten",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
       "nombre": "Laurin Curda",
-      "motivo": "lesión",
+      "motivo": "Oberschenkelfraktur",
       "estado": "fuera",
       "desde": "2 Wochen und 4 Tagen",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "Samúel Fridjónsson",
+      "motivo": "Knieprobleme",
+      "estado": "duda",
+      "desde": "6 Jahren und 7 Monaten",
+      "duda": true,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "M. Hansen",
+      "motivo": "Gehirnerschütterung",
+      "estado": "fuera",
+      "desde": "",
       "duda": false,
       "parte": 0.08,
       "goles": 0,
@@ -29006,10 +30826,30 @@
     "visitante": [
      {
       "nombre": "Marc Guiu",
-      "motivo": "entrenando aparte",
+      "motivo": "Muskelsehnenverletzung Oberschenkel",
       "estado": "duda",
       "desde": "3 Monaten und 1 Woche",
       "duda": true,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "A. Ouedraogo",
+      "motivo": "Schulterverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "N. Seiwald",
+      "motivo": "Wadenverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
@@ -29030,9 +30870,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    34.5,
+    34.3,
     22.4,
-    43.1
+    43.3
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -29086,8 +30926,15 @@
      ],
      "bajas": [
       "Timo Hübers (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 1 Jahr und 1 Monat)",
-      "Ragnar Ache (2 goles, 11 % de los goles; lesión, lleva 3 Tagen)",
-      "Thijs Dallinga (2 goles, 20 % de los goles; lesión, lleva 2 Monaten und 2 Wochen)"
+      "Ragnar Ache (2 goles, 11 % de los goles; Muskelverletzung, lleva 3 Tagen)",
+      "Thijs Dallinga (2 goles, 20 % de los goles; Kreuzbandriss, lleva 2 Monaten und 2 Wochen)",
+      "A. Castro-Montes (8 % de los goles por defecto, sin datos de goleadores; Wadenverletzung)",
+      "E. Skhiri (8 % de los goles por defecto, sin datos de goleadores; Sprunggelenksverletzung)",
+      "I. Rondic (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+      "J. Schmied (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+      "M. Schwabe (8 % de los goles por defecto, sin datos de goleadores; Rückenverletzung)",
+      "R. van den Berg (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+      "T. Hubers (8 % de los goles por defecto, sin datos de goleadores; Knieverletzung)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -29123,7 +30970,8 @@
       }
      ],
      "bajas": [
-      "Florent Muslija (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 8 Monaten und 1 Woche)"
+      "Florent Muslija (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 2 Jahren und 4 Monaten)",
+      "D. Scherhant (2 goles, 7 % de los goles; Zehenverletzung)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -29143,9 +30991,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       31.8,
-       23.9,
-       44.2
+       31.4,
+       24.0,
+       44.6
       ]
      },
      {
@@ -29168,7 +31016,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.37,
+     "local": 1.35,
      "visitante": 1.65,
      "media": 1.51,
      "sin_bajas": [
@@ -29382,7 +31230,7 @@
        "parte": 0.1053,
        "goles": 2,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Muskelverletzung",
        "desde": "3 Tagen",
        "fuente": "web",
        "a_mano": false,
@@ -29396,13 +31244,111 @@
        "parte": 0.2,
        "goles": 2,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Kreuzbandriss",
        "desde": "2 Monaten und 2 Wochen",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
        "desde_fecha": "2026-10-09",
        "partidos_sin": 10,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "A. Castro-Montes",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Wadenverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "E. Skhiri",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Sprunggelenksverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "I. Rondic",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Muskelverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "J. Schmied",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Muskelverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "M. Schwabe",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Rückenverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "R. van den Berg",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Muskelverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "T. Hubers",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Knieverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14
       }
      ],
@@ -29413,12 +31359,26 @@
        "goles": 0,
        "duda": false,
        "motivo": "Kreuzbandriss",
-       "desde": "8 Monaten und 1 Woche",
+       "desde": "2 Jahren und 4 Monaten",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": true,
-       "desde_fecha": "2026-04-19",
+       "desde_fecha": "2024-08-24",
        "partidos_sin": 14,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "D. Scherhant",
+       "parte": 0.0714,
+       "goles": 2,
+       "duda": false,
+       "motivo": "Zehenverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14
       }
      ]
@@ -29440,7 +31400,7 @@
      },
      {
       "nombre": "Ragnar Ache",
-      "motivo": "lesión",
+      "motivo": "Muskelverletzung",
       "estado": "fuera",
       "desde": "3 Tagen",
       "duda": false,
@@ -29450,12 +31410,82 @@
      },
      {
       "nombre": "Thijs Dallinga",
-      "motivo": "lesión",
+      "motivo": "Kreuzbandriss",
       "estado": "fuera",
       "desde": "2 Monaten und 2 Wochen",
       "duda": false,
       "parte": 0.0952,
       "goles": 2,
+      "cuenta": true
+     },
+     {
+      "nombre": "A. Castro-Montes",
+      "motivo": "Wadenverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "E. Skhiri",
+      "motivo": "Sprunggelenksverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "I. Rondic",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "J. Schmied",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "M. Schwabe",
+      "motivo": "Rückenverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "R. van den Berg",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "T. Hubers",
+      "motivo": "Knieverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
       "cuenta": true
      }
     ],
@@ -29464,10 +31494,20 @@
       "nombre": "Florent Muslija",
       "motivo": "Kreuzbandriss",
       "estado": "fuera",
-      "desde": "8 Monaten und 1 Woche",
+      "desde": "2 Jahren und 4 Monaten",
       "duda": false,
       "parte": 0.08,
       "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "D. Scherhant",
+      "motivo": "Zehenverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0714,
+      "goles": 2,
       "cuenta": true
      }
     ]
@@ -29542,7 +31582,9 @@
      ],
      "bajas": [
       "Angelo Stiller (8 % de los goles por defecto, sin datos de goleadores; sanción (doble amarilla))",
-      "Ramon Hendriks (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 1 Woche und 6 Tagen)"
+      "Ramon Hendriks (8 % de los goles por defecto, sin datos de goleadores; Fußverletzung, lleva 1 Woche und 6 Tagen)",
+      "J. Chabot (1 gol, 5 % de los goles; Muskelverletzung im Oberschenkel)",
+      "Y. Spalt (8 % de los goles por defecto, sin datos de goleadores; Hüftverletzung)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -29578,7 +31620,8 @@
       }
      ],
      "bajas": [
-      "Steve Mounié (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 4 Monaten und 3 Wochen)"
+      "Steve Mounié (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 4 Monaten und 3 Wochen)",
+      "C. Matsima (8 % de los goles por defecto, sin datos de goleadores; Verletzung (Details offen))"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -29623,7 +31666,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.1,
+     "local": 2.09,
      "visitante": 2.16,
      "media": 1.51,
      "sin_bajas": [
@@ -29886,13 +31929,41 @@
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Fußverletzung",
        "desde": "1 Woche und 6 Tagen",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": true,
        "desde_fecha": "2026-12-09",
        "partidos_sin": 2,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "J. Chabot",
+       "parte": 0.0455,
+       "goles": 1,
+       "duda": false,
+       "motivo": "Muskelverletzung im Oberschenkel",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "Y. Spalt",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Hüftverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14
       }
      ],
@@ -29909,6 +31980,20 @@
        "por_defecto": true,
        "desde_fecha": "2026-08-03",
        "partidos_sin": 14,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "C. Matsima",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Verletzung (Details offen)",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14
       }
      ]
@@ -29930,9 +32015,29 @@
      },
      {
       "nombre": "Ramon Hendriks",
-      "motivo": "lesión",
+      "motivo": "Fußverletzung",
       "estado": "fuera",
       "desde": "1 Woche und 6 Tagen",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "J. Chabot",
+      "motivo": "Muskelverletzung im Oberschenkel",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0455,
+      "goles": 1,
+      "cuenta": true
+     },
+     {
+      "nombre": "Y. Spalt",
+      "motivo": "Hüftverletzung",
+      "estado": "fuera",
+      "desde": "",
       "duda": false,
       "parte": 0.08,
       "goles": 0,
@@ -29946,6 +32051,16 @@
       "estado": "duda",
       "desde": "4 Monaten und 3 Wochen",
       "duda": true,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "C. Matsima",
+      "motivo": "Verletzung (Details offen)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
@@ -29967,7 +32082,7 @@
    "toto": false,
    "pct": [
     18.9,
-    16.4,
+    16.5,
     64.7
    ],
    "favorito": "2",
@@ -29985,7 +32100,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.4 %) está a 2.5 puntos del 1 (18.9 %), menos de 8: se cambia el 1 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.5 %) está a 2.4 puntos del 1 (18.9 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -30021,7 +32136,9 @@
       }
      ],
      "bajas": [
-      "Enzo Leopold (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 3 Monaten und 2 Wochen)"
+      "Enzo Leopold (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 3 Monaten und 2 Wochen)",
+      "D. Hashioka (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+      "L. Ullrich (8 % de los goles por defecto, sin datos de goleadores; Verletzung (Details offen))"
      ],
      "aviso": "",
      "sede_extrema": "⚠ sede extrema: 6 partidos en casa, 0 victorias",
@@ -30057,10 +32174,12 @@
       }
      ],
      "bajas": [
-      "Harry Kane (4 goles, 14 % de los goles; lesión, lleva 1 Monat und 2 Tagen)",
+      "Harry Kane (4 goles, 14 % de los goles; Syndesmoseriss, lleva 1 Monat und 2 Tagen)",
       "Konrad Laimer (1 gol, 3 % de los goles; lesión, lleva 3 Wochen und 3 Tagen)",
       "Jamal Musiala (1 gol, 3 % de los goles; Muskelfaserriss Oberschenkel, lleva 3 Wochen und 6 Tagen)",
-      "Ismael Saibari (2 goles, 8 % de los goles; entrenando aparte, en duda, lleva 1 Monat und 3 Wochen)"
+      "Ismael Saibari (2 goles, 8 % de los goles; Syndesmoseriss, en duda, lleva 1 Monat und 3 Wochen)",
+      "A. Pavlovic (2 goles, 6 % de los goles; Verletzung (nicht näher bezeichnet))",
+      "M. Neuer (8 % de los goles por defecto, sin datos de goleadores; Fußverletzung)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -30081,7 +32200,7 @@
       "peso": 60,
       "pct": [
        12.1,
-       14.7,
+       14.8,
        73.1
       ]
      },
@@ -30105,8 +32224,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.13,
-     "visitante": 2.87,
+     "local": 1.12,
+     "visitante": 2.86,
      "media": 1.51,
      "sin_bajas": [
       1.13,
@@ -30326,13 +32445,41 @@
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Kreuzbandriss",
        "desde": "3 Monaten und 2 Wochen",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": true,
        "desde_fecha": "2026-09-09",
        "partidos_sin": 12,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "D. Hashioka",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Muskelverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "L. Ullrich",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Verletzung (Details offen)",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14
       }
      ],
@@ -30342,7 +32489,7 @@
        "parte": 0.1429,
        "goles": 4,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Syndesmoseriss",
        "desde": "1 Monat und 2 Tagen",
        "fuente": "web",
        "a_mano": false,
@@ -30384,13 +32531,41 @@
        "parte": 0.0769,
        "goles": 2,
        "duda": true,
-       "motivo": "entrenando aparte",
+       "motivo": "Syndesmoseriss",
        "desde": "1 Monat und 3 Wochen",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
        "desde_fecha": "2026-11-01",
        "partidos_sin": 6,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "A. Pavlovic",
+       "parte": 0.0606,
+       "goles": 2,
+       "duda": false,
+       "motivo": "Verletzung (nicht näher bezeichnet)",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "M. Neuer",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Fußverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14
       }
      ]
@@ -30402,9 +32577,29 @@
     "local": [
      {
       "nombre": "Enzo Leopold",
-      "motivo": "lesión",
+      "motivo": "Kreuzbandriss",
       "estado": "fuera",
       "desde": "3 Monaten und 2 Wochen",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "D. Hashioka",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "L. Ullrich",
+      "motivo": "Verletzung (Details offen)",
+      "estado": "fuera",
+      "desde": "",
       "duda": false,
       "parte": 0.08,
       "goles": 0,
@@ -30414,7 +32609,7 @@
     "visitante": [
      {
       "nombre": "Harry Kane",
-      "motivo": "lesión",
+      "motivo": "Syndesmoseriss",
       "estado": "fuera",
       "desde": "1 Monat und 2 Tagen",
       "duda": false,
@@ -30444,12 +32639,32 @@
      },
      {
       "nombre": "Ismael Saibari",
-      "motivo": "entrenando aparte",
+      "motivo": "Syndesmoseriss",
       "estado": "duda",
       "desde": "1 Monat und 3 Wochen",
       "duda": true,
       "parte": 0.0606,
       "goles": 2,
+      "cuenta": true
+     },
+     {
+      "nombre": "A. Pavlovic",
+      "motivo": "Verletzung (nicht näher bezeichnet)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0606,
+      "goles": 2,
+      "cuenta": true
+     },
+     {
+      "nombre": "M. Neuer",
+      "motivo": "Fußverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
       "cuenta": true
      }
     ]
@@ -30468,9 +32683,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    68.8,
-    16.1,
-    15.1
+    68.7,
+    16.2,
+    15.2
    ],
    "favorito": "1",
    "tipo": "fijo",
@@ -30521,10 +32736,15 @@
       }
      ],
      "bajas": [
-      "Salim Musah (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Monaten und 3 Wochen)",
-      "Moussa Ndiaye (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 3 Monaten und 1 Woche)",
-      "Jens Stage (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 3 Monaten und 3 Wochen)",
-      "Keke Topp (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 8 Monaten und 3 Wochen)"
+      "Keke Topp (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 8 Monaten und 3 Wochen)",
+      "Salim Musah (8 % de los goles por defecto, sin datos de goleadores; Muskelriss Oberschenkel, lleva 2 Monaten und 3 Wochen)",
+      "Moussa Ndiaye (8 % de los goles por defecto, sin datos de goleadores; Muskuläre Probleme Leiste, lleva 3 Monaten und 1 Woche)",
+      "Jens Stage (8 % de los goles por defecto, sin datos de goleadores; Muskelsehnenriss Oberschenkel, en duda, lleva 3 Monaten und 3 Wochen)",
+      "K. Quetant (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+      "M. Weiser (1 gol, 4 % de los goles; Muskelverletzung)",
+      "O. Deman (8 % de los goles por defecto, sin datos de goleadores; Fußverletzung)",
+      "S. Alvero (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+      "Y. Regeer (8 % de los goles por defecto, sin datos de goleadores; Gehirnerschütterung)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -30561,7 +32781,11 @@
      ],
      "bajas": [
       "Andrik Markgraf (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 5 Monaten und 1 Woche)",
-      "Josip Juranović (8 % de los goles por defecto, sin datos de goleadores; entrenando aparte, en duda, lleva 1 Monat und 5 Tagen)"
+      "Josip Juranović (8 % de los goles por defecto, sin datos de goleadores; Krankheit, en duda, lleva 1 Monat und 5 Tagen)",
+      "F. Uduokhai (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+      "R. Khedira (8 % de los goles por defecto, sin datos de goleadores; Verletzung (nicht näher bezeichnet))",
+      "R. Skov (8 % de los goles por defecto, sin datos de goleadores; Verletzung (nicht näher bezeichnet))",
+      "S. Nsoki (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)"
      ],
      "aviso": "",
      "sede_extrema": "⚠ sede extrema: 6 partidos en fuera, 0 victorias",
@@ -30581,9 +32805,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       77.1,
-       13.3,
-       9.6
+       76.9,
+       13.4,
+       9.7
       ]
      },
      {
@@ -30606,8 +32830,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 2.99,
-     "visitante": 1.02,
+     "local": 2.97,
+     "visitante": 1.01,
      "media": 1.51,
      "sin_bajas": [
       3.0,
@@ -30795,11 +33019,25 @@
     "bajas": {
      "local": [
       {
+       "nombre": "Keke Topp",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Kreuzbandriss",
+       "desde": "8 Monaten und 3 Wochen",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "2026-04-05",
+       "partidos_sin": 14,
+       "partidos_equipo": 14
+      },
+      {
        "nombre": "Salim Musah",
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Muskelriss Oberschenkel",
        "desde": "2 Monaten und 3 Wochen",
        "fuente": "web",
        "a_mano": false,
@@ -30813,7 +33051,7 @@
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Muskuläre Probleme Leiste",
        "desde": "3 Monaten und 1 Woche",
        "fuente": "web",
        "a_mano": false,
@@ -30827,7 +33065,7 @@
        "parte": 0.08,
        "goles": 0,
        "duda": true,
-       "motivo": "entrenando aparte",
+       "motivo": "Muskelsehnenriss Oberschenkel",
        "desde": "3 Monaten und 3 Wochen",
        "fuente": "web",
        "a_mano": false,
@@ -30837,17 +33075,73 @@
        "partidos_equipo": 14
       },
       {
-       "nombre": "Keke Topp",
+       "nombre": "K. Quetant",
        "parte": 0.08,
        "goles": 0,
-       "duda": true,
-       "motivo": "entrenando aparte",
-       "desde": "8 Monaten und 3 Wochen",
+       "duda": false,
+       "motivo": "Erkrankung",
+       "desde": "",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": true,
-       "desde_fecha": "2026-04-05",
-       "partidos_sin": 14,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "M. Weiser",
+       "parte": 0.04,
+       "goles": 1,
+       "duda": false,
+       "motivo": "Muskelverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "O. Deman",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Fußverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "S. Alvero",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Erkrankung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "Y. Regeer",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Gehirnerschütterung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14
       }
      ],
@@ -30871,13 +33165,69 @@
        "parte": 0.08,
        "goles": 0,
        "duda": true,
-       "motivo": "entrenando aparte",
+       "motivo": "Krankheit",
        "desde": "1 Monat und 5 Tagen",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": true,
        "desde_fecha": "2026-11-17",
        "partidos_sin": 5,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "F. Uduokhai",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Muskelverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "R. Khedira",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Verletzung (nicht näher bezeichnet)",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "R. Skov",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Verletzung (nicht näher bezeichnet)",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "S. Nsoki",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Muskelverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14
       }
      ]
@@ -30888,8 +33238,18 @@
    "lesionados": {
     "local": [
      {
+      "nombre": "Keke Topp",
+      "motivo": "Kreuzbandriss",
+      "estado": "fuera",
+      "desde": "8 Monaten und 3 Wochen",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
       "nombre": "Salim Musah",
-      "motivo": "lesión",
+      "motivo": "Muskelriss Oberschenkel",
       "estado": "fuera",
       "desde": "2 Monaten und 3 Wochen",
       "duda": false,
@@ -30899,7 +33259,7 @@
      },
      {
       "nombre": "Moussa Ndiaye",
-      "motivo": "lesión",
+      "motivo": "Muskuläre Probleme Leiste",
       "estado": "fuera",
       "desde": "3 Monaten und 1 Woche",
       "duda": false,
@@ -30909,7 +33269,7 @@
      },
      {
       "nombre": "Jens Stage",
-      "motivo": "entrenando aparte",
+      "motivo": "Muskelsehnenriss Oberschenkel",
       "estado": "duda",
       "desde": "3 Monaten und 3 Wochen",
       "duda": true,
@@ -30918,11 +33278,51 @@
       "cuenta": true
      },
      {
-      "nombre": "Keke Topp",
-      "motivo": "entrenando aparte",
-      "estado": "duda",
-      "desde": "8 Monaten und 3 Wochen",
-      "duda": true,
+      "nombre": "K. Quetant",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "M. Weiser",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.04,
+      "goles": 1,
+      "cuenta": true
+     },
+     {
+      "nombre": "O. Deman",
+      "motivo": "Fußverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "S. Alvero",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "Y. Regeer",
+      "motivo": "Gehirnerschütterung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
@@ -30941,10 +33341,50 @@
      },
      {
       "nombre": "Josip Juranović",
-      "motivo": "entrenando aparte",
+      "motivo": "Krankheit",
       "estado": "duda",
       "desde": "1 Monat und 5 Tagen",
       "duda": true,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "F. Uduokhai",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "R. Khedira",
+      "motivo": "Verletzung (nicht näher bezeichnet)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "R. Skov",
+      "motivo": "Verletzung (nicht näher bezeichnet)",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "S. Nsoki",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
@@ -30966,7 +33406,7 @@
    "toto": false,
    "pct": [
     25.2,
-    17.9,
+    18.0,
     56.8
    ],
    "favorito": "2",
@@ -30984,7 +33424,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.9 %) está a 7.3 puntos del 1 (25.2 %), menos de 8: se cambia el 1 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.0 %) está a 7.2 puntos del 1 (25.2 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -31008,7 +33448,7 @@
      "goleadores": [
       {
        "texto": "M. Muheim 3 (21 %)",
-       "baja": false
+       "baja": true
       },
       {
        "texto": "A. Grønbæk 2 (14 %)",
@@ -31020,8 +33460,12 @@
       }
      ],
      "bajas": [
-      "Warmed Omari (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Wochen)",
-      "Nicolai Remberg (8 % de los goles por defecto, sin datos de goleadores; lesión, lleva 2 Monaten und 1 Woche)"
+      "Berkay Özcan (8 % de los goles por defecto, sin datos de goleadores; Syndesmoseverletzung, lleva 8 Jahren und 1 Monat)",
+      "Warmed Omari (8 % de los goles por defecto, sin datos de goleadores; Syndesmoseriss, lleva 2 Wochen)",
+      "Nicolai Remberg (8 % de los goles por defecto, sin datos de goleadores; Kreuzbandriss, lleva 2 Monaten und 1 Woche)",
+      "Jairo Samperio (8 % de los goles por defecto, sin datos de goleadores; Kapselverletzung, en duda, lleva 9 Jahren und 11 Monaten)",
+      "B. Nadir (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+      "M. Muheim (3 goles, 21 % de los goles; Wadenverletzung)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -31056,7 +33500,11 @@
        "baja": false
       }
      ],
-     "bajas": [],
+     "bajas": [
+      "K. Eichhorn (8 % de los goles por defecto, sin datos de goleadores; Erkrankung)",
+      "M. Terrier (8 % de los goles por defecto, sin datos de goleadores; Muskelverletzung)",
+      "R. Andrich (1 gol, 3 % de los goles; Wadenverletzung)"
+     ],
      "aviso": "",
      "sede_extrema": "",
      "cansancio": ""
@@ -31075,7 +33523,7 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       16.6,
+       16.5,
        17.5,
        66.0
       ]
@@ -31100,8 +33548,8 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.22,
-     "visitante": 2.54,
+     "local": 1.21,
+     "visitante": 2.53,
      "media": 1.51,
      "sin_bajas": [
       1.23,
@@ -31317,11 +33765,25 @@
     "bajas": {
      "local": [
       {
+       "nombre": "Berkay Özcan",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Syndesmoseverletzung",
+       "desde": "8 Jahren und 1 Monat",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "2018-11-24",
+       "partidos_sin": 14,
+       "partidos_equipo": 14
+      },
+      {
        "nombre": "Warmed Omari",
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Syndesmoseriss",
        "desde": "2 Wochen",
        "fuente": "web",
        "a_mano": false,
@@ -31335,7 +33797,7 @@
        "parte": 0.08,
        "goles": 0,
        "duda": false,
-       "motivo": "lesión",
+       "motivo": "Kreuzbandriss",
        "desde": "2 Monaten und 1 Woche",
        "fuente": "web",
        "a_mano": false,
@@ -31343,9 +33805,94 @@
        "desde_fecha": "2026-10-16",
        "partidos_sin": 9,
        "partidos_equipo": 14
+      },
+      {
+       "nombre": "Jairo Samperio",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": true,
+       "motivo": "Kapselverletzung",
+       "desde": "9 Jahren und 11 Monaten",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "2017-01-28",
+       "partidos_sin": 14,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "B. Nadir",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Muskelverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "M. Muheim",
+       "parte": 0.2143,
+       "goles": 3,
+       "duda": false,
+       "motivo": "Wadenverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
       }
      ],
-     "visitante": []
+     "visitante": [
+      {
+       "nombre": "K. Eichhorn",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Erkrankung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "M. Terrier",
+       "parte": 0.08,
+       "goles": 0,
+       "duda": false,
+       "motivo": "Muskelverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": true,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      },
+      {
+       "nombre": "R. Andrich",
+       "parte": 0.0278,
+       "goles": 1,
+       "duda": false,
+       "motivo": "Wadenverletzung",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14
+      }
+     ]
     },
     "mercado": null
    },
@@ -31353,8 +33900,18 @@
    "lesionados": {
     "local": [
      {
+      "nombre": "Berkay Özcan",
+      "motivo": "Syndesmoseverletzung",
+      "estado": "fuera",
+      "desde": "8 Jahren und 1 Monat",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
       "nombre": "Warmed Omari",
-      "motivo": "lesión",
+      "motivo": "Syndesmoseriss",
       "estado": "fuera",
       "desde": "2 Wochen",
       "duda": false,
@@ -31364,16 +33921,77 @@
      },
      {
       "nombre": "Nicolai Remberg",
-      "motivo": "lesión",
+      "motivo": "Kreuzbandriss",
       "estado": "fuera",
       "desde": "2 Monaten und 1 Woche",
       "duda": false,
       "parte": 0.08,
       "goles": 0,
       "cuenta": true
+     },
+     {
+      "nombre": "Jairo Samperio",
+      "motivo": "Kapselverletzung",
+      "estado": "duda",
+      "desde": "9 Jahren und 11 Monaten",
+      "duda": true,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "B. Nadir",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "M. Muheim",
+      "motivo": "Wadenverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.2143,
+      "goles": 3,
+      "cuenta": true
      }
     ],
-    "visitante": []
+    "visitante": [
+     {
+      "nombre": "K. Eichhorn",
+      "motivo": "Erkrankung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "M. Terrier",
+      "motivo": "Muskelverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.08,
+      "goles": 0,
+      "cuenta": true
+     },
+     {
+      "nombre": "R. Andrich",
+      "motivo": "Wadenverletzung",
+      "estado": "fuera",
+      "desde": "",
+      "duda": false,
+      "parte": 0.0278,
+      "goles": 1,
+      "cuenta": true
+     }
+    ]
    },
    "avisos_mercado": []
   },
