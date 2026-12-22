@@ -1,6 +1,6 @@
 {
  "version": 15,
- "generado": "2026-12-22T18:02:47+00:00",
+ "generado": "2026-12-22T18:10:10+00:00",
  "actualizado": "2026-12-22T17:32:00+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
@@ -302,7 +302,7 @@
         "icono": "🟥",
         "motivo": "Suspended",
         "vuelta": "2 Jan",
-        "efecto": -0.003448,
+        "efecto": -0.00345,
         "cuenta": true
        },
        {
@@ -311,7 +311,7 @@
         "icono": "🚑",
         "motivo": "Unspecified injury",
         "vuelta": "16 Jan",
-        "efecto": -0.001724,
+        "efecto": -0.001725,
         "cuenta": true
        }
       ],
@@ -322,7 +322,7 @@
         "icono": "🚑",
         "motivo": "Thigh injury",
         "vuelta": "1 Jan",
-        "efecto": -0.009524,
+        "efecto": -0.009525,
         "cuenta": true
        },
        {
@@ -355,8 +355,8 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.005166,
-       "visitante": -0.010703
+       "local": -0.005169,
+       "visitante": -0.010704
       }
      },
      "avisos_mercado": []
@@ -717,7 +717,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.005614
+       "visitante": -0.005615
       }
      },
      "avisos_mercado": []
@@ -1047,7 +1047,7 @@
         "icono": "🚑",
         "motivo": "Groin injury",
         "vuelta": "16 Jan",
-        "efecto": -0.003846,
+        "efecto": -0.003845,
         "cuenta": true
        },
        {
@@ -1056,7 +1056,7 @@
         "icono": "🚑",
         "motivo": "Ankle injury",
         "vuelta": "16 Jan",
-        "efecto": -0.007692,
+        "efecto": -0.00769,
         "cuenta": true
        },
        {
@@ -1065,7 +1065,7 @@
         "icono": "🚑",
         "motivo": "Thigh injury",
         "vuelta": "",
-        "efecto": -0.001923,
+        "efecto": -0.001922,
         "cuenta": true
        },
        {
@@ -1094,7 +1094,7 @@
         "icono": "🚑",
         "motivo": "Hip injury",
         "vuelta": "",
-        "efecto": -0.000862,
+        "efecto": -0.000863,
         "cuenta": true
        },
        {
@@ -1139,14 +1139,14 @@
         "icono": "🚑",
         "motivo": "Knee injury",
         "vuelta": "",
-        "efecto": -0.001724,
+        "efecto": -0.001725,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.014074,
-       "visitante": -0.002585
+       "local": -0.01407,
+       "visitante": -0.002586
       }
      },
      "avisos_mercado": []
@@ -1385,7 +1385,7 @@
         "icono": "❓",
         "motivo": "Illness",
         "vuelta": "",
-        "efecto": -0.001458,
+        "efecto": -0.001459,
         "cuenta": true
        },
        {
@@ -1459,14 +1459,14 @@
         "icono": "🚑",
         "motivo": "Hamstring injury",
         "vuelta": "",
-        "efecto": -0.001786,
+        "efecto": -0.001785,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.001458,
-       "visitante": -0.001786
+       "local": -0.001459,
+       "visitante": -0.001785
       }
      },
      "avisos_mercado": []
@@ -2025,7 +2025,7 @@
         "icono": "🚑",
         "motivo": "Thigh injury",
         "vuelta": "",
-        "efecto": -0.008333,
+        "efecto": -0.008332,
         "cuenta": true
        },
        {
@@ -2141,7 +2141,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.009514,
+       "local": -0.009513,
        "visitante": 0.0
       }
      },
@@ -2415,7 +2415,7 @@
         "icono": "🟥",
         "motivo": "Suspended",
         "vuelta": "30 Dec",
-        "efecto": -0.002083,
+        "efecto": -0.002085,
         "cuenta": true
        },
        {
@@ -2441,7 +2441,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.002447,
+       "local": -0.002449,
        "visitante": 0.0
       }
      },
@@ -2753,7 +2753,7 @@
         "icono": "🟥",
         "motivo": "Suspended",
         "vuelta": "30 Dec",
-        "efecto": -0.003333,
+        "efecto": -0.003335,
         "cuenta": true
        },
        {
@@ -3432,7 +3432,7 @@
         "icono": "❓",
         "motivo": "Leg injury",
         "vuelta": "",
-        "efecto": -0.000417,
+        "efecto": -0.000416,
         "cuenta": true
        },
        {
@@ -3452,14 +3452,14 @@
         "icono": "🚑",
         "motivo": "Thigh injury",
         "vuelta": "27 Dec",
-        "efecto": -0.005357,
+        "efecto": -0.005355,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": -0.00333,
-       "visitante": -0.005357
+       "visitante": -0.005355
       }
      },
      "avisos_mercado": []
@@ -3919,7 +3919,7 @@
         "icono": "🚑",
         "motivo": "Illness",
         "vuelta": "",
-        "efecto": -0.003846,
+        "efecto": -0.003845,
         "cuenta": true
        },
        {
@@ -3962,7 +3962,7 @@
       "consultado": true,
       "efecto": {
        "local": -0.00119,
-       "visitante": -0.003846
+       "visitante": -0.003845
       }
      },
      "avisos_mercado": []
@@ -4323,7 +4323,7 @@
         "icono": "🟥",
         "motivo": "Yellow card suspension",
         "vuelta": "",
-        "efecto": -0.002381,
+        "efecto": -0.00238,
         "cuenta": true
        },
        {
@@ -4421,7 +4421,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.002381,
+       "local": -0.00238,
        "visitante": 0.0
       }
      },
@@ -4900,7 +4900,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.001852
+       "visitante": -0.001853
       }
      },
      "avisos_mercado": []
@@ -5303,7 +5303,7 @@
         "icono": "🟥",
         "motivo": "Second yellow suspension",
         "vuelta": "",
-        "efecto": -0.013158,
+        "efecto": -0.01316,
         "cuenta": true
        },
        {
@@ -5374,7 +5374,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.013158,
+       "local": -0.01316,
        "visitante": 0.0
       }
      },
@@ -5793,7 +5793,7 @@
         "icono": "🚑",
         "motivo": "Muscle injury",
         "vuelta": "",
-        "efecto": -0.002632,
+        "efecto": -0.002633,
         "cuenta": true
        },
        {
@@ -5885,14 +5885,14 @@
         "icono": "🚑",
         "motivo": "Toe injury",
         "vuelta": "",
-        "efecto": -0.001786,
+        "efecto": -0.001785,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.007618,
-       "visitante": -0.001786
+       "local": -0.007619,
+       "visitante": -0.001785
       }
      },
      "avisos_mercado": []
@@ -6334,7 +6334,7 @@
         "icono": "🚑",
         "motivo": "Thigh muscle injury",
         "vuelta": "",
-        "efecto": -0.001136,
+        "efecto": -0.001138,
         "cuenta": true
        },
        {
@@ -6352,7 +6352,7 @@
         "nombre": "Steve Mounié",
         "tipo": "doubtful",
         "icono": "❓",
-        "motivo": "Unbekannte Blessur",
+        "motivo": "Unknown injury",
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -6369,7 +6369,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.001136,
+       "local": -0.001138,
        "visitante": 0.0
       }
      },
@@ -6859,7 +6859,7 @@
         "icono": "🚑",
         "motivo": "Syndesmosis tear",
         "vuelta": "",
-        "efecto": -0.003571,
+        "efecto": -0.003573,
         "cuenta": true
        },
        {
@@ -6868,7 +6868,7 @@
         "icono": "🚑",
         "motivo": "Injury",
         "vuelta": "",
-        "efecto": -0.000862,
+        "efecto": -0.000863,
         "cuenta": true
        },
        {
@@ -6877,7 +6877,7 @@
         "icono": "🚑",
         "motivo": "Thigh muscle fibre tear",
         "vuelta": "",
-        "efecto": -0.000862,
+        "efecto": -0.000863,
         "cuenta": true
        },
        {
@@ -6911,7 +6911,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.007464
+       "visitante": -0.007466
       }
      },
      "avisos_mercado": []
@@ -7871,7 +7871,7 @@
         "icono": "🚑",
         "motivo": "Calf injury",
         "vuelta": "",
-        "efecto": -0.005357,
+        "efecto": -0.005358,
         "cuenta": true
        }
       ],
@@ -7900,14 +7900,14 @@
         "icono": "🚑",
         "motivo": "Calf injury",
         "vuelta": "",
-        "efecto": -0.000694,
+        "efecto": -0.000695,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.005357,
-       "visitante": -0.000694
+       "local": -0.005358,
+       "visitante": -0.000695
       }
      },
      "avisos_mercado": []
@@ -16341,7 +16341,7 @@
       "icono": "🟥",
       "motivo": "Suspended",
       "vuelta": "2 Jan",
-      "efecto": -0.003448,
+      "efecto": -0.00345,
       "cuenta": true
      },
      {
@@ -16350,7 +16350,7 @@
       "icono": "🚑",
       "motivo": "Unspecified injury",
       "vuelta": "16 Jan",
-      "efecto": -0.001724,
+      "efecto": -0.001725,
       "cuenta": true
      }
     ],
@@ -16361,7 +16361,7 @@
       "icono": "🚑",
       "motivo": "Thigh injury",
       "vuelta": "1 Jan",
-      "efecto": -0.009524,
+      "efecto": -0.009525,
       "cuenta": true
      },
      {
@@ -16394,8 +16394,8 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.005166,
-     "visitante": -0.010703
+     "local": -0.005169,
+     "visitante": -0.010704
     }
    },
    "avisos_mercado": []
@@ -16756,7 +16756,7 @@
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.005614
+     "visitante": -0.005615
     }
    },
    "avisos_mercado": []
@@ -17086,7 +17086,7 @@
       "icono": "🚑",
       "motivo": "Groin injury",
       "vuelta": "16 Jan",
-      "efecto": -0.003846,
+      "efecto": -0.003845,
       "cuenta": true
      },
      {
@@ -17095,7 +17095,7 @@
       "icono": "🚑",
       "motivo": "Ankle injury",
       "vuelta": "16 Jan",
-      "efecto": -0.007692,
+      "efecto": -0.00769,
       "cuenta": true
      },
      {
@@ -17104,7 +17104,7 @@
       "icono": "🚑",
       "motivo": "Thigh injury",
       "vuelta": "",
-      "efecto": -0.001923,
+      "efecto": -0.001922,
       "cuenta": true
      },
      {
@@ -17133,7 +17133,7 @@
       "icono": "🚑",
       "motivo": "Hip injury",
       "vuelta": "",
-      "efecto": -0.000862,
+      "efecto": -0.000863,
       "cuenta": true
      },
      {
@@ -17178,14 +17178,14 @@
       "icono": "🚑",
       "motivo": "Knee injury",
       "vuelta": "",
-      "efecto": -0.001724,
+      "efecto": -0.001725,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.014074,
-     "visitante": -0.002585
+     "local": -0.01407,
+     "visitante": -0.002586
     }
    },
    "avisos_mercado": []
@@ -17424,7 +17424,7 @@
       "icono": "❓",
       "motivo": "Illness",
       "vuelta": "",
-      "efecto": -0.001458,
+      "efecto": -0.001459,
       "cuenta": true
      },
      {
@@ -17498,14 +17498,14 @@
       "icono": "🚑",
       "motivo": "Hamstring injury",
       "vuelta": "",
-      "efecto": -0.001786,
+      "efecto": -0.001785,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.001458,
-     "visitante": -0.001786
+     "local": -0.001459,
+     "visitante": -0.001785
     }
    },
    "avisos_mercado": []
@@ -18064,7 +18064,7 @@
       "icono": "🚑",
       "motivo": "Thigh injury",
       "vuelta": "",
-      "efecto": -0.008333,
+      "efecto": -0.008332,
       "cuenta": true
      },
      {
@@ -18180,7 +18180,7 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.009514,
+     "local": -0.009513,
      "visitante": 0.0
     }
    },
@@ -18454,7 +18454,7 @@
       "icono": "🟥",
       "motivo": "Suspended",
       "vuelta": "30 Dec",
-      "efecto": -0.002083,
+      "efecto": -0.002085,
       "cuenta": true
      },
      {
@@ -18480,7 +18480,7 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.002447,
+     "local": -0.002449,
      "visitante": 0.0
     }
    },
@@ -18792,7 +18792,7 @@
       "icono": "🟥",
       "motivo": "Suspended",
       "vuelta": "30 Dec",
-      "efecto": -0.003333,
+      "efecto": -0.003335,
       "cuenta": true
      },
      {
@@ -19471,7 +19471,7 @@
       "icono": "❓",
       "motivo": "Leg injury",
       "vuelta": "",
-      "efecto": -0.000417,
+      "efecto": -0.000416,
       "cuenta": true
      },
      {
@@ -19491,14 +19491,14 @@
       "icono": "🚑",
       "motivo": "Thigh injury",
       "vuelta": "27 Dec",
-      "efecto": -0.005357,
+      "efecto": -0.005355,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
      "local": -0.00333,
-     "visitante": -0.005357
+     "visitante": -0.005355
     }
    },
    "avisos_mercado": []
@@ -19958,7 +19958,7 @@
       "icono": "🚑",
       "motivo": "Illness",
       "vuelta": "",
-      "efecto": -0.003846,
+      "efecto": -0.003845,
       "cuenta": true
      },
      {
@@ -20001,7 +20001,7 @@
     "consultado": true,
     "efecto": {
      "local": -0.00119,
-     "visitante": -0.003846
+     "visitante": -0.003845
     }
    },
    "avisos_mercado": []
@@ -20362,7 +20362,7 @@
       "icono": "🟥",
       "motivo": "Yellow card suspension",
       "vuelta": "",
-      "efecto": -0.002381,
+      "efecto": -0.00238,
       "cuenta": true
      },
      {
@@ -20460,7 +20460,7 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.002381,
+     "local": -0.00238,
      "visitante": 0.0
     }
    },
@@ -20939,7 +20939,7 @@
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.001852
+     "visitante": -0.001853
     }
    },
    "avisos_mercado": []
@@ -21342,7 +21342,7 @@
       "icono": "🟥",
       "motivo": "Second yellow suspension",
       "vuelta": "",
-      "efecto": -0.013158,
+      "efecto": -0.01316,
       "cuenta": true
      },
      {
@@ -21413,7 +21413,7 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.013158,
+     "local": -0.01316,
      "visitante": 0.0
     }
    },
@@ -21832,7 +21832,7 @@
       "icono": "🚑",
       "motivo": "Muscle injury",
       "vuelta": "",
-      "efecto": -0.002632,
+      "efecto": -0.002633,
       "cuenta": true
      },
      {
@@ -21924,14 +21924,14 @@
       "icono": "🚑",
       "motivo": "Toe injury",
       "vuelta": "",
-      "efecto": -0.001786,
+      "efecto": -0.001785,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.007618,
-     "visitante": -0.001786
+     "local": -0.007619,
+     "visitante": -0.001785
     }
    },
    "avisos_mercado": []
@@ -22373,7 +22373,7 @@
       "icono": "🚑",
       "motivo": "Thigh muscle injury",
       "vuelta": "",
-      "efecto": -0.001136,
+      "efecto": -0.001138,
       "cuenta": true
      },
      {
@@ -22391,7 +22391,7 @@
       "nombre": "Steve Mounié",
       "tipo": "doubtful",
       "icono": "❓",
-      "motivo": "Unbekannte Blessur",
+      "motivo": "Unknown injury",
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -22408,7 +22408,7 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.001136,
+     "local": -0.001138,
      "visitante": 0.0
     }
    },
@@ -22898,7 +22898,7 @@
       "icono": "🚑",
       "motivo": "Syndesmosis tear",
       "vuelta": "",
-      "efecto": -0.003571,
+      "efecto": -0.003573,
       "cuenta": true
      },
      {
@@ -22907,7 +22907,7 @@
       "icono": "🚑",
       "motivo": "Injury",
       "vuelta": "",
-      "efecto": -0.000862,
+      "efecto": -0.000863,
       "cuenta": true
      },
      {
@@ -22916,7 +22916,7 @@
       "icono": "🚑",
       "motivo": "Thigh muscle fibre tear",
       "vuelta": "",
-      "efecto": -0.000862,
+      "efecto": -0.000863,
       "cuenta": true
      },
      {
@@ -22950,7 +22950,7 @@
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.007464
+     "visitante": -0.007466
     }
    },
    "avisos_mercado": []
@@ -23910,7 +23910,7 @@
       "icono": "🚑",
       "motivo": "Calf injury",
       "vuelta": "",
-      "efecto": -0.005357,
+      "efecto": -0.005358,
       "cuenta": true
      }
     ],
@@ -23939,14 +23939,14 @@
       "icono": "🚑",
       "motivo": "Calf injury",
       "vuelta": "",
-      "efecto": -0.000694,
+      "efecto": -0.000695,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.005357,
-     "visitante": -0.000694
+     "local": -0.005358,
+     "visitante": -0.000695
     }
    },
    "avisos_mercado": []
