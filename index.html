@@ -44,8 +44,19 @@
       <ul id="lista-avisos"></ul>
     </details>
     <details id="cambios">
-      <summary>ⓘ Cambios del 21-12-2026</summary>
+      <summary>ⓘ Cambios del 22-12-2026</summary>
       <div id="estado-reglas"></div>
+      <p><b>Bajas (22-12-2026).</b> 1) <b>Cedidos y traspasados fuera</b> de la lista y del cálculo
+      (FPL «u» o «Has joined … on loan/permanently»; LigaInsider/buli «verliehen», «gewechselt»…).
+      2) <b>Fecha de vuelta</b>: si vuelve el día del partido o antes, no cuenta; si vuelve después (o
+      es sanción), cuenta entera; sin fecha, la mitad. Duda, sustitución y «sin suplente», igual
+      (<code>bajas.fecha_vuelta_activa</code>). 3) <b>Premier</b>: su parte de los goles sale de
+      goals_scored de FPL; con 0 goles se ve pero no resta; el 8 % por defecto queda solo donde no hay
+      datos; los porteros no cuentan. 4) Textos de las bajas <b>en inglés</b> (terminos_bajas.json; lo
+      que no está sale en el original). 5) En el detalle, una línea por equipo («Hull: 6 injured · 0
+      suspended · 1 doubtful · effect −1.0 %») y la lista plegada, igual en PC y móvil. Hull–Liverpool
+      (J17): antes 39,5/29,0/31,5 con 30 bajas (14 cedidos o traspasados); ahora 39,6/28,8/31,6 y solo
+      restan McBurnie e Iroegbunam.</p>
       <p><b>Regla de la X en los dobles 12</b> (desde la J6): si la X está a menos de 8 puntos
       del signo débil, el débil se cambia por la X. Medido en 9 ligas, solo con datos
       anteriores: 2025/26 835 → 880 aciertos (+45), 2026/27 304 → 311 (+7). Sin triples de
@@ -59,8 +70,8 @@
       regla de la X (12 → 1X o X2). En empate, la X. Ej.: Tottenham–Bournemouth y
       Hull–Liverpool salen 1X2 (o 1X si son doble).</p>
       <p><b>Bajas que cuentan ya</b>: LigaInsider y buli-tipphilfe (1. Bundesliga) y la API de
-      Fantasy (Premier). Quien no sale en la tabla de goleadores cuenta como el 8 % de los goles
-      de su equipo (nunca los porteros). <span id="cambios-factores"></span> El detalle de
+      Fantasy (Premier). Sin datos de goles (ni tabla de goleadores ni FPL), una baja cuenta
+      como el 8 % de los goles de su equipo (nunca los porteros). <span id="cambios-factores"></span> El detalle de
       cada partido dice qué bajas contaron.</p>
       <p><b>Triples</b>: ya no se da su «100 % de acierto» (lo es siempre); en Aciertos sale
       cuántos hubo y en cuántos bastaba un doble.</p>
