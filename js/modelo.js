@@ -722,7 +722,130 @@ function lineaJugadorBaja(item) {
   return partes.join(' · ');
 }
 
+// ---------------------------------------------------------------- detalle previo (Aciertos, v17)
+// Igual que detalle_previo.py del PC: cómo estaban los dos equipos ANTES del partido, solo con
+// lo jugado antes (el corte de backtest.jugado_antes) y las cuentas de estadisticas.ficha.
+// Los % y la propuesta son los del backtest, que el PC publica en cada línea.
+const SIN_REGLA = 'Ninguna regla ha cambiado la propuesta del modelo.';
+
+function dosDecimales(v) {
+  return (Math.floor(v * 100 + 0.5) / 100).toFixed(2).replace('.', ',');
+}
+
+function unDecimal(v) {
+  return Number(v).toFixed(1).replace('.', ',');
+}
+
+function compararTexto(a, b) {
+  return a < b ? -1 : (a > b ? 1 : 0);
+}
+
+// los partidos de una liga en datos.json: [jornada, hora, local, visitante, gl, gv]
+function partidosDeLiga(res) {
+  return (res.partidos || []).map(x => ({
+    j: x[0], t: x[1], l: res.equipos[x[2]], v: res.equipos[x[3]], gl: x[4], gv: x[5],
+  }));
+}
+
+// backtest.jugado_antes: jornadas anteriores y antes del primero de esta jornada
+function jugadoAntes(partidos, numero) {
+  const deEsta = partidos.filter(p => p.j === numero).map(p => p.t);
+  const inicio = deEsta.length ? Math.min(...deEsta) : null;
+  return partidos.filter(p => p.j < numero && (inicio === null || p.t < inicio));
+}
+
+// estadisticas.registro
+function registroDe(partidos, equipo) {
+  const r = { pj: 0, v: 0, e: 0, d: 0, gf: 0, gc: 0 };
+  partidos.forEach(p => {
+    if (p.l !== equipo && p.v !== equipo) return;
+    const favor = p.l === equipo ? p.gl : p.gv;
+    const contra = p.l === equipo ? p.gv : p.gl;
+    r.pj += 1; r.gf += favor; r.gc += contra;
+    if (favor > contra) r.v += 1; else if (favor === contra) r.e += 1; else r.d += 1;
+  });
+  return r;
+}
+
+function puntosDe(r) { return 3 * r.v + r.e; }
+
+function textoRegistro(r) {
+  const ppg = r.pj ? puntosDe(r) / r.pj : 0;
+  return `${r.pj} PJ · ${r.v}-${r.e}-${r.d} · goles ${r.gf}:${r.gc} · ${dosDecimales(ppg)} puntos por partido`;
+}
+
+// estadisticas.mas_recientes: por jornada y hora, del más reciente al más antiguo (estable)
+function masRecientes(partidos, n) {
+  return partidos.map((p, i) => [p, i])
+    .sort((a, b) => (b[0].j - a[0].j) || (b[0].t - a[0].t) || (a[1] - b[1]))
+    .slice(0, n).map(x => x[0]);
+}
+
+// ResumenPartido.corto: «D 1-4 🏠 SC Freiburg»
+function cortoDe(p, equipo) {
+  const enCasa = p.l === equipo;
+  const favor = enCasa ? p.gl : p.gv;
+  const contra = enCasa ? p.gv : p.gl;
+  const res = favor > contra ? 'V' : (favor === contra ? 'E' : 'D');
+  return `${res} ${favor}-${contra} ${enCasa ? '🏠' : '✈'} ${enCasa ? p.v : p.l}`;
+}
+
+// detalle_previo.clasificacion: puntos, diferencia, goles a favor y nombre
+function clasificacion(antes, equipos) {
+  const regs = {};
+  equipos.forEach(e => { regs[e] = registroDe(antes, e); });
+  const orden = equipos.slice().sort((a, b) => (puntosDe(regs[b]) - puntosDe(regs[a]))
+    || ((regs[b].gf - regs[b].gc) - (regs[a].gf - regs[a].gc))
+    || (regs[b].gf - regs[a].gf) || compararTexto(a, b));
+  const puesto = {};
+  orden.forEach((e, i) => { puesto[e] = i + 1; });
+  return puesto;
+}
+
+function lineasEquipo(equipo, esLocal, antes, puestos, cuantos) {
+  const deSuyo = antes.filter(p => p.l === equipo || p.v === equipo);
+  const sede = registroDe(antes.filter(p => (esLocal ? p.l : p.v) === equipo), equipo);
+  const total = registroDe(antes, equipo);
+  const puesto = total.pj ? `${puestos[equipo]}.º de ${cuantos}` : 'sin partidos todavía';
+  const ultimos = masRecientes(deSuyo, 5).map(p => cortoDe(p, equipo)).join(' · ') || 'ninguno';
+  return [
+    `${esLocal ? '🏠' : '✈'} ${equipo} · ${puesto}`,
+    `${esLocal ? 'En casa' : 'Fuera'}: ${textoRegistro(sede)}`,
+    `Total: ${textoRegistro(total)}`,
+    `Últimos 5 de liga: ${ultimos}`,
+  ];
+}
+
+// Las líneas del detalle previo de una línea de aciertos (null si faltan los resultados)
+function detallePrevio(linea, aciertos) {
+  const res = ((aciertos || {}).resultados || {})[linea.liga];
+  if (!res) return null;
+  const partidos = partidosDeLiga(res);
+  const este = partidos.find(p => p.l === linea.local && p.v === linea.visitante);
+  if (!este) return null;
+  const antes = jugadoAntes(partidos, este.j);
+  const equipos = res.equipos.slice().sort(compararTexto);
+  const puestos = clasificacion(antes, equipos);
+  const bajas = (aciertos || {}).bajas || {};
+  let textosBajas;
+  if (!bajas.desde) textosBajas = ['sin datos de bajas'];
+  else if (este.t < bajas.desde_ts) textosBajas = [`sin datos de bajas (antes del ${bajas.desde})`];
+  else textosBajas = (bajas.partidos || {})[`${linea.liga}|${linea.local}|${linea.visitante}`]
+    || ['ninguna guardada para este partido'];
+  const pct = linea.pct;
+  return [
+    `${linea.local} – ${linea.visitante} · ${linea.liga} J${linea.jornada} · ${linea.fecha} · antes del partido, solo con lo jugado antes`,
+    ...lineasEquipo(linea.local, true, antes, puestos, equipos.length),
+    ...lineasEquipo(linea.visitante, false, antes, puestos, equipos.length),
+    `% de entonces: 1 ${unDecimal(pct[0])} · X ${unDecimal(pct[1])} · 2 ${unDecimal(pct[2])} · propuesta ${linea.propuesta}`,
+    `🔍 ¿Por qué?: ${linea.por_que || SIN_REGLA}`,
+    '🏥 Bajas guardadas (no entran en estos %): ' + textosBajas.join(' | '),
+    `Resultado: ${linea.marcador} (${linea.signo}) · ${linea.acierta ? '✔ acertó' : '✘ falló'}`,
+  ];
+}
+
 window.Modelo = {
+  detallePrevio, jugadoAntes, clasificacion,
   aplicarEstadoReglas, pctBajas, lineaBajas, lineaJugadorBaja, filasReglas, filasUmbralMercado, numeroTexto, netoTexto, ppTexto,
   conBajas, fuenteC, combinar, conFactores, xPorIgualdad, proponer, repartoEnteros, porQue, fijo,
   factorDeBajas, factorDuracion, sinSuplente, terceroGoleador, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX

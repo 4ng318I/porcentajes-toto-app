@@ -1041,8 +1041,11 @@ function pintarAciertos() {
 
   const lineas = $('#lineas');
   lineas.textContent = '';
-  (datos.lineas || []).forEach(l => {
+  const soloFallados = $('#solo-fallados') && $('#solo-fallados').checked;
+  (datos.lineas || []).filter(l => !soloFallados || !l.acierta).forEach(l => {
     const fila = crear('div', 'linea ' + (l.acierta ? 'acierta' : 'falla'));
+    // al tocarla, el detalle previo (se calcula ahora, con los resultados de datos.json)
+    fila.addEventListener('click', () => abrirDetallePrevio(fila, l, datos));
     const quienes = crear('div', 'quienes');
     quienes.appendChild(crear('b', null, `${l.local} – ${l.visitante}`));
     quienes.appendChild(crear('div', 'suave',
@@ -1057,6 +1060,26 @@ function pintarAciertos() {
   if (!(datos.lineas || []).length) {
     lineas.appendChild(crear('p', 'suave', 'Todavía no hay partidos jugados que medir.'));
   }
+}
+
+// El detalle previo de un partido ya jugado (Modelo.detallePrevio, igual que el PC)
+function abrirDetallePrevio(fila, linea, datos) {
+  const siguiente = fila.nextElementSibling;
+  if (siguiente && siguiente.classList.contains('detalle-previo')) { siguiente.remove(); return; }
+  const caja = crear('div', 'detalle-previo');
+  const textos = window.Modelo.detallePrevio(linea, datos);
+  if (!textos) {
+    caja.appendChild(crear('p', 'suave', 'Sin los resultados de esta liga en datos.json.'));
+  } else {
+    textos.forEach((t, i) => {
+      const sangria = /^(En casa|Fuera|Total|Últimos)/.test(t);
+      const p = crear('p', i === 0 ? 'titulo' : (sangria ? 'sangria' : null));
+      // el «¿Por qué?» lo escribe el PC y lleva <b>; el resto, texto tal cual
+      if (t.startsWith('🔍')) p.innerHTML = t; else p.textContent = t;
+      caja.appendChild(p);
+    });
+  }
+  fila.after(caja);
 }
 
 // ---------------------------------------------------------------- pestañas y botones
@@ -1074,6 +1097,7 @@ function pestana(cual) {
 
 $('#tab-jornada').addEventListener('click', () => pestana('jornada'));
 $('#tab-aciertos').addEventListener('click', () => pestana('aciertos'));
+$('#solo-fallados').addEventListener('change', pintarAciertos);
 $('#solo-toto').addEventListener('click', () => {
   VISTA = 'toto';
   $('#solo-toto').classList.add('activa');

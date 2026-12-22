@@ -235,6 +235,20 @@ details#avisos ul { margin: 0.4rem 0 0.2rem; padding-left: 1.1rem; }
 .linea.falla { border-left: 5px solid var(--salmon); }
 .linea.acierta .resultado div { color: var(--verde); font-weight: 700; }
 .linea.falla .resultado div { color: var(--salmon); font-weight: 700; }
+.linea { cursor: pointer; }
+.filtro-fallados { display: block; margin: 0 0 0.3rem; font-size: 0.85rem; }
+.pista { margin: 0 0 0.4rem; font-size: 0.75rem; }
+.detalle-previo {
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 0.45rem 0.6rem;
+  margin-top: -0.2rem;
+  font-size: 0.78rem;
+}
+.detalle-previo p { margin: 0.15rem 0; }
+.detalle-previo .titulo { color: var(--acento); font-weight: 600; }
+.detalle-previo .sangria { margin-left: 1rem; color: var(--suave); }
 
 .abajo { padding: 0.5rem 0.7rem 1rem; text-align: center; }
 
