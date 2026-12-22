@@ -25,7 +25,7 @@ const SIGNOS = ['1', 'X', '2'];
 const VIAS = { fijo: 1, doble: 2, triple: 3 };
 const TIPOS = ['fijo', 'doble', 'triple'];
 // Lo mismo que Baja.es_sancion en el PC: una sanción siempre es de ahora y cuenta entera.
-const SANCION = ['sanci', 'sperre', 'gesperrt', 'karte'];
+const SANCION = ['sanci', 'sperre', 'gesperrt', 'karte', 'suspen'];
 
 function factorial(n) {
   let r = 1;
@@ -398,6 +398,13 @@ function sabeCuanto(baja) {
 // peso_sin_fecha (0,5). Misma cuenta que Config.factor_duracion en el PC.
 function factorDuracion(baja, modelo) {
   if (!modelo.duracion_activa) return 1;
+  // fecha de vuelta (datos.json v15, Baja._duracion del PC): con vuelta posterior al partido
+  // o sanción, entera; sin fecha de vuelta, peso_sin_fecha. Ya no hay 1 − m/n.
+  if (modelo.fecha_vuelta_activa) {
+    if (baja.vuelta || esSancion(baja)) return 1;
+    const peso = modelo.peso_sin_fecha === undefined ? 1 : modelo.peso_sin_fecha;
+    return Math.min(Math.max(peso, 0), 1);
+  }
   if (!sabeCuanto(baja)) {
     const peso = modelo.peso_sin_fecha === undefined ? 1 : modelo.peso_sin_fecha;
     return Math.min(Math.max(peso, 0), 1);
@@ -670,8 +677,34 @@ function filasReglas(estado) {
   });
 }
 
+// ---------------------------------------------------------------- bajas en inglés (v15)
+// Igual que presentacion_bajas.py del PC: una línea por equipo y una por jugador.
+const ICONO_BAJA = { injured: '🚑', suspended: '🟥', doubtful: '❓' };
+
+// -0,0123 -> «−1.2 %»; 0 -> «0.0 %» (la décima, la mitad hacia arriba, como pct del PC)
+function pctIngles(valor) {
+  const r = Math.floor(Math.abs(Number(valor)) * 1000 + 0.5) / 10;
+  if (r === 0) return '0.0 %';
+  return (valor < 0 ? '\u2212' : '+') + r.toFixed(1) + ' %';
+}
+
+// «Hull: 5 injured · 1 suspended · 2 doubtful · effect −1.2 %»
+function lineaBajas(equipo, items, efecto, consultado) {
+  const lista = items || [];
+  if (!lista.length) return `${equipo}: ${consultado === false ? 'absences not checked' : 'no absences'}`;
+  const n = t => lista.filter(i => i.tipo === t).length;
+  return `${equipo}: ${n('injured')} injured · ${n('suspended')} suspended · ${n('doubtful')} doubtful · effect ${pctIngles(efecto || 0)}`;
+}
+
+// «🚑 Oli McBurnie · Thigh injury · return date unknown · effect −1.2 %»
+function lineaJugadorBaja(item) {
+  const vuelta = item.vuelta ? `back ${item.vuelta}` : 'return date unknown';
+  const efecto = item.efecto ? `effect ${pctIngles(item.efecto)}` : 'no effect';
+  return `${item.icono || ICONO_BAJA[item.tipo] || ''} ${item.nombre} · ${item.motivo} · ${vuelta} · ${efecto}`;
+}
+
 window.Modelo = {
-  aplicarEstadoReglas, filasReglas, filasUmbralMercado, numeroTexto, netoTexto, ppTexto,
+  aplicarEstadoReglas, pctIngles, lineaBajas, lineaJugadorBaja, filasReglas, filasUmbralMercado, numeroTexto, netoTexto, ppTexto,
   conBajas, fuenteC, combinar, conFactores, xPorIgualdad, proponer, repartoEnteros, porQue, fijo,
   factorDeBajas, factorDuracion, sinSuplente, terceroGoleador, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX
 };

@@ -608,22 +608,19 @@ function detallePartido(p, nuevo) {
     }
   }
 
-  // los lesionados y sancionados que manda el PC: los que no marcan goles también salen,
-  // porque saberlo vale aunque no mueva ningún porcentaje
+  // las bajas que manda el PC (datos.json v15), igual que en su detalle: una línea por
+  // equipo y, al tocarla, la lista con un jugador por línea (Modelo.lineaBajas)
   const les = p.lesionados || {};
-  [['local', p.local, '🏠'], ['visitante', p.visitante, '✈']].forEach(([lado, equipo, icono]) => {
+  const efectos = les.efecto || {};
+  caja.appendChild(crear('h3', null, '🏥 Absences'));
+  [['local', p.local], ['visitante', p.visitante]].forEach(([lado, equipo]) => {
     const lista = les[lado] || [];
-    if (!lista.length) return;
-    caja.appendChild(crear('h3', null, `🏥 ${icono} ${equipo}`));
-    const chips = crear('div', 'chips');
-    lista.forEach(j => {
-      const partes = [j.duda ? '❓' : '🚑', j.nombre];
-      if (j.motivo) partes.push(`· ${j.motivo}`);
-      if (j.desde) partes.push(`· lleva ${j.desde}`);
-      if (j.cuenta) partes.push(`· ${pctTexto(j.parte)} de los goles`);
-      chips.appendChild(crear('span', 'chip' + (j.cuenta ? ' baja' : ''), partes.join(' ')));
-    });
-    caja.appendChild(chips);
+    const linea = window.Modelo.lineaBajas(equipo, lista, efectos[lado] || 0, les.consultado);
+    if (!lista.length) { caja.appendChild(crear('p', 'suave', linea)); return; }
+    const plegable = crear('details', 'bajas-equipo');
+    plegable.appendChild(crear('summary', null, linea));
+    lista.forEach(i => plegable.appendChild(crear('div', 'baja-linea', window.Modelo.lineaJugadorBaja(i))));
+    caja.appendChild(plegable);
   });
 
   caja.appendChild(detalleEquipo(d.local, '🏠'));
