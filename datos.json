@@ -1,6 +1,6 @@
 {
- "version": 15,
- "generado": "2026-12-22T18:16:23+00:00",
+ "version": 16,
+ "generado": "2026-12-22T18:33:18+00:00",
  "actualizado": "2026-12-22T18:16:20+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
@@ -72,8 +72,8 @@
        "forma": "11 pts, 15:6 · 2.20 por partido",
        "goleadores": [],
        "bajas": [
-        "Joao Gomes (2 goals, 7 % of goals; Suspended)",
-        "Leon Goretzka (1 goal, 3 % of goals; Unspecified injury)"
+        "Joao Gomes (2 goles, 7 % de los goles; Sancionado)",
+        "Leon Goretzka (1 gol, 3 % de los goles; Lesión sin especificar)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -96,8 +96,8 @@
        "forma": "10 pts, 8:3 · 2.00 por partido",
        "goleadores": [],
        "bajas": [
-        "Noah Okafor (4 goals, 19 % of goals; Thigh injury)",
-        "Brenden Aaronson (1 goal, 5 % of goals; Foot injury)"
+        "Noah Okafor (4 goles, 19 % de los goles; Lesión en el muslo)",
+        "Brenden Aaronson (1 gol, 5 % de los goles; Lesión en el pie)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -214,7 +214,7 @@
          "parte": 0.069,
          "goles": 2,
          "duda": false,
-         "motivo": "Suspended until 2 Jan",
+         "motivo": "Sancionado",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -229,7 +229,7 @@
          "parte": 0.0345,
          "goles": 1,
          "duda": false,
-         "motivo": "Unspecified injury - Expected back 16 Jan",
+         "motivo": "Lesión sin especificar",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -246,7 +246,7 @@
          "parte": 0.1905,
          "goles": 4,
          "duda": false,
-         "motivo": "Thigh injury - Expected back 1 Jan",
+         "motivo": "Lesión en el muslo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -261,7 +261,7 @@
          "parte": 0.0476,
          "goles": 1,
          "duda": false,
-         "motivo": "Foot injury - Unknown return date",
+         "motivo": "Lesión en el pie",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -280,37 +280,41 @@
       "local": [
        {
         "nombre": "Victor Lindelöf",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
-        "vuelta": "2 Jan",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
+        "vuelta": "02-01",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Amadou Onana",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Joao Gomes",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Suspended",
-        "vuelta": "2 Jan",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
         "efecto": -0.00345,
         "cuenta": true
        },
        {
         "nombre": "Leon Goretzka",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Unspecified injury",
-        "vuelta": "16 Jan",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": null,
+        "vuelta": "16-01",
         "efecto": -0.001725,
         "cuenta": true
        }
@@ -318,36 +322,40 @@
       "visitante": [
        {
         "nombre": "Noah Okafor",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Thigh injury",
-        "vuelta": "1 Jan",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": null,
+        "vuelta": "01-01",
         "efecto": -0.009525,
         "cuenta": true
        },
        {
         "nombre": "Brenden Aaronson",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Foot injury",
+        "motivo": "Lesión en el pie",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.00119,
         "cuenta": true
        },
        {
         "nombre": "Ethan Ampadu",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Suspended",
-        "vuelta": "29 Dec",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "29-12",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Mateo Joseph Fernández-Regatillo",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -436,9 +444,9 @@
        "forma": "5 pts, 6:8 · 1.00 por partido",
        "goleadores": [],
        "bajas": [
-        "Enzo Le Fée (3 goals, 21 % of goals; Knee injury, doubtful)",
-        "Brian Brobbey (3 goals, 21 % of goals; Hamstring injury, doubtful)",
-        "Wilson Isidor (3 goals, 21 % of goals; Hamstring injury, doubtful)"
+        "Enzo Le Fée (3 goles, 21 % de los goles; Lesión de rodilla, en duda)",
+        "Brian Brobbey (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)",
+        "Wilson Isidor (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -556,7 +564,7 @@
          "parte": 0.2143,
          "goles": 3,
          "duda": true,
-         "motivo": "Knee injury - 50% chance of playing",
+         "motivo": "Lesión de rodilla",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -571,7 +579,7 @@
          "parte": 0.2143,
          "goles": 3,
          "duda": true,
-         "motivo": "Hamstring injury - 75% chance of playing",
+         "motivo": "Lesión en los isquiotibiales",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -586,7 +594,7 @@
          "parte": 0.2143,
          "goles": 3,
          "duda": true,
-         "motivo": "Hamstring injury - 75% chance of playing",
+         "motivo": "Lesión en los isquiotibiales",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -605,19 +613,21 @@
       "local": [
        {
         "nombre": "Christian Nørgaard",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Achilles injury",
+        "motivo": "Lesión en el tendón de Aquiles",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "James Garner",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Suspended",
-        "vuelta": "29 Dec",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "29-12",
         "efecto": 0.0,
         "cuenta": false
        }
@@ -625,90 +635,100 @@
       "visitante": [
        {
         "nombre": "Daniel Ballard",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
-        "vuelta": "2 Jan",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
+        "vuelta": "02-01",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Omar Alderete",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Enzo Le Fée",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": 50,
         "vuelta": "",
         "efecto": -0.001875,
         "cuenta": true
        },
        {
         "nombre": "Granit Xhaka",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Calf injury",
+        "motivo": "Lesión en el gemelo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Romaine Mundle",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
-        "vuelta": "2 Jan",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
+        "vuelta": "02-01",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Chris Rigg",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Unspecified injury",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Chemsdine Talbi",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
-        "vuelta": "16 Jan",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
+        "vuelta": "16-01",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Brian Brobbey",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": -0.001875,
         "cuenta": true
        },
        {
         "nombre": "Wilson Isidor",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": -0.001875,
         "cuenta": true
        },
        {
         "nombre": "Alan Browne",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -776,10 +796,10 @@
        "forma": "2 pts, 4:10 · 0.40 por partido",
        "goleadores": [],
        "bajas": [
-        "Oscar Bobb (1 goal, 8 % of goals; Groin injury)",
-        "Josh King (2 goals, 15 % of goals; Ankle injury)",
-        "Ryan Sessegnon (1 goal, 8 % of goals; Thigh injury)",
-        "Hugo Larsson (1 goal, 8 % of goals; Muscular injury, doubtful)"
+        "Oscar Bobb (1 gol, 8 % de los goles; Lesión en la ingle)",
+        "Josh King (2 goles, 15 % de los goles; Lesión de tobillo)",
+        "Ryan Sessegnon (1 gol, 8 % de los goles; Lesión en el muslo)",
+        "Hugo Larsson (1 gol, 8 % de los goles; Lesión muscular, en duda)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -802,8 +822,8 @@
        "forma": "8 pts, 6:2 · 1.60 por partido",
        "goleadores": [],
        "bajas": [
-        "Lewis Dunk (1 goal, 3 % of goals; Hip injury)",
-        "Malick Yalcouyé (2 goals, 7 % of goals; Knee injury)"
+        "Lewis Dunk (1 gol, 3 % de los goles; Lesión de cadera)",
+        "Malick Yalcouyé (2 goles, 7 % de los goles; Lesión de rodilla)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -920,7 +940,7 @@
          "parte": 0.0769,
          "goles": 1,
          "duda": false,
-         "motivo": "Groin injury - Expected back 16 Jan",
+         "motivo": "Lesión en la ingle",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -935,7 +955,7 @@
          "parte": 0.1538,
          "goles": 2,
          "duda": false,
-         "motivo": "Ankle injury - Expected back 16 Jan",
+         "motivo": "Lesión de tobillo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -950,7 +970,7 @@
          "parte": 0.0769,
          "goles": 1,
          "duda": false,
-         "motivo": "Thigh injury - Unknown return date",
+         "motivo": "Lesión en el muslo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -965,7 +985,7 @@
          "parte": 0.0769,
          "goles": 1,
          "duda": true,
-         "motivo": "Muscular injury - 75% chance of playing",
+         "motivo": "Lesión muscular",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -982,7 +1002,7 @@
          "parte": 0.0345,
          "goles": 1,
          "duda": false,
-         "motivo": "Hip injury - Unknown return date",
+         "motivo": "Lesión de cadera",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -997,7 +1017,7 @@
          "parte": 0.069,
          "goles": 2,
          "duda": false,
-         "motivo": "Knee injury - Unknown return date",
+         "motivo": "Lesión de rodilla",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -1016,72 +1036,80 @@
       "local": [
        {
         "nombre": "Benjamin Lecomte",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Achilles injury",
+        "motivo": "Lesión en el tendón de Aquiles",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Antonee Robinson",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Suspended",
-        "vuelta": "30 Dec",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "30-12",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Emile Smith Rowe",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Hip injury",
+        "motivo": "Lesión de cadera",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Oscar Bobb",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Groin injury",
-        "vuelta": "16 Jan",
+        "motivo": "Lesión en la ingle",
+        "duda_pct": null,
+        "vuelta": "16-01",
         "efecto": -0.003845,
         "cuenta": true
        },
        {
         "nombre": "Josh King",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
-        "vuelta": "16 Jan",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
+        "vuelta": "16-01",
         "efecto": -0.00769,
         "cuenta": true
        },
        {
         "nombre": "Ryan Sessegnon",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Thigh injury",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.001922,
         "cuenta": true
        },
        {
         "nombre": "Shea Charles",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Suspended",
-        "vuelta": "30 Dec",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "30-12",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Hugo Larsson",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Muscular injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": -0.000673,
         "cuenta": true
@@ -1090,54 +1118,60 @@
       "visitante": [
        {
         "nombre": "Lewis Dunk",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hip injury",
+        "motivo": "Lesión de cadera",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.000863,
         "cuenta": true
        },
        {
         "nombre": "Mitoma Kaoru",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Zadok Yohanna",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Unspecified injury",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Stefanos Tzimas",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Lack of match fitness",
+        "motivo": "Falta de ritmo",
+        "duda_pct": 50,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Evan Ferguson",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Malick Yalcouyé",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.001725,
         "cuenta": true
@@ -1205,7 +1239,7 @@
        "forma": "1 pts, 3:13 · 0.20 por partido",
        "goleadores": [],
        "bajas": [
-        "Leif Davis (3 goals, 17 % of goals; Illness, doubtful)"
+        "Leif Davis (3 goles, 17 % de los goles; Enfermedad, en duda)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -1228,7 +1262,7 @@
        "forma": "8 pts, 9:6 · 1.60 por partido",
        "goleadores": [],
        "bajas": [
-        "Callum Wilson (2 goals, 7 % of goals; Hamstring injury)"
+        "Callum Wilson (2 goles, 7 % de los goles; Lesión en los isquiotibiales)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -1345,7 +1379,7 @@
          "parte": 0.1667,
          "goles": 3,
          "duda": true,
-         "motivo": "Illness - 75% chance of playing",
+         "motivo": "Enfermedad",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -1362,7 +1396,7 @@
          "parte": 0.0714,
          "goles": 2,
          "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
+         "motivo": "Lesión en los isquiotibiales",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -1381,36 +1415,40 @@
       "local": [
        {
         "nombre": "Leif Davis",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": -0.001459,
         "cuenta": true
        },
        {
         "nombre": "Darnell Furlong",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Jaden Philogene",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Exequiel Palacios",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -1419,45 +1457,50 @@
       "visitante": [
        {
         "nombre": "Caoimhín Kelleher",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Suspended",
-        "vuelta": "30 Dec",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "30-12",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Rico Henry",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hip injury",
+        "motivo": "Lesión de cadera",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Aaron Hickey",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Jannik Schuster",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Callum Wilson",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.001785,
         "cuenta": true
@@ -1548,7 +1591,7 @@
        "forma": "5 pts, 4:8 · 1.00 por partido",
        "goleadores": [],
        "bajas": [
-        "Alex Scott (1 goal, 5 % of goals; Head injury, doubtful)"
+        "Alex Scott (1 gol, 5 % de los goles; Lesión en la cabeza, en duda)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -1666,7 +1709,7 @@
          "parte": 0.05,
          "goles": 1,
          "duda": true,
-         "motivo": "Head injury - 75% chance of playing",
+         "motivo": "Lesión en la cabeza",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -1685,45 +1728,50 @@
       "local": [
        {
         "nombre": "Tosin Adarabioyo",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Calf injury",
+        "motivo": "Lesión en el gemelo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Sávio Moreira de Oliveira",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Xavi Simons",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Wilson Odobert",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Mykhailo Mudryk",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -1732,36 +1780,40 @@
       "visitante": [
        {
         "nombre": "Julián Araujo Zúñiga",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Thigh injury",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Alex Scott",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Head injury",
+        "motivo": "Lesión en la cabeza",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": -0.000438,
         "cuenta": true
        },
        {
         "nombre": "Alex Tóth",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Juanlu Sánchez",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -1829,8 +1881,8 @@
        "forma": "10 pts, 9:5 · 2.00 por partido",
        "goleadores": [],
        "bajas": [
-        "Tim Iroegbunam (1 goal, 5 % of goals; Hamstring injury)",
-        "Oli McBurnie (7 goals, 33 % of goals; Thigh injury)"
+        "Tim Iroegbunam (1 gol, 5 % de los goles; Lesión en los isquiotibiales)",
+        "Oli McBurnie (7 goles, 33 % de los goles; Lesión en el muslo)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -1968,7 +2020,7 @@
          "parte": 0.0476,
          "goles": 1,
          "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
+         "motivo": "Lesión en los isquiotibiales",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -1983,7 +2035,7 @@
          "parte": 0.3333,
          "goles": 7,
          "duda": false,
-         "motivo": "Thigh injury - Unknown return date",
+         "motivo": "Lesión en el muslo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -2003,63 +2055,70 @@
       "local": [
        {
         "nombre": "Tim Iroegbunam",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.00119,
         "cuenta": true
        },
        {
         "nombre": "Eliot Matazo",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Oli McBurnie",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Thigh injury",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.008332,
         "cuenta": true
        },
        {
         "nombre": "Darko Gyabi",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Thigh injury",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Matt Targett",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Hidemasa Morita",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Groin injury",
+        "motivo": "Lesión en la ingle",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Elliot Stroud",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Calf injury",
+        "motivo": "Lesión en el gemelo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -2068,73 +2127,81 @@
       "visitante": [
        {
         "nombre": "Vitezslav Jaros",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Virgil van Dijk",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": 25,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Conor Bradley",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Giovanni Leoni",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
-        "vuelta": "30 Dec",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
+        "vuelta": "30-12",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Ryan Gravenberch",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Foot injury",
+        "motivo": "Lesión en el pie",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Endo Wataru",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscular injury",
-        "vuelta": "30 Jan",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
+        "vuelta": "30-01",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Hugo Ekitiké",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Achilles injury",
+        "motivo": "Lesión en el tendón de Aquiles",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Ronald Araujo",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Suspended",
-        "vuelta": "30 Dec",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "30-12",
         "efecto": 0.0,
         "cuenta": false
        }
@@ -2201,8 +2268,8 @@
        "forma": "12 pts, 10:3 · 2.40 por partido",
        "goleadores": [],
        "bajas": [
-        "Sven Botman (1 goal, 4 % of goals; Back injury, doubtful)",
-        "Yoane Wissa (1 goal, 4 % of goals; Suspended)"
+        "Sven Botman (1 gol, 4 % de los goles; Lesión de espalda, en duda)",
+        "Yoane Wissa (1 gol, 4 % de los goles; Sancionado)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -2340,7 +2407,7 @@
          "parte": 0.0417,
          "goles": 1,
          "duda": true,
-         "motivo": "Back injury - 75% chance of playing",
+         "motivo": "Lesión de espalda",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -2355,7 +2422,7 @@
          "parte": 0.0417,
          "goles": 1,
          "duda": false,
-         "motivo": "Suspended until 30 Dec",
+         "motivo": "Sancionado",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -2375,54 +2442,60 @@
       "local": [
        {
         "nombre": "Ewen Jaouen",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Sven Botman",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Back injury",
+        "motivo": "Lesión de espalda",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": -0.000365,
         "cuenta": true
        },
        {
         "nombre": "Dan Burn",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Ankle injury",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Tino Livramento",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Yoane Wissa",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Suspended",
-        "vuelta": "30 Dec",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "30-12",
         "efecto": -0.002085,
         "cuenta": true
        },
        {
         "nombre": "Amar Dedic",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -2431,9 +2504,10 @@
       "visitante": [
        {
         "nombre": "Mateo Kovačić",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Unspecified injury",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -2501,7 +2575,7 @@
        "forma": "4 pts, 4:13 · 0.80 por partido",
        "goleadores": [],
        "bajas": [
-        "Taiwo Awoniyi (2 goals, 12 % of goals; Ankle injury)"
+        "Taiwo Awoniyi (2 goles, 12 % de los goles; Lesión de tobillo)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -2524,8 +2598,8 @@
        "forma": "7 pts, 10:9 · 1.40 por partido",
        "goleadores": [],
        "bajas": [
-        "Levi Samuels Colwill (2 goals, 7 % of goals; Suspended)",
-        "Emmanuel Emegha (4 goals, 13 % of goals; Hamstring injury)"
+        "Levi Samuels Colwill (2 goles, 7 % de los goles; Sancionado)",
+        "Emmanuel Emegha (4 goles, 13 % de los goles; Lesión en los isquiotibiales)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -2642,7 +2716,7 @@
          "parte": 0.125,
          "goles": 2,
          "duda": false,
-         "motivo": "Ankle injury - Unknown return date",
+         "motivo": "Lesión de tobillo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -2659,7 +2733,7 @@
          "parte": 0.0667,
          "goles": 2,
          "duda": false,
-         "motivo": "Suspended until 30 Dec",
+         "motivo": "Sancionado",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -2674,7 +2748,7 @@
          "parte": 0.1333,
          "goles": 4,
          "duda": false,
-         "motivo": "Hamstring injury - Unknown return date",
+         "motivo": "Lesión en los isquiotibiales",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -2693,36 +2767,40 @@
       "local": [
        {
         "nombre": "Luke Woolfenden",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Josh Eccles",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Haji Wright",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lack of match fitness",
+        "motivo": "Falta de ritmo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Taiwo Awoniyi",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.003125,
         "cuenta": true
@@ -2731,54 +2809,60 @@
       "visitante": [
        {
         "nombre": "Reece James",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Jorrel Hato",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Back injury",
+        "motivo": "Lesión de espalda",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Levi Samuels Colwill",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Suspended",
-        "vuelta": "30 Dec",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "30-12",
         "efecto": -0.003335,
         "cuenta": true
        },
        {
         "nombre": "Jamie Bynoe-Gittens",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Unspecified injury",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Emmanuel Emegha",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.003333,
         "cuenta": true
        },
        {
         "nombre": "Aaron Anselmino",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Thigh injury",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -2846,7 +2930,7 @@
        "forma": "3 pts, 7:12 · 0.60 por partido",
        "goleadores": [],
        "bajas": [
-        "Benjamin Sesko (1 goal, 5 % of goals; Shin injury)"
+        "Benjamin Sesko (1 gol, 5 % de los goles; Lesión en la espinilla)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -2984,7 +3068,7 @@
          "parte": 0.05,
          "goles": 1,
          "duda": false,
-         "motivo": "Shin injury - Unknown return date",
+         "motivo": "Lesión en la espinilla",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -3004,54 +3088,60 @@
       "local": [
        {
         "nombre": "Carlos Baleba",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
-        "vuelta": "1 Feb",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
+        "vuelta": "01-02",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Matthijs de Ligt",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Unspecified injury",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Lisandro Martínez",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Unspecified injury",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 50,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Leny Yoro",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Manuel Ugarte Ribeiro",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Benjamin Sesko",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Shin injury",
+        "motivo": "Lesión en la espinilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.00125,
         "cuenta": true
@@ -3060,37 +3150,41 @@
       "visitante": [
        {
         "nombre": "Nicolò Savona",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "James McAtee",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
-        "vuelta": "2 Jan",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
+        "vuelta": "02-01",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Nicolás Domínguez",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscular injury",
-        "vuelta": "30 Dec",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
+        "vuelta": "30-12",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Chris Wood",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
-        "vuelta": "5 Jan",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
+        "vuelta": "05-01",
         "efecto": 0.0,
         "cuenta": false
        }
@@ -3157,9 +3251,9 @@
        "forma": "5 pts, 10:11 · 1.00 por partido",
        "goleadores": [],
        "bajas": [
-        "Tyrick Mitchell (2 goals, 10 % of goals; Knee injury, doubtful)",
-        "Jean-Philippe Mateta (5 goals, 24 % of goals; Thigh injury, doubtful)",
-        "Ben Chilwell (1 goal, 5 % of goals; Leg injury, doubtful)"
+        "Tyrick Mitchell (2 goles, 10 % de los goles; Lesión de rodilla, en duda)",
+        "Jean-Philippe Mateta (5 goles, 24 % de los goles; Lesión en el muslo, en duda)",
+        "Ben Chilwell (1 gol, 5 % de los goles; Lesión en la pierna, en duda)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -3182,7 +3276,7 @@
        "forma": "9 pts, 11:7 · 1.80 por partido",
        "goleadores": [],
        "bajas": [
-        "Bukayo Saka (3 goals, 11 % of goals; Thigh injury)"
+        "Bukayo Saka (3 goles, 11 % de los goles; Lesión en el muslo)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -3299,7 +3393,7 @@
          "parte": 0.0952,
          "goles": 2,
          "duda": true,
-         "motivo": "Knee injury - 25% chance of playing",
+         "motivo": "Lesión de rodilla",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -3314,7 +3408,7 @@
          "parte": 0.2381,
          "goles": 5,
          "duda": true,
-         "motivo": "Thigh injury - 75% chance of playing",
+         "motivo": "Lesión en el muslo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -3329,7 +3423,7 @@
          "parte": 0.0476,
          "goles": 1,
          "duda": true,
-         "motivo": "Leg injury - 75% chance of playing",
+         "motivo": "Lesión en la pierna",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -3346,7 +3440,7 @@
          "parte": 0.1071,
          "goles": 3,
          "duda": false,
-         "motivo": "Thigh injury - Expected back 27 Dec",
+         "motivo": "Lesión en el muslo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -3365,82 +3459,91 @@
       "local": [
        {
         "nombre": "Jaydee Canvot",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Tyrick Mitchell",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": 25,
         "vuelta": "",
         "efecto": -0.000833,
         "cuenta": true
        },
        {
         "nombre": "Chadi Riad Dnanou",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Ismaïla Sarr",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Groin injury",
+        "motivo": "Lesión en la ingle",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Cheick Doucouré",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Unspecified injury",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Jean-Philippe Mateta",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Thigh injury",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": -0.002083,
         "cuenta": true
        },
        {
         "nombre": "Honest Ahanor",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
-        "vuelta": "6 Jan",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
+        "vuelta": "06-01",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Ben Chilwell",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Leg injury",
+        "motivo": "Lesión en la pierna",
+        "duda_pct": 75,
         "vuelta": "",
         "efecto": -0.000416,
         "cuenta": true
        },
        {
         "nombre": "Quinten Timber",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
-        "vuelta": "2 Jan",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
+        "vuelta": "02-01",
         "efecto": 0.0,
         "cuenta": false
        }
@@ -3448,10 +3551,11 @@
       "visitante": [
        {
         "nombre": "Bukayo Saka",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Thigh injury",
-        "vuelta": "27 Dec",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": null,
+        "vuelta": "27-12",
         "efecto": -0.005355,
         "cuenta": true
        }
@@ -3531,7 +3635,7 @@
         }
        ],
        "bajas": [
-        "Giannis Konstantelias (1 goal, 5 % of goals; ACL tear, out for 3 months and 3 weeks)"
+        "Giannis Konstantelias (1 gol, 5 % de los goles; Rotura del ligamento cruzado, lleva 3 meses y 3 semanas)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -3567,7 +3671,7 @@
         }
        ],
        "bajas": [
-        "A. Caci (4 goals, 15 % of goals; Illness)"
+        "A. Caci (4 goles, 15 % de los goles; Enfermedad)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -3805,8 +3909,8 @@
          "parte": 0.0476,
          "goles": 1,
          "duda": false,
-         "motivo": "Kreuzbandriss",
-         "desde": "3 Monaten und 3 Wochen",
+         "motivo": "Rotura del ligamento cruzado",
+         "desde": "3 meses y 3 semanas",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -3822,7 +3926,7 @@
          "parte": 0.1538,
          "goles": 4,
          "duda": false,
-         "motivo": "Erkrankung",
+         "motivo": "Enfermedad",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -3841,72 +3945,80 @@
       "local": [
        {
         "nombre": "Julian Ryerson",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Second yellow suspension",
+        "motivo": "Sanción por doble amarilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Waldemar Anton",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Red card suspension",
+        "motivo": "Sanción por roja",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Emre Can",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "ACL tear",
+        "motivo": "Rotura del ligamento cruzado",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Giannis Konstantelias",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "ACL tear",
+        "motivo": "Rotura del ligamento cruzado",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.00119,
         "cuenta": true
        },
        {
         "nombre": "Samuele Inácio",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Meniscus injury",
+        "motivo": "Lesión de menisco",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Mussa Kaba",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Shoulder ligament injury",
+        "motivo": "Lesión de ligamentos del hombro",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Luca Reggiani",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Metatarsal fracture",
+        "motivo": "Fractura de metatarsiano",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "G. Kobel",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee arthroscopy",
+        "motivo": "Artroscopia de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -3915,45 +4027,50 @@
       "visitante": [
        {
         "nombre": "A. Caci",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.003845,
         "cuenta": true
        },
        {
         "nombre": "D. Kohr",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "K. Potulski",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hamstring injury",
+        "motivo": "Lesión en los isquiotibiales",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "K. Sano",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Injury (details unknown)",
+        "motivo": "Lesión (sin detalles)",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Silas",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Tibia fracture",
+        "motivo": "Fractura de tibia",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -4034,7 +4151,7 @@
         }
        ],
        "bajas": [
-        "Raphael Onyedika (1 goal, 5 % of goals; Yellow card suspension)"
+        "Raphael Onyedika (1 gol, 5 % de los goles; Sanción por amarillas)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -4299,7 +4416,7 @@
          "parte": 0.0476,
          "goles": 1,
          "duda": false,
-         "motivo": "sanción (amarillas)",
+         "motivo": "Sanción por amarillas",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -4319,54 +4436,60 @@
       "local": [
        {
         "nombre": "Raphael Onyedika",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Yellow card suspension",
+        "motivo": "Sanción por amarillas",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.00238,
         "cuenta": true
        },
        {
         "nombre": "Elias Baum",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Red card suspension",
+        "motivo": "Sanción por roja",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "M. Gotze",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "N. Atubolu",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "O. Hojlund",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Raphael Onyedika Nwadike",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Yellow card suspension (5th yellow card)",
+        "motivo": "Sanción por acumulación de amarillas (5.ª amarilla)",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -4375,45 +4498,50 @@
       "visitante": [
        {
         "nombre": "Ralf Fährmann",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Adductor muscle fibre tear",
+        "motivo": "Rotura de fibras en los aductores",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Junior Dina Ebimbe",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Thigh muscle bundle tear",
+        "motivo": "Rotura de un haz muscular en el muslo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Emil Højlund",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Achilles tendon injury",
+        "motivo": "Lesión en el tendón de Aquiles",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "B. Lasme",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Thigh injury",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "M. Wober",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscle injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -4528,7 +4656,7 @@
         }
        ],
        "bajas": [
-        "C. Campbell (2 goals, 7 % of goals; Ankle injury)"
+        "C. Campbell (2 goles, 7 % de los goles; Lesión de tobillo)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -4823,7 +4951,7 @@
          "parte": 0.0741,
          "goles": 2,
          "duda": false,
-         "motivo": "Sprunggelenksverletzung",
+         "motivo": "Lesión de tobillo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -4842,36 +4970,40 @@
       "local": [
        {
         "nombre": "Bernardo",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Adductor muscle injury",
+        "motivo": "Lesión muscular en los aductores",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Albian Hajdari",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Meniscus injury",
+        "motivo": "Lesión de menisco",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Nathan De Cat",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lateral meniscus injury",
+        "motivo": "Lesión del menisco externo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Valentin Gendrey",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Fibula fracture",
+        "motivo": "Fractura de peroné",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -4880,18 +5012,20 @@
       "visitante": [
        {
         "nombre": "Luca Dürholtz",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Glandular fever",
+        "motivo": "Mononucleosis",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "C. Campbell",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.001852,
         "cuenta": true
@@ -4972,7 +5106,7 @@
         }
        ],
        "bajas": [
-        "Stefano Marino (5 goals, 26 % of goals; Second yellow suspension)"
+        "Stefano Marino (5 goles, 26 % de los goles; Sanción por doble amarilla)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -5279,7 +5413,7 @@
          "parte": 0.2632,
          "goles": 5,
          "duda": false,
-         "motivo": "sanción (doble amarilla)",
+         "motivo": "Sanción por doble amarilla",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -5299,45 +5433,50 @@
       "local": [
        {
         "nombre": "Stefano Marino",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Second yellow suspension",
+        "motivo": "Sanción por doble amarilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.01316,
         "cuenta": true
        },
        {
         "nombre": "Dominik Bilogrevic",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle ligament tear",
+        "motivo": "Rotura de ligamentos del tobillo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Laurin Curda",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Femur fracture",
+        "motivo": "Fractura de fémur",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Samúel Fridjónsson",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Knee problems",
+        "motivo": "Molestias en la rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "M. Hansen",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Concussion",
+        "motivo": "Conmoción cerebral",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -5346,27 +5485,30 @@
       "visitante": [
        {
         "nombre": "Marc Guiu",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Thigh tendon injury",
+        "motivo": "Lesión tendinosa en el muslo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "A. Ouedraogo",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Shoulder injury",
+        "motivo": "Lesión de hombro",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "N. Seiwald",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Calf injury",
+        "motivo": "Lesión en el gemelo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -5447,8 +5589,8 @@
         }
        ],
        "bajas": [
-        "Ragnar Ache (2 goals, 11 % of goals; Muscle injury, out for 3 days)",
-        "Thijs Dallinga (2 goals, 20 % of goals; ACL tear, out for 2 months and 2 weeks)"
+        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 3 días)",
+        "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 2 semanas)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -5484,7 +5626,7 @@
         }
        ],
        "bajas": [
-        "D. Scherhant (2 goals, 7 % of goals; Toe injury)"
+        "D. Scherhant (2 goles, 7 % de los goles; Lesión en un dedo del pie)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -5729,8 +5871,8 @@
          "parte": 0.1053,
          "goles": 2,
          "duda": false,
-         "motivo": "Muskelverletzung",
-         "desde": "3 Tagen",
+         "motivo": "Lesión muscular",
+         "desde": "3 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -5744,8 +5886,8 @@
          "parte": 0.2,
          "goles": 2,
          "duda": false,
-         "motivo": "Kreuzbandriss",
-         "desde": "2 Monaten und 2 Wochen",
+         "motivo": "Rotura del ligamento cruzado",
+         "desde": "2 meses y 2 semanas",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -5761,7 +5903,7 @@
          "parte": 0.0714,
          "goles": 2,
          "duda": false,
-         "motivo": "Zehenverletzung",
+         "motivo": "Lesión en un dedo del pie",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -5780,90 +5922,100 @@
       "local": [
        {
         "nombre": "Timo Hübers",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Injury",
+        "motivo": "Lesión",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Ragnar Ache",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscle injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.002633,
         "cuenta": true
        },
        {
         "nombre": "Thijs Dallinga",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "ACL tear",
+        "motivo": "Rotura del ligamento cruzado",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.005,
         "cuenta": true
        },
        {
         "nombre": "A. Castro-Montes",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Calf injury",
+        "motivo": "Lesión en el gemelo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "E. Skhiri",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Ankle injury",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "I. Rondic",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscle injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "J. Schmied",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscle injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "M. Schwabe",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Back injury",
+        "motivo": "Lesión de espalda",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "R. van den Berg",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscle injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "T. Hubers",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Knee injury",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -5872,18 +6024,20 @@
       "visitante": [
        {
         "nombre": "Florent Muslija",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "ACL tear",
+        "motivo": "Rotura del ligamento cruzado",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "D. Scherhant",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Toe injury",
+        "motivo": "Lesión en un dedo del pie",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.001785,
         "cuenta": true
@@ -5964,7 +6118,7 @@
         }
        ],
        "bajas": [
-        "J. Chabot (1 goal, 5 % of goals; Thigh muscle injury)"
+        "J. Chabot (1 gol, 5 % de los goles; Lesión muscular en el muslo)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -6292,7 +6446,7 @@
          "parte": 0.0455,
          "goles": 1,
          "duda": false,
-         "motivo": "Muskelverletzung im Oberschenkel",
+         "motivo": "Lesión muscular en el muslo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -6312,36 +6466,40 @@
       "local": [
        {
         "nombre": "Angelo Stiller",
-        "tipo": "suspended",
+        "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Second yellow suspension",
+        "motivo": "Sanción por doble amarilla",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Ramon Hendriks",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Foot injury",
+        "motivo": "Lesión en el pie",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "J. Chabot",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Thigh muscle injury",
+        "motivo": "Lesión muscular en el muslo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.001138,
         "cuenta": true
        },
        {
         "nombre": "Y. Spalt",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Hip injury",
+        "motivo": "Lesión de cadera",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -6350,18 +6508,20 @@
       "visitante": [
        {
         "nombre": "Steve Mounié",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Unknown injury",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "C. Matsima",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Injury (details unknown)",
+        "motivo": "Lesión (sin detalles)",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -6476,11 +6636,11 @@
         }
        ],
        "bajas": [
-        "Harry Kane (4 goals, 14 % of goals; Syndesmosis tear, out for 1 month and 2 days)",
-        "Konrad Laimer (1 goal, 3 % of goals; Injury, out for 3 weeks and 3 days)",
-        "Jamal Musiala (1 goal, 3 % of goals; Thigh muscle fibre tear, out for 3 weeks and 6 days)",
-        "Ismael Saibari (2 goals, 8 % of goals; Syndesmosis tear, doubtful, out for 1 month and 3 weeks)",
-        "A. Pavlovic (2 goals, 6 % of goals; Injury (unspecified))"
+        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 2 días)",
+        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 3 días)",
+        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 3 semanas y 6 días)",
+        "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
+        "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -6747,8 +6907,8 @@
          "parte": 0.1429,
          "goles": 4,
          "duda": false,
-         "motivo": "Syndesmoseriss",
-         "desde": "1 Monat und 2 Tagen",
+         "motivo": "Rotura de la sindesmosis",
+         "desde": "1 mes y 2 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -6762,8 +6922,8 @@
          "parte": 0.0345,
          "goles": 1,
          "duda": false,
-         "motivo": "lesión",
-         "desde": "3 Wochen und 3 Tagen",
+         "motivo": "Lesión",
+         "desde": "3 semanas y 3 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -6777,8 +6937,8 @@
          "parte": 0.0345,
          "goles": 1,
          "duda": false,
-         "motivo": "Muskelfaserriss Oberschenkel",
-         "desde": "3 Wochen und 6 Tagen",
+         "motivo": "Rotura de fibras en el muslo",
+         "desde": "3 semanas y 6 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -6792,8 +6952,8 @@
          "parte": 0.0769,
          "goles": 2,
          "duda": true,
-         "motivo": "Syndesmoseriss",
-         "desde": "1 Monat und 3 Wochen",
+         "motivo": "Rotura de la sindesmosis",
+         "desde": "1 mes y 3 semanas",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -6807,7 +6967,7 @@
          "parte": 0.0606,
          "goles": 2,
          "duda": false,
-         "motivo": "Verletzung (nicht näher bezeichnet)",
+         "motivo": "Lesión sin especificar",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -6826,27 +6986,30 @@
       "local": [
        {
         "nombre": "Enzo Leopold",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "ACL tear",
+        "motivo": "Rotura del ligamento cruzado",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "D. Hashioka",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscle injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "L. Ullrich",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Injury (details unknown)",
+        "motivo": "Lesión (sin detalles)",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -6855,54 +7018,60 @@
       "visitante": [
        {
         "nombre": "Harry Kane",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Syndesmosis tear",
+        "motivo": "Rotura de la sindesmosis",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.003573,
         "cuenta": true
        },
        {
         "nombre": "Konrad Laimer",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Injury",
+        "motivo": "Lesión",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.000863,
         "cuenta": true
        },
        {
         "nombre": "Jamal Musiala",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Thigh muscle fibre tear",
+        "motivo": "Rotura de fibras en el muslo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.000863,
         "cuenta": true
        },
        {
         "nombre": "Ismael Saibari",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Syndesmosis tear",
+        "motivo": "Rotura de la sindesmosis",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.000673,
         "cuenta": true
        },
        {
         "nombre": "A. Pavlovic",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Injury (unspecified)",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.001515,
         "cuenta": true
        },
        {
         "nombre": "M. Neuer",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Foot injury",
+        "motivo": "Lesión en el pie",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -6981,7 +7150,7 @@
         }
        ],
        "bajas": [
-        "M. Weiser (1 goal, 4 % of goals; Muscle injury)"
+        "M. Weiser (1 gol, 4 % de los goles; Lesión muscular)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -7253,7 +7422,7 @@
          "parte": 0.04,
          "goles": 1,
          "duda": false,
-         "motivo": "Muskelverletzung",
+         "motivo": "Lesión muscular",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -7273,81 +7442,90 @@
       "local": [
        {
         "nombre": "Keke Topp",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "ACL tear",
+        "motivo": "Rotura del ligamento cruzado",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Salim Musah",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Thigh muscle tear",
+        "motivo": "Rotura muscular en el muslo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Moussa Ndiaye",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Groin muscle problems",
+        "motivo": "Problemas musculares en la ingle",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Jens Stage",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Thigh tendon tear",
+        "motivo": "Rotura tendinosa en el muslo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "K. Quetant",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "M. Weiser",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscle injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.001,
         "cuenta": true
        },
        {
         "nombre": "O. Deman",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Foot injury",
+        "motivo": "Lesión en el pie",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "S. Alvero",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Y. Regeer",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Concussion",
+        "motivo": "Conmoción cerebral",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -7356,54 +7534,60 @@
       "visitante": [
        {
         "nombre": "Andrik Markgraf",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "ACL tear",
+        "motivo": "Rotura del ligamento cruzado",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Josip Juranović",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "F. Uduokhai",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscle injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "R. Khedira",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Injury (unspecified)",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "R. Skov",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Injury (unspecified)",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "S. Nsoki",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscle injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -7484,7 +7668,7 @@
         }
        ],
        "bajas": [
-        "M. Muheim (3 goals, 21 % of goals; Calf injury)"
+        "M. Muheim (3 goles, 21 % de los goles; Lesión en el gemelo)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -7520,7 +7704,7 @@
         }
        ],
        "bajas": [
-        "R. Andrich (1 goal, 3 % of goals; Calf injury)"
+        "R. Andrich (1 gol, 3 % de los goles; Lesión en el gemelo)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -7786,7 +7970,7 @@
          "parte": 0.2143,
          "goles": 3,
          "duda": false,
-         "motivo": "Wadenverletzung",
+         "motivo": "Lesión en el gemelo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -7803,7 +7987,7 @@
          "parte": 0.0278,
          "goles": 1,
          "duda": false,
-         "motivo": "Wadenverletzung",
+         "motivo": "Lesión en el gemelo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -7822,54 +8006,60 @@
       "local": [
        {
         "nombre": "Berkay Özcan",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Syndesmosis injury",
+        "motivo": "Lesión de la sindesmosis",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Warmed Omari",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Syndesmosis tear",
+        "motivo": "Rotura de la sindesmosis",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Nicolai Remberg",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "ACL tear",
+        "motivo": "Rotura del ligamento cruzado",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "Jairo Samperio",
-        "tipo": "doubtful",
+        "tipo": "duda",
         "icono": "❓",
-        "motivo": "Capsule injury",
+        "motivo": "Lesión de la cápsula articular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "B. Nadir",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscle injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "M. Muheim",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Calf injury",
+        "motivo": "Lesión en el gemelo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.005358,
         "cuenta": true
@@ -7878,27 +8068,30 @@
       "visitante": [
        {
         "nombre": "K. Eichhorn",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Illness",
+        "motivo": "Enfermedad",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "M. Terrier",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Muscle injury",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
         "nombre": "R. Andrich",
-        "tipo": "injured",
+        "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Calf injury",
+        "motivo": "Lesión en el gemelo",
+        "duda_pct": null,
         "vuelta": "",
         "efecto": -0.000695,
         "cuenta": true
@@ -16111,8 +16304,8 @@
      "forma": "11 pts, 15:6 · 2.20 por partido",
      "goleadores": [],
      "bajas": [
-      "Joao Gomes (2 goals, 7 % of goals; Suspended)",
-      "Leon Goretzka (1 goal, 3 % of goals; Unspecified injury)"
+      "Joao Gomes (2 goles, 7 % de los goles; Sancionado)",
+      "Leon Goretzka (1 gol, 3 % de los goles; Lesión sin especificar)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -16135,8 +16328,8 @@
      "forma": "10 pts, 8:3 · 2.00 por partido",
      "goleadores": [],
      "bajas": [
-      "Noah Okafor (4 goals, 19 % of goals; Thigh injury)",
-      "Brenden Aaronson (1 goal, 5 % of goals; Foot injury)"
+      "Noah Okafor (4 goles, 19 % de los goles; Lesión en el muslo)",
+      "Brenden Aaronson (1 gol, 5 % de los goles; Lesión en el pie)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -16253,7 +16446,7 @@
        "parte": 0.069,
        "goles": 2,
        "duda": false,
-       "motivo": "Suspended until 2 Jan",
+       "motivo": "Sancionado",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -16268,7 +16461,7 @@
        "parte": 0.0345,
        "goles": 1,
        "duda": false,
-       "motivo": "Unspecified injury - Expected back 16 Jan",
+       "motivo": "Lesión sin especificar",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -16285,7 +16478,7 @@
        "parte": 0.1905,
        "goles": 4,
        "duda": false,
-       "motivo": "Thigh injury - Expected back 1 Jan",
+       "motivo": "Lesión en el muslo",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -16300,7 +16493,7 @@
        "parte": 0.0476,
        "goles": 1,
        "duda": false,
-       "motivo": "Foot injury - Unknown return date",
+       "motivo": "Lesión en el pie",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -16319,37 +16512,41 @@
     "local": [
      {
       "nombre": "Victor Lindelöf",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
-      "vuelta": "2 Jan",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
+      "vuelta": "02-01",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Amadou Onana",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Joao Gomes",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Suspended",
-      "vuelta": "2 Jan",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "02-01",
       "efecto": -0.00345,
       "cuenta": true
      },
      {
       "nombre": "Leon Goretzka",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Unspecified injury",
-      "vuelta": "16 Jan",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": null,
+      "vuelta": "16-01",
       "efecto": -0.001725,
       "cuenta": true
      }
@@ -16357,36 +16554,40 @@
     "visitante": [
      {
       "nombre": "Noah Okafor",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Thigh injury",
-      "vuelta": "1 Jan",
+      "motivo": "Lesión en el muslo",
+      "duda_pct": null,
+      "vuelta": "01-01",
       "efecto": -0.009525,
       "cuenta": true
      },
      {
       "nombre": "Brenden Aaronson",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Foot injury",
+      "motivo": "Lesión en el pie",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.00119,
       "cuenta": true
      },
      {
       "nombre": "Ethan Ampadu",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Suspended",
-      "vuelta": "29 Dec",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "29-12",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Mateo Joseph Fernández-Regatillo",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -16475,9 +16676,9 @@
      "forma": "5 pts, 6:8 · 1.00 por partido",
      "goleadores": [],
      "bajas": [
-      "Enzo Le Fée (3 goals, 21 % of goals; Knee injury, doubtful)",
-      "Brian Brobbey (3 goals, 21 % of goals; Hamstring injury, doubtful)",
-      "Wilson Isidor (3 goals, 21 % of goals; Hamstring injury, doubtful)"
+      "Enzo Le Fée (3 goles, 21 % de los goles; Lesión de rodilla, en duda)",
+      "Brian Brobbey (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)",
+      "Wilson Isidor (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -16595,7 +16796,7 @@
        "parte": 0.2143,
        "goles": 3,
        "duda": true,
-       "motivo": "Knee injury - 50% chance of playing",
+       "motivo": "Lesión de rodilla",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -16610,7 +16811,7 @@
        "parte": 0.2143,
        "goles": 3,
        "duda": true,
-       "motivo": "Hamstring injury - 75% chance of playing",
+       "motivo": "Lesión en los isquiotibiales",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -16625,7 +16826,7 @@
        "parte": 0.2143,
        "goles": 3,
        "duda": true,
-       "motivo": "Hamstring injury - 75% chance of playing",
+       "motivo": "Lesión en los isquiotibiales",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -16644,19 +16845,21 @@
     "local": [
      {
       "nombre": "Christian Nørgaard",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Achilles injury",
+      "motivo": "Lesión en el tendón de Aquiles",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "James Garner",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Suspended",
-      "vuelta": "29 Dec",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "29-12",
       "efecto": 0.0,
       "cuenta": false
      }
@@ -16664,90 +16867,100 @@
     "visitante": [
      {
       "nombre": "Daniel Ballard",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
-      "vuelta": "2 Jan",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
+      "vuelta": "02-01",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Omar Alderete",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Enzo Le Fée",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": 50,
       "vuelta": "",
       "efecto": -0.001875,
       "cuenta": true
      },
      {
       "nombre": "Granit Xhaka",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Calf injury",
+      "motivo": "Lesión en el gemelo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Romaine Mundle",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
-      "vuelta": "2 Jan",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
+      "vuelta": "02-01",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Chris Rigg",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Unspecified injury",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Chemsdine Talbi",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
-      "vuelta": "16 Jan",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
+      "vuelta": "16-01",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Brian Brobbey",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": -0.001875,
       "cuenta": true
      },
      {
       "nombre": "Wilson Isidor",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": -0.001875,
       "cuenta": true
      },
      {
       "nombre": "Alan Browne",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -16815,10 +17028,10 @@
      "forma": "2 pts, 4:10 · 0.40 por partido",
      "goleadores": [],
      "bajas": [
-      "Oscar Bobb (1 goal, 8 % of goals; Groin injury)",
-      "Josh King (2 goals, 15 % of goals; Ankle injury)",
-      "Ryan Sessegnon (1 goal, 8 % of goals; Thigh injury)",
-      "Hugo Larsson (1 goal, 8 % of goals; Muscular injury, doubtful)"
+      "Oscar Bobb (1 gol, 8 % de los goles; Lesión en la ingle)",
+      "Josh King (2 goles, 15 % de los goles; Lesión de tobillo)",
+      "Ryan Sessegnon (1 gol, 8 % de los goles; Lesión en el muslo)",
+      "Hugo Larsson (1 gol, 8 % de los goles; Lesión muscular, en duda)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -16841,8 +17054,8 @@
      "forma": "8 pts, 6:2 · 1.60 por partido",
      "goleadores": [],
      "bajas": [
-      "Lewis Dunk (1 goal, 3 % of goals; Hip injury)",
-      "Malick Yalcouyé (2 goals, 7 % of goals; Knee injury)"
+      "Lewis Dunk (1 gol, 3 % de los goles; Lesión de cadera)",
+      "Malick Yalcouyé (2 goles, 7 % de los goles; Lesión de rodilla)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -16959,7 +17172,7 @@
        "parte": 0.0769,
        "goles": 1,
        "duda": false,
-       "motivo": "Groin injury - Expected back 16 Jan",
+       "motivo": "Lesión en la ingle",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -16974,7 +17187,7 @@
        "parte": 0.1538,
        "goles": 2,
        "duda": false,
-       "motivo": "Ankle injury - Expected back 16 Jan",
+       "motivo": "Lesión de tobillo",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -16989,7 +17202,7 @@
        "parte": 0.0769,
        "goles": 1,
        "duda": false,
-       "motivo": "Thigh injury - Unknown return date",
+       "motivo": "Lesión en el muslo",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -17004,7 +17217,7 @@
        "parte": 0.0769,
        "goles": 1,
        "duda": true,
-       "motivo": "Muscular injury - 75% chance of playing",
+       "motivo": "Lesión muscular",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -17021,7 +17234,7 @@
        "parte": 0.0345,
        "goles": 1,
        "duda": false,
-       "motivo": "Hip injury - Unknown return date",
+       "motivo": "Lesión de cadera",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -17036,7 +17249,7 @@
        "parte": 0.069,
        "goles": 2,
        "duda": false,
-       "motivo": "Knee injury - Unknown return date",
+       "motivo": "Lesión de rodilla",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -17055,72 +17268,80 @@
     "local": [
      {
       "nombre": "Benjamin Lecomte",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Achilles injury",
+      "motivo": "Lesión en el tendón de Aquiles",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Antonee Robinson",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Suspended",
-      "vuelta": "30 Dec",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "30-12",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Emile Smith Rowe",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Hip injury",
+      "motivo": "Lesión de cadera",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Oscar Bobb",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Groin injury",
-      "vuelta": "16 Jan",
+      "motivo": "Lesión en la ingle",
+      "duda_pct": null,
+      "vuelta": "16-01",
       "efecto": -0.003845,
       "cuenta": true
      },
      {
       "nombre": "Josh King",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
-      "vuelta": "16 Jan",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
+      "vuelta": "16-01",
       "efecto": -0.00769,
       "cuenta": true
      },
      {
       "nombre": "Ryan Sessegnon",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Thigh injury",
+      "motivo": "Lesión en el muslo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.001922,
       "cuenta": true
      },
      {
       "nombre": "Shea Charles",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Suspended",
-      "vuelta": "30 Dec",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "30-12",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Hugo Larsson",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Muscular injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": -0.000673,
       "cuenta": true
@@ -17129,54 +17350,60 @@
     "visitante": [
      {
       "nombre": "Lewis Dunk",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hip injury",
+      "motivo": "Lesión de cadera",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.000863,
       "cuenta": true
      },
      {
       "nombre": "Mitoma Kaoru",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Zadok Yohanna",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Unspecified injury",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Stefanos Tzimas",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Lack of match fitness",
+      "motivo": "Falta de ritmo",
+      "duda_pct": 50,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Evan Ferguson",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Malick Yalcouyé",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.001725,
       "cuenta": true
@@ -17244,7 +17471,7 @@
      "forma": "1 pts, 3:13 · 0.20 por partido",
      "goleadores": [],
      "bajas": [
-      "Leif Davis (3 goals, 17 % of goals; Illness, doubtful)"
+      "Leif Davis (3 goles, 17 % de los goles; Enfermedad, en duda)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -17267,7 +17494,7 @@
      "forma": "8 pts, 9:6 · 1.60 por partido",
      "goleadores": [],
      "bajas": [
-      "Callum Wilson (2 goals, 7 % of goals; Hamstring injury)"
+      "Callum Wilson (2 goles, 7 % de los goles; Lesión en los isquiotibiales)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -17384,7 +17611,7 @@
        "parte": 0.1667,
        "goles": 3,
        "duda": true,
-       "motivo": "Illness - 75% chance of playing",
+       "motivo": "Enfermedad",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -17401,7 +17628,7 @@
        "parte": 0.0714,
        "goles": 2,
        "duda": false,
-       "motivo": "Hamstring injury - Unknown return date",
+       "motivo": "Lesión en los isquiotibiales",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -17420,36 +17647,40 @@
     "local": [
      {
       "nombre": "Leif Davis",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": -0.001459,
       "cuenta": true
      },
      {
       "nombre": "Darnell Furlong",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Jaden Philogene",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Exequiel Palacios",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -17458,45 +17689,50 @@
     "visitante": [
      {
       "nombre": "Caoimhín Kelleher",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Suspended",
-      "vuelta": "30 Dec",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "30-12",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Rico Henry",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hip injury",
+      "motivo": "Lesión de cadera",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Aaron Hickey",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Jannik Schuster",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Callum Wilson",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.001785,
       "cuenta": true
@@ -17587,7 +17823,7 @@
      "forma": "5 pts, 4:8 · 1.00 por partido",
      "goleadores": [],
      "bajas": [
-      "Alex Scott (1 goal, 5 % of goals; Head injury, doubtful)"
+      "Alex Scott (1 gol, 5 % de los goles; Lesión en la cabeza, en duda)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -17705,7 +17941,7 @@
        "parte": 0.05,
        "goles": 1,
        "duda": true,
-       "motivo": "Head injury - 75% chance of playing",
+       "motivo": "Lesión en la cabeza",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -17724,45 +17960,50 @@
     "local": [
      {
       "nombre": "Tosin Adarabioyo",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Calf injury",
+      "motivo": "Lesión en el gemelo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Sávio Moreira de Oliveira",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Xavi Simons",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Wilson Odobert",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Mykhailo Mudryk",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -17771,36 +18012,40 @@
     "visitante": [
      {
       "nombre": "Julián Araujo Zúñiga",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Thigh injury",
+      "motivo": "Lesión en el muslo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Alex Scott",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Head injury",
+      "motivo": "Lesión en la cabeza",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": -0.000438,
       "cuenta": true
      },
      {
       "nombre": "Alex Tóth",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Juanlu Sánchez",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -17868,8 +18113,8 @@
      "forma": "10 pts, 9:5 · 2.00 por partido",
      "goleadores": [],
      "bajas": [
-      "Tim Iroegbunam (1 goal, 5 % of goals; Hamstring injury)",
-      "Oli McBurnie (7 goals, 33 % of goals; Thigh injury)"
+      "Tim Iroegbunam (1 gol, 5 % de los goles; Lesión en los isquiotibiales)",
+      "Oli McBurnie (7 goles, 33 % de los goles; Lesión en el muslo)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -18007,7 +18252,7 @@
        "parte": 0.0476,
        "goles": 1,
        "duda": false,
-       "motivo": "Hamstring injury - Unknown return date",
+       "motivo": "Lesión en los isquiotibiales",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -18022,7 +18267,7 @@
        "parte": 0.3333,
        "goles": 7,
        "duda": false,
-       "motivo": "Thigh injury - Unknown return date",
+       "motivo": "Lesión en el muslo",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -18042,63 +18287,70 @@
     "local": [
      {
       "nombre": "Tim Iroegbunam",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.00119,
       "cuenta": true
      },
      {
       "nombre": "Eliot Matazo",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Oli McBurnie",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Thigh injury",
+      "motivo": "Lesión en el muslo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.008332,
       "cuenta": true
      },
      {
       "nombre": "Darko Gyabi",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Thigh injury",
+      "motivo": "Lesión en el muslo",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Matt Targett",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Hidemasa Morita",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Groin injury",
+      "motivo": "Lesión en la ingle",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Elliot Stroud",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Calf injury",
+      "motivo": "Lesión en el gemelo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -18107,73 +18359,81 @@
     "visitante": [
      {
       "nombre": "Vitezslav Jaros",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Virgil van Dijk",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": 25,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Conor Bradley",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Giovanni Leoni",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
-      "vuelta": "30 Dec",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
+      "vuelta": "30-12",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Ryan Gravenberch",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Foot injury",
+      "motivo": "Lesión en el pie",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Endo Wataru",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscular injury",
-      "vuelta": "30 Jan",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
+      "vuelta": "30-01",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Hugo Ekitiké",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Achilles injury",
+      "motivo": "Lesión en el tendón de Aquiles",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Ronald Araujo",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Suspended",
-      "vuelta": "30 Dec",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "30-12",
       "efecto": 0.0,
       "cuenta": false
      }
@@ -18240,8 +18500,8 @@
      "forma": "12 pts, 10:3 · 2.40 por partido",
      "goleadores": [],
      "bajas": [
-      "Sven Botman (1 goal, 4 % of goals; Back injury, doubtful)",
-      "Yoane Wissa (1 goal, 4 % of goals; Suspended)"
+      "Sven Botman (1 gol, 4 % de los goles; Lesión de espalda, en duda)",
+      "Yoane Wissa (1 gol, 4 % de los goles; Sancionado)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -18379,7 +18639,7 @@
        "parte": 0.0417,
        "goles": 1,
        "duda": true,
-       "motivo": "Back injury - 75% chance of playing",
+       "motivo": "Lesión de espalda",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -18394,7 +18654,7 @@
        "parte": 0.0417,
        "goles": 1,
        "duda": false,
-       "motivo": "Suspended until 30 Dec",
+       "motivo": "Sancionado",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -18414,54 +18674,60 @@
     "local": [
      {
       "nombre": "Ewen Jaouen",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Sven Botman",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Back injury",
+      "motivo": "Lesión de espalda",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": -0.000365,
       "cuenta": true
      },
      {
       "nombre": "Dan Burn",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Ankle injury",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Tino Livramento",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Yoane Wissa",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Suspended",
-      "vuelta": "30 Dec",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "30-12",
       "efecto": -0.002085,
       "cuenta": true
      },
      {
       "nombre": "Amar Dedic",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -18470,9 +18736,10 @@
     "visitante": [
      {
       "nombre": "Mateo Kovačić",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Unspecified injury",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -18540,7 +18807,7 @@
      "forma": "4 pts, 4:13 · 0.80 por partido",
      "goleadores": [],
      "bajas": [
-      "Taiwo Awoniyi (2 goals, 12 % of goals; Ankle injury)"
+      "Taiwo Awoniyi (2 goles, 12 % de los goles; Lesión de tobillo)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -18563,8 +18830,8 @@
      "forma": "7 pts, 10:9 · 1.40 por partido",
      "goleadores": [],
      "bajas": [
-      "Levi Samuels Colwill (2 goals, 7 % of goals; Suspended)",
-      "Emmanuel Emegha (4 goals, 13 % of goals; Hamstring injury)"
+      "Levi Samuels Colwill (2 goles, 7 % de los goles; Sancionado)",
+      "Emmanuel Emegha (4 goles, 13 % de los goles; Lesión en los isquiotibiales)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -18681,7 +18948,7 @@
        "parte": 0.125,
        "goles": 2,
        "duda": false,
-       "motivo": "Ankle injury - Unknown return date",
+       "motivo": "Lesión de tobillo",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -18698,7 +18965,7 @@
        "parte": 0.0667,
        "goles": 2,
        "duda": false,
-       "motivo": "Suspended until 30 Dec",
+       "motivo": "Sancionado",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -18713,7 +18980,7 @@
        "parte": 0.1333,
        "goles": 4,
        "duda": false,
-       "motivo": "Hamstring injury - Unknown return date",
+       "motivo": "Lesión en los isquiotibiales",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -18732,36 +18999,40 @@
     "local": [
      {
       "nombre": "Luke Woolfenden",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Josh Eccles",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Haji Wright",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Lack of match fitness",
+      "motivo": "Falta de ritmo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Taiwo Awoniyi",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.003125,
       "cuenta": true
@@ -18770,54 +19041,60 @@
     "visitante": [
      {
       "nombre": "Reece James",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Jorrel Hato",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Back injury",
+      "motivo": "Lesión de espalda",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Levi Samuels Colwill",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Suspended",
-      "vuelta": "30 Dec",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "30-12",
       "efecto": -0.003335,
       "cuenta": true
      },
      {
       "nombre": "Jamie Bynoe-Gittens",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Unspecified injury",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Emmanuel Emegha",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.003333,
       "cuenta": true
      },
      {
       "nombre": "Aaron Anselmino",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Thigh injury",
+      "motivo": "Lesión en el muslo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -18885,7 +19162,7 @@
      "forma": "3 pts, 7:12 · 0.60 por partido",
      "goleadores": [],
      "bajas": [
-      "Benjamin Sesko (1 goal, 5 % of goals; Shin injury)"
+      "Benjamin Sesko (1 gol, 5 % de los goles; Lesión en la espinilla)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -19023,7 +19300,7 @@
        "parte": 0.05,
        "goles": 1,
        "duda": false,
-       "motivo": "Shin injury - Unknown return date",
+       "motivo": "Lesión en la espinilla",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -19043,54 +19320,60 @@
     "local": [
      {
       "nombre": "Carlos Baleba",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
-      "vuelta": "1 Feb",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
+      "vuelta": "01-02",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Matthijs de Ligt",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Unspecified injury",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Lisandro Martínez",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Unspecified injury",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": 50,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Leny Yoro",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Manuel Ugarte Ribeiro",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Benjamin Sesko",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Shin injury",
+      "motivo": "Lesión en la espinilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.00125,
       "cuenta": true
@@ -19099,37 +19382,41 @@
     "visitante": [
      {
       "nombre": "Nicolò Savona",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "James McAtee",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
-      "vuelta": "2 Jan",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
+      "vuelta": "02-01",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Nicolás Domínguez",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscular injury",
-      "vuelta": "30 Dec",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
+      "vuelta": "30-12",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Chris Wood",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
-      "vuelta": "5 Jan",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
+      "vuelta": "05-01",
       "efecto": 0.0,
       "cuenta": false
      }
@@ -19196,9 +19483,9 @@
      "forma": "5 pts, 10:11 · 1.00 por partido",
      "goleadores": [],
      "bajas": [
-      "Tyrick Mitchell (2 goals, 10 % of goals; Knee injury, doubtful)",
-      "Jean-Philippe Mateta (5 goals, 24 % of goals; Thigh injury, doubtful)",
-      "Ben Chilwell (1 goal, 5 % of goals; Leg injury, doubtful)"
+      "Tyrick Mitchell (2 goles, 10 % de los goles; Lesión de rodilla, en duda)",
+      "Jean-Philippe Mateta (5 goles, 24 % de los goles; Lesión en el muslo, en duda)",
+      "Ben Chilwell (1 gol, 5 % de los goles; Lesión en la pierna, en duda)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -19221,7 +19508,7 @@
      "forma": "9 pts, 11:7 · 1.80 por partido",
      "goleadores": [],
      "bajas": [
-      "Bukayo Saka (3 goals, 11 % of goals; Thigh injury)"
+      "Bukayo Saka (3 goles, 11 % de los goles; Lesión en el muslo)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -19338,7 +19625,7 @@
        "parte": 0.0952,
        "goles": 2,
        "duda": true,
-       "motivo": "Knee injury - 25% chance of playing",
+       "motivo": "Lesión de rodilla",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -19353,7 +19640,7 @@
        "parte": 0.2381,
        "goles": 5,
        "duda": true,
-       "motivo": "Thigh injury - 75% chance of playing",
+       "motivo": "Lesión en el muslo",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -19368,7 +19655,7 @@
        "parte": 0.0476,
        "goles": 1,
        "duda": true,
-       "motivo": "Leg injury - 75% chance of playing",
+       "motivo": "Lesión en la pierna",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -19385,7 +19672,7 @@
        "parte": 0.1071,
        "goles": 3,
        "duda": false,
-       "motivo": "Thigh injury - Expected back 27 Dec",
+       "motivo": "Lesión en el muslo",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -19404,82 +19691,91 @@
     "local": [
      {
       "nombre": "Jaydee Canvot",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Tyrick Mitchell",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": 25,
       "vuelta": "",
       "efecto": -0.000833,
       "cuenta": true
      },
      {
       "nombre": "Chadi Riad Dnanou",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Ismaïla Sarr",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Groin injury",
+      "motivo": "Lesión en la ingle",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Cheick Doucouré",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Unspecified injury",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Jean-Philippe Mateta",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Thigh injury",
+      "motivo": "Lesión en el muslo",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": -0.002083,
       "cuenta": true
      },
      {
       "nombre": "Honest Ahanor",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
-      "vuelta": "6 Jan",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
+      "vuelta": "06-01",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Ben Chilwell",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Leg injury",
+      "motivo": "Lesión en la pierna",
+      "duda_pct": 75,
       "vuelta": "",
       "efecto": -0.000416,
       "cuenta": true
      },
      {
       "nombre": "Quinten Timber",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
-      "vuelta": "2 Jan",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
+      "vuelta": "02-01",
       "efecto": 0.0,
       "cuenta": false
      }
@@ -19487,10 +19783,11 @@
     "visitante": [
      {
       "nombre": "Bukayo Saka",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Thigh injury",
-      "vuelta": "27 Dec",
+      "motivo": "Lesión en el muslo",
+      "duda_pct": null,
+      "vuelta": "27-12",
       "efecto": -0.005355,
       "cuenta": true
      }
@@ -19570,7 +19867,7 @@
       }
      ],
      "bajas": [
-      "Giannis Konstantelias (1 goal, 5 % of goals; ACL tear, out for 3 months and 3 weeks)"
+      "Giannis Konstantelias (1 gol, 5 % de los goles; Rotura del ligamento cruzado, lleva 3 meses y 3 semanas)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -19606,7 +19903,7 @@
       }
      ],
      "bajas": [
-      "A. Caci (4 goals, 15 % of goals; Illness)"
+      "A. Caci (4 goles, 15 % de los goles; Enfermedad)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -19844,8 +20141,8 @@
        "parte": 0.0476,
        "goles": 1,
        "duda": false,
-       "motivo": "Kreuzbandriss",
-       "desde": "3 Monaten und 3 Wochen",
+       "motivo": "Rotura del ligamento cruzado",
+       "desde": "3 meses y 3 semanas",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -19861,7 +20158,7 @@
        "parte": 0.1538,
        "goles": 4,
        "duda": false,
-       "motivo": "Erkrankung",
+       "motivo": "Enfermedad",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -19880,72 +20177,80 @@
     "local": [
      {
       "nombre": "Julian Ryerson",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Second yellow suspension",
+      "motivo": "Sanción por doble amarilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Waldemar Anton",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Red card suspension",
+      "motivo": "Sanción por roja",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Emre Can",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "ACL tear",
+      "motivo": "Rotura del ligamento cruzado",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Giannis Konstantelias",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "ACL tear",
+      "motivo": "Rotura del ligamento cruzado",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.00119,
       "cuenta": true
      },
      {
       "nombre": "Samuele Inácio",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Meniscus injury",
+      "motivo": "Lesión de menisco",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Mussa Kaba",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Shoulder ligament injury",
+      "motivo": "Lesión de ligamentos del hombro",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Luca Reggiani",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Metatarsal fracture",
+      "motivo": "Fractura de metatarsiano",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "G. Kobel",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee arthroscopy",
+      "motivo": "Artroscopia de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -19954,45 +20259,50 @@
     "visitante": [
      {
       "nombre": "A. Caci",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.003845,
       "cuenta": true
      },
      {
       "nombre": "D. Kohr",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "K. Potulski",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hamstring injury",
+      "motivo": "Lesión en los isquiotibiales",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "K. Sano",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Injury (details unknown)",
+      "motivo": "Lesión (sin detalles)",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Silas",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Tibia fracture",
+      "motivo": "Fractura de tibia",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -20073,7 +20383,7 @@
       }
      ],
      "bajas": [
-      "Raphael Onyedika (1 goal, 5 % of goals; Yellow card suspension)"
+      "Raphael Onyedika (1 gol, 5 % de los goles; Sanción por amarillas)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -20338,7 +20648,7 @@
        "parte": 0.0476,
        "goles": 1,
        "duda": false,
-       "motivo": "sanción (amarillas)",
+       "motivo": "Sanción por amarillas",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -20358,54 +20668,60 @@
     "local": [
      {
       "nombre": "Raphael Onyedika",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Yellow card suspension",
+      "motivo": "Sanción por amarillas",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.00238,
       "cuenta": true
      },
      {
       "nombre": "Elias Baum",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Red card suspension",
+      "motivo": "Sanción por roja",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "M. Gotze",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "N. Atubolu",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "O. Hojlund",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Raphael Onyedika Nwadike",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Yellow card suspension (5th yellow card)",
+      "motivo": "Sanción por acumulación de amarillas (5.ª amarilla)",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -20414,45 +20730,50 @@
     "visitante": [
      {
       "nombre": "Ralf Fährmann",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Adductor muscle fibre tear",
+      "motivo": "Rotura de fibras en los aductores",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Junior Dina Ebimbe",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Thigh muscle bundle tear",
+      "motivo": "Rotura de un haz muscular en el muslo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Emil Højlund",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Achilles tendon injury",
+      "motivo": "Lesión en el tendón de Aquiles",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "B. Lasme",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Thigh injury",
+      "motivo": "Lesión en el muslo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "M. Wober",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscle injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -20567,7 +20888,7 @@
       }
      ],
      "bajas": [
-      "C. Campbell (2 goals, 7 % of goals; Ankle injury)"
+      "C. Campbell (2 goles, 7 % de los goles; Lesión de tobillo)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -20862,7 +21183,7 @@
        "parte": 0.0741,
        "goles": 2,
        "duda": false,
-       "motivo": "Sprunggelenksverletzung",
+       "motivo": "Lesión de tobillo",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -20881,36 +21202,40 @@
     "local": [
      {
       "nombre": "Bernardo",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Adductor muscle injury",
+      "motivo": "Lesión muscular en los aductores",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Albian Hajdari",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Meniscus injury",
+      "motivo": "Lesión de menisco",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Nathan De Cat",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Lateral meniscus injury",
+      "motivo": "Lesión del menisco externo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Valentin Gendrey",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Fibula fracture",
+      "motivo": "Fractura de peroné",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -20919,18 +21244,20 @@
     "visitante": [
      {
       "nombre": "Luca Dürholtz",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Glandular fever",
+      "motivo": "Mononucleosis",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "C. Campbell",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.001852,
       "cuenta": true
@@ -21011,7 +21338,7 @@
       }
      ],
      "bajas": [
-      "Stefano Marino (5 goals, 26 % of goals; Second yellow suspension)"
+      "Stefano Marino (5 goles, 26 % de los goles; Sanción por doble amarilla)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -21318,7 +21645,7 @@
        "parte": 0.2632,
        "goles": 5,
        "duda": false,
-       "motivo": "sanción (doble amarilla)",
+       "motivo": "Sanción por doble amarilla",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -21338,45 +21665,50 @@
     "local": [
      {
       "nombre": "Stefano Marino",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Second yellow suspension",
+      "motivo": "Sanción por doble amarilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.01316,
       "cuenta": true
      },
      {
       "nombre": "Dominik Bilogrevic",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle ligament tear",
+      "motivo": "Rotura de ligamentos del tobillo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Laurin Curda",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Femur fracture",
+      "motivo": "Fractura de fémur",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Samúel Fridjónsson",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Knee problems",
+      "motivo": "Molestias en la rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "M. Hansen",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Concussion",
+      "motivo": "Conmoción cerebral",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -21385,27 +21717,30 @@
     "visitante": [
      {
       "nombre": "Marc Guiu",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Thigh tendon injury",
+      "motivo": "Lesión tendinosa en el muslo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "A. Ouedraogo",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Shoulder injury",
+      "motivo": "Lesión de hombro",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "N. Seiwald",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Calf injury",
+      "motivo": "Lesión en el gemelo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -21486,8 +21821,8 @@
       }
      ],
      "bajas": [
-      "Ragnar Ache (2 goals, 11 % of goals; Muscle injury, out for 3 days)",
-      "Thijs Dallinga (2 goals, 20 % of goals; ACL tear, out for 2 months and 2 weeks)"
+      "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 3 días)",
+      "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 2 semanas)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -21523,7 +21858,7 @@
       }
      ],
      "bajas": [
-      "D. Scherhant (2 goals, 7 % of goals; Toe injury)"
+      "D. Scherhant (2 goles, 7 % de los goles; Lesión en un dedo del pie)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -21768,8 +22103,8 @@
        "parte": 0.1053,
        "goles": 2,
        "duda": false,
-       "motivo": "Muskelverletzung",
-       "desde": "3 Tagen",
+       "motivo": "Lesión muscular",
+       "desde": "3 días",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -21783,8 +22118,8 @@
        "parte": 0.2,
        "goles": 2,
        "duda": false,
-       "motivo": "Kreuzbandriss",
-       "desde": "2 Monaten und 2 Wochen",
+       "motivo": "Rotura del ligamento cruzado",
+       "desde": "2 meses y 2 semanas",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -21800,7 +22135,7 @@
        "parte": 0.0714,
        "goles": 2,
        "duda": false,
-       "motivo": "Zehenverletzung",
+       "motivo": "Lesión en un dedo del pie",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -21819,90 +22154,100 @@
     "local": [
      {
       "nombre": "Timo Hübers",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Injury",
+      "motivo": "Lesión",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Ragnar Ache",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscle injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.002633,
       "cuenta": true
      },
      {
       "nombre": "Thijs Dallinga",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "ACL tear",
+      "motivo": "Rotura del ligamento cruzado",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.005,
       "cuenta": true
      },
      {
       "nombre": "A. Castro-Montes",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Calf injury",
+      "motivo": "Lesión en el gemelo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "E. Skhiri",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Ankle injury",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "I. Rondic",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscle injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "J. Schmied",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscle injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "M. Schwabe",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Back injury",
+      "motivo": "Lesión de espalda",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "R. van den Berg",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscle injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "T. Hubers",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Knee injury",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -21911,18 +22256,20 @@
     "visitante": [
      {
       "nombre": "Florent Muslija",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "ACL tear",
+      "motivo": "Rotura del ligamento cruzado",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "D. Scherhant",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Toe injury",
+      "motivo": "Lesión en un dedo del pie",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.001785,
       "cuenta": true
@@ -22003,7 +22350,7 @@
       }
      ],
      "bajas": [
-      "J. Chabot (1 goal, 5 % of goals; Thigh muscle injury)"
+      "J. Chabot (1 gol, 5 % de los goles; Lesión muscular en el muslo)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -22331,7 +22678,7 @@
        "parte": 0.0455,
        "goles": 1,
        "duda": false,
-       "motivo": "Muskelverletzung im Oberschenkel",
+       "motivo": "Lesión muscular en el muslo",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -22351,36 +22698,40 @@
     "local": [
      {
       "nombre": "Angelo Stiller",
-      "tipo": "suspended",
+      "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Second yellow suspension",
+      "motivo": "Sanción por doble amarilla",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Ramon Hendriks",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Foot injury",
+      "motivo": "Lesión en el pie",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "J. Chabot",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Thigh muscle injury",
+      "motivo": "Lesión muscular en el muslo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.001138,
       "cuenta": true
      },
      {
       "nombre": "Y. Spalt",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Hip injury",
+      "motivo": "Lesión de cadera",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -22389,18 +22740,20 @@
     "visitante": [
      {
       "nombre": "Steve Mounié",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Unknown injury",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "C. Matsima",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Injury (details unknown)",
+      "motivo": "Lesión (sin detalles)",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -22515,11 +22868,11 @@
       }
      ],
      "bajas": [
-      "Harry Kane (4 goals, 14 % of goals; Syndesmosis tear, out for 1 month and 2 days)",
-      "Konrad Laimer (1 goal, 3 % of goals; Injury, out for 3 weeks and 3 days)",
-      "Jamal Musiala (1 goal, 3 % of goals; Thigh muscle fibre tear, out for 3 weeks and 6 days)",
-      "Ismael Saibari (2 goals, 8 % of goals; Syndesmosis tear, doubtful, out for 1 month and 3 weeks)",
-      "A. Pavlovic (2 goals, 6 % of goals; Injury (unspecified))"
+      "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 2 días)",
+      "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 3 días)",
+      "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 3 semanas y 6 días)",
+      "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
+      "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -22786,8 +23139,8 @@
        "parte": 0.1429,
        "goles": 4,
        "duda": false,
-       "motivo": "Syndesmoseriss",
-       "desde": "1 Monat und 2 Tagen",
+       "motivo": "Rotura de la sindesmosis",
+       "desde": "1 mes y 2 días",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -22801,8 +23154,8 @@
        "parte": 0.0345,
        "goles": 1,
        "duda": false,
-       "motivo": "lesión",
-       "desde": "3 Wochen und 3 Tagen",
+       "motivo": "Lesión",
+       "desde": "3 semanas y 3 días",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -22816,8 +23169,8 @@
        "parte": 0.0345,
        "goles": 1,
        "duda": false,
-       "motivo": "Muskelfaserriss Oberschenkel",
-       "desde": "3 Wochen und 6 Tagen",
+       "motivo": "Rotura de fibras en el muslo",
+       "desde": "3 semanas y 6 días",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -22831,8 +23184,8 @@
        "parte": 0.0769,
        "goles": 2,
        "duda": true,
-       "motivo": "Syndesmoseriss",
-       "desde": "1 Monat und 3 Wochen",
+       "motivo": "Rotura de la sindesmosis",
+       "desde": "1 mes y 3 semanas",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -22846,7 +23199,7 @@
        "parte": 0.0606,
        "goles": 2,
        "duda": false,
-       "motivo": "Verletzung (nicht näher bezeichnet)",
+       "motivo": "Lesión sin especificar",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -22865,27 +23218,30 @@
     "local": [
      {
       "nombre": "Enzo Leopold",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "ACL tear",
+      "motivo": "Rotura del ligamento cruzado",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "D. Hashioka",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscle injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "L. Ullrich",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Injury (details unknown)",
+      "motivo": "Lesión (sin detalles)",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -22894,54 +23250,60 @@
     "visitante": [
      {
       "nombre": "Harry Kane",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Syndesmosis tear",
+      "motivo": "Rotura de la sindesmosis",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.003573,
       "cuenta": true
      },
      {
       "nombre": "Konrad Laimer",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Injury",
+      "motivo": "Lesión",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.000863,
       "cuenta": true
      },
      {
       "nombre": "Jamal Musiala",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Thigh muscle fibre tear",
+      "motivo": "Rotura de fibras en el muslo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.000863,
       "cuenta": true
      },
      {
       "nombre": "Ismael Saibari",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Syndesmosis tear",
+      "motivo": "Rotura de la sindesmosis",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.000673,
       "cuenta": true
      },
      {
       "nombre": "A. Pavlovic",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Injury (unspecified)",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.001515,
       "cuenta": true
      },
      {
       "nombre": "M. Neuer",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Foot injury",
+      "motivo": "Lesión en el pie",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -23020,7 +23382,7 @@
       }
      ],
      "bajas": [
-      "M. Weiser (1 goal, 4 % of goals; Muscle injury)"
+      "M. Weiser (1 gol, 4 % de los goles; Lesión muscular)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -23292,7 +23654,7 @@
        "parte": 0.04,
        "goles": 1,
        "duda": false,
-       "motivo": "Muskelverletzung",
+       "motivo": "Lesión muscular",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -23312,81 +23674,90 @@
     "local": [
      {
       "nombre": "Keke Topp",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "ACL tear",
+      "motivo": "Rotura del ligamento cruzado",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Salim Musah",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Thigh muscle tear",
+      "motivo": "Rotura muscular en el muslo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Moussa Ndiaye",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Groin muscle problems",
+      "motivo": "Problemas musculares en la ingle",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Jens Stage",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Thigh tendon tear",
+      "motivo": "Rotura tendinosa en el muslo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "K. Quetant",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "M. Weiser",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscle injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.001,
       "cuenta": true
      },
      {
       "nombre": "O. Deman",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Foot injury",
+      "motivo": "Lesión en el pie",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "S. Alvero",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Y. Regeer",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Concussion",
+      "motivo": "Conmoción cerebral",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -23395,54 +23766,60 @@
     "visitante": [
      {
       "nombre": "Andrik Markgraf",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "ACL tear",
+      "motivo": "Rotura del ligamento cruzado",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Josip Juranović",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "F. Uduokhai",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscle injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "R. Khedira",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Injury (unspecified)",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "R. Skov",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Injury (unspecified)",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "S. Nsoki",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscle injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -23523,7 +23900,7 @@
       }
      ],
      "bajas": [
-      "M. Muheim (3 goals, 21 % of goals; Calf injury)"
+      "M. Muheim (3 goles, 21 % de los goles; Lesión en el gemelo)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -23559,7 +23936,7 @@
       }
      ],
      "bajas": [
-      "R. Andrich (1 goal, 3 % of goals; Calf injury)"
+      "R. Andrich (1 gol, 3 % de los goles; Lesión en el gemelo)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -23825,7 +24202,7 @@
        "parte": 0.2143,
        "goles": 3,
        "duda": false,
-       "motivo": "Wadenverletzung",
+       "motivo": "Lesión en el gemelo",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -23842,7 +24219,7 @@
        "parte": 0.0278,
        "goles": 1,
        "duda": false,
-       "motivo": "Wadenverletzung",
+       "motivo": "Lesión en el gemelo",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -23861,54 +24238,60 @@
     "local": [
      {
       "nombre": "Berkay Özcan",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Syndesmosis injury",
+      "motivo": "Lesión de la sindesmosis",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Warmed Omari",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Syndesmosis tear",
+      "motivo": "Rotura de la sindesmosis",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Nicolai Remberg",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "ACL tear",
+      "motivo": "Rotura del ligamento cruzado",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "Jairo Samperio",
-      "tipo": "doubtful",
+      "tipo": "duda",
       "icono": "❓",
-      "motivo": "Capsule injury",
+      "motivo": "Lesión de la cápsula articular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "B. Nadir",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscle injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "M. Muheim",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Calf injury",
+      "motivo": "Lesión en el gemelo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.005358,
       "cuenta": true
@@ -23917,27 +24300,30 @@
     "visitante": [
      {
       "nombre": "K. Eichhorn",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Illness",
+      "motivo": "Enfermedad",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "M. Terrier",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Muscle injury",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
       "nombre": "R. Andrich",
-      "tipo": "injured",
+      "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Calf injury",
+      "motivo": "Lesión en el gemelo",
+      "duda_pct": null,
       "vuelta": "",
       "efecto": -0.000695,
       "cuenta": true

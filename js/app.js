@@ -608,11 +608,11 @@ function detallePartido(p, nuevo) {
     }
   }
 
-  // las bajas que manda el PC (datos.json v15), igual que en su detalle: una línea por
+  // las bajas que manda el PC (datos.json v16, en español), igual que en su detalle: una línea por
   // equipo y, al tocarla, la lista con un jugador por línea (Modelo.lineaBajas)
   const les = p.lesionados || {};
   const efectos = les.efecto || {};
-  caja.appendChild(crear('h3', null, '🏥 Absences'));
+  caja.appendChild(crear('h3', null, '🏥 Bajas'));
   [['local', p.local], ['visitante', p.visitante]].forEach(([lado, equipo]) => {
     const lista = les[lado] || [];
     const linea = window.Modelo.lineaBajas(equipo, lista, efectos[lado] || 0, les.consultado);

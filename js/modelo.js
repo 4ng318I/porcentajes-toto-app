@@ -677,34 +677,53 @@ function filasReglas(estado) {
   });
 }
 
-// ---------------------------------------------------------------- bajas en inglés (v15)
+// ---------------------------------------------------------------- bajas en español (v16)
 // Igual que presentacion_bajas.py del PC: una línea por equipo y una por jugador.
-const ICONO_BAJA = { injured: '🚑', suspended: '🟥', doubtful: '❓' };
+const ICONO_BAJA = { lesionado: '🚑', sancionado: '🟥', duda: '❓' };
 
-// -0,0123 -> «−1.2 %»; 0 -> «0.0 %» (la décima, la mitad hacia arriba, como pct del PC)
-function pctIngles(valor) {
+// -0,0123 -> «−1,2 %»; 0 -> «0,0 %» (la décima, la mitad hacia arriba, como pct del PC)
+function pctBajas(valor) {
   const r = Math.floor(Math.abs(Number(valor)) * 1000 + 0.5) / 10;
-  if (r === 0) return '0.0 %';
-  return (valor < 0 ? '\u2212' : '+') + r.toFixed(1) + ' %';
+  if (r === 0) return '0,0 %';
+  return (valor < 0 ? '\u2212' : '+') + r.toFixed(1).replace('.', ',') + ' %';
 }
 
-// «Hull: 5 injured · 1 suspended · 2 doubtful · effect −1.2 %»
+// 1 -> «1 lesionado»; 0 o 2 -> «0 lesionados»
+function cuantosBajas(n, singular, plural) {
+  return `${n} ${n === 1 ? singular : plural}`;
+}
+
+// «Hull: 6 lesionados · 0 sancionados · 1 duda · efecto −1,0 %»
 function lineaBajas(equipo, items, efecto, consultado) {
   const lista = items || [];
-  if (!lista.length) return `${equipo}: ${consultado === false ? 'absences not checked' : 'no absences'}`;
+  if (!lista.length) return `${equipo}: ${consultado === false ? 'bajas sin consultar' : 'sin bajas'}`;
   const n = t => lista.filter(i => i.tipo === t).length;
-  return `${equipo}: ${n('injured')} injured · ${n('suspended')} suspended · ${n('doubtful')} doubtful · effect ${pctIngles(efecto || 0)}`;
+  return `${equipo}: ${cuantosBajas(n('lesionado'), 'lesionado', 'lesionados')} · `
+    + `${cuantosBajas(n('sancionado'), 'sancionado', 'sancionados')} · `
+    + `${cuantosBajas(n('duda'), 'duda', 'dudas')} · efecto ${pctBajas(efecto || 0)}`;
 }
 
-// «🚑 Oli McBurnie · Thigh injury · return date unknown · effect −1.2 %»
+// «🚑 Oli McBurnie · Lesión en el muslo · Sin fecha de vuelta · efecto −0,8 %»; la duda añade
+// «Duda (75 % de jugar)» y una sanción con fecha se lee «Sancionado hasta el 30-12»
 function lineaJugadorBaja(item) {
-  const vuelta = item.vuelta ? `back ${item.vuelta}` : 'return date unknown';
-  const efecto = item.efecto ? `effect ${pctIngles(item.efecto)}` : 'no effect';
-  return `${item.icono || ICONO_BAJA[item.tipo] || ''} ${item.nombre} · ${item.motivo} · ${vuelta} · ${efecto}`;
+  const partes = [`${item.icono || ICONO_BAJA[item.tipo] || ''} ${item.nombre}`];
+  const vuelta = item.vuelta || '';
+  if (item.tipo === 'sancionado') {
+    partes.push(vuelta ? `${item.motivo} hasta el ${vuelta}` : item.motivo);
+  } else {
+    partes.push(item.motivo);
+    if (item.tipo === 'duda') {
+      const cifra = item.duda_pct;
+      partes.push(cifra !== null && cifra !== undefined ? `Duda (${cifra} % de jugar)` : 'Duda');
+    }
+    partes.push(vuelta ? `Vuelve el ${vuelta}` : 'Sin fecha de vuelta');
+  }
+  partes.push(item.efecto ? `efecto ${pctBajas(item.efecto)}` : 'sin efecto');
+  return partes.join(' · ');
 }
 
 window.Modelo = {
-  aplicarEstadoReglas, pctIngles, lineaBajas, lineaJugadorBaja, filasReglas, filasUmbralMercado, numeroTexto, netoTexto, ppTexto,
+  aplicarEstadoReglas, pctBajas, lineaBajas, lineaJugadorBaja, filasReglas, filasUmbralMercado, numeroTexto, netoTexto, ppTexto,
   conBajas, fuenteC, combinar, conFactores, xPorIgualdad, proponer, repartoEnteros, porQue, fijo,
   factorDeBajas, factorDuracion, sinSuplente, terceroGoleador, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX
 };
