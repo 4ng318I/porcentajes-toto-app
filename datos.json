@@ -1,7 +1,7 @@
 {
  "version": 17,
- "generado": "2026-12-22T19:14:24+00:00",
- "actualizado": "2026-12-22T19:14:21+00:00",
+ "generado": "2026-12-23T14:44:33+00:00",
+ "actualizado": "2026-12-23T14:44:11+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17",
@@ -28,9 +28,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      37.7,
+      37.6,
       27.9,
-      34.3
+      34.5
      ],
      "favorito": "1",
      "tipo": "triple",
@@ -96,7 +96,8 @@
        "forma": "10 pts, 8:3 · 2.00 por partido",
        "goleadores": [],
        "bajas": [
-        "Noah Okafor (4 goles, 19 % de los goles; Lesión en el muslo)",
+        "Anton Stach (1 gol, 5 % de los goles; Golpe, en duda)",
+        "Noah Okafor (4 goles, 19 % de los goles; Lesión en el muslo, en duda)",
         "Brenden Aaronson (1 gol, 5 % de los goles; Lesión en el pie)"
        ],
        "aviso": "",
@@ -117,9 +118,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         35.6,
-         27.3,
-         37.1
+         35.4,
+         27.2,
+         37.3
         ]
        },
        {
@@ -143,7 +144,7 @@
       ],
       "goles_esperados": {
        "local": 1.21,
-       "visitante": 1.24,
+       "visitante": 1.25,
        "media": 1.41,
        "sin_bajas": [
         1.22,
@@ -242,10 +243,25 @@
        ],
        "visitante": [
         {
+         "nombre": "Anton Stach",
+         "parte": 0.0476,
+         "goles": 1,
+         "duda": true,
+         "motivo": "Golpe",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        },
+        {
          "nombre": "Noah Okafor",
          "parte": 0.1905,
          "goles": 4,
-         "duda": false,
+         "duda": true,
          "motivo": "Lesión en el muslo",
          "desde": "",
          "fuente": "web",
@@ -254,7 +270,7 @@
          "desde_fecha": "",
          "partidos_sin": 0,
          "partidos_equipo": 16,
-         "vuelta": "2027-01-01"
+         "vuelta": ""
         },
         {
          "nombre": "Brenden Aaronson",
@@ -305,7 +321,7 @@
         "motivo": "Sancionado",
         "duda_pct": null,
         "vuelta": "02-01",
-        "efecto": -0.00345,
+        "efecto": -0.003448,
         "cuenta": true
        },
        {
@@ -315,19 +331,39 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.001725,
+        "efecto": -0.001724,
         "cuenta": true
        }
       ],
       "visitante": [
        {
+        "nombre": "Gabriel Gudmundsson",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión en la ingle",
+        "duda_pct": 50,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Anton Stach",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Golpe",
+        "duda_pct": 50,
+        "vuelta": "",
+        "efecto": -0.000417,
+        "cuenta": true
+       },
+       {
         "nombre": "Noah Okafor",
-        "tipo": "lesionado",
-        "icono": "🚑",
+        "tipo": "duda",
+        "icono": "❓",
         "motivo": "Lesión en el muslo",
-        "duda_pct": null,
-        "vuelta": "01-01",
-        "efecto": -0.009525,
+        "duda_pct": 50,
+        "vuelta": "",
+        "efecto": -0.001667,
         "cuenta": true
        },
        {
@@ -359,12 +395,22 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Jean-Mattéo Bahoya",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión en la ingle",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.005169,
-       "visitante": -0.010704
+       "local": -0.005166,
+       "visitante": -0.003271
       }
      },
      "avisos_mercado": []
@@ -381,9 +427,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      48.3,
+      48.4,
       26.8,
-      24.9
+      24.8
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -445,7 +491,7 @@
        "goleadores": [],
        "bajas": [
         "Enzo Le Fée (3 goles, 21 % de los goles; Lesión de rodilla, en duda)",
-        "Brian Brobbey (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)",
+        "Brian Brobbey (3 goles, 21 % de los goles; Lesión sin especificar)",
         "Wilson Isidor (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)"
        ],
        "aviso": "",
@@ -466,9 +512,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         49.1,
+         49.2,
          27.0,
-         23.9
+         23.8
         ]
        },
        {
@@ -492,7 +538,7 @@
       ],
       "goles_esperados": {
        "local": 1.42,
-       "visitante": 0.91,
+       "visitante": 0.9,
        "media": 1.41,
        "sin_bajas": [
         1.42,
@@ -578,8 +624,8 @@
          "nombre": "Brian Brobbey",
          "parte": 0.2143,
          "goles": 3,
-         "duda": true,
-         "motivo": "Lesión en los isquiotibiales",
+         "duda": false,
+         "motivo": "Lesión sin especificar",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -705,12 +751,12 @@
        },
        {
         "nombre": "Brian Brobbey",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": 75,
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001875,
+        "efecto": -0.005357,
         "cuenta": true
        },
        {
@@ -737,7 +783,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.005615
+       "visitante": -0.009084
       }
      },
      "avisos_mercado": []
@@ -1732,7 +1778,7 @@
         "icono": "🚑",
         "motivo": "Lesión en el gemelo",
         "duda_pct": null,
-        "vuelta": "",
+        "vuelta": "06-01",
         "efecto": 0.0,
         "cuenta": false
        },
@@ -2062,6 +2108,26 @@
         "vuelta": "",
         "efecto": -0.00119,
         "cuenta": true
+       },
+       {
+        "nombre": "Lewie Coyle",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Conmoción cerebral",
+        "duda_pct": null,
+        "vuelta": "29-12",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Ryan Giles",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión en el gemelo",
+        "duda_pct": 50,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
        },
        {
         "nombre": "Eliot Matazo",
@@ -3914,7 +3980,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-09-02",
+         "desde_fecha": "2026-09-03",
          "partidos_sin": 13,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -4032,7 +4098,7 @@
         "motivo": "Enfermedad",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003845,
+        "efecto": -0.003846,
         "cuenta": true
        },
        {
@@ -4079,7 +4145,7 @@
       "consultado": true,
       "efecto": {
        "local": -0.00119,
-       "visitante": -0.003845
+       "visitante": -0.003846
       }
      },
      "avisos_mercado": []
@@ -4469,16 +4535,6 @@
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Enfermedad",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "O. Hojlund",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -5589,7 +5645,7 @@
         }
        ],
        "bajas": [
-        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 3 días)",
+        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 4 días)",
         "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 2 semanas)"
        ],
        "aviso": "",
@@ -5872,7 +5928,7 @@
          "goles": 2,
          "duda": false,
          "motivo": "Lesión muscular",
-         "desde": "3 días",
+         "desde": "4 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -5891,7 +5947,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-10-09",
+         "desde_fecha": "2026-10-10",
          "partidos_sin": 10,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -5937,7 +5993,7 @@
         "motivo": "Lesión muscular",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.002633,
+        "efecto": -0.002632,
         "cuenta": true
        },
        {
@@ -6039,14 +6095,14 @@
         "motivo": "Lesión en un dedo del pie",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001785,
+        "efecto": -0.001786,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.007619,
-       "visitante": -0.001785
+       "local": -0.007618,
+       "visitante": -0.001786
       }
      },
      "avisos_mercado": []
@@ -6636,9 +6692,9 @@
         }
        ],
        "bajas": [
-        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 2 días)",
-        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 3 días)",
-        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 3 semanas y 6 días)",
+        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 3 días)",
+        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 4 días)",
+        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 4 semanas)",
         "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
         "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
        ],
@@ -6908,7 +6964,7 @@
          "goles": 4,
          "duda": false,
          "motivo": "Rotura de la sindesmosis",
-         "desde": "1 mes y 2 días",
+         "desde": "1 mes y 3 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -6923,7 +6979,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "Lesión",
-         "desde": "3 semanas y 3 días",
+         "desde": "3 semanas y 4 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -6938,7 +6994,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "Rotura de fibras en el muslo",
-         "desde": "3 semanas y 6 días",
+         "desde": "4 semanas",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -6957,7 +7013,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-11-01",
+         "desde_fecha": "2026-11-02",
          "partidos_sin": 6,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -7023,7 +7079,7 @@
         "motivo": "Rotura de la sindesmosis",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003573,
+        "efecto": -0.003571,
         "cuenta": true
        },
        {
@@ -7033,7 +7089,7 @@
         "motivo": "Lesión",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.000863,
+        "efecto": -0.000862,
         "cuenta": true
        },
        {
@@ -7043,7 +7099,7 @@
         "motivo": "Rotura de fibras en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.000863,
+        "efecto": -0.000862,
         "cuenta": true
        },
        {
@@ -7080,7 +7136,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.007466
+       "visitante": -0.007464
       }
      },
      "avisos_mercado": []
@@ -15483,7 +15539,7 @@
   }
  },
  "estado_reglas": {
-  "fecha": "22-12-2026",
+  "fecha": "23-12-2026",
   "temporada_decide": 2026,
   "temporada_consulta": 2025,
   "tolerancia": {
@@ -16246,7 +16302,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-22T19:13:55+00:00",
+ "lesionados_cuando": "2026-12-23T14:43:53+00:00",
  "partidos": [
   {
    "n": 1,
@@ -16260,9 +16316,9 @@
    "del_boleto": true,
    "toto": true,
    "pct": [
-    37.7,
+    37.6,
     27.9,
-    34.3
+    34.5
    ],
    "favorito": "1",
    "tipo": "triple",
@@ -16328,7 +16384,8 @@
      "forma": "10 pts, 8:3 · 2.00 por partido",
      "goleadores": [],
      "bajas": [
-      "Noah Okafor (4 goles, 19 % de los goles; Lesión en el muslo)",
+      "Anton Stach (1 gol, 5 % de los goles; Golpe, en duda)",
+      "Noah Okafor (4 goles, 19 % de los goles; Lesión en el muslo, en duda)",
       "Brenden Aaronson (1 gol, 5 % de los goles; Lesión en el pie)"
      ],
      "aviso": "",
@@ -16349,9 +16406,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       35.6,
-       27.3,
-       37.1
+       35.4,
+       27.2,
+       37.3
       ]
      },
      {
@@ -16375,7 +16432,7 @@
     ],
     "goles_esperados": {
      "local": 1.21,
-     "visitante": 1.24,
+     "visitante": 1.25,
      "media": 1.41,
      "sin_bajas": [
       1.22,
@@ -16474,10 +16531,25 @@
      ],
      "visitante": [
       {
+       "nombre": "Anton Stach",
+       "parte": 0.0476,
+       "goles": 1,
+       "duda": true,
+       "motivo": "Golpe",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 16,
+       "vuelta": ""
+      },
+      {
        "nombre": "Noah Okafor",
        "parte": 0.1905,
        "goles": 4,
-       "duda": false,
+       "duda": true,
        "motivo": "Lesión en el muslo",
        "desde": "",
        "fuente": "web",
@@ -16486,7 +16558,7 @@
        "desde_fecha": "",
        "partidos_sin": 0,
        "partidos_equipo": 16,
-       "vuelta": "2027-01-01"
+       "vuelta": ""
       },
       {
        "nombre": "Brenden Aaronson",
@@ -16537,7 +16609,7 @@
       "motivo": "Sancionado",
       "duda_pct": null,
       "vuelta": "02-01",
-      "efecto": -0.00345,
+      "efecto": -0.003448,
       "cuenta": true
      },
      {
@@ -16547,19 +16619,39 @@
       "motivo": "Lesión sin especificar",
       "duda_pct": null,
       "vuelta": "16-01",
-      "efecto": -0.001725,
+      "efecto": -0.001724,
       "cuenta": true
      }
     ],
     "visitante": [
      {
+      "nombre": "Gabriel Gudmundsson",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Lesión en la ingle",
+      "duda_pct": 50,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Anton Stach",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Golpe",
+      "duda_pct": 50,
+      "vuelta": "",
+      "efecto": -0.000417,
+      "cuenta": true
+     },
+     {
       "nombre": "Noah Okafor",
-      "tipo": "lesionado",
-      "icono": "🚑",
+      "tipo": "duda",
+      "icono": "❓",
       "motivo": "Lesión en el muslo",
-      "duda_pct": null,
-      "vuelta": "01-01",
-      "efecto": -0.009525,
+      "duda_pct": 50,
+      "vuelta": "",
+      "efecto": -0.001667,
       "cuenta": true
      },
      {
@@ -16591,12 +16683,22 @@
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
+     },
+     {
+      "nombre": "Jean-Mattéo Bahoya",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Lesión en la ingle",
+      "duda_pct": 75,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.005169,
-     "visitante": -0.010704
+     "local": -0.005166,
+     "visitante": -0.003271
     }
    },
    "avisos_mercado": []
@@ -16613,9 +16715,9 @@
    "del_boleto": true,
    "toto": true,
    "pct": [
-    48.3,
+    48.4,
     26.8,
-    24.9
+    24.8
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -16677,7 +16779,7 @@
      "goleadores": [],
      "bajas": [
       "Enzo Le Fée (3 goles, 21 % de los goles; Lesión de rodilla, en duda)",
-      "Brian Brobbey (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)",
+      "Brian Brobbey (3 goles, 21 % de los goles; Lesión sin especificar)",
       "Wilson Isidor (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)"
      ],
      "aviso": "",
@@ -16698,9 +16800,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       49.1,
+       49.2,
        27.0,
-       23.9
+       23.8
       ]
      },
      {
@@ -16724,7 +16826,7 @@
     ],
     "goles_esperados": {
      "local": 1.42,
-     "visitante": 0.91,
+     "visitante": 0.9,
      "media": 1.41,
      "sin_bajas": [
       1.42,
@@ -16810,8 +16912,8 @@
        "nombre": "Brian Brobbey",
        "parte": 0.2143,
        "goles": 3,
-       "duda": true,
-       "motivo": "Lesión en los isquiotibiales",
+       "duda": false,
+       "motivo": "Lesión sin especificar",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -16937,12 +17039,12 @@
      },
      {
       "nombre": "Brian Brobbey",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión en los isquiotibiales",
-      "duda_pct": 75,
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001875,
+      "efecto": -0.005357,
       "cuenta": true
      },
      {
@@ -16969,7 +17071,7 @@
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.005615
+     "visitante": -0.009084
     }
    },
    "avisos_mercado": []
@@ -17964,7 +18066,7 @@
       "icono": "🚑",
       "motivo": "Lesión en el gemelo",
       "duda_pct": null,
-      "vuelta": "",
+      "vuelta": "06-01",
       "efecto": 0.0,
       "cuenta": false
      },
@@ -18294,6 +18396,26 @@
       "vuelta": "",
       "efecto": -0.00119,
       "cuenta": true
+     },
+     {
+      "nombre": "Lewie Coyle",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Conmoción cerebral",
+      "duda_pct": null,
+      "vuelta": "29-12",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Ryan Giles",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Lesión en el gemelo",
+      "duda_pct": 50,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
      },
      {
       "nombre": "Eliot Matazo",
@@ -20146,7 +20268,7 @@
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-09-02",
+       "desde_fecha": "2026-09-03",
        "partidos_sin": 13,
        "partidos_equipo": 14,
        "vuelta": ""
@@ -20264,7 +20386,7 @@
       "motivo": "Enfermedad",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.003845,
+      "efecto": -0.003846,
       "cuenta": true
      },
      {
@@ -20311,7 +20433,7 @@
     "consultado": true,
     "efecto": {
      "local": -0.00119,
-     "visitante": -0.003845
+     "visitante": -0.003846
     }
    },
    "avisos_mercado": []
@@ -20701,16 +20823,6 @@
       "tipo": "lesionado",
       "icono": "🚑",
       "motivo": "Enfermedad",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "O. Hojlund",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Lesión de rodilla",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -21821,7 +21933,7 @@
       }
      ],
      "bajas": [
-      "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 3 días)",
+      "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 4 días)",
       "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 2 semanas)"
      ],
      "aviso": "",
@@ -22104,7 +22216,7 @@
        "goles": 2,
        "duda": false,
        "motivo": "Lesión muscular",
-       "desde": "3 días",
+       "desde": "4 días",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -22123,7 +22235,7 @@
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-10-09",
+       "desde_fecha": "2026-10-10",
        "partidos_sin": 10,
        "partidos_equipo": 14,
        "vuelta": ""
@@ -22169,7 +22281,7 @@
       "motivo": "Lesión muscular",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.002633,
+      "efecto": -0.002632,
       "cuenta": true
      },
      {
@@ -22271,14 +22383,14 @@
       "motivo": "Lesión en un dedo del pie",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001785,
+      "efecto": -0.001786,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.007619,
-     "visitante": -0.001785
+     "local": -0.007618,
+     "visitante": -0.001786
     }
    },
    "avisos_mercado": []
@@ -22868,9 +22980,9 @@
       }
      ],
      "bajas": [
-      "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 2 días)",
-      "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 3 días)",
-      "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 3 semanas y 6 días)",
+      "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 3 días)",
+      "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 4 días)",
+      "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 4 semanas)",
       "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
       "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
      ],
@@ -23140,7 +23252,7 @@
        "goles": 4,
        "duda": false,
        "motivo": "Rotura de la sindesmosis",
-       "desde": "1 mes y 2 días",
+       "desde": "1 mes y 3 días",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -23155,7 +23267,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "Lesión",
-       "desde": "3 semanas y 3 días",
+       "desde": "3 semanas y 4 días",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -23170,7 +23282,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "Rotura de fibras en el muslo",
-       "desde": "3 semanas y 6 días",
+       "desde": "4 semanas",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -23189,7 +23301,7 @@
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-11-01",
+       "desde_fecha": "2026-11-02",
        "partidos_sin": 6,
        "partidos_equipo": 14,
        "vuelta": ""
@@ -23255,7 +23367,7 @@
       "motivo": "Rotura de la sindesmosis",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.003573,
+      "efecto": -0.003571,
       "cuenta": true
      },
      {
@@ -23265,7 +23377,7 @@
       "motivo": "Lesión",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.000863,
+      "efecto": -0.000862,
       "cuenta": true
      },
      {
@@ -23275,7 +23387,7 @@
       "motivo": "Rotura de fibras en el muslo",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.000863,
+      "efecto": -0.000862,
       "cuenta": true
      },
      {
@@ -23312,7 +23424,7 @@
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.007466
+     "visitante": -0.007464
     }
    },
    "avisos_mercado": []
@@ -68221,6 +68333,18 @@
    "desde": "13-12",
    "desde_ts": 1797120000,
    "partidos": {
+    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
+     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
+     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
+     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
+    ],
+    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
+     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
+     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
+    ],
+    "BL2|VfL Osnabrück|FC St. Pauli": [
+     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
+    ],
     "BL1|1. FSV Mainz 05|SC Freiburg": [
      "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
     ],
@@ -68434,18 +68558,6 @@
      "🚑 Victor Lindelöf (Aston Villa) · Lesión en los isquiotibiales · 8 % de los goles",
      "🚑 Amadou Onana (Aston Villa) · Lesión de rodilla · 8 % de los goles",
      "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 8 % de los goles"
-    ],
-    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
-     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
-     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
-     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
-    ],
-    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
-     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
-     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
-    ],
-    "BL2|VfL Osnabrück|FC St. Pauli": [
-     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
     ]
    }
   }
