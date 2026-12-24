@@ -1,6 +1,6 @@
 {
  "version": 17,
- "generado": "2026-12-24T09:35:05+00:00",
+ "generado": "2026-12-24T09:35:16+00:00",
  "actualizado": "2026-12-24T09:34:45+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
@@ -15932,7 +15932,7 @@
         "motivo": "Lesión de cadera",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.000862,
+        "efecto": -0.000863,
         "cuenta": true
        },
        {
@@ -15982,7 +15982,7 @@
         "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001724,
+        "efecto": -0.001725,
         "cuenta": true
        }
       ],
@@ -16050,7 +16050,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.002585,
+       "local": -0.002586,
        "visitante": -0.00125
       }
      },
@@ -16383,7 +16383,7 @@
         "motivo": "Lesión en la ingle",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.003846,
+        "efecto": -0.003845,
         "cuenta": true
        },
        {
@@ -16393,7 +16393,7 @@
         "motivo": "Lesión de tobillo",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.007692,
+        "efecto": -0.00769,
         "cuenta": true
        },
        {
@@ -16403,7 +16403,7 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001923,
+        "efecto": -0.001922,
         "cuenta": true
        },
        {
@@ -16420,7 +16420,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.014074
+       "visitante": -0.01407
       }
      },
      "avisos_mercado": []
@@ -16758,7 +16758,7 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.005357,
+        "efecto": -0.005358,
         "cuenta": true
        },
        {
@@ -16820,7 +16820,7 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.008333,
+        "efecto": -0.008332,
         "cuenta": true
        },
        {
@@ -16867,7 +16867,7 @@
       "consultado": true,
       "efecto": {
        "local": -0.009084,
-       "visitante": -0.009514
+       "visitante": -0.009513
       }
      },
      "avisos_mercado": [
@@ -17125,14 +17125,14 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.001724,
+        "efecto": -0.001725,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.001724
+       "visitante": -0.001725
       }
      },
      "avisos_mercado": []
@@ -17442,7 +17442,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.003333,
+       "local": -0.003332,
        "visitante": 0.0
       }
      },
