@@ -1,16 +1,16 @@
 {
- "version": 17,
- "generado": "2026-12-24T18:21:52+00:00",
- "actualizado": "2026-12-24T18:21:35+00:00",
+ "version": 18,
+ "generado": "2026-12-24T18:30:19+00:00",
+ "actualizado": "2026-12-24T18:27:17+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
- "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25",
+ "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25, Scottish Premiership · jornada 22",
  "boletos": [
   {
    "clave": "actual",
    "nombre": "🎫 Toto actual",
    "jornada": "2026-12-26_2026-12-27",
-   "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25",
+   "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25, Scottish Premiership · jornada 22",
    "avisos": [
     "LaLiga, Serie A, Ligue 1, Eredivisie: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
    ],
@@ -1090,7 +1090,7 @@
         "motivo": "Lesión en la ingle",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.003846,
+        "efecto": -0.003845,
         "cuenta": true
        },
        {
@@ -1100,7 +1100,7 @@
         "motivo": "Lesión de tobillo",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.007692,
+        "efecto": -0.00769,
         "cuenta": true
        },
        {
@@ -1110,7 +1110,7 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001923,
+        "efecto": -0.001922,
         "cuenta": true
        },
        {
@@ -1132,7 +1132,7 @@
         "motivo": "Lesión de cadera",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.000862,
+        "efecto": -0.000863,
         "cuenta": true
        },
        {
@@ -1182,14 +1182,14 @@
         "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001724,
+        "efecto": -0.001725,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.01341,
-       "visitante": -0.002585
+       "local": -0.013406,
+       "visitante": -0.002586
       }
      },
      "avisos_mercado": []
@@ -1493,14 +1493,14 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001786,
+        "efecto": -0.001785,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.001786
+       "visitante": -0.001785
       }
      },
      "avisos_mercado": []
@@ -3551,6 +3551,588 @@
      "avisos_mercado": []
     },
     {
+     "n": 11,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "Dundee",
+     "visitante": "St Mirren",
+     "fecha": "sáb 26/12 16:00",
+     "fecha_iso": "2026-12-26T15:00+00:00",
+     "del_boleto": false,
+     "toto": true,
+     "pct": [
+      44.8,
+      22.8,
+      32.4
+     ],
+     "favorito": "1",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 12",
+     "signos": [
+      "1",
+      "2"
+     ],
+     "reparto": [
+      58,
+      42
+     ],
+     "reparto_texto": "1 58 / 2 42",
+     "forzada": false,
+     "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Dundee",
+       "sede": "9 PJ · 4-2-3 · 13:18 · 14 pts (casa)",
+       "temporada": "19 PJ · 6-2-11 · 22:35 · 20 pts",
+       "goles": "22:35 (22 a favor, 35 en contra)",
+       "puntos": "20 pts (1.05 por partido)",
+       "ultimos": "9 PJ · 4-2-3 · 13:18 · 14 pts",
+       "racha": [
+        "D 0-2 ✈ Motherwell",
+        "D 1-3 ✈ Kilmarnock",
+        "V 1-0 🏠 Falkirk",
+        "D 1-3 🏠 Celtic",
+        "D 0-2 ✈ Aberdeen"
+       ],
+       "forma": "3 pts, 3:10 · 0.60 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "St Mirren",
+       "sede": "9 PJ · 4-0-5 · 11:15 · 12 pts (fuera)",
+       "temporada": "19 PJ · 6-3-10 · 22:38 · 21 pts",
+       "goles": "22:38 (22 a favor, 38 en contra)",
+       "puntos": "21 pts (1.11 por partido)",
+       "ultimos": "9 PJ · 4-0-5 · 11:15 · 12 pts",
+       "racha": [
+        "E 2-2 🏠 Falkirk",
+        "V 2-0 ✈ Dundee United",
+        "D 0-5 🏠 Hearts",
+        "V 4-1 ✈ St Johnstone",
+        "D 1-4 🏠 Kilmarnock"
+       ],
+       "forma": "7 pts, 9:12 · 1.40 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         47.7,
+         15.6,
+         36.7
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         45.2,
+         23.7,
+         31.2
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         43.1,
+         23.5,
+         33.4
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         39.3,
+         20.6,
+         40.1
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 1.7,
+       "visitante": 1.37,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       1.696231,
+       1.373722
+      ],
+      "fuentes": {
+       "A": [
+        0.47693,
+        0.156401,
+        0.366669
+       ],
+       "D": [
+        0.431219,
+        0.234619,
+        0.334162
+       ],
+       "E": [
+        0.393059,
+        0.2062,
+        0.400741
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 19,
+       "visitante": 19
+      },
+      "igualdad": {
+       "local": [
+        19,
+        6,
+        2
+       ],
+       "visitante": [
+        19,
+        6,
+        3
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": 12,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "Falkirk",
+     "visitante": "Dundee United",
+     "fecha": "sáb 26/12 16:00",
+     "fecha_iso": "2026-12-26T15:00+00:00",
+     "del_boleto": false,
+     "toto": true,
+     "pct": [
+      47.4,
+      24.0,
+      28.6
+     ],
+     "favorito": "1",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 1X",
+     "signos": [
+      "1",
+      "X"
+     ],
+     "reparto": [
+      66,
+      34
+     ],
+     "reparto_texto": "1 66 / X 34",
+     "forzada": false,
+     "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 4.5 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Falkirk",
+       "sede": "9 PJ · 4-2-3 · 12:9 · 14 pts (casa)",
+       "temporada": "19 PJ · 7-6-6 · 26:21 · 27 pts",
+       "goles": "26:21 (26 a favor, 21 en contra)",
+       "puntos": "27 pts (1.42 por partido)",
+       "ultimos": "9 PJ · 4-2-3 · 12:9 · 14 pts",
+       "racha": [
+        "E 2-2 ✈ St Mirren",
+        "E 0-0 🏠 Aberdeen",
+        "D 0-1 ✈ Dundee",
+        "E 1-1 🏠 Motherwell",
+        "D 1-2 ✈ Rangers"
+       ],
+       "forma": "3 pts, 4:6 · 0.60 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Dundee United",
+       "sede": "9 PJ · 4-2-3 · 16:14 · 14 pts (fuera)",
+       "temporada": "18 PJ · 7-5-6 · 26:30 · 26 pts",
+       "goles": "26:30 (26 a favor, 30 en contra)",
+       "puntos": "26 pts (1.44 por partido)",
+       "ultimos": "9 PJ · 4-2-3 · 16:14 · 14 pts",
+       "racha": [
+        "V 1-0 🏠 Kilmarnock",
+        "D 0-2 🏠 St Mirren",
+        "V 2-1 ✈ Aberdeen",
+        "D 0-3 ✈ Rangers",
+        "D 2-7 🏠 St Johnstone"
+       ],
+       "forma": "6 pts, 5:13 · 1.20 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         40.6,
+         22.8,
+         36.7
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         50.6,
+         24.4,
+         25.0
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         43.4,
+         23.7,
+         33.0
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         45.9,
+         22.6,
+         31.5
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 1.66,
+       "visitante": 1.09,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       1.656319,
+       1.089595
+      ],
+      "fuentes": {
+       "A": [
+        0.405502,
+        0.22783,
+        0.366669
+       ],
+       "D": [
+        0.433609,
+        0.2365,
+        0.329891
+       ],
+       "E": [
+        0.45879,
+        0.226027,
+        0.315183
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 19,
+       "visitante": 18
+      },
+      "igualdad": {
+       "local": [
+        19,
+        7,
+        6
+       ],
+       "visitante": [
+        18,
+        7,
+        5
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": 13,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "St Johnstone",
+     "visitante": "Aberdeen",
+     "fecha": "sáb 26/12 16:00",
+     "fecha_iso": "2026-12-26T15:00+00:00",
+     "del_boleto": false,
+     "toto": true,
+     "pct": [
+      47.6,
+      22.8,
+      29.6
+     ],
+     "favorito": "1",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 1X",
+     "signos": [
+      "1",
+      "X"
+     ],
+     "reparto": [
+      68,
+      32
+     ],
+     "reparto_texto": "1 68 / X 32",
+     "forzada": false,
+     "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 6.7 puntos del 2 (29.6 %), menos de 8: se cambia el 2 por la X.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "St Johnstone",
+       "sede": "8 PJ · 3-3-2 · 13:14 · 12 pts (casa)",
+       "temporada": "18 PJ · 5-6-7 · 29:35 · 21 pts",
+       "goles": "29:35 (29 a favor, 35 en contra)",
+       "puntos": "21 pts (1.17 por partido)",
+       "ultimos": "8 PJ · 3-3-2 · 13:14 · 12 pts",
+       "racha": [
+        "E 2-2 ✈ Hibernian",
+        "D 1-5 ✈ Celtic",
+        "D 1-4 🏠 St Mirren",
+        "V 7-2 ✈ Dundee United",
+        "D 1-2 ✈ Falkirk"
+       ],
+       "forma": "4 pts, 12:15 · 0.80 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Aberdeen",
+       "sede": "9 PJ · 2-2-5 · 14:18 · 8 pts (fuera)",
+       "temporada": "19 PJ · 5-3-11 · 22:32 · 18 pts",
+       "goles": "22:32 (22 a favor, 32 en contra)",
+       "puntos": "18 pts (0.95 por partido)",
+       "ultimos": "9 PJ · 2-2-5 · 14:18 · 8 pts",
+       "racha": [
+        "D 0-3 🏠 Celtic",
+        "E 0-0 ✈ Falkirk",
+        "D 1-2 🏠 Dundee United",
+        "D 1-4 ✈ Hearts",
+        "V 2-0 🏠 Dundee"
+       ],
+       "forma": "4 pts, 4:9 · 0.80 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         45.5,
+         27.5,
+         27.0
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         48.6,
+         22.3,
+         29.1
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         46.3,
+         22.4,
+         31.3
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         45.1,
+         23.0,
+         31.9
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 1.9,
+       "visitante": 1.43,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       1.902658,
+       1.433449
+      ],
+      "fuentes": {
+       "A": [
+        0.455439,
+        0.275054,
+        0.269507
+       ],
+       "D": [
+        0.462825,
+        0.224001,
+        0.313175
+       ],
+       "E": [
+        0.450938,
+        0.229993,
+        0.319069
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 18,
+       "visitante": 19
+      },
+      "igualdad": {
+       "local": [
+        18,
+        5,
+        6
+       ],
+       "visitante": [
+        19,
+        5,
+        3
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
      "n": null,
      "liga": "E1",
      "liga_nombre": "Championship",
@@ -3918,6 +4500,198 @@
         22,
         13,
         6
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": null,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "Celtic",
+     "visitante": "Motherwell",
+     "fecha": "sáb 26/12 16:00",
+     "fecha_iso": "2026-12-26T15:00+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      67.8,
+      17.1,
+      15.1
+     ],
+     "favorito": "1",
+     "tipo": "fijo",
+     "propuesta": "📌 Fijo 1",
+     "signos": [
+      "1"
+     ],
+     "reparto": [
+      100
+     ],
+     "reparto_texto": "100 %",
+     "forzada": false,
+     "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Celtic",
+       "sede": "9 PJ · 7-1-1 · 25:7 · 22 pts (casa)",
+       "temporada": "18 PJ · 14-1-3 · 44:16 · 43 pts",
+       "goles": "44:16 (44 a favor, 16 en contra)",
+       "puntos": "43 pts (2.39 por partido)",
+       "ultimos": "9 PJ · 7-1-1 · 25:7 · 22 pts",
+       "racha": [
+        "V 3-0 ✈ Aberdeen",
+        "V 5-1 🏠 St Johnstone",
+        "V 3-1 ✈ Dundee",
+        "D 1-3 ✈ Hearts",
+        "V 4-1 🏠 St Mirren"
+       ],
+       "forma": "12 pts, 16:6 · 2.40 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Motherwell",
+       "sede": "9 PJ · 1-4-4 · 12:17 · 7 pts (fuera)",
+       "temporada": "19 PJ · 5-5-9 · 22:28 · 20 pts",
+       "goles": "22:28 (22 a favor, 28 en contra)",
+       "puntos": "20 pts (1.05 por partido)",
+       "ultimos": "9 PJ · 1-4-4 · 12:17 · 7 pts",
+       "racha": [
+        "V 2-0 🏠 Dundee",
+        "D 0-3 ✈ Hearts",
+        "D 0-1 🏠 Kilmarnock",
+        "E 1-1 ✈ Falkirk",
+        "V 3-0 🏠 Hibernian"
+       ],
+       "forma": "7 pts, 6:5 · 1.40 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         54.8,
+         26.4,
+         18.8
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         73.3,
+         16.4,
+         10.3
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         61.0,
+         15.5,
+         23.6
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         54.9,
+         18.2,
+         26.9
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 2.42,
+       "visitante": 0.79,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       2.415733,
+       0.788937
+      ],
+      "fuentes": {
+       "A": [
+        0.548359,
+        0.263544,
+        0.188097
+       ],
+       "D": [
+        0.609587,
+        0.15475,
+        0.235663
+       ],
+       "E": [
+        0.548899,
+        0.182408,
+        0.268693
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 18,
+       "visitante": 19
+      },
+      "igualdad": {
+       "local": [
+        18,
+        14,
+        1
+       ],
+       "visitante": [
+        19,
+        5,
+        5
        ]
       },
       "bajas": {
@@ -5858,6 +6632,392 @@
         22,
         10,
         6
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": null,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "Kilmarnock",
+     "visitante": "Rangers",
+     "fecha": "sáb 26/12 18:45",
+     "fecha_iso": "2026-12-26T17:45+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      19.1,
+      17.7,
+      63.2
+     ],
+     "favorito": "2",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 2X",
+     "signos": [
+      "2",
+      "X"
+     ],
+     "reparto": [
+      78,
+      22
+     ],
+     "reparto_texto": "2 78 / X 22",
+     "forzada": false,
+     "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.7 %) está a 1.5 puntos del 1 (19.1 %), menos de 8: se cambia el 1 por la X.",
+     "signos_a_mano": false,
+     "dudoso": true,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Kilmarnock",
+       "sede": "9 PJ · 2-2-5 · 13:22 · 8 pts (casa)",
+       "temporada": "19 PJ · 5-3-11 · 24:38 · 18 pts",
+       "goles": "24:38 (24 a favor, 38 en contra)",
+       "puntos": "18 pts (0.95 por partido)",
+       "ultimos": "9 PJ · 2-2-5 · 13:22 · 8 pts",
+       "racha": [
+        "D 0-1 ✈ Dundee United",
+        "V 3-1 🏠 Dundee",
+        "V 1-0 ✈ Motherwell",
+        "D 1-2 🏠 Hibernian",
+        "V 4-1 ✈ St Mirren"
+       ],
+       "forma": "9 pts, 9:5 · 1.80 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Rangers",
+       "sede": "9 PJ · 6-3-0 · 15:8 · 21 pts (fuera)",
+       "temporada": "18 PJ · 14-3-1 · 37:15 · 45 pts",
+       "goles": "37:15 (37 a favor, 15 en contra)",
+       "puntos": "45 pts (2.50 por partido)",
+       "ultimos": "9 PJ · 6-3-0 · 15:8 · 21 pts",
+       "racha": [
+        "V 4-1 🏠 Hearts",
+        "V 2-1 ✈ Hibernian",
+        "V 3-0 🏠 Dundee United",
+        "V 2-1 🏠 Falkirk",
+        "V 3-2 🏠 Aberdeen"
+       ],
+       "forma": "15 pts, 14:5 · 3.00 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         22.7,
+         26.4,
+         51.0
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         13.5,
+         18.0,
+         68.5
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         29.1,
+         14.1,
+         56.7
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         37.6,
+         19.4,
+         43.0
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 0.93,
+       "visitante": 2.32,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       0.929977,
+       2.322297
+      ],
+      "fuentes": {
+       "A": [
+        0.22693,
+        0.263544,
+        0.509526
+       ],
+       "D": [
+        0.291272,
+        0.141245,
+        0.567483
+       ],
+       "E": [
+        0.375933,
+        0.194304,
+        0.429763
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 19,
+       "visitante": 18
+      },
+      "igualdad": {
+       "local": [
+        19,
+        5,
+        3
+       ],
+       "visitante": [
+        18,
+        14,
+        3
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": null,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "Hearts",
+     "visitante": "Hibernian",
+     "fecha": "dom 27/12 13:00",
+     "fecha_iso": "2026-12-27T12:00+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      65.4,
+      15.8,
+      18.9
+     ],
+     "favorito": "1",
+     "tipo": "fijo",
+     "propuesta": "📌 Fijo 1",
+     "signos": [
+      "1"
+     ],
+     "reparto": [
+      100
+     ],
+     "reparto_texto": "100 %",
+     "forzada": false,
+     "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Hearts",
+       "sede": "9 PJ · 7-1-1 · 27:11 · 22 pts (casa)",
+       "temporada": "18 PJ · 11-2-5 · 50:28 · 35 pts",
+       "goles": "50:28 (50 a favor, 28 en contra)",
+       "puntos": "35 pts (1.94 por partido)",
+       "ultimos": "9 PJ · 7-1-1 · 27:11 · 22 pts",
+       "racha": [
+        "D 1-4 ✈ Rangers",
+        "V 3-0 🏠 Motherwell",
+        "V 5-0 ✈ St Mirren",
+        "V 4-1 🏠 Aberdeen",
+        "V 3-1 🏠 Celtic"
+       ],
+       "forma": "12 pts, 16:6 · 2.40 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Hibernian",
+       "sede": "8 PJ · 4-1-3 · 12:10 · 13 pts (fuera)",
+       "temporada": "18 PJ · 5-3-10 · 22:30 · 18 pts",
+       "goles": "22:30 (22 a favor, 30 en contra)",
+       "puntos": "18 pts (1.00 por partido)",
+       "ultimos": "8 PJ · 4-1-3 · 12:10 · 13 pts",
+       "racha": [
+        "E 2-2 🏠 St Johnstone",
+        "D 1-2 🏠 Rangers",
+        "V 2-1 ✈ Kilmarnock",
+        "D 0-3 ✈ Motherwell",
+        "V 2-1 🏠 Dundee"
+       ],
+       "forma": "7 pts, 7:9 · 1.40 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         52.7,
+         16.2,
+         31.1
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         72.4,
+         14.6,
+         13.0
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         55.6,
+         17.9,
+         26.5
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         57.5,
+         17.1,
+         25.5
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 2.98,
+       "visitante": 1.25,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       2.975564,
+       1.247997
+      ],
+      "fuentes": {
+       "A": [
+        0.526867,
+        0.162417,
+        0.310716
+       ],
+       "D": [
+        0.555571,
+        0.179305,
+        0.265124
+       ],
+       "E": [
+        0.574664,
+        0.170512,
+        0.254824
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 18,
+       "visitante": 18
+      },
+      "igualdad": {
+       "local": [
+        18,
+        11,
+        2
+       ],
+       "visitante": [
+        18,
+        5,
+        3
        ]
       },
       "bajas": {
@@ -17673,7 +18833,7 @@
    "clave": "siguiente",
    "nombre": "⏭ Toto siguiente",
    "jornada": "2027-01-02_2027-01-03",
-   "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25, LaLiga · jornada 18, Ligue 1 · jornada 15",
+   "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25, LaLiga · jornada 18, Ligue 1 · jornada 15, Scottish Premiership · jornada 22",
    "avisos": [
     "LaLiga, Ligue 1: 2 partido(s) salen del Spielplan porque la fuente aun no los publica: se calculan igual, pero la hora es la del boleto.",
     "Serie A, Eredivisie: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
@@ -21229,6 +22389,198 @@
     },
     {
      "n": null,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "Celtic",
+     "visitante": "Motherwell",
+     "fecha": "sáb 26/12 16:00",
+     "fecha_iso": "2026-12-26T15:00+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      67.8,
+      17.1,
+      15.1
+     ],
+     "favorito": "1",
+     "tipo": "fijo",
+     "propuesta": "📌 Fijo 1",
+     "signos": [
+      "1"
+     ],
+     "reparto": [
+      100
+     ],
+     "reparto_texto": "100 %",
+     "forzada": false,
+     "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Celtic",
+       "sede": "9 PJ · 7-1-1 · 25:7 · 22 pts (casa)",
+       "temporada": "18 PJ · 14-1-3 · 44:16 · 43 pts",
+       "goles": "44:16 (44 a favor, 16 en contra)",
+       "puntos": "43 pts (2.39 por partido)",
+       "ultimos": "9 PJ · 7-1-1 · 25:7 · 22 pts",
+       "racha": [
+        "V 3-0 ✈ Aberdeen",
+        "V 5-1 🏠 St Johnstone",
+        "V 3-1 ✈ Dundee",
+        "D 1-3 ✈ Hearts",
+        "V 4-1 🏠 St Mirren"
+       ],
+       "forma": "12 pts, 16:6 · 2.40 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Motherwell",
+       "sede": "9 PJ · 1-4-4 · 12:17 · 7 pts (fuera)",
+       "temporada": "19 PJ · 5-5-9 · 22:28 · 20 pts",
+       "goles": "22:28 (22 a favor, 28 en contra)",
+       "puntos": "20 pts (1.05 por partido)",
+       "ultimos": "9 PJ · 1-4-4 · 12:17 · 7 pts",
+       "racha": [
+        "V 2-0 🏠 Dundee",
+        "D 0-3 ✈ Hearts",
+        "D 0-1 🏠 Kilmarnock",
+        "E 1-1 ✈ Falkirk",
+        "V 3-0 🏠 Hibernian"
+       ],
+       "forma": "7 pts, 6:5 · 1.40 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         54.8,
+         26.4,
+         18.8
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         73.3,
+         16.4,
+         10.3
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         61.0,
+         15.5,
+         23.6
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         54.9,
+         18.2,
+         26.9
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 2.42,
+       "visitante": 0.79,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       2.415733,
+       0.788937
+      ],
+      "fuentes": {
+       "A": [
+        0.548359,
+        0.263544,
+        0.188097
+       ],
+       "D": [
+        0.609587,
+        0.15475,
+        0.235663
+       ],
+       "E": [
+        0.548899,
+        0.182408,
+        0.268693
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 18,
+       "visitante": 19
+      },
+      "igualdad": {
+       "local": [
+        18,
+        14,
+        1
+       ],
+       "visitante": [
+        19,
+        5,
+        5
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": null,
      "liga": "E1",
      "liga_nombre": "Championship",
      "jornada": 25,
@@ -23484,6 +24836,394 @@
     },
     {
      "n": null,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "St Johnstone",
+     "visitante": "Aberdeen",
+     "fecha": "sáb 26/12 16:00",
+     "fecha_iso": "2026-12-26T15:00+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      47.6,
+      22.8,
+      29.6
+     ],
+     "favorito": "1",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 1X",
+     "signos": [
+      "1",
+      "X"
+     ],
+     "reparto": [
+      68,
+      32
+     ],
+     "reparto_texto": "1 68 / X 32",
+     "forzada": false,
+     "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 6.7 puntos del 2 (29.6 %), menos de 8: se cambia el 2 por la X.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "St Johnstone",
+       "sede": "8 PJ · 3-3-2 · 13:14 · 12 pts (casa)",
+       "temporada": "18 PJ · 5-6-7 · 29:35 · 21 pts",
+       "goles": "29:35 (29 a favor, 35 en contra)",
+       "puntos": "21 pts (1.17 por partido)",
+       "ultimos": "8 PJ · 3-3-2 · 13:14 · 12 pts",
+       "racha": [
+        "E 2-2 ✈ Hibernian",
+        "D 1-5 ✈ Celtic",
+        "D 1-4 🏠 St Mirren",
+        "V 7-2 ✈ Dundee United",
+        "D 1-2 ✈ Falkirk"
+       ],
+       "forma": "4 pts, 12:15 · 0.80 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Aberdeen",
+       "sede": "9 PJ · 2-2-5 · 14:18 · 8 pts (fuera)",
+       "temporada": "19 PJ · 5-3-11 · 22:32 · 18 pts",
+       "goles": "22:32 (22 a favor, 32 en contra)",
+       "puntos": "18 pts (0.95 por partido)",
+       "ultimos": "9 PJ · 2-2-5 · 14:18 · 8 pts",
+       "racha": [
+        "D 0-3 🏠 Celtic",
+        "E 0-0 ✈ Falkirk",
+        "D 1-2 🏠 Dundee United",
+        "D 1-4 ✈ Hearts",
+        "V 2-0 🏠 Dundee"
+       ],
+       "forma": "4 pts, 4:9 · 0.80 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         45.5,
+         27.5,
+         27.0
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         48.6,
+         22.3,
+         29.1
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         46.3,
+         22.4,
+         31.3
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         45.1,
+         23.0,
+         31.9
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 1.9,
+       "visitante": 1.43,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       1.902658,
+       1.433449
+      ],
+      "fuentes": {
+       "A": [
+        0.455439,
+        0.275054,
+        0.269507
+       ],
+       "D": [
+        0.462825,
+        0.224001,
+        0.313175
+       ],
+       "E": [
+        0.450938,
+        0.229993,
+        0.319069
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 18,
+       "visitante": 19
+      },
+      "igualdad": {
+       "local": [
+        18,
+        5,
+        6
+       ],
+       "visitante": [
+        19,
+        5,
+        3
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": null,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "Falkirk",
+     "visitante": "Dundee United",
+     "fecha": "sáb 26/12 16:00",
+     "fecha_iso": "2026-12-26T15:00+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      47.4,
+      24.0,
+      28.6
+     ],
+     "favorito": "1",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 1X",
+     "signos": [
+      "1",
+      "X"
+     ],
+     "reparto": [
+      66,
+      34
+     ],
+     "reparto_texto": "1 66 / X 34",
+     "forzada": false,
+     "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 4.5 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Falkirk",
+       "sede": "9 PJ · 4-2-3 · 12:9 · 14 pts (casa)",
+       "temporada": "19 PJ · 7-6-6 · 26:21 · 27 pts",
+       "goles": "26:21 (26 a favor, 21 en contra)",
+       "puntos": "27 pts (1.42 por partido)",
+       "ultimos": "9 PJ · 4-2-3 · 12:9 · 14 pts",
+       "racha": [
+        "E 2-2 ✈ St Mirren",
+        "E 0-0 🏠 Aberdeen",
+        "D 0-1 ✈ Dundee",
+        "E 1-1 🏠 Motherwell",
+        "D 1-2 ✈ Rangers"
+       ],
+       "forma": "3 pts, 4:6 · 0.60 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Dundee United",
+       "sede": "9 PJ · 4-2-3 · 16:14 · 14 pts (fuera)",
+       "temporada": "18 PJ · 7-5-6 · 26:30 · 26 pts",
+       "goles": "26:30 (26 a favor, 30 en contra)",
+       "puntos": "26 pts (1.44 por partido)",
+       "ultimos": "9 PJ · 4-2-3 · 16:14 · 14 pts",
+       "racha": [
+        "V 1-0 🏠 Kilmarnock",
+        "D 0-2 🏠 St Mirren",
+        "V 2-1 ✈ Aberdeen",
+        "D 0-3 ✈ Rangers",
+        "D 2-7 🏠 St Johnstone"
+       ],
+       "forma": "6 pts, 5:13 · 1.20 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         40.6,
+         22.8,
+         36.7
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         50.6,
+         24.4,
+         25.0
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         43.4,
+         23.7,
+         33.0
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         45.9,
+         22.6,
+         31.5
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 1.66,
+       "visitante": 1.09,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       1.656319,
+       1.089595
+      ],
+      "fuentes": {
+       "A": [
+        0.405502,
+        0.22783,
+        0.366669
+       ],
+       "D": [
+        0.433609,
+        0.2365,
+        0.329891
+       ],
+       "E": [
+        0.45879,
+        0.226027,
+        0.315183
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 19,
+       "visitante": 18
+      },
+      "igualdad": {
+       "local": [
+        19,
+        7,
+        6
+       ],
+       "visitante": [
+        18,
+        7,
+        5
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": null,
      "liga": "E1",
      "liga_nombre": "Championship",
      "jornada": 25,
@@ -23656,6 +25396,200 @@
         22,
         8,
         8
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": null,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "Dundee",
+     "visitante": "St Mirren",
+     "fecha": "sáb 26/12 16:00",
+     "fecha_iso": "2026-12-26T15:00+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      44.8,
+      22.8,
+      32.4
+     ],
+     "favorito": "1",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 12",
+     "signos": [
+      "1",
+      "2"
+     ],
+     "reparto": [
+      58,
+      42
+     ],
+     "reparto_texto": "1 58 / 2 42",
+     "forzada": false,
+     "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Dundee",
+       "sede": "9 PJ · 4-2-3 · 13:18 · 14 pts (casa)",
+       "temporada": "19 PJ · 6-2-11 · 22:35 · 20 pts",
+       "goles": "22:35 (22 a favor, 35 en contra)",
+       "puntos": "20 pts (1.05 por partido)",
+       "ultimos": "9 PJ · 4-2-3 · 13:18 · 14 pts",
+       "racha": [
+        "D 0-2 ✈ Motherwell",
+        "D 1-3 ✈ Kilmarnock",
+        "V 1-0 🏠 Falkirk",
+        "D 1-3 🏠 Celtic",
+        "D 0-2 ✈ Aberdeen"
+       ],
+       "forma": "3 pts, 3:10 · 0.60 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "St Mirren",
+       "sede": "9 PJ · 4-0-5 · 11:15 · 12 pts (fuera)",
+       "temporada": "19 PJ · 6-3-10 · 22:38 · 21 pts",
+       "goles": "22:38 (22 a favor, 38 en contra)",
+       "puntos": "21 pts (1.11 por partido)",
+       "ultimos": "9 PJ · 4-0-5 · 11:15 · 12 pts",
+       "racha": [
+        "E 2-2 🏠 Falkirk",
+        "V 2-0 ✈ Dundee United",
+        "D 0-5 🏠 Hearts",
+        "V 4-1 ✈ St Johnstone",
+        "D 1-4 🏠 Kilmarnock"
+       ],
+       "forma": "7 pts, 9:12 · 1.40 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         47.7,
+         15.6,
+         36.7
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         45.2,
+         23.7,
+         31.2
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         43.1,
+         23.5,
+         33.4
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         39.3,
+         20.6,
+         40.1
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 1.7,
+       "visitante": 1.37,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       1.696231,
+       1.373722
+      ],
+      "fuentes": {
+       "A": [
+        0.47693,
+        0.156401,
+        0.366669
+       ],
+       "D": [
+        0.431219,
+        0.234619,
+        0.334162
+       ],
+       "E": [
+        0.393059,
+        0.2062,
+        0.400741
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 19,
+       "visitante": 19
+      },
+      "igualdad": {
+       "local": [
+        19,
+        6,
+        2
+       ],
+       "visitante": [
+        19,
+        6,
+        3
        ]
       },
       "bajas": {
@@ -24935,6 +26869,200 @@
     },
     {
      "n": null,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "Kilmarnock",
+     "visitante": "Rangers",
+     "fecha": "sáb 26/12 18:45",
+     "fecha_iso": "2026-12-26T17:45+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      19.1,
+      17.7,
+      63.2
+     ],
+     "favorito": "2",
+     "tipo": "doble",
+     "propuesta": "✌ Doble 2X",
+     "signos": [
+      "2",
+      "X"
+     ],
+     "reparto": [
+      78,
+      22
+     ],
+     "reparto_texto": "2 78 / X 22",
+     "forzada": false,
+     "regla": "x_dobles",
+     "motivo": "",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.7 %) está a 1.5 puntos del 1 (19.1 %), menos de 8: se cambia el 1 por la X.",
+     "signos_a_mano": false,
+     "dudoso": true,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Kilmarnock",
+       "sede": "9 PJ · 2-2-5 · 13:22 · 8 pts (casa)",
+       "temporada": "19 PJ · 5-3-11 · 24:38 · 18 pts",
+       "goles": "24:38 (24 a favor, 38 en contra)",
+       "puntos": "18 pts (0.95 por partido)",
+       "ultimos": "9 PJ · 2-2-5 · 13:22 · 8 pts",
+       "racha": [
+        "D 0-1 ✈ Dundee United",
+        "V 3-1 🏠 Dundee",
+        "V 1-0 ✈ Motherwell",
+        "D 1-2 🏠 Hibernian",
+        "V 4-1 ✈ St Mirren"
+       ],
+       "forma": "9 pts, 9:5 · 1.80 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Rangers",
+       "sede": "9 PJ · 6-3-0 · 15:8 · 21 pts (fuera)",
+       "temporada": "18 PJ · 14-3-1 · 37:15 · 45 pts",
+       "goles": "37:15 (37 a favor, 15 en contra)",
+       "puntos": "45 pts (2.50 por partido)",
+       "ultimos": "9 PJ · 6-3-0 · 15:8 · 21 pts",
+       "racha": [
+        "V 4-1 🏠 Hearts",
+        "V 2-1 ✈ Hibernian",
+        "V 3-0 🏠 Dundee United",
+        "V 2-1 🏠 Falkirk",
+        "V 3-2 🏠 Aberdeen"
+       ],
+       "forma": "15 pts, 14:5 · 3.00 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         22.7,
+         26.4,
+         51.0
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         13.5,
+         18.0,
+         68.5
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         29.1,
+         14.1,
+         56.7
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         37.6,
+         19.4,
+         43.0
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 0.93,
+       "visitante": 2.32,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       0.929977,
+       2.322297
+      ],
+      "fuentes": {
+       "A": [
+        0.22693,
+        0.263544,
+        0.509526
+       ],
+       "D": [
+        0.291272,
+        0.141245,
+        0.567483
+       ],
+       "E": [
+        0.375933,
+        0.194304,
+        0.429763
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 19,
+       "visitante": 18
+      },
+      "igualdad": {
+       "local": [
+        19,
+        5,
+        3
+       ],
+       "visitante": [
+        18,
+        14,
+        3
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": null,
      "liga": "E0",
      "liga_nombre": "Premier League",
      "jornada": 17,
@@ -25209,6 +27337,198 @@
       "consultado": true,
       "efecto": {
        "local": -0.002085,
+       "visitante": 0.0
+      }
+     },
+     "avisos_mercado": []
+    },
+    {
+     "n": null,
+     "liga": "SC0",
+     "liga_nombre": "Scottish Premiership",
+     "jornada": 22,
+     "local": "Hearts",
+     "visitante": "Hibernian",
+     "fecha": "dom 27/12 13:00",
+     "fecha_iso": "2026-12-27T12:00+00:00",
+     "del_boleto": false,
+     "toto": false,
+     "pct": [
+      65.4,
+      15.8,
+      18.9
+     ],
+     "favorito": "1",
+     "tipo": "fijo",
+     "propuesta": "📌 Fijo 1",
+     "signos": [
+      "1"
+     ],
+     "reparto": [
+      100
+     ],
+     "reparto_texto": "100 %",
+     "forzada": false,
+     "regla": "",
+     "motivo": "",
+     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "signos_a_mano": false,
+     "dudoso": false,
+     "marcador": "",
+     "marca": "",
+     "detalle": {
+      "local": {
+       "nombre": "Hearts",
+       "sede": "9 PJ · 7-1-1 · 27:11 · 22 pts (casa)",
+       "temporada": "18 PJ · 11-2-5 · 50:28 · 35 pts",
+       "goles": "50:28 (50 a favor, 28 en contra)",
+       "puntos": "35 pts (1.94 por partido)",
+       "ultimos": "9 PJ · 7-1-1 · 27:11 · 22 pts",
+       "racha": [
+        "D 1-4 ✈ Rangers",
+        "V 3-0 🏠 Motherwell",
+        "V 5-0 ✈ St Mirren",
+        "V 4-1 🏠 Aberdeen",
+        "V 3-1 🏠 Celtic"
+       ],
+       "forma": "12 pts, 16:6 · 2.40 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "visitante": {
+       "nombre": "Hibernian",
+       "sede": "8 PJ · 4-1-3 · 12:10 · 13 pts (fuera)",
+       "temporada": "18 PJ · 5-3-10 · 22:30 · 18 pts",
+       "goles": "22:30 (22 a favor, 30 en contra)",
+       "puntos": "18 pts (1.00 por partido)",
+       "ultimos": "8 PJ · 4-1-3 · 12:10 · 13 pts",
+       "racha": [
+        "E 2-2 🏠 St Johnstone",
+        "D 1-2 🏠 Rangers",
+        "V 2-1 ✈ Kilmarnock",
+        "D 0-3 ✈ Motherwell",
+        "V 2-1 🏠 Dundee"
+       ],
+       "forma": "7 pts, 7:9 · 1.40 por partido",
+       "goleadores": [],
+       "bajas": [],
+       "aviso": "",
+       "sede_extrema": "",
+       "cansancio": ""
+      },
+      "fuentes": [
+       {
+        "nombre": "A",
+        "peso": 10,
+        "pct": [
+         52.7,
+         16.2,
+         31.1
+        ]
+       },
+       {
+        "nombre": "C",
+        "peso": 60,
+        "pct": [
+         72.4,
+         14.6,
+         13.0
+        ]
+       },
+       {
+        "nombre": "D",
+        "peso": 30,
+        "pct": [
+         55.6,
+         17.9,
+         26.5
+        ]
+       },
+       {
+        "nombre": "E",
+        "peso": 0,
+        "pct": [
+         57.5,
+         17.1,
+         25.5
+        ]
+       }
+      ],
+      "goles_esperados": {
+       "local": 2.98,
+       "visitante": 1.25,
+       "media": 1.45,
+       "sin_bajas": null
+      },
+      "sin_bajas": null,
+      "recalibracion": null,
+      "base": {
+       "pct": [
+        43.5,
+        23.8,
+        32.7
+       ],
+       "partidos": 111
+      }
+     },
+     "recalculo": {
+      "lam": [
+       2.975564,
+       1.247997
+      ],
+      "fuentes": {
+       "A": [
+        0.526867,
+        0.162417,
+        0.310716
+       ],
+       "D": [
+        0.555571,
+        0.179305,
+        0.265124
+       ],
+       "E": [
+        0.574664,
+        0.170512,
+        0.254824
+       ]
+      },
+      "goleadores": {
+       "local": [],
+       "visitante": []
+      },
+      "partidos": {
+       "local": 18,
+       "visitante": 18
+      },
+      "igualdad": {
+       "local": [
+        18,
+        11,
+        2
+       ],
+       "visitante": [
+        18,
+        5,
+        3
+       ]
+      },
+      "bajas": {
+       "local": [],
+       "visitante": []
+      },
+      "mercado": null
+     },
+     "sugerencias_x": [],
+     "lesionados": {
+      "local": [],
+      "visitante": [],
+      "consultado": true,
+      "efecto": {
+       "local": 0.0,
        "visitante": 0.0
       }
      },
@@ -38104,7 +40424,8 @@
   "LaLiga",
   "Serie A",
   "Ligue 1",
-  "Eredivisie"
+  "Eredivisie",
+  "Scottish Premiership"
  ],
  "avisos": [
   "LaLiga, Serie A, Ligue 1, Eredivisie: Sin partidos proximos publicados: football-data.co.uk todavia no ha subido los de esta liga a su fixtures.csv (suele hacerlo un par de dias antes). En cuanto esten, entran solos con 🔄 Actualizar datos."
@@ -38182,7 +40503,8 @@
     "SP1": 0.71235,
     "I1": 0.5235,
     "F1": 0.553814,
-    "N1": 0.745375
+    "N1": 0.745375,
+    "SC0": 0.702703
    }
   }
  },
@@ -40027,7 +42349,7 @@
       "motivo": "Lesión en la ingle",
       "duda_pct": null,
       "vuelta": "16-01",
-      "efecto": -0.003846,
+      "efecto": -0.003845,
       "cuenta": true
      },
      {
@@ -40037,7 +42359,7 @@
       "motivo": "Lesión de tobillo",
       "duda_pct": null,
       "vuelta": "16-01",
-      "efecto": -0.007692,
+      "efecto": -0.00769,
       "cuenta": true
      },
      {
@@ -40047,7 +42369,7 @@
       "motivo": "Lesión en el muslo",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001923,
+      "efecto": -0.001922,
       "cuenta": true
      },
      {
@@ -40069,7 +42391,7 @@
       "motivo": "Lesión de cadera",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.000862,
+      "efecto": -0.000863,
       "cuenta": true
      },
      {
@@ -40119,14 +42441,14 @@
       "motivo": "Lesión de rodilla",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001724,
+      "efecto": -0.001725,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.01341,
-     "visitante": -0.002585
+     "local": -0.013406,
+     "visitante": -0.002586
     }
    },
    "avisos_mercado": []
@@ -40430,14 +42752,14 @@
       "motivo": "Lesión en los isquiotibiales",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001786,
+      "efecto": -0.001785,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.001786
+     "visitante": -0.001785
     }
    },
    "avisos_mercado": []
@@ -42488,6 +44810,588 @@
    "avisos_mercado": []
   },
   {
+   "n": 11,
+   "liga": "SC0",
+   "liga_nombre": "Scottish Premiership",
+   "jornada": 22,
+   "local": "Dundee",
+   "visitante": "St Mirren",
+   "fecha": "sáb 26/12 16:00",
+   "fecha_iso": "2026-12-26T15:00+00:00",
+   "del_boleto": false,
+   "toto": true,
+   "pct": [
+    44.8,
+    22.8,
+    32.4
+   ],
+   "favorito": "1",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 12",
+   "signos": [
+    "1",
+    "2"
+   ],
+   "reparto": [
+    58,
+    42
+   ],
+   "reparto_texto": "1 58 / 2 42",
+   "forzada": false,
+   "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+   "signos_a_mano": false,
+   "dudoso": false,
+   "marcador": "",
+   "marca": "",
+   "detalle": {
+    "local": {
+     "nombre": "Dundee",
+     "sede": "9 PJ · 4-2-3 · 13:18 · 14 pts (casa)",
+     "temporada": "19 PJ · 6-2-11 · 22:35 · 20 pts",
+     "goles": "22:35 (22 a favor, 35 en contra)",
+     "puntos": "20 pts (1.05 por partido)",
+     "ultimos": "9 PJ · 4-2-3 · 13:18 · 14 pts",
+     "racha": [
+      "D 0-2 ✈ Motherwell",
+      "D 1-3 ✈ Kilmarnock",
+      "V 1-0 🏠 Falkirk",
+      "D 1-3 🏠 Celtic",
+      "D 0-2 ✈ Aberdeen"
+     ],
+     "forma": "3 pts, 3:10 · 0.60 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "visitante": {
+     "nombre": "St Mirren",
+     "sede": "9 PJ · 4-0-5 · 11:15 · 12 pts (fuera)",
+     "temporada": "19 PJ · 6-3-10 · 22:38 · 21 pts",
+     "goles": "22:38 (22 a favor, 38 en contra)",
+     "puntos": "21 pts (1.11 por partido)",
+     "ultimos": "9 PJ · 4-0-5 · 11:15 · 12 pts",
+     "racha": [
+      "E 2-2 🏠 Falkirk",
+      "V 2-0 ✈ Dundee United",
+      "D 0-5 🏠 Hearts",
+      "V 4-1 ✈ St Johnstone",
+      "D 1-4 🏠 Kilmarnock"
+     ],
+     "forma": "7 pts, 9:12 · 1.40 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "fuentes": [
+     {
+      "nombre": "A",
+      "peso": 10,
+      "pct": [
+       47.7,
+       15.6,
+       36.7
+      ]
+     },
+     {
+      "nombre": "C",
+      "peso": 60,
+      "pct": [
+       45.2,
+       23.7,
+       31.2
+      ]
+     },
+     {
+      "nombre": "D",
+      "peso": 30,
+      "pct": [
+       43.1,
+       23.5,
+       33.4
+      ]
+     },
+     {
+      "nombre": "E",
+      "peso": 0,
+      "pct": [
+       39.3,
+       20.6,
+       40.1
+      ]
+     }
+    ],
+    "goles_esperados": {
+     "local": 1.7,
+     "visitante": 1.37,
+     "media": 1.45,
+     "sin_bajas": null
+    },
+    "sin_bajas": null,
+    "recalibracion": null,
+    "base": {
+     "pct": [
+      43.5,
+      23.8,
+      32.7
+     ],
+     "partidos": 111
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.696231,
+     1.373722
+    ],
+    "fuentes": {
+     "A": [
+      0.47693,
+      0.156401,
+      0.366669
+     ],
+     "D": [
+      0.431219,
+      0.234619,
+      0.334162
+     ],
+     "E": [
+      0.393059,
+      0.2062,
+      0.400741
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
+    },
+    "partidos": {
+     "local": 19,
+     "visitante": 19
+    },
+    "igualdad": {
+     "local": [
+      19,
+      6,
+      2
+     ],
+     "visitante": [
+      19,
+      6,
+      3
+     ]
+    },
+    "bajas": {
+     "local": [],
+     "visitante": []
+    },
+    "mercado": null
+   },
+   "sugerencias_x": [],
+   "lesionados": {
+    "local": [],
+    "visitante": [],
+    "consultado": true,
+    "efecto": {
+     "local": 0.0,
+     "visitante": 0.0
+    }
+   },
+   "avisos_mercado": []
+  },
+  {
+   "n": 12,
+   "liga": "SC0",
+   "liga_nombre": "Scottish Premiership",
+   "jornada": 22,
+   "local": "Falkirk",
+   "visitante": "Dundee United",
+   "fecha": "sáb 26/12 16:00",
+   "fecha_iso": "2026-12-26T15:00+00:00",
+   "del_boleto": false,
+   "toto": true,
+   "pct": [
+    47.4,
+    24.0,
+    28.6
+   ],
+   "favorito": "1",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 1X",
+   "signos": [
+    "1",
+    "X"
+   ],
+   "reparto": [
+    66,
+    34
+   ],
+   "reparto_texto": "1 66 / X 34",
+   "forzada": false,
+   "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 4.5 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X.",
+   "signos_a_mano": false,
+   "dudoso": false,
+   "marcador": "",
+   "marca": "",
+   "detalle": {
+    "local": {
+     "nombre": "Falkirk",
+     "sede": "9 PJ · 4-2-3 · 12:9 · 14 pts (casa)",
+     "temporada": "19 PJ · 7-6-6 · 26:21 · 27 pts",
+     "goles": "26:21 (26 a favor, 21 en contra)",
+     "puntos": "27 pts (1.42 por partido)",
+     "ultimos": "9 PJ · 4-2-3 · 12:9 · 14 pts",
+     "racha": [
+      "E 2-2 ✈ St Mirren",
+      "E 0-0 🏠 Aberdeen",
+      "D 0-1 ✈ Dundee",
+      "E 1-1 🏠 Motherwell",
+      "D 1-2 ✈ Rangers"
+     ],
+     "forma": "3 pts, 4:6 · 0.60 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "visitante": {
+     "nombre": "Dundee United",
+     "sede": "9 PJ · 4-2-3 · 16:14 · 14 pts (fuera)",
+     "temporada": "18 PJ · 7-5-6 · 26:30 · 26 pts",
+     "goles": "26:30 (26 a favor, 30 en contra)",
+     "puntos": "26 pts (1.44 por partido)",
+     "ultimos": "9 PJ · 4-2-3 · 16:14 · 14 pts",
+     "racha": [
+      "V 1-0 🏠 Kilmarnock",
+      "D 0-2 🏠 St Mirren",
+      "V 2-1 ✈ Aberdeen",
+      "D 0-3 ✈ Rangers",
+      "D 2-7 🏠 St Johnstone"
+     ],
+     "forma": "6 pts, 5:13 · 1.20 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "fuentes": [
+     {
+      "nombre": "A",
+      "peso": 10,
+      "pct": [
+       40.6,
+       22.8,
+       36.7
+      ]
+     },
+     {
+      "nombre": "C",
+      "peso": 60,
+      "pct": [
+       50.6,
+       24.4,
+       25.0
+      ]
+     },
+     {
+      "nombre": "D",
+      "peso": 30,
+      "pct": [
+       43.4,
+       23.7,
+       33.0
+      ]
+     },
+     {
+      "nombre": "E",
+      "peso": 0,
+      "pct": [
+       45.9,
+       22.6,
+       31.5
+      ]
+     }
+    ],
+    "goles_esperados": {
+     "local": 1.66,
+     "visitante": 1.09,
+     "media": 1.45,
+     "sin_bajas": null
+    },
+    "sin_bajas": null,
+    "recalibracion": null,
+    "base": {
+     "pct": [
+      43.5,
+      23.8,
+      32.7
+     ],
+     "partidos": 111
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.656319,
+     1.089595
+    ],
+    "fuentes": {
+     "A": [
+      0.405502,
+      0.22783,
+      0.366669
+     ],
+     "D": [
+      0.433609,
+      0.2365,
+      0.329891
+     ],
+     "E": [
+      0.45879,
+      0.226027,
+      0.315183
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
+    },
+    "partidos": {
+     "local": 19,
+     "visitante": 18
+    },
+    "igualdad": {
+     "local": [
+      19,
+      7,
+      6
+     ],
+     "visitante": [
+      18,
+      7,
+      5
+     ]
+    },
+    "bajas": {
+     "local": [],
+     "visitante": []
+    },
+    "mercado": null
+   },
+   "sugerencias_x": [],
+   "lesionados": {
+    "local": [],
+    "visitante": [],
+    "consultado": true,
+    "efecto": {
+     "local": 0.0,
+     "visitante": 0.0
+    }
+   },
+   "avisos_mercado": []
+  },
+  {
+   "n": 13,
+   "liga": "SC0",
+   "liga_nombre": "Scottish Premiership",
+   "jornada": 22,
+   "local": "St Johnstone",
+   "visitante": "Aberdeen",
+   "fecha": "sáb 26/12 16:00",
+   "fecha_iso": "2026-12-26T15:00+00:00",
+   "del_boleto": false,
+   "toto": true,
+   "pct": [
+    47.6,
+    22.8,
+    29.6
+   ],
+   "favorito": "1",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 1X",
+   "signos": [
+    "1",
+    "X"
+   ],
+   "reparto": [
+    68,
+    32
+   ],
+   "reparto_texto": "1 68 / X 32",
+   "forzada": false,
+   "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 6.7 puntos del 2 (29.6 %), menos de 8: se cambia el 2 por la X.",
+   "signos_a_mano": false,
+   "dudoso": false,
+   "marcador": "",
+   "marca": "",
+   "detalle": {
+    "local": {
+     "nombre": "St Johnstone",
+     "sede": "8 PJ · 3-3-2 · 13:14 · 12 pts (casa)",
+     "temporada": "18 PJ · 5-6-7 · 29:35 · 21 pts",
+     "goles": "29:35 (29 a favor, 35 en contra)",
+     "puntos": "21 pts (1.17 por partido)",
+     "ultimos": "8 PJ · 3-3-2 · 13:14 · 12 pts",
+     "racha": [
+      "E 2-2 ✈ Hibernian",
+      "D 1-5 ✈ Celtic",
+      "D 1-4 🏠 St Mirren",
+      "V 7-2 ✈ Dundee United",
+      "D 1-2 ✈ Falkirk"
+     ],
+     "forma": "4 pts, 12:15 · 0.80 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "visitante": {
+     "nombre": "Aberdeen",
+     "sede": "9 PJ · 2-2-5 · 14:18 · 8 pts (fuera)",
+     "temporada": "19 PJ · 5-3-11 · 22:32 · 18 pts",
+     "goles": "22:32 (22 a favor, 32 en contra)",
+     "puntos": "18 pts (0.95 por partido)",
+     "ultimos": "9 PJ · 2-2-5 · 14:18 · 8 pts",
+     "racha": [
+      "D 0-3 🏠 Celtic",
+      "E 0-0 ✈ Falkirk",
+      "D 1-2 🏠 Dundee United",
+      "D 1-4 ✈ Hearts",
+      "V 2-0 🏠 Dundee"
+     ],
+     "forma": "4 pts, 4:9 · 0.80 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "fuentes": [
+     {
+      "nombre": "A",
+      "peso": 10,
+      "pct": [
+       45.5,
+       27.5,
+       27.0
+      ]
+     },
+     {
+      "nombre": "C",
+      "peso": 60,
+      "pct": [
+       48.6,
+       22.3,
+       29.1
+      ]
+     },
+     {
+      "nombre": "D",
+      "peso": 30,
+      "pct": [
+       46.3,
+       22.4,
+       31.3
+      ]
+     },
+     {
+      "nombre": "E",
+      "peso": 0,
+      "pct": [
+       45.1,
+       23.0,
+       31.9
+      ]
+     }
+    ],
+    "goles_esperados": {
+     "local": 1.9,
+     "visitante": 1.43,
+     "media": 1.45,
+     "sin_bajas": null
+    },
+    "sin_bajas": null,
+    "recalibracion": null,
+    "base": {
+     "pct": [
+      43.5,
+      23.8,
+      32.7
+     ],
+     "partidos": 111
+    }
+   },
+   "recalculo": {
+    "lam": [
+     1.902658,
+     1.433449
+    ],
+    "fuentes": {
+     "A": [
+      0.455439,
+      0.275054,
+      0.269507
+     ],
+     "D": [
+      0.462825,
+      0.224001,
+      0.313175
+     ],
+     "E": [
+      0.450938,
+      0.229993,
+      0.319069
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
+    },
+    "partidos": {
+     "local": 18,
+     "visitante": 19
+    },
+    "igualdad": {
+     "local": [
+      18,
+      5,
+      6
+     ],
+     "visitante": [
+      19,
+      5,
+      3
+     ]
+    },
+    "bajas": {
+     "local": [],
+     "visitante": []
+    },
+    "mercado": null
+   },
+   "sugerencias_x": [],
+   "lesionados": {
+    "local": [],
+    "visitante": [],
+    "consultado": true,
+    "efecto": {
+     "local": 0.0,
+     "visitante": 0.0
+    }
+   },
+   "avisos_mercado": []
+  },
+  {
    "n": null,
    "liga": "E1",
    "liga_nombre": "Championship",
@@ -42855,6 +45759,198 @@
       22,
       13,
       6
+     ]
+    },
+    "bajas": {
+     "local": [],
+     "visitante": []
+    },
+    "mercado": null
+   },
+   "sugerencias_x": [],
+   "lesionados": {
+    "local": [],
+    "visitante": [],
+    "consultado": true,
+    "efecto": {
+     "local": 0.0,
+     "visitante": 0.0
+    }
+   },
+   "avisos_mercado": []
+  },
+  {
+   "n": null,
+   "liga": "SC0",
+   "liga_nombre": "Scottish Premiership",
+   "jornada": 22,
+   "local": "Celtic",
+   "visitante": "Motherwell",
+   "fecha": "sáb 26/12 16:00",
+   "fecha_iso": "2026-12-26T15:00+00:00",
+   "del_boleto": false,
+   "toto": false,
+   "pct": [
+    67.8,
+    17.1,
+    15.1
+   ],
+   "favorito": "1",
+   "tipo": "fijo",
+   "propuesta": "📌 Fijo 1",
+   "signos": [
+    "1"
+   ],
+   "reparto": [
+    100
+   ],
+   "reparto_texto": "100 %",
+   "forzada": false,
+   "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+   "signos_a_mano": false,
+   "dudoso": false,
+   "marcador": "",
+   "marca": "",
+   "detalle": {
+    "local": {
+     "nombre": "Celtic",
+     "sede": "9 PJ · 7-1-1 · 25:7 · 22 pts (casa)",
+     "temporada": "18 PJ · 14-1-3 · 44:16 · 43 pts",
+     "goles": "44:16 (44 a favor, 16 en contra)",
+     "puntos": "43 pts (2.39 por partido)",
+     "ultimos": "9 PJ · 7-1-1 · 25:7 · 22 pts",
+     "racha": [
+      "V 3-0 ✈ Aberdeen",
+      "V 5-1 🏠 St Johnstone",
+      "V 3-1 ✈ Dundee",
+      "D 1-3 ✈ Hearts",
+      "V 4-1 🏠 St Mirren"
+     ],
+     "forma": "12 pts, 16:6 · 2.40 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "visitante": {
+     "nombre": "Motherwell",
+     "sede": "9 PJ · 1-4-4 · 12:17 · 7 pts (fuera)",
+     "temporada": "19 PJ · 5-5-9 · 22:28 · 20 pts",
+     "goles": "22:28 (22 a favor, 28 en contra)",
+     "puntos": "20 pts (1.05 por partido)",
+     "ultimos": "9 PJ · 1-4-4 · 12:17 · 7 pts",
+     "racha": [
+      "V 2-0 🏠 Dundee",
+      "D 0-3 ✈ Hearts",
+      "D 0-1 🏠 Kilmarnock",
+      "E 1-1 ✈ Falkirk",
+      "V 3-0 🏠 Hibernian"
+     ],
+     "forma": "7 pts, 6:5 · 1.40 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "fuentes": [
+     {
+      "nombre": "A",
+      "peso": 10,
+      "pct": [
+       54.8,
+       26.4,
+       18.8
+      ]
+     },
+     {
+      "nombre": "C",
+      "peso": 60,
+      "pct": [
+       73.3,
+       16.4,
+       10.3
+      ]
+     },
+     {
+      "nombre": "D",
+      "peso": 30,
+      "pct": [
+       61.0,
+       15.5,
+       23.6
+      ]
+     },
+     {
+      "nombre": "E",
+      "peso": 0,
+      "pct": [
+       54.9,
+       18.2,
+       26.9
+      ]
+     }
+    ],
+    "goles_esperados": {
+     "local": 2.42,
+     "visitante": 0.79,
+     "media": 1.45,
+     "sin_bajas": null
+    },
+    "sin_bajas": null,
+    "recalibracion": null,
+    "base": {
+     "pct": [
+      43.5,
+      23.8,
+      32.7
+     ],
+     "partidos": 111
+    }
+   },
+   "recalculo": {
+    "lam": [
+     2.415733,
+     0.788937
+    ],
+    "fuentes": {
+     "A": [
+      0.548359,
+      0.263544,
+      0.188097
+     ],
+     "D": [
+      0.609587,
+      0.15475,
+      0.235663
+     ],
+     "E": [
+      0.548899,
+      0.182408,
+      0.268693
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
+    },
+    "partidos": {
+     "local": 18,
+     "visitante": 19
+    },
+    "igualdad": {
+     "local": [
+      18,
+      14,
+      1
+     ],
+     "visitante": [
+      19,
+      5,
+      5
      ]
     },
     "bajas": {
@@ -44795,6 +47891,392 @@
       22,
       10,
       6
+     ]
+    },
+    "bajas": {
+     "local": [],
+     "visitante": []
+    },
+    "mercado": null
+   },
+   "sugerencias_x": [],
+   "lesionados": {
+    "local": [],
+    "visitante": [],
+    "consultado": true,
+    "efecto": {
+     "local": 0.0,
+     "visitante": 0.0
+    }
+   },
+   "avisos_mercado": []
+  },
+  {
+   "n": null,
+   "liga": "SC0",
+   "liga_nombre": "Scottish Premiership",
+   "jornada": 22,
+   "local": "Kilmarnock",
+   "visitante": "Rangers",
+   "fecha": "sáb 26/12 18:45",
+   "fecha_iso": "2026-12-26T17:45+00:00",
+   "del_boleto": false,
+   "toto": false,
+   "pct": [
+    19.1,
+    17.7,
+    63.2
+   ],
+   "favorito": "2",
+   "tipo": "doble",
+   "propuesta": "✌ Doble 2X",
+   "signos": [
+    "2",
+    "X"
+   ],
+   "reparto": [
+    78,
+    22
+   ],
+   "reparto_texto": "2 78 / X 22",
+   "forzada": false,
+   "regla": "x_dobles",
+   "motivo": "",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.7 %) está a 1.5 puntos del 1 (19.1 %), menos de 8: se cambia el 1 por la X.",
+   "signos_a_mano": false,
+   "dudoso": true,
+   "marcador": "",
+   "marca": "",
+   "detalle": {
+    "local": {
+     "nombre": "Kilmarnock",
+     "sede": "9 PJ · 2-2-5 · 13:22 · 8 pts (casa)",
+     "temporada": "19 PJ · 5-3-11 · 24:38 · 18 pts",
+     "goles": "24:38 (24 a favor, 38 en contra)",
+     "puntos": "18 pts (0.95 por partido)",
+     "ultimos": "9 PJ · 2-2-5 · 13:22 · 8 pts",
+     "racha": [
+      "D 0-1 ✈ Dundee United",
+      "V 3-1 🏠 Dundee",
+      "V 1-0 ✈ Motherwell",
+      "D 1-2 🏠 Hibernian",
+      "V 4-1 ✈ St Mirren"
+     ],
+     "forma": "9 pts, 9:5 · 1.80 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "visitante": {
+     "nombre": "Rangers",
+     "sede": "9 PJ · 6-3-0 · 15:8 · 21 pts (fuera)",
+     "temporada": "18 PJ · 14-3-1 · 37:15 · 45 pts",
+     "goles": "37:15 (37 a favor, 15 en contra)",
+     "puntos": "45 pts (2.50 por partido)",
+     "ultimos": "9 PJ · 6-3-0 · 15:8 · 21 pts",
+     "racha": [
+      "V 4-1 🏠 Hearts",
+      "V 2-1 ✈ Hibernian",
+      "V 3-0 🏠 Dundee United",
+      "V 2-1 🏠 Falkirk",
+      "V 3-2 🏠 Aberdeen"
+     ],
+     "forma": "15 pts, 14:5 · 3.00 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "fuentes": [
+     {
+      "nombre": "A",
+      "peso": 10,
+      "pct": [
+       22.7,
+       26.4,
+       51.0
+      ]
+     },
+     {
+      "nombre": "C",
+      "peso": 60,
+      "pct": [
+       13.5,
+       18.0,
+       68.5
+      ]
+     },
+     {
+      "nombre": "D",
+      "peso": 30,
+      "pct": [
+       29.1,
+       14.1,
+       56.7
+      ]
+     },
+     {
+      "nombre": "E",
+      "peso": 0,
+      "pct": [
+       37.6,
+       19.4,
+       43.0
+      ]
+     }
+    ],
+    "goles_esperados": {
+     "local": 0.93,
+     "visitante": 2.32,
+     "media": 1.45,
+     "sin_bajas": null
+    },
+    "sin_bajas": null,
+    "recalibracion": null,
+    "base": {
+     "pct": [
+      43.5,
+      23.8,
+      32.7
+     ],
+     "partidos": 111
+    }
+   },
+   "recalculo": {
+    "lam": [
+     0.929977,
+     2.322297
+    ],
+    "fuentes": {
+     "A": [
+      0.22693,
+      0.263544,
+      0.509526
+     ],
+     "D": [
+      0.291272,
+      0.141245,
+      0.567483
+     ],
+     "E": [
+      0.375933,
+      0.194304,
+      0.429763
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
+    },
+    "partidos": {
+     "local": 19,
+     "visitante": 18
+    },
+    "igualdad": {
+     "local": [
+      19,
+      5,
+      3
+     ],
+     "visitante": [
+      18,
+      14,
+      3
+     ]
+    },
+    "bajas": {
+     "local": [],
+     "visitante": []
+    },
+    "mercado": null
+   },
+   "sugerencias_x": [],
+   "lesionados": {
+    "local": [],
+    "visitante": [],
+    "consultado": true,
+    "efecto": {
+     "local": 0.0,
+     "visitante": 0.0
+    }
+   },
+   "avisos_mercado": []
+  },
+  {
+   "n": null,
+   "liga": "SC0",
+   "liga_nombre": "Scottish Premiership",
+   "jornada": 22,
+   "local": "Hearts",
+   "visitante": "Hibernian",
+   "fecha": "dom 27/12 13:00",
+   "fecha_iso": "2026-12-27T12:00+00:00",
+   "del_boleto": false,
+   "toto": false,
+   "pct": [
+    65.4,
+    15.8,
+    18.9
+   ],
+   "favorito": "1",
+   "tipo": "fijo",
+   "propuesta": "📌 Fijo 1",
+   "signos": [
+    "1"
+   ],
+   "reparto": [
+    100
+   ],
+   "reparto_texto": "100 %",
+   "forzada": false,
+   "regla": "",
+   "motivo": "",
+   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+   "signos_a_mano": false,
+   "dudoso": false,
+   "marcador": "",
+   "marca": "",
+   "detalle": {
+    "local": {
+     "nombre": "Hearts",
+     "sede": "9 PJ · 7-1-1 · 27:11 · 22 pts (casa)",
+     "temporada": "18 PJ · 11-2-5 · 50:28 · 35 pts",
+     "goles": "50:28 (50 a favor, 28 en contra)",
+     "puntos": "35 pts (1.94 por partido)",
+     "ultimos": "9 PJ · 7-1-1 · 27:11 · 22 pts",
+     "racha": [
+      "D 1-4 ✈ Rangers",
+      "V 3-0 🏠 Motherwell",
+      "V 5-0 ✈ St Mirren",
+      "V 4-1 🏠 Aberdeen",
+      "V 3-1 🏠 Celtic"
+     ],
+     "forma": "12 pts, 16:6 · 2.40 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "visitante": {
+     "nombre": "Hibernian",
+     "sede": "8 PJ · 4-1-3 · 12:10 · 13 pts (fuera)",
+     "temporada": "18 PJ · 5-3-10 · 22:30 · 18 pts",
+     "goles": "22:30 (22 a favor, 30 en contra)",
+     "puntos": "18 pts (1.00 por partido)",
+     "ultimos": "8 PJ · 4-1-3 · 12:10 · 13 pts",
+     "racha": [
+      "E 2-2 🏠 St Johnstone",
+      "D 1-2 🏠 Rangers",
+      "V 2-1 ✈ Kilmarnock",
+      "D 0-3 ✈ Motherwell",
+      "V 2-1 🏠 Dundee"
+     ],
+     "forma": "7 pts, 7:9 · 1.40 por partido",
+     "goleadores": [],
+     "bajas": [],
+     "aviso": "",
+     "sede_extrema": "",
+     "cansancio": ""
+    },
+    "fuentes": [
+     {
+      "nombre": "A",
+      "peso": 10,
+      "pct": [
+       52.7,
+       16.2,
+       31.1
+      ]
+     },
+     {
+      "nombre": "C",
+      "peso": 60,
+      "pct": [
+       72.4,
+       14.6,
+       13.0
+      ]
+     },
+     {
+      "nombre": "D",
+      "peso": 30,
+      "pct": [
+       55.6,
+       17.9,
+       26.5
+      ]
+     },
+     {
+      "nombre": "E",
+      "peso": 0,
+      "pct": [
+       57.5,
+       17.1,
+       25.5
+      ]
+     }
+    ],
+    "goles_esperados": {
+     "local": 2.98,
+     "visitante": 1.25,
+     "media": 1.45,
+     "sin_bajas": null
+    },
+    "sin_bajas": null,
+    "recalibracion": null,
+    "base": {
+     "pct": [
+      43.5,
+      23.8,
+      32.7
+     ],
+     "partidos": 111
+    }
+   },
+   "recalculo": {
+    "lam": [
+     2.975564,
+     1.247997
+    ],
+    "fuentes": {
+     "A": [
+      0.526867,
+      0.162417,
+      0.310716
+     ],
+     "D": [
+      0.555571,
+      0.179305,
+      0.265124
+     ],
+     "E": [
+      0.574664,
+      0.170512,
+      0.254824
+     ]
+    },
+    "goleadores": {
+     "local": [],
+     "visitante": []
+    },
+    "partidos": {
+     "local": 18,
+     "visitante": 18
+    },
+    "igualdad": {
+     "local": [
+      18,
+      11,
+      2
+     ],
+     "visitante": [
+      18,
+      5,
+      3
      ]
     },
     "bajas": {
@@ -56607,34 +60089,34 @@
  ],
  "aciertos": {
   "temporada": 2026,
-  "jornadas": 157,
+  "jornadas": 178,
   "resumenes": [
    {
     "etiqueta": "Todos los partidos",
-    "n": 1483,
+    "n": 1594,
     "favorito": {
-     "propuestos": 1483,
-     "acertados": 724,
-     "pct": 48.8
+     "propuestos": 1594,
+     "acertados": 780,
+     "pct": 48.9
     },
     "fijos": {
-     "propuestos": 70,
-     "acertados": 47,
+     "propuestos": 73,
+     "acertados": 49,
      "pct": 67.1
     },
     "dobles": {
-     "propuestos": 1263,
-     "acertados": 968,
+     "propuestos": 1357,
+     "acertados": 1039,
      "pct": 76.6
     },
     "triples": {
-     "propuestos": 150,
-     "acertados": 150,
+     "propuestos": 164,
+     "acertados": 164,
      "pct": 100.0
     },
     "triples_detalle": {
-     "n": 150,
-     "con_doble": 115,
+     "n": 164,
+     "con_doble": 128,
      "boletos": [
       {
        "jornada": "19-09",
@@ -57048,6 +60530,22 @@
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.6 %) está a 0.7 puntos del 2 (19.3 %), menos de 8: se cambia el 2 por la X."
    },
    {
+    "liga": "SC0",
+    "jornada": 21,
+    "fecha": "dom 20/12",
+    "local": "Rangers",
+    "visitante": "Hearts",
+    "pct": [
+     47.5,
+     20.8,
+     31.6
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "4-1",
+    "signo": "1",
+    "acierta": true
+   },
+   {
     "liga": "I1",
     "jornada": 16,
     "fecha": "dom 20/12",
@@ -57243,6 +60741,23 @@
     "marcador": "3-2",
     "signo": "1",
     "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 21,
+    "fecha": "dom 20/12",
+    "local": "Aberdeen",
+    "visitante": "Celtic",
+    "pct": [
+     22.2,
+     17.3,
+     60.4
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "0-3",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.3 %) está a 4.9 puntos del 1 (22.2 %), menos de 8: se cambia el 1 por la X."
    },
    {
     "liga": "I1",
@@ -57475,6 +60990,72 @@
     "marcador": "0-2",
     "signo": "2",
     "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 21,
+    "fecha": "sáb 19/12",
+    "local": "St Mirren",
+    "visitante": "Falkirk",
+    "pct": [
+     29.4,
+     23.9,
+     46.8
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.9 %) está a 5.5 puntos del 1 (29.4 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 21,
+    "fecha": "sáb 19/12",
+    "local": "Motherwell",
+    "visitante": "Dundee",
+    "pct": [
+     44.0,
+     23.1,
+     32.9
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 20,
+    "fecha": "sáb 19/12",
+    "local": "Hibernian",
+    "visitante": "St Johnstone",
+    "pct": [
+     40.2,
+     22.6,
+     37.3
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": false
+   },
+   {
+    "liga": "SC0",
+    "jornada": 21,
+    "fecha": "sáb 19/12",
+    "local": "Dundee United",
+    "visitante": "Kilmarnock",
+    "pct": [
+     49.5,
+     21.5,
+     29.0
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.5 %) está a 7.5 puntos del 2 (29.0 %), menos de 8: se cambia el 2 por la X."
    },
    {
     "liga": "E1",
@@ -58408,6 +61989,23 @@
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.4 %) está a 7.1 puntos del 1 (32.4 %), menos de 8: se cambia el 1 por la X."
    },
    {
+    "liga": "SC0",
+    "jornada": 20,
+    "fecha": "dom 13/12",
+    "local": "Hearts",
+    "visitante": "Motherwell",
+    "pct": [
+     63.9,
+     17.7,
+     18.4
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "3-0",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.7 %) está a 0.8 puntos del 2 (18.4 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
     "liga": "BL1",
     "jornada": 13,
     "fecha": "dom 13/12",
@@ -58948,6 +62546,56 @@
     "signo": "1",
     "acierta": true,
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.1 %) está a 1.7 puntos del 2 (23.8 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 20,
+    "fecha": "sáb 12/12",
+    "local": "Kilmarnock",
+    "visitante": "Dundee",
+    "pct": [
+     39.4,
+     22.2,
+     38.4
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "3-1",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 20,
+    "fecha": "sáb 12/12",
+    "local": "Falkirk",
+    "visitante": "Aberdeen",
+    "pct": [
+     52.2,
+     22.2,
+     25.6
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "0-0",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.2 %) está a 3.4 puntos del 2 (25.6 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 20,
+    "fecha": "sáb 12/12",
+    "local": "Dundee United",
+    "visitante": "St Mirren",
+    "pct": [
+     54.9,
+     20.4,
+     24.7
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "0-2",
+    "signo": "2",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.4 %) está a 4.2 puntos del 2 (24.7 %), menos de 8: se cambia el 2 por la X."
    },
    {
     "liga": "E1",
@@ -59738,6 +63386,23 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 19,
+    "fecha": "lun 07/12",
+    "local": "Hibernian",
+    "visitante": "Rangers",
+    "pct": [
+     22.1,
+     20.6,
+     57.3
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.6 %) está a 1.5 puntos del 1 (22.1 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
     "liga": "I1",
     "jornada": 14,
     "fecha": "lun 07/12",
@@ -60410,6 +64075,23 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 19,
+    "fecha": "sáb 05/12",
+    "local": "St Mirren",
+    "visitante": "Hearts",
+    "pct": [
+     24.6,
+     17.5,
+     57.8
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "0-5",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.5 %) está a 7.1 puntos del 1 (24.6 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
     "liga": "E0",
     "jornada": 14,
     "fecha": "sáb 05/12",
@@ -60523,6 +64205,73 @@
     "signo": "1",
     "acierta": true,
     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.7 a 41.2 (16.5 puntos) y los puntos por partido son 1.07 y 0.86 (diferencia 0.21). Sale doble con los dos más probables."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 19,
+    "fecha": "sáb 05/12",
+    "local": "Motherwell",
+    "visitante": "Kilmarnock",
+    "pct": [
+     51.6,
+     21.4,
+     27.0
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.4 %) está a 5.6 puntos del 2 (27.0 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 19,
+    "fecha": "sáb 05/12",
+    "local": "Dundee",
+    "visitante": "Falkirk",
+    "pct": [
+     31.1,
+     23.6,
+     45.4
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.6 %) está a 7.5 puntos del 1 (31.1 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 19,
+    "fecha": "sáb 05/12",
+    "local": "Celtic",
+    "visitante": "St Johnstone",
+    "pct": [
+     64.1,
+     17.4,
+     18.5
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "5-1",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.4 %) está a 1.1 puntos del 2 (18.5 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 19,
+    "fecha": "sáb 05/12",
+    "local": "Aberdeen",
+    "visitante": "Dundee United",
+    "pct": [
+     41.0,
+     22.6,
+     36.4
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true
    },
    {
     "liga": "E1",
@@ -61255,6 +65004,108 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 17,
+    "fecha": "mié 02/12",
+    "local": "St Johnstone",
+    "visitante": "St Mirren",
+    "pct": [
+     50.9,
+     23.5,
+     25.7
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "1-4",
+    "signo": "2",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.5 %) está a 2.2 puntos del 2 (25.7 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 18,
+    "fecha": "mié 02/12",
+    "local": "Rangers",
+    "visitante": "Dundee United",
+    "pct": [
+     59.5,
+     19.3,
+     21.2
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "3-0",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.3 %) está a 1.9 puntos del 2 (21.2 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 18,
+    "fecha": "mié 02/12",
+    "local": "Kilmarnock",
+    "visitante": "Hibernian",
+    "pct": [
+     38.8,
+     23.4,
+     37.8
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.4 a 38.8 (15.4 puntos) y los puntos por partido son 0.80 y 0.93 (diferencia 0.13). Sale doble con los dos más probables."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 18,
+    "fecha": "mié 02/12",
+    "local": "Hearts",
+    "visitante": "Aberdeen",
+    "pct": [
+     59.5,
+     18.3,
+     22.2
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "4-1",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.3 %) está a 3.9 puntos del 2 (22.2 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 18,
+    "fecha": "mié 02/12",
+    "local": "Falkirk",
+    "visitante": "Motherwell",
+    "pct": [
+     51.7,
+     23.0,
+     25.4
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.0 %) está a 2.4 puntos del 2 (25.4 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 18,
+    "fecha": "mié 02/12",
+    "local": "Dundee",
+    "visitante": "Celtic",
+    "pct": [
+     24.1,
+     18.7,
+     57.3
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "1-3",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.7 %) está a 5.4 puntos del 1 (24.1 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
     "liga": "E0",
     "jornada": 13,
     "fecha": "mié 02/12",
@@ -61633,6 +65484,22 @@
     "signo": "2",
     "acierta": true,
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.8 %) está a 3.9 puntos del 1 (20.7 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 16,
+    "fecha": "dom 29/11",
+    "local": "Hearts",
+    "visitante": "Celtic",
+    "pct": [
+     33.3,
+     20.1,
+     46.6
+    ],
+    "propuesta": "✌ 21",
+    "marcador": "3-1",
+    "signo": "1",
+    "acierta": true
    },
    {
     "liga": "BL1",
@@ -62061,6 +65928,23 @@
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.8 %) está a 5.4 puntos del 2 (30.3 %), menos de 8: se cambia el 2 por la X."
    },
    {
+    "liga": "SC0",
+    "jornada": 17,
+    "fecha": "sáb 28/11",
+    "local": "Motherwell",
+    "visitante": "Hibernian",
+    "pct": [
+     40.1,
+     24.6,
+     35.3
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "3-0",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.6 a 40.1 (15.5 puntos) y los puntos por partido son 0.93 y 1.00 (diferencia 0.07). Sale doble con los dos más probables."
+   },
+   {
     "liga": "N1",
     "jornada": 15,
     "fecha": "sáb 28/11",
@@ -62208,6 +66092,73 @@
     "propuesta": "✌ 2X",
     "marcador": "3-4",
     "signo": "2",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 16,
+    "fecha": "sáb 28/11",
+    "local": "St Mirren",
+    "visitante": "Kilmarnock",
+    "pct": [
+     46.5,
+     23.3,
+     30.2
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "1-4",
+    "signo": "2",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.3 %) está a 6.9 puntos del 2 (30.2 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 17,
+    "fecha": "sáb 28/11",
+    "local": "Rangers",
+    "visitante": "Falkirk",
+    "pct": [
+     49.5,
+     23.9,
+     26.5
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.9 %) está a 2.6 puntos del 2 (26.5 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 16,
+    "fecha": "sáb 28/11",
+    "local": "Dundee United",
+    "visitante": "St Johnstone",
+    "pct": [
+     50.0,
+     24.0,
+     26.0
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "2-7",
+    "signo": "2",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 2.1 puntos del 2 (26.0 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 17,
+    "fecha": "sáb 28/11",
+    "local": "Aberdeen",
+    "visitante": "Dundee",
+    "pct": [
+     43.6,
+     22.6,
+     33.8
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "2-0",
+    "signo": "1",
     "acierta": true
    },
    {
@@ -62873,6 +66824,22 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 16,
+    "fecha": "mar 24/11",
+    "local": "Rangers",
+    "visitante": "Aberdeen",
+    "pct": [
+     60.8,
+     19.8,
+     19.5
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "3-2",
+    "signo": "1",
+    "acierta": true
+   },
+   {
     "liga": "E1",
     "jornada": 19,
     "fecha": "mar 24/11",
@@ -62885,6 +66852,22 @@
     ],
     "propuesta": "📌 1",
     "marcador": "3-0",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 16,
+    "fecha": "mar 24/11",
+    "local": "Hibernian",
+    "visitante": "Dundee",
+    "pct": [
+     40.0,
+     22.7,
+     37.3
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "2-1",
     "signo": "1",
     "acierta": true
    },
@@ -63513,6 +67496,23 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 15,
+    "fecha": "sáb 21/11",
+    "local": "Motherwell",
+    "visitante": "Rangers",
+    "pct": [
+     24.8,
+     22.7,
+     52.5
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.7 %) está a 2.1 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
     "liga": "N1",
     "jornada": 14,
     "fecha": "sáb 21/11",
@@ -63643,6 +67643,22 @@
     "signo": "1",
     "acierta": true,
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 5.2 puntos del 2 (31.5 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 15,
+    "fecha": "sáb 21/11",
+    "local": "Dundee",
+    "visitante": "Hearts",
+    "pct": [
+     44.3,
+     22.6,
+     33.1
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "0-8",
+    "signo": "2",
+    "acierta": true
    },
    {
     "liga": "N1",
@@ -63810,6 +67826,72 @@
     "signo": "2",
     "acierta": false,
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.4 %) está a 3.5 puntos del 2 (27.9 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 15,
+    "fecha": "sáb 21/11",
+    "local": "Kilmarnock",
+    "visitante": "Aberdeen",
+    "pct": [
+     36.2,
+     25.0,
+     38.8
+    ],
+    "propuesta": "🎲 21X",
+    "marcador": "2-4",
+    "signo": "2",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 15,
+    "fecha": "sáb 21/11",
+    "local": "Hibernian",
+    "visitante": "Dundee United",
+    "pct": [
+     38.6,
+     24.6,
+     36.8
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "0-4",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.6 a 38.6 (14.1 puntos) y los puntos por partido son 0.92 y 1.42 (diferencia 0.50). Sale doble con los dos más probables."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 15,
+    "fecha": "sáb 21/11",
+    "local": "Falkirk",
+    "visitante": "St Johnstone",
+    "pct": [
+     51.3,
+     23.2,
+     25.5
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.2 %) está a 2.3 puntos del 2 (25.5 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 15,
+    "fecha": "sáb 21/11",
+    "local": "Celtic",
+    "visitante": "St Mirren",
+    "pct": [
+     69.3,
+     15.9,
+     14.8
+    ],
+    "propuesta": "📌 1",
+    "marcador": "4-1",
+    "signo": "1",
+    "acierta": true
    },
    {
     "liga": "E1",
@@ -64700,6 +68782,22 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 14,
+    "fecha": "dom 08/11",
+    "local": "Celtic",
+    "visitante": "Kilmarnock",
+    "pct": [
+     74.7,
+     12.9,
+     12.3
+    ],
+    "propuesta": "📌 1",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true
+   },
+   {
     "liga": "N1",
     "jornada": 13,
     "fecha": "dom 08/11",
@@ -64765,6 +68863,23 @@
     "signo": "1",
     "acierta": true,
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.9 %) está a 2.4 puntos del 2 (22.3 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 14,
+    "fecha": "dom 08/11",
+    "local": "Hearts",
+    "visitante": "Falkirk",
+    "pct": [
+     47.1,
+     24.4,
+     28.5
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "2-5",
+    "signo": "2",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.4 %) está a 4.0 puntos del 2 (28.5 %), menos de 8: se cambia el 2 por la X."
    },
    {
     "liga": "BL1",
@@ -65064,6 +69179,23 @@
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.1 %) está a 1.7 puntos del 1 (19.9 %), menos de 8: se cambia el 1 por la X."
    },
    {
+    "liga": "SC0",
+    "jornada": 14,
+    "fecha": "sáb 07/11",
+    "local": "St Mirren",
+    "visitante": "Rangers",
+    "pct": [
+     25.4,
+     23.8,
+     50.8
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "0-2",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.8 %) está a 1.6 puntos del 1 (25.4 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
     "liga": "N1",
     "jornada": 13,
     "fecha": "sáb 07/11",
@@ -65127,6 +69259,23 @@
     "marcador": "0-1",
     "signo": "2",
     "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 13,
+    "fecha": "sáb 07/11",
+    "local": "Aberdeen",
+    "visitante": "Hibernian",
+    "pct": [
+     45.9,
+     25.6,
+     28.6
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "0-4",
+    "signo": "2",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.6 %) está a 3.0 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X."
    },
    {
     "liga": "N1",
@@ -65258,6 +69407,40 @@
     "marcador": "0-0",
     "signo": "X",
     "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 14,
+    "fecha": "sáb 07/11",
+    "local": "St Johnstone",
+    "visitante": "Dundee",
+    "pct": [
+     36.1,
+     24.7,
+     39.2
+    ],
+    "propuesta": "✌ 21",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.7 a 39.2 (14.5 puntos) y los puntos por partido son 1.17 y 1.55 (diferencia 0.38). Sale doble con los dos más probables."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 14,
+    "fecha": "sáb 07/11",
+    "local": "Dundee United",
+    "visitante": "Motherwell",
+    "pct": [
+     50.2,
+     23.9,
+     25.9
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.9 %) está a 2.1 puntos del 2 (25.9 %), menos de 8: se cambia el 2 por la X."
    },
    {
     "liga": "E1",
@@ -66529,6 +70712,23 @@
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.2 %) está a 4.1 puntos del 1 (30.3 %), menos de 8: se cambia el 1 por la X."
    },
    {
+    "liga": "SC0",
+    "jornada": 13,
+    "fecha": "dom 01/11",
+    "local": "Falkirk",
+    "visitante": "Celtic",
+    "pct": [
+     26.1,
+     21.6,
+     52.4
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.6 %) está a 4.5 puntos del 1 (26.1 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
     "liga": "BL3",
     "jornada": 12,
     "fecha": "dom 01/11",
@@ -66892,6 +71092,38 @@
     "signo": "1",
     "acierta": false,
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.0 %) está a 3.2 puntos del 1 (29.3 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 13,
+    "fecha": "sáb 31/10",
+    "local": "Motherwell",
+    "visitante": "St Mirren",
+    "pct": [
+     42.6,
+     23.3,
+     34.2
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 13,
+    "fecha": "sáb 31/10",
+    "local": "Kilmarnock",
+    "visitante": "St Johnstone",
+    "pct": [
+     34.3,
+     23.4,
+     42.3
+    ],
+    "propuesta": "✌ 21",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": false
    },
    {
     "liga": "E1",
@@ -67608,6 +71840,104 @@
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.2 %) está a 4.5 puntos del 2 (23.7 %), menos de 8: se cambia el 2 por la X."
    },
    {
+    "liga": "SC0",
+    "jornada": 12,
+    "fecha": "mié 28/10",
+    "local": "Hearts",
+    "visitante": "Rangers",
+    "pct": [
+     37.9,
+     23.7,
+     38.4
+    ],
+    "propuesta": "✌ 21",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": false,
+    "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.7 a 38.4 (14.6 puntos) y los puntos por partido son 1.90 y 2.30 (diferencia 0.40). Sale doble con los dos más probables."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 12,
+    "fecha": "mié 28/10",
+    "local": "St Mirren",
+    "visitante": "Hibernian",
+    "pct": [
+     44.5,
+     23.7,
+     31.8
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": false
+   },
+   {
+    "liga": "SC0",
+    "jornada": 12,
+    "fecha": "mié 28/10",
+    "local": "St Johnstone",
+    "visitante": "Motherwell",
+    "pct": [
+     47.2,
+     24.5,
+     28.3
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.5 %) está a 3.8 puntos del 2 (28.3 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 12,
+    "fecha": "mié 28/10",
+    "local": "Dundee",
+    "visitante": "Kilmarnock",
+    "pct": [
+     59.2,
+     20.6,
+     20.2
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "3-1",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 12,
+    "fecha": "mié 28/10",
+    "local": "Celtic",
+    "visitante": "Dundee United",
+    "pct": [
+     65.3,
+     17.4,
+     17.3
+    ],
+    "propuesta": "📌 1",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": false
+   },
+   {
+    "liga": "SC0",
+    "jornada": 12,
+    "fecha": "mié 28/10",
+    "local": "Aberdeen",
+    "visitante": "Falkirk",
+    "pct": [
+     40.5,
+     27.1,
+     32.4
+    ],
+    "propuesta": "🎲 1X2",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": true
+   },
+   {
     "liga": "I1",
     "jornada": 9,
     "fecha": "mié 28/10",
@@ -68058,6 +72388,22 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 11,
+    "fecha": "dom 25/10",
+    "local": "Motherwell",
+    "visitante": "Hearts",
+    "pct": [
+     33.2,
+     21.1,
+     45.7
+    ],
+    "propuesta": "✌ 21",
+    "marcador": "0-2",
+    "signo": "2",
+    "acierta": true
+   },
+   {
     "liga": "I1",
     "jornada": 8,
     "fecha": "dom 25/10",
@@ -68287,6 +72633,23 @@
     "signo": "1",
     "acierta": true,
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.3 %) está a 4.7 puntos del 2 (28.0 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 11,
+    "fecha": "dom 25/10",
+    "local": "Hibernian",
+    "visitante": "Celtic",
+    "pct": [
+     18.5,
+     17.8,
+     63.6
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.8 %) está a 0.7 puntos del 1 (18.5 %), menos de 8: se cambia el 1 por la X."
    },
    {
     "liga": "I1",
@@ -68530,6 +72893,73 @@
     ],
     "propuesta": "🎲 21X",
     "marcador": "2-1",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 11,
+    "fecha": "sáb 24/10",
+    "local": "St Mirren",
+    "visitante": "Dundee",
+    "pct": [
+     31.6,
+     23.7,
+     44.7
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.7 %) está a 7.9 puntos del 1 (31.6 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 11,
+    "fecha": "sáb 24/10",
+    "local": "Rangers",
+    "visitante": "St Johnstone",
+    "pct": [
+     51.4,
+     24.2,
+     24.4
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "4-0",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.2 %) está a 0.2 puntos del 2 (24.4 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 11,
+    "fecha": "sáb 24/10",
+    "local": "Falkirk",
+    "visitante": "Kilmarnock",
+    "pct": [
+     48.7,
+     23.6,
+     27.7
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "3-0",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.6 %) está a 4.1 puntos del 2 (27.7 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 11,
+    "fecha": "sáb 24/10",
+    "local": "Dundee United",
+    "visitante": "Aberdeen",
+    "pct": [
+     40.9,
+     27.3,
+     31.7
+    ],
+    "propuesta": "🎲 1X2",
+    "marcador": "3-2",
     "signo": "1",
     "acierta": true
    },
@@ -69575,6 +74005,23 @@
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (29.1 %) está a 3.2 puntos del 2 (32.3 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 29.1 a 38.7 (9.6 puntos) y los puntos por partido son 1.00 y 1.38 (diferencia 0.38). Sale doble con los dos más probables."
    },
    {
+    "liga": "SC0",
+    "jornada": 10,
+    "fecha": "dom 18/10",
+    "local": "Celtic",
+    "visitante": "Hearts",
+    "pct": [
+     48.9,
+     23.4,
+     27.7
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "7-1",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.4 %) está a 4.3 puntos del 2 (27.7 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
     "liga": "BL1",
     "jornada": 6,
     "fecha": "dom 18/10",
@@ -69824,6 +74271,23 @@
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.6 %) está a 3.1 puntos del 1 (25.7 %), menos de 8: se cambia el 1 por la X."
    },
    {
+    "liga": "SC0",
+    "jornada": 10,
+    "fecha": "sáb 17/10",
+    "local": "Dundee",
+    "visitante": "Rangers",
+    "pct": [
+     34.9,
+     27.0,
+     38.1
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "2-2",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (27.0 %) está a 7.9 puntos del 1 (34.9 %), menos de 8: se cambia el 1 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 27.0 a 38.1 (11.0 puntos) y los puntos por partido son 1.62 y 2.38 (diferencia 0.75). Sale doble con los dos más probables."
+   },
+   {
     "liga": "N1",
     "jornada": 10,
     "fecha": "sáb 17/10",
@@ -70055,6 +74519,73 @@
     "signo": "X",
     "acierta": true,
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.1 %) está a 4.1 puntos del 2 (26.2 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 10,
+    "fecha": "sáb 17/10",
+    "local": "St Johnstone",
+    "visitante": "Dundee United",
+    "pct": [
+     43.5,
+     25.2,
+     31.2
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.2 %) está a 6.0 puntos del 2 (31.2 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 10,
+    "fecha": "sáb 17/10",
+    "local": "Kilmarnock",
+    "visitante": "Motherwell",
+    "pct": [
+     34.6,
+     24.2,
+     41.2
+    ],
+    "propuesta": "✌ 21",
+    "marcador": "3-2",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.2 a 41.2 (17.0 puntos) y los puntos por partido son 0.62 y 1.00 (diferencia 0.38). Sale doble con los dos más probables."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 10,
+    "fecha": "sáb 17/10",
+    "local": "Hibernian",
+    "visitante": "Falkirk",
+    "pct": [
+     40.7,
+     27.8,
+     31.4
+    ],
+    "propuesta": "🎲 1X2",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 10,
+    "fecha": "sáb 17/10",
+    "local": "Aberdeen",
+    "visitante": "St Mirren",
+    "pct": [
+     44.3,
+     25.6,
+     30.1
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "3-1",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.6 %) está a 4.5 puntos del 2 (30.1 %), menos de 8: se cambia el 2 por la X."
    },
    {
     "liga": "E1",
@@ -71347,6 +75878,22 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 9,
+    "fecha": "dom 11/10",
+    "local": "Aberdeen",
+    "visitante": "St Johnstone",
+    "pct": [
+     41.7,
+     27.0,
+     31.3
+    ],
+    "propuesta": "🎲 1X2",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": true
+   },
+   {
     "liga": "I1",
     "jornada": 6,
     "fecha": "dom 11/10",
@@ -71544,6 +76091,23 @@
     "marcador": "2-0",
     "signo": "1",
     "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 9,
+    "fecha": "dom 11/10",
+    "local": "Motherwell",
+    "visitante": "Celtic",
+    "pct": [
+     25.7,
+     21.9,
+     52.4
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "0-2",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 3.9 puntos del 1 (25.7 %), menos de 8: se cambia el 1 por la X."
    },
    {
     "liga": "E1",
@@ -71891,6 +76455,73 @@
     "signo": "2",
     "acierta": true,
     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 23.5 a 39.7 (16.2 puntos) y los puntos por partido son 1.57 y 2.29 (diferencia 0.71). Sale doble con los dos más probables."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 9,
+    "fecha": "sáb 10/10",
+    "local": "Rangers",
+    "visitante": "Kilmarnock",
+    "pct": [
+     60.6,
+     20.9,
+     18.5
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "3-1",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 9,
+    "fecha": "sáb 10/10",
+    "local": "Hearts",
+    "visitante": "St Mirren",
+    "pct": [
+     52.6,
+     22.3,
+     25.1
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "5-0",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.3 %) está a 2.8 puntos del 2 (25.1 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 9,
+    "fecha": "sáb 10/10",
+    "local": "Falkirk",
+    "visitante": "Dundee",
+    "pct": [
+     34.7,
+     25.9,
+     39.5
+    ],
+    "propuesta": "✌ 21",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 25.9 a 39.5 (13.6 puntos) y los puntos por partido son 0.86 y 1.43 (diferencia 0.57). Sale doble con los dos más probables."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 9,
+    "fecha": "sáb 10/10",
+    "local": "Dundee United",
+    "visitante": "Hibernian",
+    "pct": [
+     43.3,
+     25.2,
+     31.6
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.2 %) está a 6.4 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X."
    },
    {
     "liga": "E1",
@@ -73012,6 +77643,22 @@
     "acierta": false
    },
    {
+    "liga": "SC0",
+    "jornada": 8,
+    "fecha": "dom 20/09",
+    "local": "Celtic",
+    "visitante": "Rangers",
+    "pct": [
+     52.4,
+     24.3,
+     23.3
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": false
+   },
+   {
     "liga": "E1",
     "jornada": 8,
     "fecha": "dom 20/09",
@@ -73208,6 +77855,23 @@
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.0 %) está a 7.2 puntos del 2 (29.2 %), menos de 8: se cambia el 2 por la X."
    },
    {
+    "liga": "SC0",
+    "jornada": 8,
+    "fecha": "sáb 19/09",
+    "local": "Kilmarnock",
+    "visitante": "Hearts",
+    "pct": [
+     24.6,
+     18.6,
+     56.8
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.6 %) está a 6.1 puntos del 1 (24.6 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
     "liga": "N1",
     "jornada": 8,
     "fecha": "sáb 19/09",
@@ -73353,6 +78017,73 @@
     "signo": "X",
     "acierta": false,
     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.0 a 38.3 (12.3 puntos) y los puntos por partido son 1.40 y 1.67 (diferencia 0.27). Sale doble con los dos más probables."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 8,
+    "fecha": "sáb 19/09",
+    "local": "St Mirren",
+    "visitante": "Dundee United",
+    "pct": [
+     53.7,
+     22.6,
+     23.6
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "0-3",
+    "signo": "2",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.6 %) está a 1.0 puntos del 2 (23.6 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 8,
+    "fecha": "sáb 19/09",
+    "local": "St Johnstone",
+    "visitante": "Falkirk",
+    "pct": [
+     46.2,
+     25.6,
+     28.1
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.6 %) está a 2.5 puntos del 2 (28.1 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 8,
+    "fecha": "sáb 19/09",
+    "local": "Hibernian",
+    "visitante": "Aberdeen",
+    "pct": [
+     39.4,
+     25.1,
+     35.5
+    ],
+    "propuesta": "🎲 12X",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 8,
+    "fecha": "sáb 19/09",
+    "local": "Dundee",
+    "visitante": "Motherwell",
+    "pct": [
+     44.2,
+     25.9,
+     30.0
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.9 %) está a 4.1 puntos del 2 (30.0 %), menos de 8: se cambia el 2 por la X."
    },
    {
     "liga": "E1",
@@ -74140,6 +78871,56 @@
     "signo": "2",
     "acierta": true,
     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.6 %) está a 5.2 puntos del 1 (21.7 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 7,
+    "fecha": "mar 15/09",
+    "local": "Motherwell",
+    "visitante": "Aberdeen",
+    "pct": [
+     56.0,
+     23.6,
+     20.3
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "0-4",
+    "signo": "2",
+    "acierta": false
+   },
+   {
+    "liga": "SC0",
+    "jornada": 7,
+    "fecha": "mar 15/09",
+    "local": "Hibernian",
+    "visitante": "Kilmarnock",
+    "pct": [
+     57.0,
+     20.3,
+     22.7
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.3 %) está a 2.5 puntos del 2 (22.7 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 7,
+    "fecha": "mar 15/09",
+    "local": "Falkirk",
+    "visitante": "Hearts",
+    "pct": [
+     25.6,
+     21.0,
+     53.4
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.0 %) está a 4.6 puntos del 1 (25.6 %), menos de 8: se cambia el 1 por la X."
    },
    {
     "liga": "E1",
@@ -75737,6 +80518,22 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 7,
+    "fecha": "mié 09/09",
+    "local": "St Johnstone",
+    "visitante": "Celtic",
+    "pct": [
+     28.5,
+     20.4,
+     51.1
+    ],
+    "propuesta": "✌ 21",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": true
+   },
+   {
     "liga": "E1",
     "jornada": 6,
     "fecha": "mié 09/09",
@@ -75750,6 +80547,22 @@
     "propuesta": "🎲 12X",
     "marcador": "0-0",
     "signo": "X",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 7,
+    "fecha": "mié 09/09",
+    "local": "Rangers",
+    "visitante": "St Mirren",
+    "pct": [
+     40.4,
+     26.3,
+     33.3
+    ],
+    "propuesta": "🎲 1X2",
+    "marcador": "1-0",
+    "signo": "1",
     "acierta": true
    },
    {
@@ -76210,6 +81023,39 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 6,
+    "fecha": "dom 06/09",
+    "local": "St Johnstone",
+    "visitante": "Hibernian",
+    "pct": [
+     43.2,
+     22.7,
+     34.1
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 6,
+    "fecha": "dom 06/09",
+    "local": "Hearts",
+    "visitante": "Dundee",
+    "pct": [
+     50.5,
+     23.2,
+     26.3
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.2 %) está a 3.1 puntos del 2 (26.3 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
     "liga": "BL1",
     "jornada": 2,
     "fecha": "dom 06/09",
@@ -76432,6 +81278,23 @@
     "marcador": "2-3",
     "signo": "2",
     "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 6,
+    "fecha": "sáb 05/09",
+    "local": "St Mirren",
+    "visitante": "Celtic",
+    "pct": [
+     35.4,
+     25.0,
+     39.6
+    ],
+    "propuesta": "✌ 21",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 25.0 a 39.6 (14.6 puntos) y los puntos por partido son 2.50 y 3.00 (diferencia 0.50). Sale doble con los dos más probables."
    },
    {
     "liga": "N1",
@@ -76672,6 +81535,56 @@
     "marcador": "3-0",
     "signo": "1",
     "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 6,
+    "fecha": "sáb 05/09",
+    "local": "Rangers",
+    "visitante": "Motherwell",
+    "pct": [
+     37.3,
+     25.7,
+     37.1
+    ],
+    "propuesta": "🎲 12X",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 6,
+    "fecha": "sáb 05/09",
+    "local": "Dundee United",
+    "visitante": "Falkirk",
+    "pct": [
+     43.1,
+     26.4,
+     30.5
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 4.2 puntos del 2 (30.5 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 6,
+    "fecha": "sáb 05/09",
+    "local": "Aberdeen",
+    "visitante": "Kilmarnock",
+    "pct": [
+     50.0,
+     22.4,
+     27.6
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "0-0",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.4 %) está a 5.3 puntos del 2 (27.6 %), menos de 8: se cambia el 2 por la X."
    },
    {
     "liga": "E1",
@@ -77330,6 +82243,22 @@
     "acierta": false
    },
    {
+    "liga": "SC0",
+    "jornada": 5,
+    "fecha": "jue 03/09",
+    "local": "Hibernian",
+    "visitante": "Hearts",
+    "pct": [
+     38.8,
+     24.1,
+     37.1
+    ],
+    "propuesta": "🎲 12X",
+    "marcador": "1-3",
+    "signo": "2",
+    "acierta": true
+   },
+   {
     "liga": "F1",
     "jornada": 3,
     "fecha": "jue 03/09",
@@ -77342,6 +82271,22 @@
     ],
     "propuesta": "✌ 21",
     "marcador": "0-1",
+    "signo": "2",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 4,
+    "fecha": "mié 02/09",
+    "local": "Falkirk",
+    "visitante": "Rangers",
+    "pct": [
+     38.7,
+     28.0,
+     33.3
+    ],
+    "propuesta": "🎲 12X",
+    "marcador": "1-2",
     "signo": "2",
     "acierta": true
    },
@@ -77360,6 +82305,70 @@
     "marcador": "1-1",
     "signo": "X",
     "acierta": false
+   },
+   {
+    "liga": "SC0",
+    "jornada": 5,
+    "fecha": "mié 02/09",
+    "local": "Motherwell",
+    "visitante": "Dundee United",
+    "pct": [
+     49.5,
+     23.4,
+     27.1
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "3-0",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 5,
+    "fecha": "mié 02/09",
+    "local": "Kilmarnock",
+    "visitante": "St Mirren",
+    "pct": [
+     24.0,
+     17.6,
+     58.4
+    ],
+    "propuesta": "✌ 21",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 5,
+    "fecha": "mié 02/09",
+    "local": "Dundee",
+    "visitante": "St Johnstone",
+    "pct": [
+     50.0,
+     23.3,
+     26.7
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": false
+   },
+   {
+    "liga": "SC0",
+    "jornada": 4,
+    "fecha": "mié 02/09",
+    "local": "Celtic",
+    "visitante": "Aberdeen",
+    "pct": [
+     58.4,
+     20.8,
+     20.8
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "3-0",
+    "signo": "1",
+    "acierta": true
    },
    {
     "liga": "E1",
@@ -77842,6 +82851,38 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 3,
+    "fecha": "dom 30/08",
+    "local": "St Mirren",
+    "visitante": "Motherwell",
+    "pct": [
+     47.2,
+     26.2,
+     26.6
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "3-3",
+    "signo": "X",
+    "acierta": false
+   },
+   {
+    "liga": "SC0",
+    "jornada": 4,
+    "fecha": "dom 30/08",
+    "local": "Dundee",
+    "visitante": "Hibernian",
+    "pct": [
+     49.4,
+     24.6,
+     26.0
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true
+   },
+   {
     "liga": "BL1",
     "jornada": 1,
     "fecha": "dom 30/08",
@@ -78015,6 +83056,22 @@
     "propuesta": "🎲 12X",
     "marcador": "2-0",
     "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 3,
+    "fecha": "dom 30/08",
+    "local": "Aberdeen",
+    "visitante": "Rangers",
+    "pct": [
+     44.7,
+     25.4,
+     29.9
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "0-1",
+    "signo": "2",
     "acierta": true
    },
    {
@@ -78333,6 +83390,54 @@
      30.0
     ],
     "propuesta": "✌ 12",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 4,
+    "fecha": "sáb 29/08",
+    "local": "Kilmarnock",
+    "visitante": "Dundee United",
+    "pct": [
+     49.3,
+     22.1,
+     28.6
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "0-4",
+    "signo": "2",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 3,
+    "fecha": "sáb 29/08",
+    "local": "Hearts",
+    "visitante": "St Johnstone",
+    "pct": [
+     52.0,
+     22.2,
+     25.8
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 3,
+    "fecha": "sáb 29/08",
+    "local": "Celtic",
+    "visitante": "Falkirk",
+    "pct": [
+     59.6,
+     21.7,
+     18.7
+    ],
+    "propuesta": "✌ 1X",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true
@@ -79506,6 +84611,22 @@
     "acierta": false
    },
    {
+    "liga": "SC0",
+    "jornada": 3,
+    "fecha": "sáb 22/08",
+    "local": "Dundee United",
+    "visitante": "Dundee",
+    "pct": [
+     33.1,
+     25.8,
+     41.1
+    ],
+    "propuesta": "🎲 21X",
+    "marcador": "0-2",
+    "signo": "2",
+    "acierta": true
+   },
+   {
     "liga": "N1",
     "jornada": 3,
     "fecha": "sáb 22/08",
@@ -80674,6 +85795,22 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 2,
+    "fecha": "dom 09/08",
+    "local": "Rangers",
+    "visitante": "Hibernian",
+    "pct": [
+     46.5,
+     24.7,
+     28.8
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true
+   },
+   {
     "liga": "N1",
     "jornada": 1,
     "fecha": "dom 09/08",
@@ -80703,6 +85840,54 @@
     "propuesta": "✌ 12",
     "marcador": "5-2",
     "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 2,
+    "fecha": "dom 09/08",
+    "local": "Motherwell",
+    "visitante": "Falkirk",
+    "pct": [
+     53.0,
+     22.9,
+     24.1
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "0-0",
+    "signo": "X",
+    "acierta": false
+   },
+   {
+    "liga": "SC0",
+    "jornada": 2,
+    "fecha": "dom 09/08",
+    "local": "Hearts",
+    "visitante": "Dundee United",
+    "pct": [
+     40.7,
+     25.2,
+     34.1
+    ],
+    "propuesta": "🎲 12X",
+    "marcador": "4-0",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 2,
+    "fecha": "dom 09/08",
+    "local": "Kilmarnock",
+    "visitante": "Celtic",
+    "pct": [
+     38.1,
+     23.2,
+     38.7
+    ],
+    "propuesta": "🎲 21X",
+    "marcador": "1-5",
+    "signo": "2",
     "acierta": true
    },
    {
@@ -80914,6 +86099,38 @@
     "acierta": true
    },
    {
+    "liga": "SC0",
+    "jornada": 2,
+    "fecha": "sáb 08/08",
+    "local": "St Mirren",
+    "visitante": "St Johnstone",
+    "pct": [
+     48.1,
+     23.3,
+     28.6
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 2,
+    "fecha": "sáb 08/08",
+    "local": "Dundee",
+    "visitante": "Aberdeen",
+    "pct": [
+     36.9,
+     25.0,
+     38.1
+    ],
+    "propuesta": "🎲 21X",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true
+   },
+   {
     "liga": "BL3",
     "jornada": 1,
     "fecha": "sáb 08/08",
@@ -81104,6 +86321,102 @@
     "marcador": "2-1",
     "signo": "1",
     "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 1,
+    "fecha": "lun 03/08",
+    "local": "Celtic",
+    "visitante": "Dundee",
+    "pct": [
+     43.7,
+     25.2,
+     31.1
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 1,
+    "fecha": "dom 02/08",
+    "local": "Hibernian",
+    "visitante": "Motherwell",
+    "pct": [
+     43.7,
+     25.2,
+     31.1
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 1,
+    "fecha": "dom 02/08",
+    "local": "St Johnstone",
+    "visitante": "Kilmarnock",
+    "pct": [
+     43.7,
+     25.2,
+     31.1
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "4-3",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 1,
+    "fecha": "sáb 01/08",
+    "local": "Aberdeen",
+    "visitante": "Hearts",
+    "pct": [
+     43.7,
+     25.2,
+     31.1
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "2-1",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 1,
+    "fecha": "sáb 01/08",
+    "local": "Falkirk",
+    "visitante": "St Mirren",
+    "pct": [
+     43.7,
+     25.2,
+     31.1
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "0-2",
+    "signo": "2",
+    "acierta": true
+   },
+   {
+    "liga": "SC0",
+    "jornada": 1,
+    "fecha": "vie 31/07",
+    "local": "Dundee United",
+    "visitante": "Rangers",
+    "pct": [
+     43.7,
+     25.2,
+     31.1
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": false
    }
   ],
   "resultados": {
@@ -93200,12 +98513,1017 @@
       0
      ]
     ]
+   },
+   "SC0": {
+    "equipos": [
+     "Aberdeen",
+     "Celtic",
+     "Dundee",
+     "Dundee United",
+     "Falkirk",
+     "Hearts",
+     "Hibernian",
+     "Kilmarnock",
+     "Motherwell",
+     "Rangers",
+     "St Johnstone",
+     "St Mirren"
+    ],
+    "partidos": [
+     [
+      1,
+      1785524400,
+      3,
+      9,
+      1,
+      1
+     ],
+     [
+      1,
+      1785592800,
+      4,
+      11,
+      0,
+      2
+     ],
+     [
+      1,
+      1785601800,
+      0,
+      5,
+      2,
+      1
+     ],
+     [
+      1,
+      1785675600,
+      10,
+      7,
+      4,
+      3
+     ],
+     [
+      1,
+      1785684600,
+      6,
+      8,
+      1,
+      2
+     ],
+     [
+      1,
+      1785781800,
+      1,
+      2,
+      1,
+      0
+     ],
+     [
+      2,
+      1786197600,
+      2,
+      0,
+      2,
+      0
+     ],
+     [
+      2,
+      1786197600,
+      11,
+      10,
+      1,
+      0
+     ],
+     [
+      2,
+      1786278600,
+      7,
+      1,
+      1,
+      5
+     ],
+     [
+      2,
+      1786284000,
+      5,
+      3,
+      4,
+      0
+     ],
+     [
+      2,
+      1786284000,
+      8,
+      4,
+      0,
+      0
+     ],
+     [
+      2,
+      1786287600,
+      9,
+      6,
+      1,
+      2
+     ],
+     [
+      3,
+      1787417100,
+      3,
+      2,
+      0,
+      2
+     ],
+     [
+      3,
+      1788012000,
+      1,
+      4,
+      2,
+      1
+     ],
+     [
+      3,
+      1788012000,
+      5,
+      10,
+      2,
+      1
+     ],
+     [
+      3,
+      1788087600,
+      0,
+      9,
+      0,
+      1
+     ],
+     [
+      3,
+      1788098400,
+      11,
+      8,
+      3,
+      3
+     ],
+     [
+      4,
+      1788012000,
+      7,
+      3,
+      0,
+      4
+     ],
+     [
+      4,
+      1788098400,
+      2,
+      6,
+      1,
+      2
+     ],
+     [
+      4,
+      1788374700,
+      1,
+      0,
+      3,
+      0
+     ],
+     [
+      4,
+      1788375600,
+      4,
+      9,
+      1,
+      2
+     ],
+     [
+      5,
+      1788374700,
+      2,
+      10,
+      1,
+      1
+     ],
+     [
+      5,
+      1788374700,
+      7,
+      11,
+      0,
+      1
+     ],
+     [
+      5,
+      1788374700,
+      8,
+      3,
+      3,
+      0
+     ],
+     [
+      5,
+      1788461100,
+      6,
+      5,
+      1,
+      3
+     ],
+     [
+      6,
+      1788616800,
+      0,
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      1788616800,
+      3,
+      4,
+      1,
+      1
+     ],
+     [
+      6,
+      1788616800,
+      9,
+      8,
+      1,
+      0
+     ],
+     [
+      6,
+      1788634800,
+      11,
+      1,
+      1,
+      2
+     ],
+     [
+      6,
+      1788703200,
+      5,
+      2,
+      2,
+      1
+     ],
+     [
+      6,
+      1788703200,
+      10,
+      6,
+      2,
+      1
+     ],
+     [
+      7,
+      1788979500,
+      9,
+      11,
+      1,
+      0
+     ],
+     [
+      7,
+      1788980400,
+      10,
+      1,
+      0,
+      1
+     ],
+     [
+      7,
+      1789497900,
+      4,
+      5,
+      2,
+      1
+     ],
+     [
+      7,
+      1789497900,
+      6,
+      7,
+      0,
+      1
+     ],
+     [
+      7,
+      1789497900,
+      8,
+      0,
+      0,
+      4
+     ],
+     [
+      8,
+      1789826400,
+      2,
+      8,
+      2,
+      1
+     ],
+     [
+      8,
+      1789826400,
+      6,
+      0,
+      1,
+      1
+     ],
+     [
+      8,
+      1789826400,
+      10,
+      4,
+      1,
+      1
+     ],
+     [
+      8,
+      1789826400,
+      11,
+      3,
+      0,
+      3
+     ],
+     [
+      8,
+      1789836300,
+      7,
+      5,
+      1,
+      1
+     ],
+     [
+      8,
+      1789902000,
+      1,
+      9,
+      0,
+      1
+     ],
+     [
+      9,
+      1791640800,
+      3,
+      6,
+      1,
+      0
+     ],
+     [
+      9,
+      1791640800,
+      4,
+      2,
+      1,
+      2
+     ],
+     [
+      9,
+      1791640800,
+      5,
+      11,
+      5,
+      0
+     ],
+     [
+      9,
+      1791640800,
+      9,
+      7,
+      3,
+      1
+     ],
+     [
+      9,
+      1791716400,
+      8,
+      1,
+      0,
+      2
+     ],
+     [
+      9,
+      1791723600,
+      0,
+      10,
+      0,
+      1
+     ],
+     [
+      10,
+      1792245600,
+      0,
+      11,
+      3,
+      1
+     ],
+     [
+      10,
+      1792245600,
+      6,
+      4,
+      1,
+      2
+     ],
+     [
+      10,
+      1792245600,
+      7,
+      8,
+      3,
+      2
+     ],
+     [
+      10,
+      1792245600,
+      10,
+      3,
+      1,
+      1
+     ],
+     [
+      10,
+      1792263600,
+      2,
+      9,
+      2,
+      2
+     ],
+     [
+      10,
+      1792332000,
+      1,
+      5,
+      7,
+      1
+     ],
+     [
+      11,
+      1792850400,
+      3,
+      0,
+      3,
+      2
+     ],
+     [
+      11,
+      1792850400,
+      4,
+      7,
+      3,
+      0
+     ],
+     [
+      11,
+      1792850400,
+      9,
+      10,
+      4,
+      0
+     ],
+     [
+      11,
+      1792850400,
+      11,
+      2,
+      2,
+      1
+     ],
+     [
+      11,
+      1792929600,
+      6,
+      1,
+      1,
+      2
+     ],
+     [
+      11,
+      1792936800,
+      8,
+      5,
+      0,
+      2
+     ],
+     [
+      12,
+      1793216700,
+      0,
+      4,
+      0,
+      1
+     ],
+     [
+      12,
+      1793216700,
+      1,
+      3,
+      2,
+      2
+     ],
+     [
+      12,
+      1793216700,
+      2,
+      7,
+      3,
+      1
+     ],
+     [
+      12,
+      1793216700,
+      10,
+      8,
+      2,
+      2
+     ],
+     [
+      12,
+      1793216700,
+      11,
+      6,
+      1,
+      1
+     ],
+     [
+      12,
+      1793217600,
+      5,
+      9,
+      2,
+      2
+     ],
+     [
+      13,
+      1793458800,
+      7,
+      10,
+      2,
+      2
+     ],
+     [
+      13,
+      1793458800,
+      8,
+      11,
+      1,
+      0
+     ],
+     [
+      13,
+      1793538000,
+      4,
+      1,
+      2,
+      0
+     ],
+     [
+      13,
+      1794073500,
+      0,
+      6,
+      0,
+      4
+     ],
+     [
+      14,
+      1794063600,
+      3,
+      8,
+      1,
+      1
+     ],
+     [
+      14,
+      1794063600,
+      10,
+      2,
+      2,
+      1
+     ],
+     [
+      14,
+      1794081600,
+      11,
+      9,
+      0,
+      2
+     ],
+     [
+      14,
+      1794150000,
+      5,
+      4,
+      2,
+      5
+     ],
+     [
+      14,
+      1794153600,
+      1,
+      7,
+      1,
+      0
+     ],
+     [
+      15,
+      1795273200,
+      1,
+      11,
+      4,
+      1
+     ],
+     [
+      15,
+      1795273200,
+      4,
+      10,
+      2,
+      1
+     ],
+     [
+      15,
+      1795273200,
+      6,
+      3,
+      0,
+      4
+     ],
+     [
+      15,
+      1795273200,
+      7,
+      0,
+      2,
+      4
+     ],
+     [
+      15,
+      1795283100,
+      2,
+      5,
+      0,
+      8
+     ],
+     [
+      15,
+      1795291200,
+      8,
+      9,
+      1,
+      2
+     ],
+     [
+      16,
+      1795549500,
+      6,
+      2,
+      2,
+      1
+     ],
+     [
+      16,
+      1795550400,
+      9,
+      0,
+      3,
+      2
+     ],
+     [
+      16,
+      1795878000,
+      3,
+      10,
+      2,
+      7
+     ],
+     [
+      16,
+      1795878000,
+      11,
+      7,
+      1,
+      4
+     ],
+     [
+      16,
+      1795964400,
+      5,
+      1,
+      3,
+      1
+     ],
+     [
+      17,
+      1795878000,
+      0,
+      2,
+      2,
+      0
+     ],
+     [
+      17,
+      1795878000,
+      9,
+      4,
+      2,
+      1
+     ],
+     [
+      17,
+      1795887900,
+      8,
+      6,
+      3,
+      0
+     ],
+     [
+      17,
+      1796240700,
+      10,
+      11,
+      1,
+      4
+     ],
+     [
+      18,
+      1796240700,
+      2,
+      1,
+      1,
+      3
+     ],
+     [
+      18,
+      1796240700,
+      4,
+      8,
+      1,
+      1
+     ],
+     [
+      18,
+      1796240700,
+      5,
+      0,
+      4,
+      1
+     ],
+     [
+      18,
+      1796240700,
+      7,
+      6,
+      1,
+      2
+     ],
+     [
+      18,
+      1796240700,
+      9,
+      3,
+      3,
+      0
+     ],
+     [
+      19,
+      1796482800,
+      0,
+      3,
+      1,
+      2
+     ],
+     [
+      19,
+      1796482800,
+      1,
+      10,
+      5,
+      1
+     ],
+     [
+      19,
+      1796482800,
+      2,
+      4,
+      1,
+      0
+     ],
+     [
+      19,
+      1796482800,
+      8,
+      7,
+      0,
+      1
+     ],
+     [
+      19,
+      1796491800,
+      11,
+      5,
+      0,
+      5
+     ],
+     [
+      19,
+      1796673600,
+      6,
+      9,
+      1,
+      2
+     ],
+     [
+      20,
+      1797087600,
+      3,
+      11,
+      0,
+      2
+     ],
+     [
+      20,
+      1797087600,
+      4,
+      0,
+      0,
+      0
+     ],
+     [
+      20,
+      1797087600,
+      7,
+      2,
+      3,
+      1
+     ],
+     [
+      20,
+      1797174000,
+      5,
+      8,
+      3,
+      0
+     ],
+     [
+      20,
+      1797692400,
+      6,
+      10,
+      2,
+      2
+     ],
+     [
+      21,
+      1797692400,
+      3,
+      7,
+      1,
+      0
+     ],
+     [
+      21,
+      1797692400,
+      8,
+      2,
+      2,
+      0
+     ],
+     [
+      21,
+      1797692400,
+      11,
+      4,
+      2,
+      2
+     ],
+     [
+      21,
+      1797768000,
+      0,
+      1,
+      0,
+      3
+     ],
+     [
+      21,
+      1797777000,
+      9,
+      5,
+      4,
+      1
+     ]
+    ]
    }
   },
   "bajas": {
    "desde": "13-12",
    "desde_ts": 1797120000,
    "partidos": {
+    "BL1|1. FSV Mainz 05|SC Freiburg": [
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
+    ],
+    "BL1|TSG Hoffenheim|FC Bayern München": [
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
+     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 6 % de los goles",
+     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
+    ],
+    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
+     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
+    ],
+    "BL1|FC Bayern München|SV Werder Bremen": [
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
+     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
+    ],
+    "BL1|1. FSV Mainz 05|1. FC Köln": [
+     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
+     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
+    ],
+    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
+    ],
+    "BL1|SV 07 Elversberg|Hamburger SV": [
+     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
+     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
+    ],
+    "BL1|RB Leipzig|Borussia Dortmund": [
+     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
+     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
+     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
+    ],
+    "BL1|SC Freiburg|VfB Stuttgart": [
+     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
+     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
+     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
+     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
+     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
+    ],
+    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
+     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
+     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
+     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
+     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
+     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
+     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
+     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
+     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
+     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
+     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
+     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
+    ],
+    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
+     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
+     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
+     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
+     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
+     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
+     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
+     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
+     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
+    ],
+    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
+     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
+     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
+     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
+    ],
+    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
+     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
+     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
+    ],
+    "BL2|VfL Osnabrück|FC St. Pauli": [
+     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
+    ],
     "E0|Brentford|Newcastle": [
      "🟥 Caoimhín Kelleher (Brentford) · Sancionado · 8 % de los goles",
      "🚑 Nathan Collins (Brentford) · Lesión de rodilla · 8 % de los goles",
@@ -93332,105 +99650,6 @@
      "🚑 Victor Lindelöf (Aston Villa) · Lesión en los isquiotibiales · 8 % de los goles",
      "🚑 Amadou Onana (Aston Villa) · Lesión de rodilla · 8 % de los goles",
      "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 8 % de los goles"
-    ],
-    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
-     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
-     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
-     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
-    ],
-    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
-     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
-     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
-    ],
-    "BL2|VfL Osnabrück|FC St. Pauli": [
-     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
-    ],
-    "BL1|1. FSV Mainz 05|SC Freiburg": [
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
-    ],
-    "BL1|TSG Hoffenheim|FC Bayern München": [
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
-     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 6 % de los goles",
-     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
-    ],
-    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
-     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
-    ],
-    "BL1|FC Bayern München|SV Werder Bremen": [
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
-     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
-    ],
-    "BL1|1. FSV Mainz 05|1. FC Köln": [
-     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
-     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
-    ],
-    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
-    ],
-    "BL1|SV 07 Elversberg|Hamburger SV": [
-     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
-     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
-    ],
-    "BL1|RB Leipzig|Borussia Dortmund": [
-     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
-     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
-     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
-    ],
-    "BL1|SC Freiburg|VfB Stuttgart": [
-     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
-     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
-     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
-     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
-     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
-    ],
-    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
-     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
-     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
-     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
-     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
-     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
-     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
-     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
-     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
-     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
-     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
-     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
-    ],
-    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
-     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
-     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
-     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
-     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
-     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
-     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
-     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
-     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
     ]
    }
   }
