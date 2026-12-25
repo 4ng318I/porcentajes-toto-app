@@ -1,7 +1,7 @@
 {
  "version": 18,
- "generado": "2026-12-24T18:30:19+00:00",
- "actualizado": "2026-12-24T18:27:17+00:00",
+ "generado": "2026-12-25T19:20:56+00:00",
+ "actualizado": "2026-12-25T19:20:48+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25, Scottish Premiership · jornada 22",
@@ -7384,7 +7384,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-09-04",
+         "desde_fecha": "2026-09-05",
          "partidos_sin": 13,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -7502,7 +7502,7 @@
         "motivo": "Enfermedad",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003845,
+        "efecto": -0.003846,
         "cuenta": true
        },
        {
@@ -7539,7 +7539,7 @@
       "consultado": true,
       "efecto": {
        "local": -0.00119,
-       "visitante": -0.003845
+       "visitante": -0.003846
       }
      },
      "avisos_mercado": []
@@ -9039,7 +9039,7 @@
         }
        ],
        "bajas": [
-        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 5 días)",
+        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 6 días)",
         "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 3 semanas)"
        ],
        "aviso": "",
@@ -9322,7 +9322,7 @@
          "goles": 2,
          "duda": false,
          "motivo": "Lesión muscular",
-         "desde": "5 días",
+         "desde": "6 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -9341,7 +9341,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-10-04",
+         "desde_fecha": "2026-10-05",
          "partidos_sin": 10,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -9387,7 +9387,7 @@
         "motivo": "Lesión muscular",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.002633,
+        "efecto": -0.002632,
         "cuenta": true
        },
        {
@@ -9489,14 +9489,14 @@
         "motivo": "Lesión en un dedo del pie",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001785,
+        "efecto": -0.001786,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.007619,
-       "visitante": -0.001785
+       "local": -0.007618,
+       "visitante": -0.001786
       }
      },
      "avisos_mercado": []
@@ -10086,9 +10086,9 @@
         }
        ],
        "bajas": [
-        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 4 días)",
-        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 5 días)",
-        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 4 semanas y 1 día)",
+        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 5 días)",
+        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 6 días)",
+        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes)",
         "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
         "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
        ],
@@ -10358,7 +10358,7 @@
          "goles": 4,
          "duda": false,
          "motivo": "Rotura de la sindesmosis",
-         "desde": "1 mes y 4 días",
+         "desde": "1 mes y 5 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -10373,7 +10373,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "Lesión",
-         "desde": "3 semanas y 5 días",
+         "desde": "3 semanas y 6 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -10388,7 +10388,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "Rotura de fibras en el muslo",
-         "desde": "4 semanas y 1 día",
+         "desde": "1 mes",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -10407,7 +10407,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-11-03",
+         "desde_fecha": "2026-11-04",
          "partidos_sin": 6,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -10473,7 +10473,7 @@
         "motivo": "Rotura de la sindesmosis",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003573,
+        "efecto": -0.003571,
         "cuenta": true
        },
        {
@@ -10483,7 +10483,7 @@
         "motivo": "Lesión",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.000863,
+        "efecto": -0.000862,
         "cuenta": true
        },
        {
@@ -10493,7 +10493,7 @@
         "motivo": "Rotura de fibras en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.000863,
+        "efecto": -0.000862,
         "cuenta": true
        },
        {
@@ -10530,7 +10530,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.007466
+       "visitante": -0.007464
       }
      },
      "avisos_mercado": []
@@ -20247,7 +20247,7 @@
       }
      },
      "avisos_mercado": [
-      "📈 movimiento -20 pp en el X"
+      "📈 movimiento +7 pp en el 1"
      ]
     },
     {
@@ -28969,7 +28969,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-09-04",
+         "desde_fecha": "2026-09-05",
          "partidos_sin": 13,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -30624,7 +30624,7 @@
         }
        ],
        "bajas": [
-        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 5 días)",
+        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 6 días)",
         "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 3 semanas)"
        ],
        "aviso": "",
@@ -30907,7 +30907,7 @@
          "goles": 2,
          "duda": false,
          "motivo": "Lesión muscular",
-         "desde": "5 días",
+         "desde": "6 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -30926,7 +30926,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-10-04",
+         "desde_fecha": "2026-10-05",
          "partidos_sin": 10,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -31671,9 +31671,9 @@
         }
        ],
        "bajas": [
-        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 4 días)",
-        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 5 días)",
-        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 4 semanas y 1 día)",
+        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 5 días)",
+        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 6 días)",
+        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes)",
         "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
         "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
        ],
@@ -31943,7 +31943,7 @@
          "goles": 4,
          "duda": false,
          "motivo": "Rotura de la sindesmosis",
-         "desde": "1 mes y 4 días",
+         "desde": "1 mes y 5 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -31958,7 +31958,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "Lesión",
-         "desde": "3 semanas y 5 días",
+         "desde": "3 semanas y 6 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -31973,7 +31973,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "Rotura de fibras en el muslo",
-         "desde": "4 semanas y 1 día",
+         "desde": "1 mes",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -31992,7 +31992,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-11-03",
+         "desde_fecha": "2026-11-04",
          "partidos_sin": 6,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -40504,12 +40504,12 @@
     "I1": 0.5235,
     "F1": 0.553814,
     "N1": 0.745375,
-    "SC0": 0.702703
+    "SC0": 0.508925
    }
   }
  },
  "estado_reglas": {
-  "fecha": "24-12-2026",
+  "fecha": "25-12-2026",
   "temporada_decide": 2026,
   "temporada_consulta": 2025,
   "tolerancia": {
@@ -40524,25 +40524,25 @@
     "campo": "regla_x_dobles_activa",
     "activa": true,
     "decide": {
-     "partidos": 1057,
-     "con": 821,
-     "sin": 813,
-     "neto": 8,
-     "afectados": 433,
+     "partidos": 1143,
+     "con": 887,
+     "sin": 882,
+     "neto": 5,
+     "afectados": 479,
      "aciertos_afectados": [
-      328,
-      336
+      364,
+      369
      ]
     },
     "consulta": {
-     "partidos": 2864,
-     "con": 2227,
-     "sin": 2182,
-     "neto": 45,
-     "afectados": 1151,
+     "partidos": 3064,
+     "con": 2385,
+     "sin": 2341,
+     "neto": 44,
+     "afectados": 1215,
      "aciertos_afectados": [
-      835,
-      880
+      885,
+      929
      ]
     },
     "motivo_decide": "",
@@ -40558,25 +40558,25 @@
     "campo": "regla_x_ampliada",
     "activa": true,
     "decide": {
-     "partidos": 1057,
-     "con": 821,
-     "sin": 822,
-     "neto": -1,
-     "afectados": 37,
+     "partidos": 1143,
+     "con": 887,
+     "sin": 887,
+     "neto": 0,
+     "afectados": 38,
      "aciertos_afectados": [
       25,
-      24
+      25
      ]
     },
     "consulta": {
-     "partidos": 2864,
-     "con": 2227,
-     "sin": 2248,
-     "neto": -21,
-     "afectados": 142,
+     "partidos": 3064,
+     "con": 2385,
+     "sin": 2402,
+     "neto": -17,
+     "afectados": 160,
      "aciertos_afectados": [
-      115,
-      94
+      126,
+      109
      ]
     },
     "motivo_decide": "",
@@ -40592,25 +40592,25 @@
     "campo": "triples_igualados_activa",
     "activa": true,
     "decide": {
-     "partidos": 1057,
-     "con": 821,
-     "sin": 866,
-     "neto": -45,
-     "afectados": 163,
+     "partidos": 1143,
+     "con": 887,
+     "sin": 933,
+     "neto": -46,
+     "afectados": 172,
      "aciertos_afectados": [
-      163,
-      118
+      172,
+      126
      ]
     },
     "consulta": {
-     "partidos": 2864,
-     "con": 2227,
-     "sin": 2359,
-     "neto": -132,
-     "afectados": 454,
+     "partidos": 3064,
+     "con": 2385,
+     "sin": 2528,
+     "neto": -143,
+     "afectados": 489,
      "aciertos_afectados": [
-      454,
-      322
+      489,
+      346
      ]
     },
     "motivo_decide": "",
@@ -41272,7 +41272,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-24T18:21:20+00:00",
+ "lesionados_cuando": "2026-12-25T19:20:31+00:00",
  "partidos": [
   {
    "n": 1,
@@ -48643,7 +48643,7 @@
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-09-04",
+       "desde_fecha": "2026-09-05",
        "partidos_sin": 13,
        "partidos_equipo": 14,
        "vuelta": ""
@@ -48761,7 +48761,7 @@
       "motivo": "Enfermedad",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.003845,
+      "efecto": -0.003846,
       "cuenta": true
      },
      {
@@ -48798,7 +48798,7 @@
     "consultado": true,
     "efecto": {
      "local": -0.00119,
-     "visitante": -0.003845
+     "visitante": -0.003846
     }
    },
    "avisos_mercado": []
@@ -50298,7 +50298,7 @@
       }
      ],
      "bajas": [
-      "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 5 días)",
+      "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 6 días)",
       "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 3 semanas)"
      ],
      "aviso": "",
@@ -50581,7 +50581,7 @@
        "goles": 2,
        "duda": false,
        "motivo": "Lesión muscular",
-       "desde": "5 días",
+       "desde": "6 días",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -50600,7 +50600,7 @@
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-10-04",
+       "desde_fecha": "2026-10-05",
        "partidos_sin": 10,
        "partidos_equipo": 14,
        "vuelta": ""
@@ -50646,7 +50646,7 @@
       "motivo": "Lesión muscular",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.002633,
+      "efecto": -0.002632,
       "cuenta": true
      },
      {
@@ -50748,14 +50748,14 @@
       "motivo": "Lesión en un dedo del pie",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001785,
+      "efecto": -0.001786,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.007619,
-     "visitante": -0.001785
+     "local": -0.007618,
+     "visitante": -0.001786
     }
    },
    "avisos_mercado": []
@@ -51345,9 +51345,9 @@
       }
      ],
      "bajas": [
-      "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 4 días)",
-      "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 5 días)",
-      "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 4 semanas y 1 día)",
+      "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 5 días)",
+      "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 6 días)",
+      "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes)",
       "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
       "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
      ],
@@ -51617,7 +51617,7 @@
        "goles": 4,
        "duda": false,
        "motivo": "Rotura de la sindesmosis",
-       "desde": "1 mes y 4 días",
+       "desde": "1 mes y 5 días",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -51632,7 +51632,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "Lesión",
-       "desde": "3 semanas y 5 días",
+       "desde": "3 semanas y 6 días",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -51647,7 +51647,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "Rotura de fibras en el muslo",
-       "desde": "4 semanas y 1 día",
+       "desde": "1 mes",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -51666,7 +51666,7 @@
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-11-03",
+       "desde_fecha": "2026-11-04",
        "partidos_sin": 6,
        "partidos_equipo": 14,
        "vuelta": ""
@@ -51732,7 +51732,7 @@
       "motivo": "Rotura de la sindesmosis",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.003573,
+      "efecto": -0.003571,
       "cuenta": true
      },
      {
@@ -51742,7 +51742,7 @@
       "motivo": "Lesión",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.000863,
+      "efecto": -0.000862,
       "cuenta": true
      },
      {
@@ -51752,7 +51752,7 @@
       "motivo": "Rotura de fibras en el muslo",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.000863,
+      "efecto": -0.000862,
       "cuenta": true
      },
      {
@@ -51789,7 +51789,7 @@
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.007466
+     "visitante": -0.007464
     }
    },
    "avisos_mercado": []
