@@ -1,7 +1,7 @@
 {
  "version": 18,
- "generado": "2026-12-26T08:42:29+00:00",
- "actualizado": "2026-12-26T08:42:26+00:00",
+ "generado": "2026-12-26T17:06:46+00:00",
+ "actualizado": "2026-12-26T17:05:53+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25, Scottish Premiership · jornada 22",
@@ -29,7 +29,7 @@
      "pct": [
       37.6,
       27.9,
-      34.5
+      34.6
      ],
      "favorito": "1",
      "tipo": "triple",
@@ -71,6 +71,7 @@
        "forma": "11 pts, 15:6 · 2.20 por partido",
        "goleadores": [],
        "bajas": [
+        "Alysson Edward Franco da Rocha dos Santos (8 goles, 27 % de los goles; Lesión sin especificar, en duda)",
         "Joao Gomes (2 goles, 7 % de los goles; Sancionado)",
         "Leon Goretzka (1 gol, 3 % de los goles; Lesión sin especificar)"
        ],
@@ -96,7 +97,6 @@
        "goleadores": [],
        "bajas": [
         "Anton Stach (1 gol, 5 % de los goles; Golpe, en duda)",
-        "Noah Okafor (4 goles, 19 % de los goles; Lesión en el muslo, en duda)",
         "Brenden Aaronson (1 gol, 5 % de los goles; Lesión en el pie)"
        ],
        "aviso": "",
@@ -117,9 +117,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         35.4,
+         35.3,
          27.2,
-         37.3
+         37.4
         ]
        },
        {
@@ -210,8 +210,23 @@
       "bajas": {
        "local": [
         {
+         "nombre": "Alysson Edward Franco da Rocha dos Santos",
+         "parte": 0.2667,
+         "goles": 8,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        },
+        {
          "nombre": "Joao Gomes",
-         "parte": 0.069,
+         "parte": 0.0667,
          "goles": 2,
          "duda": false,
          "motivo": "Sancionado",
@@ -226,7 +241,7 @@
         },
         {
          "nombre": "Leon Goretzka",
-         "parte": 0.0345,
+         "parte": 0.0333,
          "goles": 1,
          "duda": false,
          "motivo": "Lesión sin especificar",
@@ -257,21 +272,6 @@
          "vuelta": ""
         },
         {
-         "nombre": "Noah Okafor",
-         "parte": 0.1905,
-         "goles": 4,
-         "duda": true,
-         "motivo": "Lesión en el muslo",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        },
-        {
          "nombre": "Brenden Aaronson",
          "parte": 0.0476,
          "goles": 1,
@@ -288,7 +288,11 @@
         }
        ]
       },
-      "mercado": null
+      "mercado": {
+       "favorito": "1",
+       "pp": -7.7,
+       "signo": "1"
+      }
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -314,13 +318,23 @@
         "cuenta": false
        },
        {
+        "nombre": "Alysson Edward Franco da Rocha dos Santos",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.002333,
+        "cuenta": true
+       },
+       {
         "nombre": "Joao Gomes",
         "tipo": "sancionado",
         "icono": "🟥",
         "motivo": "Sancionado",
         "duda_pct": null,
         "vuelta": "02-01",
-        "efecto": -0.00345,
+        "efecto": -0.003333,
         "cuenta": true
        },
        {
@@ -330,7 +344,7 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.001725,
+        "efecto": -0.001667,
         "cuenta": true
        }
       ],
@@ -352,17 +366,7 @@
         "motivo": "Golpe",
         "duda_pct": 50,
         "vuelta": "",
-        "efecto": -0.000416,
-        "cuenta": true
-       },
-       {
-        "nombre": "Noah Okafor",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en el muslo",
-        "duda_pct": 50,
-        "vuelta": "",
-        "efecto": -0.001667,
+        "efecto": -0.000417,
         "cuenta": true
        },
        {
@@ -376,16 +380,6 @@
         "cuenta": true
        },
        {
-        "nombre": "Ethan Ampadu",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "29-12",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "Mateo Joseph Fernández-Regatillo",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -394,25 +388,17 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
-       },
-       {
-        "nombre": "Jean-Mattéo Bahoya",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en la ingle",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.005169,
-       "visitante": -0.00327
+       "local": -0.007316,
+       "visitante": -0.001607
       }
      },
-     "avisos_mercado": []
+     "avisos_mercado": [
+      "⚠ mercado -8 pp en el 1"
+     ]
     },
     {
      "n": 2,
@@ -489,9 +475,9 @@
        "forma": "5 pts, 6:8 · 1.00 por partido",
        "goleadores": [],
        "bajas": [
-        "Enzo Le Fée (3 goles, 21 % de los goles; Lesión de rodilla, en duda)",
-        "Brian Brobbey (3 goles, 21 % de los goles; Lesión sin especificar)",
-        "Wilson Isidor (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)"
+        "Enzo Le Fée (3 goles, 19 % de los goles; Lesión de rodilla, en duda)",
+        "Nilson Angulo (2 goles, 12 % de los goles; Sancionado)",
+        "Brian Brobbey (3 goles, 19 % de los goles; Lesión sin especificar)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -511,9 +497,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         49.2,
+         49.3,
          27.0,
-         23.8
+         23.7
         ]
        },
        {
@@ -606,7 +592,7 @@
        "visitante": [
         {
          "nombre": "Enzo Le Fée",
-         "parte": 0.2143,
+         "parte": 0.1875,
          "goles": 3,
          "duda": true,
          "motivo": "Lesión de rodilla",
@@ -620,11 +606,11 @@
          "vuelta": ""
         },
         {
-         "nombre": "Brian Brobbey",
-         "parte": 0.2143,
-         "goles": 3,
+         "nombre": "Nilson Angulo",
+         "parte": 0.125,
+         "goles": 2,
          "duda": false,
-         "motivo": "Lesión sin especificar",
+         "motivo": "Sancionado",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -632,14 +618,14 @@
          "desde_fecha": "",
          "partidos_sin": 0,
          "partidos_equipo": 16,
-         "vuelta": ""
+         "vuelta": "2027-01-02"
         },
         {
-         "nombre": "Wilson Isidor",
-         "parte": 0.2143,
+         "nombre": "Brian Brobbey",
+         "parte": 0.1875,
          "goles": 3,
-         "duda": true,
-         "motivo": "Lesión en los isquiotibiales",
+         "duda": false,
+         "motivo": "Lesión sin especificar",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -679,16 +665,6 @@
       ],
       "visitante": [
        {
-        "nombre": "Daniel Ballard",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "02-01",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "Omar Alderete",
         "tipo": "duda",
         "icono": "❓",
@@ -705,7 +681,7 @@
         "motivo": "Lesión de rodilla",
         "duda_pct": 50,
         "vuelta": "",
-        "efecto": -0.001875,
+        "efecto": -0.001641,
         "cuenta": true
        },
        {
@@ -749,23 +725,23 @@
         "cuenta": false
        },
        {
+        "nombre": "Nilson Angulo",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": -0.00625,
+        "cuenta": true
+       },
+       {
         "nombre": "Brian Brobbey",
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.005358,
-        "cuenta": true
-       },
-       {
-        "nombre": "Wilson Isidor",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": -0.001875,
+        "efecto": -0.004688,
         "cuenta": true
        },
        {
@@ -782,7 +758,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.009084
+       "visitante": -0.012531
       }
      },
      "avisos_mercado": []
@@ -867,7 +843,7 @@
        "goleadores": [],
        "bajas": [
         "Lewis Dunk (1 gol, 3 % de los goles; Lesión de cadera)",
-        "Malick Yalcouyé (2 goles, 7 % de los goles; Lesión de rodilla)"
+        "Malick Yalcouyé (2 goles, 6 % de los goles; Lesión de rodilla)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -1028,7 +1004,7 @@
        "visitante": [
         {
          "nombre": "Lewis Dunk",
-         "parte": 0.0345,
+         "parte": 0.0303,
          "goles": 1,
          "duda": false,
          "motivo": "Lesión de cadera",
@@ -1043,7 +1019,7 @@
         },
         {
          "nombre": "Malick Yalcouyé",
-         "parte": 0.069,
+         "parte": 0.0606,
          "goles": 2,
          "duda": false,
          "motivo": "Lesión de rodilla",
@@ -1090,7 +1066,7 @@
         "motivo": "Lesión en la ingle",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.003845,
+        "efecto": -0.003846,
         "cuenta": true
        },
        {
@@ -1100,7 +1076,7 @@
         "motivo": "Lesión de tobillo",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.00769,
+        "efecto": -0.007692,
         "cuenta": true
        },
        {
@@ -1110,7 +1086,7 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001922,
+        "efecto": -0.001923,
         "cuenta": true
        },
        {
@@ -1132,7 +1108,7 @@
         "motivo": "Lesión de cadera",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.000863,
+        "efecto": -0.000758,
         "cuenta": true
        },
        {
@@ -1182,14 +1158,14 @@
         "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001725,
+        "efecto": -0.001515,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.013406,
-       "visitante": -0.002586
+       "local": -0.01341,
+       "visitante": -0.002272
       }
      },
      "avisos_mercado": [
@@ -1747,6 +1723,16 @@
       ],
       "visitante": [
        {
+        "nombre": "Adrien Truffert",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Alex Tóth",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -1792,23 +1778,25 @@
       31.6
      ],
      "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "tipo": "triple",
+     "propuesta": "🎲 Triple 1X2",
      "signos": [
       "1",
-      "X"
+      "X",
+      "2"
      ],
      "reparto": [
-      58,
-      42
+      40,
+      29,
+      31
      ],
-     "reparto_texto": "1 58 / X 42",
+     "reparto_texto": "1 40 / X 29 / 2 31",
      "forzada": false,
-     "regla": "triples_igualados+x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.9 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.",
+     "regla": "triples_igualados+x_dobles+mercado",
+     "motivo": "⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.9 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
      "signos_a_mano": false,
-     "dudoso": true,
+     "dudoso": false,
      "marcador": "",
      "marca": "",
      "detalle": {
@@ -1996,7 +1984,11 @@
        ],
        "visitante": []
       },
-      "mercado": null
+      "mercado": {
+       "favorito": "2",
+       "pp": -34.1,
+       "signo": "2"
+      }
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -2124,16 +2116,6 @@
         "cuenta": false
        },
        {
-        "nombre": "Giovanni Leoni",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": 50,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "Ryan Gravenberch",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -2180,7 +2162,9 @@
        "visitante": 0.0
       }
      },
-     "avisos_mercado": []
+     "avisos_mercado": [
+      "⚠ mercado -34 pp en el 2"
+     ]
     },
     {
      "n": 7,
@@ -2387,7 +2371,11 @@
        ],
        "visitante": []
       },
-      "mercado": null
+      "mercado": {
+       "favorito": "2",
+       "pp": 11.9,
+       "signo": "1"
+      }
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -2461,7 +2449,9 @@
        "visitante": 0.0
       }
      },
-     "avisos_mercado": []
+     "avisos_mercado": [
+      "⚠ mercado +12 pp en el 1"
+     ]
     },
     {
      "n": 8,
@@ -2718,7 +2708,11 @@
         }
        ]
       },
-      "mercado": null
+      "mercado": {
+       "favorito": "2",
+       "pp": 13.8,
+       "signo": "1"
+      }
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -2842,7 +2836,9 @@
        "visitante": -0.006656
       }
      },
-     "avisos_mercado": []
+     "avisos_mercado": [
+      "⚠ mercado +14 pp en el 1"
+     ]
     },
     {
      "n": 9,
@@ -3049,7 +3045,11 @@
        ],
        "visitante": []
       },
-      "mercado": null
+      "mercado": {
+       "favorito": "1",
+       "pp": -9.2,
+       "signo": "1"
+      }
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -3163,7 +3163,9 @@
        "visitante": 0.0
       }
      },
-     "avisos_mercado": []
+     "avisos_mercado": [
+      "⚠ mercado -9 pp en el 1"
+     ]
     },
     {
      "n": 10,
@@ -3436,7 +3438,11 @@
         }
        ]
       },
-      "mercado": null
+      "mercado": {
+       "favorito": "2",
+       "pp": 10.8,
+       "signo": "1"
+      }
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -3550,7 +3556,9 @@
        "visitante": -0.005355
       }
      },
-     "avisos_mercado": []
+     "avisos_mercado": [
+      "⚠ mercado +11 pp en el 1"
+     ]
     },
     {
      "n": 11,
@@ -3732,7 +3740,11 @@
        "local": [],
        "visitante": []
       },
-      "mercado": null
+      "mercado": {
+       "favorito": "1",
+       "pp": 7.4,
+       "signo": "1"
+      }
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -3744,7 +3756,9 @@
        "visitante": 0.0
       }
      },
-     "avisos_mercado": []
+     "avisos_mercado": [
+      "⚠ mercado +7 pp en el 1"
+     ]
     },
     {
      "n": 12,
@@ -3763,21 +3777,23 @@
       28.6
      ],
      "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "tipo": "triple",
+     "propuesta": "🎲 Triple 1X2",
      "signos": [
       "1",
-      "X"
+      "X",
+      "2"
      ],
      "reparto": [
-      66,
-      34
+      47,
+      24,
+      29
      ],
-     "reparto_texto": "1 66 / X 34",
+     "reparto_texto": "1 47 / X 24 / 2 29",
      "forzada": false,
-     "regla": "x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 4.5 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X.",
+     "regla": "x_dobles+mercado",
+     "motivo": "⚠ mercado: añadido 2, triple por mercado (diferencia 10,8 pp)",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 4.5 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 10,8 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -3926,7 +3942,11 @@
        "local": [],
        "visitante": []
       },
-      "mercado": null
+      "mercado": {
+       "favorito": "2",
+       "pp": 10.8,
+       "signo": "1"
+      }
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -3938,7 +3958,9 @@
        "visitante": 0.0
       }
      },
-     "avisos_mercado": []
+     "avisos_mercado": [
+      "⚠ mercado +11 pp en el 1"
+     ]
     },
     {
      "n": 13,
@@ -4120,7 +4142,11 @@
        "local": [],
        "visitante": []
       },
-      "mercado": null
+      "mercado": {
+       "favorito": "1",
+       "pp": 6.8,
+       "signo": "1"
+      }
      },
      "sugerencias_x": [],
      "lesionados": {
@@ -4132,7 +4158,9 @@
        "visitante": 0.0
       }
      },
-     "avisos_mercado": []
+     "avisos_mercado": [
+      "⚠ mercado +7 pp en el 1"
+     ]
     },
     {
      "n": null,
@@ -7504,7 +7532,7 @@
         "motivo": "Enfermedad",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003846,
+        "efecto": -0.003845,
         "cuenta": true
        },
        {
@@ -7541,7 +7569,7 @@
       "consultado": true,
       "efecto": {
        "local": -0.00119,
-       "visitante": -0.003846
+       "visitante": -0.003845
       }
      },
      "avisos_mercado": []
@@ -9389,7 +9417,7 @@
         "motivo": "Lesión muscular",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.002632,
+        "efecto": -0.002633,
         "cuenta": true
        },
        {
@@ -9491,14 +9519,14 @@
         "motivo": "Lesión en un dedo del pie",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001786,
+        "efecto": -0.001785,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.007618,
-       "visitante": -0.001786
+       "local": -0.007619,
+       "visitante": -0.001785
       }
      },
      "avisos_mercado": []
@@ -10475,7 +10503,7 @@
         "motivo": "Rotura de la sindesmosis",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003571,
+        "efecto": -0.003573,
         "cuenta": true
        },
        {
@@ -10485,7 +10513,7 @@
         "motivo": "Lesión",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.000862,
+        "efecto": -0.000863,
         "cuenta": true
        },
        {
@@ -10495,7 +10523,7 @@
         "motivo": "Rotura de fibras en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.000862,
+        "efecto": -0.000863,
         "cuenta": true
        },
        {
@@ -10532,7 +10560,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.007464
+       "visitante": -0.007466
       }
      },
      "avisos_mercado": []
@@ -19157,7 +19185,7 @@
        "goleadores": [],
        "bajas": [
         "Lewis Dunk (1 gol, 3 % de los goles; Lesión de cadera)",
-        "Malick Yalcouyé (2 goles, 7 % de los goles; Lesión de rodilla)"
+        "Malick Yalcouyé (2 goles, 6 % de los goles; Lesión de rodilla)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -19225,7 +19253,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 2.9,
+       "local": 2.91,
        "visitante": 0.73,
        "media": 1.41,
        "sin_bajas": [
@@ -19294,7 +19322,7 @@
        "local": [
         {
          "nombre": "Lewis Dunk",
-         "parte": 0.0345,
+         "parte": 0.0303,
          "goles": 1,
          "duda": false,
          "motivo": "Lesión de cadera",
@@ -19309,7 +19337,7 @@
         },
         {
          "nombre": "Malick Yalcouyé",
-         "parte": 0.069,
+         "parte": 0.0606,
          "goles": 2,
          "duda": false,
          "motivo": "Lesión de rodilla",
@@ -19353,7 +19381,7 @@
         "motivo": "Lesión de cadera",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.000863,
+        "efecto": -0.000758,
         "cuenta": true
        },
        {
@@ -19403,7 +19431,7 @@
         "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001725,
+        "efecto": -0.001515,
         "cuenta": true
        }
       ],
@@ -19471,7 +19499,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.002586,
+       "local": -0.002272,
        "visitante": -0.00125
       }
      },
@@ -19822,9 +19850,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      30.0,
+      30.1,
       26.3,
-      43.7
+      43.6
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -19841,7 +19869,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.3 %) está a 3.7 puntos del 1 (30.0 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.3 %) está a 3.8 puntos del 1 (30.1 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -19864,9 +19892,8 @@
        "forma": "5 pts, 6:8 · 1.00 por partido",
        "goleadores": [],
        "bajas": [
-        "Enzo Le Fée (3 goles, 21 % de los goles; Lesión de rodilla, en duda)",
-        "Brian Brobbey (3 goles, 21 % de los goles; Lesión sin especificar)",
-        "Wilson Isidor (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)"
+        "Enzo Le Fée (3 goles, 19 % de los goles; Lesión de rodilla, en duda)",
+        "Brian Brobbey (3 goles, 19 % de los goles; Lesión sin especificar)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -19935,7 +19962,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 0.85,
+       "local": 0.86,
        "visitante": 1.33,
        "media": 1.41,
        "sin_bajas": [
@@ -20004,7 +20031,7 @@
        "local": [
         {
          "nombre": "Enzo Le Fée",
-         "parte": 0.2143,
+         "parte": 0.1875,
          "goles": 3,
          "duda": true,
          "motivo": "Lesión de rodilla",
@@ -20019,25 +20046,10 @@
         },
         {
          "nombre": "Brian Brobbey",
-         "parte": 0.2143,
+         "parte": 0.1875,
          "goles": 3,
          "duda": false,
          "motivo": "Lesión sin especificar",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Wilson Isidor",
-         "parte": 0.2143,
-         "goles": 3,
-         "duda": true,
-         "motivo": "Lesión en los isquiotibiales",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -20103,7 +20115,7 @@
         "motivo": "Lesión de rodilla",
         "duda_pct": 50,
         "vuelta": "",
-        "efecto": -0.001875,
+        "efecto": -0.001641,
         "cuenta": true
        },
        {
@@ -20143,17 +20155,7 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.005358,
-        "cuenta": true
-       },
-       {
-        "nombre": "Wilson Isidor",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": -0.001875,
+        "efecto": -0.004688,
         "cuenta": true
        },
        {
@@ -20205,7 +20207,7 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.008332,
+        "efecto": -0.008333,
         "cuenta": true
        },
        {
@@ -20251,12 +20253,12 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.009084,
-       "visitante": -0.009513
+       "local": -0.00632,
+       "visitante": -0.009514
       }
      },
      "avisos_mercado": [
-      "📈 movimiento +7 pp en el 1"
+      "📈 movimiento -28 pp en el X"
      ]
     },
     {
@@ -20271,9 +20273,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      39.2,
+      39.3,
       25.8,
-      35.0
+      34.9
      ],
      "favorito": "1",
      "tipo": "triple",
@@ -20336,6 +20338,7 @@
        "forma": "11 pts, 15:6 · 2.20 por partido",
        "goleadores": [],
        "bajas": [
+        "Alysson Edward Franco da Rocha dos Santos (8 goles, 27 % de los goles; Lesión sin especificar, en duda)",
         "Leon Goretzka (1 gol, 3 % de los goles; Lesión sin especificar)"
        ],
        "aviso": "",
@@ -20356,9 +20359,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         38.9,
+         39.0,
          24.1,
-         37.0
+         36.9
         ]
        },
        {
@@ -20450,8 +20453,23 @@
        "local": [],
        "visitante": [
         {
+         "nombre": "Alysson Edward Franco da Rocha dos Santos",
+         "parte": 0.2667,
+         "goles": 8,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        },
+        {
          "nombre": "Leon Goretzka",
-         "parte": 0.0345,
+         "parte": 0.0333,
          "goles": 1,
          "duda": false,
          "motivo": "Lesión sin especificar",
@@ -20504,20 +20522,30 @@
         "cuenta": false
        },
        {
+        "nombre": "Alysson Edward Franco da Rocha dos Santos",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.002333,
+        "cuenta": true
+       },
+       {
         "nombre": "Leon Goretzka",
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.001725,
+        "efecto": -0.001667,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.001725
+       "visitante": -0.003996
       }
      },
      "avisos_mercado": []
@@ -21817,7 +21845,7 @@
      "pct": [
       37.6,
       27.9,
-      34.5
+      34.6
      ],
      "favorito": "1",
      "tipo": "triple",
@@ -21859,6 +21887,7 @@
        "forma": "11 pts, 15:6 · 2.20 por partido",
        "goleadores": [],
        "bajas": [
+        "Alysson Edward Franco da Rocha dos Santos (8 goles, 27 % de los goles; Lesión sin especificar, en duda)",
         "Joao Gomes (2 goles, 7 % de los goles; Sancionado)",
         "Leon Goretzka (1 gol, 3 % de los goles; Lesión sin especificar)"
        ],
@@ -21884,7 +21913,6 @@
        "goleadores": [],
        "bajas": [
         "Anton Stach (1 gol, 5 % de los goles; Golpe, en duda)",
-        "Noah Okafor (4 goles, 19 % de los goles; Lesión en el muslo, en duda)",
         "Brenden Aaronson (1 gol, 5 % de los goles; Lesión en el pie)"
        ],
        "aviso": "",
@@ -21905,9 +21933,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         35.4,
+         35.3,
          27.2,
-         37.3
+         37.4
         ]
        },
        {
@@ -21998,8 +22026,23 @@
       "bajas": {
        "local": [
         {
+         "nombre": "Alysson Edward Franco da Rocha dos Santos",
+         "parte": 0.2667,
+         "goles": 8,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        },
+        {
          "nombre": "Joao Gomes",
-         "parte": 0.069,
+         "parte": 0.0667,
          "goles": 2,
          "duda": false,
          "motivo": "Sancionado",
@@ -22014,7 +22057,7 @@
         },
         {
          "nombre": "Leon Goretzka",
-         "parte": 0.0345,
+         "parte": 0.0333,
          "goles": 1,
          "duda": false,
          "motivo": "Lesión sin especificar",
@@ -22035,21 +22078,6 @@
          "goles": 1,
          "duda": true,
          "motivo": "Golpe",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Noah Okafor",
-         "parte": 0.1905,
-         "goles": 4,
-         "duda": true,
-         "motivo": "Lesión en el muslo",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -22102,13 +22130,23 @@
         "cuenta": false
        },
        {
+        "nombre": "Alysson Edward Franco da Rocha dos Santos",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.002334,
+        "cuenta": true
+       },
+       {
         "nombre": "Joao Gomes",
         "tipo": "sancionado",
         "icono": "🟥",
         "motivo": "Sancionado",
         "duda_pct": null,
         "vuelta": "02-01",
-        "efecto": -0.00345,
+        "efecto": -0.003335,
         "cuenta": true
        },
        {
@@ -22118,7 +22156,7 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.001725,
+        "efecto": -0.001665,
         "cuenta": true
        }
       ],
@@ -22144,16 +22182,6 @@
         "cuenta": true
        },
        {
-        "nombre": "Noah Okafor",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en el muslo",
-        "duda_pct": 50,
-        "vuelta": "",
-        "efecto": -0.001667,
-        "cuenta": true
-       },
-       {
         "nombre": "Brenden Aaronson",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -22164,16 +22192,6 @@
         "cuenta": true
        },
        {
-        "nombre": "Ethan Ampadu",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "29-12",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "Mateo Joseph Fernández-Regatillo",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -22182,22 +22200,12 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
-       },
-       {
-        "nombre": "Jean-Mattéo Bahoya",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en la ingle",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.005169,
-       "visitante": -0.00327
+       "local": -0.007316,
+       "visitante": -0.001606
       }
      },
      "avisos_mercado": []
@@ -22862,7 +22870,7 @@
        "goleadores": [],
        "bajas": [
         "Lewis Dunk (1 gol, 3 % de los goles; Lesión de cadera)",
-        "Malick Yalcouyé (2 goles, 7 % de los goles; Lesión de rodilla)"
+        "Malick Yalcouyé (2 goles, 6 % de los goles; Lesión de rodilla)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -23023,7 +23031,7 @@
        "visitante": [
         {
          "nombre": "Lewis Dunk",
-         "parte": 0.0345,
+         "parte": 0.0303,
          "goles": 1,
          "duda": false,
          "motivo": "Lesión de cadera",
@@ -23038,7 +23046,7 @@
         },
         {
          "nombre": "Malick Yalcouyé",
-         "parte": 0.069,
+         "parte": 0.0606,
          "goles": 2,
          "duda": false,
          "motivo": "Lesión de rodilla",
@@ -23127,7 +23135,7 @@
         "motivo": "Lesión de cadera",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.000863,
+        "efecto": -0.000758,
         "cuenta": true
        },
        {
@@ -23177,14 +23185,14 @@
         "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001725,
+        "efecto": -0.001515,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": -0.013406,
-       "visitante": -0.002586
+       "visitante": -0.002271
       }
      },
      "avisos_mercado": []
@@ -24545,9 +24553,9 @@
        "forma": "5 pts, 6:8 · 1.00 por partido",
        "goleadores": [],
        "bajas": [
-        "Enzo Le Fée (3 goles, 21 % de los goles; Lesión de rodilla, en duda)",
-        "Brian Brobbey (3 goles, 21 % de los goles; Lesión sin especificar)",
-        "Wilson Isidor (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)"
+        "Enzo Le Fée (3 goles, 19 % de los goles; Lesión de rodilla, en duda)",
+        "Nilson Angulo (2 goles, 12 % de los goles; Sancionado)",
+        "Brian Brobbey (3 goles, 19 % de los goles; Lesión sin especificar)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -24567,9 +24575,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         49.2,
+         49.3,
          27.0,
-         23.8
+         23.7
         ]
        },
        {
@@ -24662,7 +24670,7 @@
        "visitante": [
         {
          "nombre": "Enzo Le Fée",
-         "parte": 0.2143,
+         "parte": 0.1875,
          "goles": 3,
          "duda": true,
          "motivo": "Lesión de rodilla",
@@ -24676,11 +24684,11 @@
          "vuelta": ""
         },
         {
-         "nombre": "Brian Brobbey",
-         "parte": 0.2143,
-         "goles": 3,
+         "nombre": "Nilson Angulo",
+         "parte": 0.125,
+         "goles": 2,
          "duda": false,
-         "motivo": "Lesión sin especificar",
+         "motivo": "Sancionado",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -24688,14 +24696,14 @@
          "desde_fecha": "",
          "partidos_sin": 0,
          "partidos_equipo": 16,
-         "vuelta": ""
+         "vuelta": "2027-01-02"
         },
         {
-         "nombre": "Wilson Isidor",
-         "parte": 0.2143,
+         "nombre": "Brian Brobbey",
+         "parte": 0.1875,
          "goles": 3,
-         "duda": true,
-         "motivo": "Lesión en los isquiotibiales",
+         "duda": false,
+         "motivo": "Lesión sin especificar",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -24735,16 +24743,6 @@
       ],
       "visitante": [
        {
-        "nombre": "Daniel Ballard",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "02-01",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "Omar Alderete",
         "tipo": "duda",
         "icono": "❓",
@@ -24761,7 +24759,7 @@
         "motivo": "Lesión de rodilla",
         "duda_pct": 50,
         "vuelta": "",
-        "efecto": -0.001875,
+        "efecto": -0.001641,
         "cuenta": true
        },
        {
@@ -24805,23 +24803,23 @@
         "cuenta": false
        },
        {
+        "nombre": "Nilson Angulo",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": -0.00625,
+        "cuenta": true
+       },
+       {
         "nombre": "Brian Brobbey",
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.005358,
-        "cuenta": true
-       },
-       {
-        "nombre": "Wilson Isidor",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": -0.001875,
+        "efecto": -0.004688,
         "cuenta": true
        },
        {
@@ -24838,7 +24836,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.009084
+       "visitante": -0.012531
       }
      },
      "avisos_mercado": []
@@ -26247,6 +26245,16 @@
       ],
       "visitante": [
        {
+        "nombre": "Adrien Truffert",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Alex Tóth",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -26813,16 +26821,6 @@
         "icono": "🚑",
         "motivo": "Lesión de rodilla",
         "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Giovanni Leoni",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": 50,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -40636,22 +40634,22 @@
     "metrica": "jugada",
     "jugada": {
      "n": 11,
-     "media_on": 0.008989598244646556,
-     "media_off": 0.008546947783443627,
-     "diferencia_pp": 0.044265,
+     "media_on": 0.010428853236618773,
+     "media_off": 0.010397418584331096,
+     "diferencia_pp": 0.003143,
      "reales_on": {
       "13": 0,
-      "12": 0,
+      "12": 2,
       "11": 2,
-      "10": 7
+      "10": 6
      },
      "reales_off": {
       "13": 0,
       "12": 0,
-      "11": 3,
-      "10": 3
+      "11": 4,
+      "10": 8
      },
-     "config_texto": "sin filtros · 24 filas · dif. mín. 2 · mín. 7 favoritos · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 4 (boleto 51-001-KI-2026)",
+     "config_texto": "sin filtros · 24 filas · dif. mín. 2 · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 100 (boleto 52-001-KI-2026)",
      "aciertos": {
       "partidos": 134,
       "con": 109,
@@ -40665,14 +40663,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.0047127920043381465,
+        "p12": 0.0060809659144150765,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.004374181694713155,
+        "p12": 0.006124739751734838,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -40684,18 +40682,18 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.012961237699152132,
+        "p12": 0.017076483871058194,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 1
+        "con_10": 0
        },
        "off": {
-        "p12": 0.012961237699152132,
+        "p12": 0.017076483871058194,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 1
+        "con_10": 0
        }
       },
       {
@@ -40703,14 +40701,14 @@
        "cubiertos": 13,
        "cambia": 3,
        "on": {
-        "p12": 0.005636202653737016,
+        "p12": 0.0061970646932352075,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 1
+        "con_10": 0
        },
        "off": {
-        "p12": 0.004871307100328296,
+        "p12": 0.006354717780843851,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -40722,14 +40720,14 @@
        "cubiertos": 12,
        "cambia": 2,
        "on": {
-        "p12": 0.008811265769212965,
+        "p12": 0.009811919579641316,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.008516292155513198,
+        "p12": 0.00976177387249017,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -40741,14 +40739,14 @@
        "cubiertos": 13,
        "cambia": 4,
        "on": {
-        "p12": 0.004148147220768929,
+        "p12": 0.004826997563582968,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.003129823681365073,
+        "p12": 0.004829142822609918,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -40760,18 +40758,18 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.012968436551250455,
+        "p12": 0.015300196110106811,
         "con_13": 0,
-        "con_12": 0,
-        "con_11": 2,
+        "con_12": 2,
+        "con_11": 0,
         "con_10": 3
        },
        "off": {
-        "p12": 0.012629919883114371,
+        "p12": 0.015122721934682325,
         "con_13": 0,
         "con_12": 0,
         "con_11": 3,
-        "con_10": 1
+        "con_10": 2
        }
       },
       {
@@ -40779,18 +40777,18 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.0097867740453263,
+        "p12": 0.01182069516323568,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 0,
-        "con_10": 0
+        "con_11": 1,
+        "con_10": 1
        },
        "off": {
-        "p12": 0.009250776084525432,
+        "p12": 0.011663575031262575,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 1
+        "con_10": 4
        }
       },
       {
@@ -40798,14 +40796,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.009953107104005356,
+        "p12": 0.011045677138348085,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.00952905579909586,
+        "p12": 0.010857531571324665,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -40817,14 +40815,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.016398651992542174,
+        "p12": 0.01623658120481474,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.015995434298762098,
+        "p12": 0.01621013313463793,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -40836,14 +40834,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.005934955508243639,
+        "p12": 0.007572906649991084,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.006040908882500069,
+        "p12": 0.007768265192930834,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -40855,18 +40853,18 @@
        "cubiertos": 12,
        "cambia": 2,
        "on": {
-        "p12": 0.007574010142534995,
+        "p12": 0.00874789771437734,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 0,
+        "con_11": 1,
         "con_10": 2
        },
        "off": {
-        "p12": 0.006717488338810198,
+        "p12": 0.008602519464066753,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 0,
-        "con_10": 0
+        "con_11": 1,
+        "con_10": 2
        }
       }
      ]
@@ -40924,22 +40922,22 @@
     "metrica": "jugada",
     "jugada": {
      "n": 11,
-     "media_on": 0.00891152420093768,
-     "media_off": 0.008989598244646556,
-     "diferencia_pp": -0.007807,
+     "media_on": 0.010369507376388894,
+     "media_off": 0.010428853236618773,
+     "diferencia_pp": -0.005935,
      "reales_on": {
       "13": 0,
       "12": 0,
-      "11": 0,
-      "10": 10
+      "11": 3,
+      "10": 8
      },
      "reales_off": {
       "13": 0,
-      "12": 0,
+      "12": 2,
       "11": 2,
-      "10": 7
+      "10": 6
      },
-     "config_texto": "sin filtros · 24 filas · dif. mín. 2 · mín. 7 favoritos · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 4 (boleto 51-001-KI-2026)",
+     "config_texto": "sin filtros · 24 filas · dif. mín. 2 · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 100 (boleto 52-001-KI-2026)",
      "aciertos": {
       "partidos": 134,
       "con": 110,
@@ -40953,14 +40951,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.004367791830795405,
+        "p12": 0.0057593835987501275,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.0047127920043381465,
+        "p12": 0.0060809659144150765,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -40972,18 +40970,18 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.012961237699152132,
+        "p12": 0.017076483871058194,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 1
+        "con_10": 0
        },
        "off": {
-        "p12": 0.012961237699152132,
+        "p12": 0.017076483871058194,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 1
+        "con_10": 0
        }
       },
       {
@@ -40991,18 +40989,18 @@
        "cubiertos": 13,
        "cambia": 0,
        "on": {
-        "p12": 0.005636202653737016,
+        "p12": 0.0061970646932352075,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 1
+        "con_10": 0
        },
        "off": {
-        "p12": 0.005636202653737016,
+        "p12": 0.0061970646932352075,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 1
+        "con_10": 0
        }
       },
       {
@@ -41010,14 +41008,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.008604387444335112,
+        "p12": 0.009627621197707709,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.008811265769212965,
+        "p12": 0.009811919579641316,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -41029,14 +41027,14 @@
        "cubiertos": 13,
        "cambia": 0,
        "on": {
-        "p12": 0.004148147220768929,
+        "p12": 0.004826997563582968,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.004148147220768929,
+        "p12": 0.004826997563582968,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -41048,17 +41046,17 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.013225010412690405,
+        "p12": 0.01557159634928642,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 0,
-        "con_10": 6
+        "con_11": 1,
+        "con_10": 5
        },
        "off": {
-        "p12": 0.012968436551250455,
+        "p12": 0.015300196110106811,
         "con_13": 0,
-        "con_12": 0,
-        "con_11": 2,
+        "con_12": 2,
+        "con_11": 0,
         "con_10": 3
        }
       },
@@ -41067,18 +41065,18 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.0097867740453263,
+        "p12": 0.01182069516323568,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 0,
-        "con_10": 0
+        "con_11": 1,
+        "con_10": 1
        },
        "off": {
-        "p12": 0.0097867740453263,
+        "p12": 0.01182069516323568,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 0,
-        "con_10": 0
+        "con_11": 1,
+        "con_10": 1
        }
       },
       {
@@ -41086,14 +41084,14 @@
        "cubiertos": 12,
        "cambia": 2,
        "on": {
-        "p12": 0.009283643885931937,
+        "p12": 0.010431994591298616,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.009953107104005356,
+        "p12": 0.011045677138348085,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -41105,14 +41103,14 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.016398651992542174,
+        "p12": 0.01623658120481474,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.016398651992542174,
+        "p12": 0.01623658120481474,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -41124,14 +41122,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.006040908882500069,
+        "p12": 0.007768265192930834,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.005934955508243639,
+        "p12": 0.007572906649991084,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -41143,17 +41141,17 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.007574010142534995,
+        "p12": 0.00874789771437734,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 0,
+        "con_11": 1,
         "con_10": 2
        },
        "off": {
-        "p12": 0.007574010142534995,
+        "p12": 0.00874789771437734,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 0,
+        "con_11": 1,
         "con_10": 2
        }
       }
@@ -41288,7 +41286,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-26T08:42:04+00:00",
+ "lesionados_cuando": "2026-12-26T17:02:01+00:00",
  "partidos": [
   {
    "n": 1,
@@ -41304,7 +41302,7 @@
    "pct": [
     37.6,
     27.9,
-    34.5
+    34.6
    ],
    "favorito": "1",
    "tipo": "triple",
@@ -41346,6 +41344,7 @@
      "forma": "11 pts, 15:6 · 2.20 por partido",
      "goleadores": [],
      "bajas": [
+      "Alysson Edward Franco da Rocha dos Santos (8 goles, 27 % de los goles; Lesión sin especificar, en duda)",
       "Joao Gomes (2 goles, 7 % de los goles; Sancionado)",
       "Leon Goretzka (1 gol, 3 % de los goles; Lesión sin especificar)"
      ],
@@ -41371,7 +41370,6 @@
      "goleadores": [],
      "bajas": [
       "Anton Stach (1 gol, 5 % de los goles; Golpe, en duda)",
-      "Noah Okafor (4 goles, 19 % de los goles; Lesión en el muslo, en duda)",
       "Brenden Aaronson (1 gol, 5 % de los goles; Lesión en el pie)"
      ],
      "aviso": "",
@@ -41392,9 +41390,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       35.4,
+       35.3,
        27.2,
-       37.3
+       37.4
       ]
      },
      {
@@ -41485,8 +41483,23 @@
     "bajas": {
      "local": [
       {
+       "nombre": "Alysson Edward Franco da Rocha dos Santos",
+       "parte": 0.2667,
+       "goles": 8,
+       "duda": true,
+       "motivo": "Lesión sin especificar",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 16,
+       "vuelta": ""
+      },
+      {
        "nombre": "Joao Gomes",
-       "parte": 0.069,
+       "parte": 0.0667,
        "goles": 2,
        "duda": false,
        "motivo": "Sancionado",
@@ -41501,7 +41514,7 @@
       },
       {
        "nombre": "Leon Goretzka",
-       "parte": 0.0345,
+       "parte": 0.0333,
        "goles": 1,
        "duda": false,
        "motivo": "Lesión sin especificar",
@@ -41532,21 +41545,6 @@
        "vuelta": ""
       },
       {
-       "nombre": "Noah Okafor",
-       "parte": 0.1905,
-       "goles": 4,
-       "duda": true,
-       "motivo": "Lesión en el muslo",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": false,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 16,
-       "vuelta": ""
-      },
-      {
        "nombre": "Brenden Aaronson",
        "parte": 0.0476,
        "goles": 1,
@@ -41563,7 +41561,11 @@
       }
      ]
     },
-    "mercado": null
+    "mercado": {
+     "favorito": "1",
+     "pp": -7.7,
+     "signo": "1"
+    }
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -41589,13 +41591,23 @@
       "cuenta": false
      },
      {
+      "nombre": "Alysson Edward Franco da Rocha dos Santos",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": 75,
+      "vuelta": "",
+      "efecto": -0.002333,
+      "cuenta": true
+     },
+     {
       "nombre": "Joao Gomes",
       "tipo": "sancionado",
       "icono": "🟥",
       "motivo": "Sancionado",
       "duda_pct": null,
       "vuelta": "02-01",
-      "efecto": -0.00345,
+      "efecto": -0.003333,
       "cuenta": true
      },
      {
@@ -41605,7 +41617,7 @@
       "motivo": "Lesión sin especificar",
       "duda_pct": null,
       "vuelta": "16-01",
-      "efecto": -0.001725,
+      "efecto": -0.001667,
       "cuenta": true
      }
     ],
@@ -41627,17 +41639,7 @@
       "motivo": "Golpe",
       "duda_pct": 50,
       "vuelta": "",
-      "efecto": -0.000416,
-      "cuenta": true
-     },
-     {
-      "nombre": "Noah Okafor",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión en el muslo",
-      "duda_pct": 50,
-      "vuelta": "",
-      "efecto": -0.001667,
+      "efecto": -0.000417,
       "cuenta": true
      },
      {
@@ -41651,16 +41653,6 @@
       "cuenta": true
      },
      {
-      "nombre": "Ethan Ampadu",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sancionado",
-      "duda_pct": null,
-      "vuelta": "29-12",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
       "nombre": "Mateo Joseph Fernández-Regatillo",
       "tipo": "lesionado",
       "icono": "🚑",
@@ -41669,25 +41661,17 @@
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
-     },
-     {
-      "nombre": "Jean-Mattéo Bahoya",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión en la ingle",
-      "duda_pct": 75,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.005169,
-     "visitante": -0.00327
+     "local": -0.007316,
+     "visitante": -0.001607
     }
    },
-   "avisos_mercado": []
+   "avisos_mercado": [
+    "⚠ mercado -8 pp en el 1"
+   ]
   },
   {
    "n": 2,
@@ -41764,9 +41748,9 @@
      "forma": "5 pts, 6:8 · 1.00 por partido",
      "goleadores": [],
      "bajas": [
-      "Enzo Le Fée (3 goles, 21 % de los goles; Lesión de rodilla, en duda)",
-      "Brian Brobbey (3 goles, 21 % de los goles; Lesión sin especificar)",
-      "Wilson Isidor (3 goles, 21 % de los goles; Lesión en los isquiotibiales, en duda)"
+      "Enzo Le Fée (3 goles, 19 % de los goles; Lesión de rodilla, en duda)",
+      "Nilson Angulo (2 goles, 12 % de los goles; Sancionado)",
+      "Brian Brobbey (3 goles, 19 % de los goles; Lesión sin especificar)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -41786,9 +41770,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       49.2,
+       49.3,
        27.0,
-       23.8
+       23.7
       ]
      },
      {
@@ -41881,7 +41865,7 @@
      "visitante": [
       {
        "nombre": "Enzo Le Fée",
-       "parte": 0.2143,
+       "parte": 0.1875,
        "goles": 3,
        "duda": true,
        "motivo": "Lesión de rodilla",
@@ -41895,11 +41879,11 @@
        "vuelta": ""
       },
       {
-       "nombre": "Brian Brobbey",
-       "parte": 0.2143,
-       "goles": 3,
+       "nombre": "Nilson Angulo",
+       "parte": 0.125,
+       "goles": 2,
        "duda": false,
-       "motivo": "Lesión sin especificar",
+       "motivo": "Sancionado",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -41907,14 +41891,14 @@
        "desde_fecha": "",
        "partidos_sin": 0,
        "partidos_equipo": 16,
-       "vuelta": ""
+       "vuelta": "2027-01-02"
       },
       {
-       "nombre": "Wilson Isidor",
-       "parte": 0.2143,
+       "nombre": "Brian Brobbey",
+       "parte": 0.1875,
        "goles": 3,
-       "duda": true,
-       "motivo": "Lesión en los isquiotibiales",
+       "duda": false,
+       "motivo": "Lesión sin especificar",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -41954,16 +41938,6 @@
     ],
     "visitante": [
      {
-      "nombre": "Daniel Ballard",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Lesión en los isquiotibiales",
-      "duda_pct": null,
-      "vuelta": "02-01",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
       "nombre": "Omar Alderete",
       "tipo": "duda",
       "icono": "❓",
@@ -41980,7 +41954,7 @@
       "motivo": "Lesión de rodilla",
       "duda_pct": 50,
       "vuelta": "",
-      "efecto": -0.001875,
+      "efecto": -0.001641,
       "cuenta": true
      },
      {
@@ -42024,23 +41998,23 @@
       "cuenta": false
      },
      {
+      "nombre": "Nilson Angulo",
+      "tipo": "sancionado",
+      "icono": "🟥",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "02-01",
+      "efecto": -0.00625,
+      "cuenta": true
+     },
+     {
       "nombre": "Brian Brobbey",
       "tipo": "lesionado",
       "icono": "🚑",
       "motivo": "Lesión sin especificar",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.005358,
-      "cuenta": true
-     },
-     {
-      "nombre": "Wilson Isidor",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión en los isquiotibiales",
-      "duda_pct": 75,
-      "vuelta": "",
-      "efecto": -0.001875,
+      "efecto": -0.004688,
       "cuenta": true
      },
      {
@@ -42057,7 +42031,7 @@
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.009084
+     "visitante": -0.012531
     }
    },
    "avisos_mercado": []
@@ -42142,7 +42116,7 @@
      "goleadores": [],
      "bajas": [
       "Lewis Dunk (1 gol, 3 % de los goles; Lesión de cadera)",
-      "Malick Yalcouyé (2 goles, 7 % de los goles; Lesión de rodilla)"
+      "Malick Yalcouyé (2 goles, 6 % de los goles; Lesión de rodilla)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -42303,7 +42277,7 @@
      "visitante": [
       {
        "nombre": "Lewis Dunk",
-       "parte": 0.0345,
+       "parte": 0.0303,
        "goles": 1,
        "duda": false,
        "motivo": "Lesión de cadera",
@@ -42318,7 +42292,7 @@
       },
       {
        "nombre": "Malick Yalcouyé",
-       "parte": 0.069,
+       "parte": 0.0606,
        "goles": 2,
        "duda": false,
        "motivo": "Lesión de rodilla",
@@ -42365,7 +42339,7 @@
       "motivo": "Lesión en la ingle",
       "duda_pct": null,
       "vuelta": "16-01",
-      "efecto": -0.003845,
+      "efecto": -0.003846,
       "cuenta": true
      },
      {
@@ -42375,7 +42349,7 @@
       "motivo": "Lesión de tobillo",
       "duda_pct": null,
       "vuelta": "16-01",
-      "efecto": -0.00769,
+      "efecto": -0.007692,
       "cuenta": true
      },
      {
@@ -42385,7 +42359,7 @@
       "motivo": "Lesión en el muslo",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001922,
+      "efecto": -0.001923,
       "cuenta": true
      },
      {
@@ -42407,7 +42381,7 @@
       "motivo": "Lesión de cadera",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.000863,
+      "efecto": -0.000758,
       "cuenta": true
      },
      {
@@ -42457,14 +42431,14 @@
       "motivo": "Lesión de rodilla",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001725,
+      "efecto": -0.001515,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.013406,
-     "visitante": -0.002586
+     "local": -0.01341,
+     "visitante": -0.002272
     }
    },
    "avisos_mercado": [
@@ -43022,6 +42996,16 @@
     ],
     "visitante": [
      {
+      "nombre": "Adrien Truffert",
+      "tipo": "sancionado",
+      "icono": "🟥",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "02-01",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
       "nombre": "Alex Tóth",
       "tipo": "lesionado",
       "icono": "🚑",
@@ -43067,23 +43051,25 @@
     31.6
    ],
    "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
+   "tipo": "triple",
+   "propuesta": "🎲 Triple 1X2",
    "signos": [
     "1",
-    "X"
+    "X",
+    "2"
    ],
    "reparto": [
-    58,
-    42
+    40,
+    29,
+    31
    ],
-   "reparto_texto": "1 58 / X 42",
+   "reparto_texto": "1 40 / X 29 / 2 31",
    "forzada": false,
-   "regla": "triples_igualados+x_dobles",
-   "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.9 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.",
+   "regla": "triples_igualados+x_dobles+mercado",
+   "motivo": "⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.9 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
    "signos_a_mano": false,
-   "dudoso": true,
+   "dudoso": false,
    "marcador": "",
    "marca": "",
    "detalle": {
@@ -43271,7 +43257,11 @@
      ],
      "visitante": []
     },
-    "mercado": null
+    "mercado": {
+     "favorito": "2",
+     "pp": -34.1,
+     "signo": "2"
+    }
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -43399,16 +43389,6 @@
       "cuenta": false
      },
      {
-      "nombre": "Giovanni Leoni",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión de rodilla",
-      "duda_pct": 50,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
       "nombre": "Ryan Gravenberch",
       "tipo": "lesionado",
       "icono": "🚑",
@@ -43455,7 +43435,9 @@
      "visitante": 0.0
     }
    },
-   "avisos_mercado": []
+   "avisos_mercado": [
+    "⚠ mercado -34 pp en el 2"
+   ]
   },
   {
    "n": 7,
@@ -43662,7 +43644,11 @@
      ],
      "visitante": []
     },
-    "mercado": null
+    "mercado": {
+     "favorito": "2",
+     "pp": 11.9,
+     "signo": "1"
+    }
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -43736,7 +43722,9 @@
      "visitante": 0.0
     }
    },
-   "avisos_mercado": []
+   "avisos_mercado": [
+    "⚠ mercado +12 pp en el 1"
+   ]
   },
   {
    "n": 8,
@@ -43993,7 +43981,11 @@
       }
      ]
     },
-    "mercado": null
+    "mercado": {
+     "favorito": "2",
+     "pp": 13.8,
+     "signo": "1"
+    }
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -44117,7 +44109,9 @@
      "visitante": -0.006656
     }
    },
-   "avisos_mercado": []
+   "avisos_mercado": [
+    "⚠ mercado +14 pp en el 1"
+   ]
   },
   {
    "n": 9,
@@ -44324,7 +44318,11 @@
      ],
      "visitante": []
     },
-    "mercado": null
+    "mercado": {
+     "favorito": "1",
+     "pp": -9.2,
+     "signo": "1"
+    }
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -44438,7 +44436,9 @@
      "visitante": 0.0
     }
    },
-   "avisos_mercado": []
+   "avisos_mercado": [
+    "⚠ mercado -9 pp en el 1"
+   ]
   },
   {
    "n": 10,
@@ -44711,7 +44711,11 @@
       }
      ]
     },
-    "mercado": null
+    "mercado": {
+     "favorito": "2",
+     "pp": 10.8,
+     "signo": "1"
+    }
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -44825,7 +44829,9 @@
      "visitante": -0.005355
     }
    },
-   "avisos_mercado": []
+   "avisos_mercado": [
+    "⚠ mercado +11 pp en el 1"
+   ]
   },
   {
    "n": 11,
@@ -45007,7 +45013,11 @@
      "local": [],
      "visitante": []
     },
-    "mercado": null
+    "mercado": {
+     "favorito": "1",
+     "pp": 7.4,
+     "signo": "1"
+    }
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -45019,7 +45029,9 @@
      "visitante": 0.0
     }
    },
-   "avisos_mercado": []
+   "avisos_mercado": [
+    "⚠ mercado +7 pp en el 1"
+   ]
   },
   {
    "n": 12,
@@ -45038,21 +45050,23 @@
     28.6
    ],
    "favorito": "1",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
+   "tipo": "triple",
+   "propuesta": "🎲 Triple 1X2",
    "signos": [
     "1",
-    "X"
+    "X",
+    "2"
    ],
    "reparto": [
-    66,
-    34
+    47,
+    24,
+    29
    ],
-   "reparto_texto": "1 66 / X 34",
+   "reparto_texto": "1 47 / X 24 / 2 29",
    "forzada": false,
-   "regla": "x_dobles",
-   "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 4.5 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X.",
+   "regla": "x_dobles+mercado",
+   "motivo": "⚠ mercado: añadido 2, triple por mercado (diferencia 10,8 pp)",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 4.5 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 10,8 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -45201,7 +45215,11 @@
      "local": [],
      "visitante": []
     },
-    "mercado": null
+    "mercado": {
+     "favorito": "2",
+     "pp": 10.8,
+     "signo": "1"
+    }
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -45213,7 +45231,9 @@
      "visitante": 0.0
     }
    },
-   "avisos_mercado": []
+   "avisos_mercado": [
+    "⚠ mercado +11 pp en el 1"
+   ]
   },
   {
    "n": 13,
@@ -45395,7 +45415,11 @@
      "local": [],
      "visitante": []
     },
-    "mercado": null
+    "mercado": {
+     "favorito": "1",
+     "pp": 6.8,
+     "signo": "1"
+    }
    },
    "sugerencias_x": [],
    "lesionados": {
@@ -45407,7 +45431,9 @@
      "visitante": 0.0
     }
    },
-   "avisos_mercado": []
+   "avisos_mercado": [
+    "⚠ mercado +7 pp en el 1"
+   ]
   },
   {
    "n": null,
@@ -48779,7 +48805,7 @@
       "motivo": "Enfermedad",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.003846,
+      "efecto": -0.003845,
       "cuenta": true
      },
      {
@@ -48816,7 +48842,7 @@
     "consultado": true,
     "efecto": {
      "local": -0.00119,
-     "visitante": -0.003846
+     "visitante": -0.003845
     }
    },
    "avisos_mercado": []
@@ -50664,7 +50690,7 @@
       "motivo": "Lesión muscular",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.002632,
+      "efecto": -0.002633,
       "cuenta": true
      },
      {
@@ -50766,14 +50792,14 @@
       "motivo": "Lesión en un dedo del pie",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001786,
+      "efecto": -0.001785,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.007618,
-     "visitante": -0.001786
+     "local": -0.007619,
+     "visitante": -0.001785
     }
    },
    "avisos_mercado": []
@@ -51750,7 +51776,7 @@
       "motivo": "Rotura de la sindesmosis",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.003571,
+      "efecto": -0.003573,
       "cuenta": true
      },
      {
@@ -51760,7 +51786,7 @@
       "motivo": "Lesión",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.000862,
+      "efecto": -0.000863,
       "cuenta": true
      },
      {
@@ -51770,7 +51796,7 @@
       "motivo": "Rotura de fibras en el muslo",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.000862,
+      "efecto": -0.000863,
       "cuenta": true
      },
      {
@@ -51807,7 +51833,7 @@
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.007464
+     "visitante": -0.007466
     }
    },
    "avisos_mercado": []
@@ -99450,6 +99476,105 @@
    "desde": "13-12",
    "desde_ts": 1797120000,
    "partidos": {
+    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
+     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
+     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
+     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
+    ],
+    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
+     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
+     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
+    ],
+    "BL2|VfL Osnabrück|FC St. Pauli": [
+     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
+    ],
+    "BL1|1. FSV Mainz 05|SC Freiburg": [
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
+    ],
+    "BL1|TSG Hoffenheim|FC Bayern München": [
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
+     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 6 % de los goles",
+     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
+    ],
+    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
+     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
+    ],
+    "BL1|FC Bayern München|SV Werder Bremen": [
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
+     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
+    ],
+    "BL1|1. FSV Mainz 05|1. FC Köln": [
+     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
+     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
+    ],
+    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
+    ],
+    "BL1|SV 07 Elversberg|Hamburger SV": [
+     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
+     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
+    ],
+    "BL1|RB Leipzig|Borussia Dortmund": [
+     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
+     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
+     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
+    ],
+    "BL1|SC Freiburg|VfB Stuttgart": [
+     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
+     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
+     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
+     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
+     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
+    ],
+    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
+     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
+     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
+     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
+     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
+     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
+     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
+     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
+     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
+     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
+     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
+     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
+    ],
+    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
+     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
+     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
+     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
+     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
+     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
+     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
+     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
+     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
+    ],
     "E0|Brentford|Newcastle": [
      "🟥 Caoimhín Kelleher (Brentford) · Sancionado · 8 % de los goles",
      "🚑 Nathan Collins (Brentford) · Lesión de rodilla · 8 % de los goles",
@@ -99576,105 +99701,6 @@
      "🚑 Victor Lindelöf (Aston Villa) · Lesión en los isquiotibiales · 8 % de los goles",
      "🚑 Amadou Onana (Aston Villa) · Lesión de rodilla · 8 % de los goles",
      "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 8 % de los goles"
-    ],
-    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
-     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
-     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
-     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
-    ],
-    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
-     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
-     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
-    ],
-    "BL2|VfL Osnabrück|FC St. Pauli": [
-     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
-    ],
-    "BL1|1. FSV Mainz 05|SC Freiburg": [
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
-    ],
-    "BL1|TSG Hoffenheim|FC Bayern München": [
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
-     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 6 % de los goles",
-     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
-    ],
-    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
-     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
-    ],
-    "BL1|FC Bayern München|SV Werder Bremen": [
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
-     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
-    ],
-    "BL1|1. FSV Mainz 05|1. FC Köln": [
-     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
-     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
-    ],
-    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
-    ],
-    "BL1|SV 07 Elversberg|Hamburger SV": [
-     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
-     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
-    ],
-    "BL1|RB Leipzig|Borussia Dortmund": [
-     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
-     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
-     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
-    ],
-    "BL1|SC Freiburg|VfB Stuttgart": [
-     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
-     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
-     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
-     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
-     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
-    ],
-    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
-     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
-     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
-     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
-     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
-     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
-     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
-     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
-     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
-     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
-     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
-     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
-    ],
-    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
-     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
-     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
-     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
-     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
-     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
-     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
-     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
-     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
     ]
    }
   }
