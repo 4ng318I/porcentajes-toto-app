@@ -1,7 +1,7 @@
 {
  "version": 18,
- "generado": "2026-12-26T17:06:46+00:00",
- "actualizado": "2026-12-26T17:05:53+00:00",
+ "generado": "2026-12-26T20:21:39+00:00",
+ "actualizado": "2026-12-26T20:21:06+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25, Scottish Premiership · jornada 22",
@@ -324,7 +324,7 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": 75,
         "vuelta": "",
-        "efecto": -0.002333,
+        "efecto": -0.002334,
         "cuenta": true
        },
        {
@@ -334,7 +334,7 @@
         "motivo": "Sancionado",
         "duda_pct": null,
         "vuelta": "02-01",
-        "efecto": -0.003333,
+        "efecto": -0.003335,
         "cuenta": true
        },
        {
@@ -344,7 +344,7 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.001667,
+        "efecto": -0.001665,
         "cuenta": true
        }
       ],
@@ -366,7 +366,7 @@
         "motivo": "Golpe",
         "duda_pct": 50,
         "vuelta": "",
-        "efecto": -0.000417,
+        "efecto": -0.000416,
         "cuenta": true
        },
        {
@@ -393,7 +393,7 @@
       "consultado": true,
       "efecto": {
        "local": -0.007316,
-       "visitante": -0.001607
+       "visitante": -0.001606
       }
      },
      "avisos_mercado": [
@@ -649,16 +649,6 @@
         "motivo": "Lesión en el tendón de Aquiles",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "James Garner",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "29-12",
         "efecto": 0.0,
         "cuenta": false
        }
@@ -1050,23 +1040,13 @@
         "cuenta": false
        },
        {
-        "nombre": "Antonee Robinson",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "Oscar Bobb",
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión en la ingle",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.003846,
+        "efecto": -0.003845,
         "cuenta": true
        },
        {
@@ -1076,7 +1056,7 @@
         "motivo": "Lesión de tobillo",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.007692,
+        "efecto": -0.00769,
         "cuenta": true
        },
        {
@@ -1086,18 +1066,8 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001923,
+        "efecto": -0.001922,
         "cuenta": true
-       },
-       {
-        "nombre": "Shea Charles",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": 0.0,
-        "cuenta": false
        }
       ],
       "visitante": [
@@ -1164,8 +1134,8 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.01341,
-       "visitante": -0.002272
+       "local": -0.013406,
+       "visitante": -0.002271
       }
      },
      "avisos_mercado": [
@@ -1404,16 +1374,6 @@
        }
       ],
       "visitante": [
-       {
-        "nombre": "Caoimhín Kelleher",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": 0.0,
-        "cuenta": false
-       },
        {
         "nombre": "Nathan Collins",
         "tipo": "lesionado",
@@ -1794,7 +1754,7 @@
      "forzada": false,
      "regla": "triples_igualados+x_dobles+mercado",
      "motivo": "⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.9 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.8 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -1818,7 +1778,9 @@
        "goleadores": [],
        "bajas": [
         "Tim Iroegbunam (1 gol, 5 % de los goles; Lesión en los isquiotibiales)",
-        "Oli McBurnie (7 goles, 33 % de los goles; Lesión en el muslo)"
+        "Oli McBurnie (7 goles, 32 % de los goles; Lesión en el muslo)",
+        "Nobel Mendy (1 gol, 5 % de los goles; Lesión en el muslo, en duda)",
+        "Lucas Gourna-Douath (1 gol, 5 % de los goles; Sancionado)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -1840,7 +1802,10 @@
        ],
        "forma": "8 pts, 5:6 · 1.60 por partido",
        "goleadores": [],
-       "bajas": [],
+       "bajas": [
+        "Cody Gakpo (3 goles, 13 % de los goles; Lesión sin especificar, en duda)",
+        "Bradley Barcola (1 gol, 4 % de los goles; Lesión sin especificar, en duda)"
+       ],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -1859,7 +1824,7 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         40.0,
+         39.9,
          29.2,
          30.9
         ]
@@ -1884,7 +1849,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.18,
+       "local": 1.17,
        "visitante": 1.0,
        "media": 1.41,
        "sin_bajas": [
@@ -1953,7 +1918,7 @@
        "local": [
         {
          "nombre": "Tim Iroegbunam",
-         "parte": 0.0476,
+         "parte": 0.0455,
          "goles": 1,
          "duda": false,
          "motivo": "Lesión en los isquiotibiales",
@@ -1968,7 +1933,7 @@
         },
         {
          "nombre": "Oli McBurnie",
-         "parte": 0.3333,
+         "parte": 0.3182,
          "goles": 7,
          "duda": false,
          "motivo": "Lesión en el muslo",
@@ -1980,9 +1945,70 @@
          "partidos_sin": 0,
          "partidos_equipo": 16,
          "vuelta": ""
+        },
+        {
+         "nombre": "Nobel Mendy",
+         "parte": 0.0455,
+         "goles": 1,
+         "duda": true,
+         "motivo": "Lesión en el muslo",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        },
+        {
+         "nombre": "Lucas Gourna-Douath",
+         "parte": 0.0455,
+         "goles": 1,
+         "duda": false,
+         "motivo": "Sancionado",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": "2027-01-02"
         }
        ],
-       "visitante": []
+       "visitante": [
+        {
+         "nombre": "Cody Gakpo",
+         "parte": 0.1304,
+         "goles": 3,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        },
+        {
+         "nombre": "Bradley Barcola",
+         "parte": 0.0435,
+         "goles": 1,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        }
+       ]
       },
       "mercado": {
        "favorito": "2",
@@ -2000,7 +2026,7 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.00119,
+        "efecto": -0.001136,
         "cuenta": true
        },
        {
@@ -2040,7 +2066,7 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.008332,
+        "efecto": -0.007955,
         "cuenta": true
        },
        {
@@ -2082,6 +2108,36 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Nobel Mendy",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.000398,
+        "cuenta": true
+       },
+       {
+        "nombre": "Lucas Gourna-Douath",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": -0.002273,
+        "cuenta": true
+       },
+       {
+        "nombre": "Brooke Norton-Cuffy",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": 0.0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -2106,6 +2162,16 @@
         "cuenta": false
        },
        {
+        "nombre": "Milos Kerkez",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Conor Bradley",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -2114,6 +2180,16 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Cody Gakpo",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.001141,
+        "cuenta": true
        },
        {
         "nombre": "Ryan Gravenberch",
@@ -2146,20 +2222,20 @@
         "cuenta": false
        },
        {
-        "nombre": "Ronald Araujo",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": 0.0,
-        "cuenta": false
+        "nombre": "Bradley Barcola",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.00038,
+        "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.009513,
-       "visitante": 0.0
+       "local": -0.011727,
+       "visitante": -0.001521
       }
      },
      "avisos_mercado": [
@@ -2391,16 +2467,6 @@
         "cuenta": false
        },
        {
-        "nombre": "Dan Burn",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": 50,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "Tino Livramento",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -2419,16 +2485,6 @@
         "vuelta": "30-12",
         "efecto": -0.002085,
         "cuenta": true
-       },
-       {
-        "nombre": "Amar Dedic",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
        }
       ],
       "visitante": [
@@ -19499,7 +19555,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.002272,
+       "local": -0.002271,
        "visitante": -0.00125
       }
      },
@@ -19917,7 +19973,8 @@
        "goleadores": [],
        "bajas": [
         "Tim Iroegbunam (1 gol, 5 % de los goles; Lesión en los isquiotibiales)",
-        "Oli McBurnie (7 goles, 33 % de los goles; Lesión en el muslo)"
+        "Oli McBurnie (7 goles, 32 % de los goles; Lesión en el muslo)",
+        "Nobel Mendy (1 gol, 5 % de los goles; Lesión en el muslo, en duda)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -20063,7 +20120,7 @@
        "visitante": [
         {
          "nombre": "Tim Iroegbunam",
-         "parte": 0.0476,
+         "parte": 0.0455,
          "goles": 1,
          "duda": false,
          "motivo": "Lesión en los isquiotibiales",
@@ -20078,9 +20135,24 @@
         },
         {
          "nombre": "Oli McBurnie",
-         "parte": 0.3333,
+         "parte": 0.3182,
          "goles": 7,
          "duda": false,
+         "motivo": "Lesión en el muslo",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        },
+        {
+         "nombre": "Nobel Mendy",
+         "parte": 0.0455,
+         "goles": 1,
+         "duda": true,
          "motivo": "Lesión en el muslo",
          "desde": "",
          "fuente": "web",
@@ -20177,7 +20249,7 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.00119,
+        "efecto": -0.001136,
         "cuenta": true
        },
        {
@@ -20207,7 +20279,7 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.008333,
+        "efecto": -0.007955,
         "cuenta": true
        },
        {
@@ -20249,12 +20321,22 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Nobel Mendy",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.000398,
+        "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": -0.00632,
-       "visitante": -0.009514
+       "visitante": -0.009476
       }
      },
      "avisos_mercado": [
@@ -20528,7 +20610,7 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": 75,
         "vuelta": "",
-        "efecto": -0.002333,
+        "efecto": -0.002334,
         "cuenta": true
        },
        {
@@ -20538,14 +20620,14 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.001667,
+        "efecto": -0.001665,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.003996
+       "visitante": -0.003995
       }
      },
      "avisos_mercado": []
@@ -20823,31 +20905,11 @@
         "cuenta": false
        },
        {
-        "nombre": "Dan Burn",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": 50,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "Tino Livramento",
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Amar Dedic",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -23077,16 +23139,6 @@
         "cuenta": false
        },
        {
-        "nombre": "Antonee Robinson",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "Oscar Bobb",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -23115,16 +23167,6 @@
         "vuelta": "",
         "efecto": -0.001922,
         "cuenta": true
-       },
-       {
-        "nombre": "Shea Charles",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": 0.0,
-        "cuenta": false
        }
       ],
       "visitante": [
@@ -23429,16 +23471,6 @@
        }
       ],
       "visitante": [
-       {
-        "nombre": "Caoimhín Kelleher",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": 0.0,
-        "cuenta": false
-       },
        {
         "nombre": "Nathan Collins",
         "tipo": "lesionado",
@@ -24727,16 +24759,6 @@
         "motivo": "Lesión en el tendón de Aquiles",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "James Garner",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "29-12",
         "efecto": 0.0,
         "cuenta": false
        }
@@ -26508,7 +26530,7 @@
      "forzada": false,
      "regla": "triples_igualados+x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.9 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.8 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -26532,7 +26554,9 @@
        "goleadores": [],
        "bajas": [
         "Tim Iroegbunam (1 gol, 5 % de los goles; Lesión en los isquiotibiales)",
-        "Oli McBurnie (7 goles, 33 % de los goles; Lesión en el muslo)"
+        "Oli McBurnie (7 goles, 32 % de los goles; Lesión en el muslo)",
+        "Nobel Mendy (1 gol, 5 % de los goles; Lesión en el muslo, en duda)",
+        "Lucas Gourna-Douath (1 gol, 5 % de los goles; Sancionado)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -26554,7 +26578,10 @@
        ],
        "forma": "8 pts, 5:6 · 1.60 por partido",
        "goleadores": [],
-       "bajas": [],
+       "bajas": [
+        "Cody Gakpo (3 goles, 13 % de los goles; Lesión sin especificar, en duda)",
+        "Bradley Barcola (1 gol, 4 % de los goles; Lesión sin especificar, en duda)"
+       ],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -26573,7 +26600,7 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         40.0,
+         39.9,
          29.2,
          30.9
         ]
@@ -26598,7 +26625,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.18,
+       "local": 1.17,
        "visitante": 1.0,
        "media": 1.41,
        "sin_bajas": [
@@ -26667,7 +26694,7 @@
        "local": [
         {
          "nombre": "Tim Iroegbunam",
-         "parte": 0.0476,
+         "parte": 0.0455,
          "goles": 1,
          "duda": false,
          "motivo": "Lesión en los isquiotibiales",
@@ -26682,7 +26709,7 @@
         },
         {
          "nombre": "Oli McBurnie",
-         "parte": 0.3333,
+         "parte": 0.3182,
          "goles": 7,
          "duda": false,
          "motivo": "Lesión en el muslo",
@@ -26694,9 +26721,70 @@
          "partidos_sin": 0,
          "partidos_equipo": 16,
          "vuelta": ""
+        },
+        {
+         "nombre": "Nobel Mendy",
+         "parte": 0.0455,
+         "goles": 1,
+         "duda": true,
+         "motivo": "Lesión en el muslo",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        },
+        {
+         "nombre": "Lucas Gourna-Douath",
+         "parte": 0.0455,
+         "goles": 1,
+         "duda": false,
+         "motivo": "Sancionado",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": "2027-01-02"
         }
        ],
-       "visitante": []
+       "visitante": [
+        {
+         "nombre": "Cody Gakpo",
+         "parte": 0.1304,
+         "goles": 3,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        },
+        {
+         "nombre": "Bradley Barcola",
+         "parte": 0.0435,
+         "goles": 1,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        }
+       ]
       },
       "mercado": null
      },
@@ -26710,7 +26798,7 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.00119,
+        "efecto": -0.001138,
         "cuenta": true
        },
        {
@@ -26750,7 +26838,7 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.008332,
+        "efecto": -0.007955,
         "cuenta": true
        },
        {
@@ -26792,6 +26880,36 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Nobel Mendy",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.000398,
+        "cuenta": true
+       },
+       {
+        "nombre": "Lucas Gourna-Douath",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": -0.002275,
+        "cuenta": true
+       },
+       {
+        "nombre": "Brooke Norton-Cuffy",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": 0.0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -26816,6 +26934,16 @@
         "cuenta": false
        },
        {
+        "nombre": "Milos Kerkez",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Conor Bradley",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -26824,6 +26952,16 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Cody Gakpo",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.001141,
+        "cuenta": true
        },
        {
         "nombre": "Ryan Gravenberch",
@@ -26856,20 +26994,20 @@
         "cuenta": false
        },
        {
-        "nombre": "Ronald Araujo",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": 0.0,
-        "cuenta": false
+        "nombre": "Bradley Barcola",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.000381,
+        "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.009513,
-       "visitante": 0.0
+       "local": -0.011731,
+       "visitante": -0.001521
       }
      },
      "avisos_mercado": []
@@ -27289,16 +27427,6 @@
         "cuenta": false
        },
        {
-        "nombre": "Dan Burn",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": 50,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "Tino Livramento",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -27317,16 +27445,6 @@
         "vuelta": "30-12",
         "efecto": -0.002085,
         "cuenta": true
-       },
-       {
-        "nombre": "Amar Dedic",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
        }
       ],
       "visitante": [
@@ -41286,7 +41404,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-26T17:02:01+00:00",
+ "lesionados_cuando": "2026-12-26T20:20:29+00:00",
  "partidos": [
   {
    "n": 1,
@@ -41597,7 +41715,7 @@
       "motivo": "Lesión sin especificar",
       "duda_pct": 75,
       "vuelta": "",
-      "efecto": -0.002333,
+      "efecto": -0.002334,
       "cuenta": true
      },
      {
@@ -41607,7 +41725,7 @@
       "motivo": "Sancionado",
       "duda_pct": null,
       "vuelta": "02-01",
-      "efecto": -0.003333,
+      "efecto": -0.003335,
       "cuenta": true
      },
      {
@@ -41617,7 +41735,7 @@
       "motivo": "Lesión sin especificar",
       "duda_pct": null,
       "vuelta": "16-01",
-      "efecto": -0.001667,
+      "efecto": -0.001665,
       "cuenta": true
      }
     ],
@@ -41639,7 +41757,7 @@
       "motivo": "Golpe",
       "duda_pct": 50,
       "vuelta": "",
-      "efecto": -0.000417,
+      "efecto": -0.000416,
       "cuenta": true
      },
      {
@@ -41666,7 +41784,7 @@
     "consultado": true,
     "efecto": {
      "local": -0.007316,
-     "visitante": -0.001607
+     "visitante": -0.001606
     }
    },
    "avisos_mercado": [
@@ -41922,16 +42040,6 @@
       "motivo": "Lesión en el tendón de Aquiles",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "James Garner",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sancionado",
-      "duda_pct": null,
-      "vuelta": "29-12",
       "efecto": 0.0,
       "cuenta": false
      }
@@ -42323,23 +42431,13 @@
       "cuenta": false
      },
      {
-      "nombre": "Antonee Robinson",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sancionado",
-      "duda_pct": null,
-      "vuelta": "30-12",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
       "nombre": "Oscar Bobb",
       "tipo": "lesionado",
       "icono": "🚑",
       "motivo": "Lesión en la ingle",
       "duda_pct": null,
       "vuelta": "16-01",
-      "efecto": -0.003846,
+      "efecto": -0.003845,
       "cuenta": true
      },
      {
@@ -42349,7 +42447,7 @@
       "motivo": "Lesión de tobillo",
       "duda_pct": null,
       "vuelta": "16-01",
-      "efecto": -0.007692,
+      "efecto": -0.00769,
       "cuenta": true
      },
      {
@@ -42359,18 +42457,8 @@
       "motivo": "Lesión en el muslo",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001923,
+      "efecto": -0.001922,
       "cuenta": true
-     },
-     {
-      "nombre": "Shea Charles",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sancionado",
-      "duda_pct": null,
-      "vuelta": "30-12",
-      "efecto": 0.0,
-      "cuenta": false
      }
     ],
     "visitante": [
@@ -42437,8 +42525,8 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.01341,
-     "visitante": -0.002272
+     "local": -0.013406,
+     "visitante": -0.002271
     }
    },
    "avisos_mercado": [
@@ -42677,16 +42765,6 @@
      }
     ],
     "visitante": [
-     {
-      "nombre": "Caoimhín Kelleher",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sancionado",
-      "duda_pct": null,
-      "vuelta": "30-12",
-      "efecto": 0.0,
-      "cuenta": false
-     },
      {
       "nombre": "Nathan Collins",
       "tipo": "lesionado",
@@ -43067,7 +43145,7 @@
    "forzada": false,
    "regla": "triples_igualados+x_dobles+mercado",
    "motivo": "⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.9 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.8 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -43091,7 +43169,9 @@
      "goleadores": [],
      "bajas": [
       "Tim Iroegbunam (1 gol, 5 % de los goles; Lesión en los isquiotibiales)",
-      "Oli McBurnie (7 goles, 33 % de los goles; Lesión en el muslo)"
+      "Oli McBurnie (7 goles, 32 % de los goles; Lesión en el muslo)",
+      "Nobel Mendy (1 gol, 5 % de los goles; Lesión en el muslo, en duda)",
+      "Lucas Gourna-Douath (1 gol, 5 % de los goles; Sancionado)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -43113,7 +43193,10 @@
      ],
      "forma": "8 pts, 5:6 · 1.60 por partido",
      "goleadores": [],
-     "bajas": [],
+     "bajas": [
+      "Cody Gakpo (3 goles, 13 % de los goles; Lesión sin especificar, en duda)",
+      "Bradley Barcola (1 gol, 4 % de los goles; Lesión sin especificar, en duda)"
+     ],
      "aviso": "",
      "sede_extrema": "",
      "cansancio": ""
@@ -43132,7 +43215,7 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       40.0,
+       39.9,
        29.2,
        30.9
       ]
@@ -43157,7 +43240,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.18,
+     "local": 1.17,
      "visitante": 1.0,
      "media": 1.41,
      "sin_bajas": [
@@ -43226,7 +43309,7 @@
      "local": [
       {
        "nombre": "Tim Iroegbunam",
-       "parte": 0.0476,
+       "parte": 0.0455,
        "goles": 1,
        "duda": false,
        "motivo": "Lesión en los isquiotibiales",
@@ -43241,7 +43324,7 @@
       },
       {
        "nombre": "Oli McBurnie",
-       "parte": 0.3333,
+       "parte": 0.3182,
        "goles": 7,
        "duda": false,
        "motivo": "Lesión en el muslo",
@@ -43253,9 +43336,70 @@
        "partidos_sin": 0,
        "partidos_equipo": 16,
        "vuelta": ""
+      },
+      {
+       "nombre": "Nobel Mendy",
+       "parte": 0.0455,
+       "goles": 1,
+       "duda": true,
+       "motivo": "Lesión en el muslo",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 16,
+       "vuelta": ""
+      },
+      {
+       "nombre": "Lucas Gourna-Douath",
+       "parte": 0.0455,
+       "goles": 1,
+       "duda": false,
+       "motivo": "Sancionado",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 16,
+       "vuelta": "2027-01-02"
       }
      ],
-     "visitante": []
+     "visitante": [
+      {
+       "nombre": "Cody Gakpo",
+       "parte": 0.1304,
+       "goles": 3,
+       "duda": true,
+       "motivo": "Lesión sin especificar",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 16,
+       "vuelta": ""
+      },
+      {
+       "nombre": "Bradley Barcola",
+       "parte": 0.0435,
+       "goles": 1,
+       "duda": true,
+       "motivo": "Lesión sin especificar",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 16,
+       "vuelta": ""
+      }
+     ]
     },
     "mercado": {
      "favorito": "2",
@@ -43273,7 +43417,7 @@
       "motivo": "Lesión en los isquiotibiales",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.00119,
+      "efecto": -0.001136,
       "cuenta": true
      },
      {
@@ -43313,7 +43457,7 @@
       "motivo": "Lesión en el muslo",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.008332,
+      "efecto": -0.007955,
       "cuenta": true
      },
      {
@@ -43355,6 +43499,36 @@
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
+     },
+     {
+      "nombre": "Nobel Mendy",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Lesión en el muslo",
+      "duda_pct": 75,
+      "vuelta": "",
+      "efecto": -0.000398,
+      "cuenta": true
+     },
+     {
+      "nombre": "Lucas Gourna-Douath",
+      "tipo": "sancionado",
+      "icono": "🟥",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "02-01",
+      "efecto": -0.002273,
+      "cuenta": true
+     },
+     {
+      "nombre": "Brooke Norton-Cuffy",
+      "tipo": "sancionado",
+      "icono": "🟥",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "02-01",
+      "efecto": 0.0,
+      "cuenta": false
      }
     ],
     "visitante": [
@@ -43379,6 +43553,16 @@
       "cuenta": false
      },
      {
+      "nombre": "Milos Kerkez",
+      "tipo": "sancionado",
+      "icono": "🟥",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "02-01",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
       "nombre": "Conor Bradley",
       "tipo": "lesionado",
       "icono": "🚑",
@@ -43387,6 +43571,16 @@
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
+     },
+     {
+      "nombre": "Cody Gakpo",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": 75,
+      "vuelta": "",
+      "efecto": -0.001141,
+      "cuenta": true
      },
      {
       "nombre": "Ryan Gravenberch",
@@ -43419,20 +43613,20 @@
       "cuenta": false
      },
      {
-      "nombre": "Ronald Araujo",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sancionado",
-      "duda_pct": null,
-      "vuelta": "30-12",
-      "efecto": 0.0,
-      "cuenta": false
+      "nombre": "Bradley Barcola",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": 75,
+      "vuelta": "",
+      "efecto": -0.00038,
+      "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.009513,
-     "visitante": 0.0
+     "local": -0.011727,
+     "visitante": -0.001521
     }
    },
    "avisos_mercado": [
@@ -43664,16 +43858,6 @@
       "cuenta": false
      },
      {
-      "nombre": "Dan Burn",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión de tobillo",
-      "duda_pct": 50,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
       "nombre": "Tino Livramento",
       "tipo": "lesionado",
       "icono": "🚑",
@@ -43692,16 +43876,6 @@
       "vuelta": "30-12",
       "efecto": -0.002085,
       "cuenta": true
-     },
-     {
-      "nombre": "Amar Dedic",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión en los isquiotibiales",
-      "duda_pct": 75,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
      }
     ],
     "visitante": [
