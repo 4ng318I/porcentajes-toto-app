@@ -1,7 +1,7 @@
 {
  "version": 18,
- "generado": "2026-12-25T19:20:56+00:00",
- "actualizado": "2026-12-25T19:20:48+00:00",
+ "generado": "2026-12-26T08:42:29+00:00",
+ "actualizado": "2026-12-26T08:42:26+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25, Scottish Premiership · jornada 22",
@@ -1192,7 +1192,9 @@
        "visitante": -0.002586
       }
      },
-     "avisos_mercado": []
+     "avisos_mercado": [
+      "📈 movimiento +6 pp en el 2"
+     ]
     },
     {
      "n": 4,
@@ -7384,8 +7386,8 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-09-05",
-         "partidos_sin": 13,
+         "desde_fecha": "2026-09-06",
+         "partidos_sin": 12,
          "partidos_equipo": 14,
          "vuelta": ""
         }
@@ -9039,7 +9041,7 @@
         }
        ],
        "bajas": [
-        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 6 días)",
+        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 1 semana)",
         "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 3 semanas)"
        ],
        "aviso": "",
@@ -9322,7 +9324,7 @@
          "goles": 2,
          "duda": false,
          "motivo": "Lesión muscular",
-         "desde": "6 días",
+         "desde": "1 semana",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -9341,7 +9343,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-10-05",
+         "desde_fecha": "2026-10-06",
          "partidos_sin": 10,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -10086,9 +10088,9 @@
         }
        ],
        "bajas": [
-        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 5 días)",
-        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 6 días)",
-        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes)",
+        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 6 días)",
+        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 4 semanas)",
+        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes y 1 día)",
         "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
         "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
        ],
@@ -10358,7 +10360,7 @@
          "goles": 4,
          "duda": false,
          "motivo": "Rotura de la sindesmosis",
-         "desde": "1 mes y 5 días",
+         "desde": "1 mes y 6 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -10373,7 +10375,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "Lesión",
-         "desde": "3 semanas y 6 días",
+         "desde": "4 semanas",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -10388,7 +10390,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "Rotura de fibras en el muslo",
-         "desde": "1 mes",
+         "desde": "1 mes y 1 día",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -10407,7 +10409,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-11-04",
+         "desde_fecha": "2026-11-05",
          "partidos_sin": 6,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -13895,15 +13897,15 @@
        "forma": "12 pts, 9:3 · 2.40 por partido",
        "goleadores": [
         {
-         "texto": "M. Janssen 4 (19 %)",
+         "texto": "M. Janssen 4 (18 %)",
          "baja": false
         },
         {
-         "texto": "S. Telalovic 4 (19 %)",
+         "texto": "S. Telalovic 4 (18 %)",
          "baja": false
         },
         {
-         "texto": "J. Hofmann 2 (10 %)",
+         "texto": "Janne Sietan 3 (14 %)",
          "baja": false
         }
        ],
@@ -14028,77 +14030,77 @@
         {
          "nombre": "M. Janssen",
          "goles": 4,
-         "parte": 0.1905,
+         "parte": 0.1818,
          "recientes": 2,
-         "parte_reciente": 0.25
+         "parte_reciente": 0.2222
         },
         {
          "nombre": "S. Telalovic",
          "goles": 4,
-         "parte": 0.1905,
+         "parte": 0.1818,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
-         "nombre": "J. Hofmann",
-         "goles": 2,
-         "parte": 0.0952,
+         "nombre": "Janne Sietan",
+         "goles": 3,
+         "parte": 0.1364,
          "recientes": 2,
-         "parte_reciente": 0.25
+         "parte_reciente": 0.2222
         },
         {
-         "nombre": "Janne Sietan",
+         "nombre": "J. Hofmann",
          "goles": 2,
-         "parte": 0.0952,
-         "recientes": 1,
-         "parte_reciente": 0.125
+         "parte": 0.0909,
+         "recientes": 2,
+         "parte_reciente": 0.2222
         },
         {
          "nombre": "L. Brumme",
          "goles": 2,
-         "parte": 0.0952,
+         "parte": 0.0909,
          "recientes": 1,
-         "parte_reciente": 0.125
+         "parte_reciente": 0.1111
         },
         {
          "nombre": "D. Abiama",
          "goles": 2,
-         "parte": 0.0952,
+         "parte": 0.0909,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Jaka Potocnik",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.125
+         "parte_reciente": 0.1111
         },
         {
          "nombre": "M. Obuz",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.125
+         "parte_reciente": 0.1111
         },
         {
          "nombre": "Ben Hüning",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "J. Ríos-Alonso",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Jaka Cuber Potocnik",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -18121,15 +18123,15 @@
        "forma": "7 pts, 7:6 · 1.40 por partido",
        "goleadores": [
         {
-         "texto": "F. Gerezgiher 3 (20 %)",
+         "texto": "F. Gerezgiher 3 (18 %)",
          "baja": false
         },
         {
-         "texto": "J. Hendrix 2 (13 %)",
+         "texto": "F. Schleusener 2 (12 %)",
          "baja": false
         },
         {
-         "texto": "Eric Hottmann 2 (13 %)",
+         "texto": "J. Hendrix 2 (12 %)",
          "baja": false
         }
        ],
@@ -18299,77 +18301,84 @@
         {
          "nombre": "F. Gerezgiher",
          "goles": 3,
-         "parte": 0.2,
+         "parte": 0.1765,
          "recientes": 2,
-         "parte_reciente": 0.4
+         "parte_reciente": 0.2857
+        },
+        {
+         "nombre": "F. Schleusener",
+         "goles": 2,
+         "parte": 0.1176,
+         "recientes": 2,
+         "parte_reciente": 0.2857
         },
         {
          "nombre": "J. Hendrix",
          "goles": 2,
-         "parte": 0.1333,
+         "parte": 0.1176,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.1429
         },
         {
          "nombre": "Eric Hottmann",
          "goles": 2,
-         "parte": 0.1333,
+         "parte": 0.1176,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Erik Wekesser",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.1429
         },
         {
          "nombre": "H. Anhari",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.1429
         },
         {
          "nombre": "A. Müller",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "A. Slimani",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "A.Müller",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "J. Paulina",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Schleusener",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "T. Oberdorf",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -28969,8 +28978,8 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-09-05",
-         "partidos_sin": 13,
+         "desde_fecha": "2026-09-06",
+         "partidos_sin": 12,
          "partidos_equipo": 14,
          "vuelta": ""
         }
@@ -30624,7 +30633,7 @@
         }
        ],
        "bajas": [
-        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 6 días)",
+        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 1 semana)",
         "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 3 semanas)"
        ],
        "aviso": "",
@@ -30907,7 +30916,7 @@
          "goles": 2,
          "duda": false,
          "motivo": "Lesión muscular",
-         "desde": "6 días",
+         "desde": "1 semana",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -30926,7 +30935,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-10-05",
+         "desde_fecha": "2026-10-06",
          "partidos_sin": 10,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -31671,9 +31680,9 @@
         }
        ],
        "bajas": [
-        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 5 días)",
-        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 6 días)",
-        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes)",
+        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 6 días)",
+        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 4 semanas)",
+        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes y 1 día)",
         "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
         "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
        ],
@@ -31943,7 +31952,7 @@
          "goles": 4,
          "duda": false,
          "motivo": "Rotura de la sindesmosis",
-         "desde": "1 mes y 5 días",
+         "desde": "1 mes y 6 días",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -31958,7 +31967,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "Lesión",
-         "desde": "3 semanas y 6 días",
+         "desde": "4 semanas",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -31973,7 +31982,7 @@
          "goles": 1,
          "duda": false,
          "motivo": "Rotura de fibras en el muslo",
-         "desde": "1 mes",
+         "desde": "1 mes y 1 día",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
@@ -31992,7 +32001,7 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-11-04",
+         "desde_fecha": "2026-11-05",
          "partidos_sin": 6,
          "partidos_equipo": 14,
          "vuelta": ""
@@ -35480,15 +35489,15 @@
        "forma": "12 pts, 9:3 · 2.40 por partido",
        "goleadores": [
         {
-         "texto": "M. Janssen 4 (19 %)",
+         "texto": "M. Janssen 4 (18 %)",
          "baja": false
         },
         {
-         "texto": "S. Telalovic 4 (19 %)",
+         "texto": "S. Telalovic 4 (18 %)",
          "baja": false
         },
         {
-         "texto": "J. Hofmann 2 (10 %)",
+         "texto": "Janne Sietan 3 (14 %)",
          "baja": false
         }
        ],
@@ -35613,77 +35622,77 @@
         {
          "nombre": "M. Janssen",
          "goles": 4,
-         "parte": 0.1905,
+         "parte": 0.1818,
          "recientes": 2,
-         "parte_reciente": 0.25
+         "parte_reciente": 0.2222
         },
         {
          "nombre": "S. Telalovic",
          "goles": 4,
-         "parte": 0.1905,
+         "parte": 0.1818,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
-         "nombre": "J. Hofmann",
-         "goles": 2,
-         "parte": 0.0952,
+         "nombre": "Janne Sietan",
+         "goles": 3,
+         "parte": 0.1364,
          "recientes": 2,
-         "parte_reciente": 0.25
+         "parte_reciente": 0.2222
         },
         {
-         "nombre": "Janne Sietan",
+         "nombre": "J. Hofmann",
          "goles": 2,
-         "parte": 0.0952,
-         "recientes": 1,
-         "parte_reciente": 0.125
+         "parte": 0.0909,
+         "recientes": 2,
+         "parte_reciente": 0.2222
         },
         {
          "nombre": "L. Brumme",
          "goles": 2,
-         "parte": 0.0952,
+         "parte": 0.0909,
          "recientes": 1,
-         "parte_reciente": 0.125
+         "parte_reciente": 0.1111
         },
         {
          "nombre": "D. Abiama",
          "goles": 2,
-         "parte": 0.0952,
+         "parte": 0.0909,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Jaka Potocnik",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.125
+         "parte_reciente": 0.1111
         },
         {
          "nombre": "M. Obuz",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 1,
-         "parte_reciente": 0.125
+         "parte_reciente": 0.1111
         },
         {
          "nombre": "Ben Hüning",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "J. Ríos-Alonso",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Jaka Cuber Potocnik",
          "goles": 1,
-         "parte": 0.0476,
+         "parte": 0.0455,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -39706,15 +39715,15 @@
        "forma": "7 pts, 7:6 · 1.40 por partido",
        "goleadores": [
         {
-         "texto": "F. Gerezgiher 3 (20 %)",
+         "texto": "F. Gerezgiher 3 (18 %)",
          "baja": false
         },
         {
-         "texto": "J. Hendrix 2 (13 %)",
+         "texto": "F. Schleusener 2 (12 %)",
          "baja": false
         },
         {
-         "texto": "Eric Hottmann 2 (13 %)",
+         "texto": "J. Hendrix 2 (12 %)",
          "baja": false
         }
        ],
@@ -39884,77 +39893,84 @@
         {
          "nombre": "F. Gerezgiher",
          "goles": 3,
-         "parte": 0.2,
+         "parte": 0.1765,
          "recientes": 2,
-         "parte_reciente": 0.4
+         "parte_reciente": 0.2857
+        },
+        {
+         "nombre": "F. Schleusener",
+         "goles": 2,
+         "parte": 0.1176,
+         "recientes": 2,
+         "parte_reciente": 0.2857
         },
         {
          "nombre": "J. Hendrix",
          "goles": 2,
-         "parte": 0.1333,
+         "parte": 0.1176,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.1429
         },
         {
          "nombre": "Eric Hottmann",
          "goles": 2,
-         "parte": 0.1333,
+         "parte": 0.1176,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Erik Wekesser",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.1429
         },
         {
          "nombre": "H. Anhari",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 1,
-         "parte_reciente": 0.2
+         "parte_reciente": 0.1429
         },
         {
          "nombre": "A. Müller",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "A. Slimani",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "A.Müller",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "J. Paulina",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "Schleusener",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         },
         {
          "nombre": "T. Oberdorf",
          "goles": 1,
-         "parte": 0.0667,
+         "parte": 0.0588,
          "recientes": 0,
          "parte_reciente": 0.0
         }
@@ -40509,7 +40525,7 @@
   }
  },
  "estado_reglas": {
-  "fecha": "25-12-2026",
+  "fecha": "26-12-2026",
   "temporada_decide": 2026,
   "temporada_consulta": 2025,
   "tolerancia": {
@@ -41272,7 +41288,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-25T19:20:31+00:00",
+ "lesionados_cuando": "2026-12-26T08:42:04+00:00",
  "partidos": [
   {
    "n": 1,
@@ -42451,7 +42467,9 @@
      "visitante": -0.002586
     }
    },
-   "avisos_mercado": []
+   "avisos_mercado": [
+    "📈 movimiento +6 pp en el 2"
+   ]
   },
   {
    "n": 4,
@@ -48643,8 +48661,8 @@
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-09-05",
-       "partidos_sin": 13,
+       "desde_fecha": "2026-09-06",
+       "partidos_sin": 12,
        "partidos_equipo": 14,
        "vuelta": ""
       }
@@ -50298,7 +50316,7 @@
       }
      ],
      "bajas": [
-      "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 6 días)",
+      "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 1 semana)",
       "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 3 semanas)"
      ],
      "aviso": "",
@@ -50581,7 +50599,7 @@
        "goles": 2,
        "duda": false,
        "motivo": "Lesión muscular",
-       "desde": "6 días",
+       "desde": "1 semana",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -50600,7 +50618,7 @@
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-10-05",
+       "desde_fecha": "2026-10-06",
        "partidos_sin": 10,
        "partidos_equipo": 14,
        "vuelta": ""
@@ -51345,9 +51363,9 @@
       }
      ],
      "bajas": [
-      "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 5 días)",
-      "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 3 semanas y 6 días)",
-      "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes)",
+      "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 6 días)",
+      "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 4 semanas)",
+      "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes y 1 día)",
       "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
       "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
      ],
@@ -51617,7 +51635,7 @@
        "goles": 4,
        "duda": false,
        "motivo": "Rotura de la sindesmosis",
-       "desde": "1 mes y 5 días",
+       "desde": "1 mes y 6 días",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -51632,7 +51650,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "Lesión",
-       "desde": "3 semanas y 6 días",
+       "desde": "4 semanas",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -51647,7 +51665,7 @@
        "goles": 1,
        "duda": false,
        "motivo": "Rotura de fibras en el muslo",
-       "desde": "1 mes",
+       "desde": "1 mes y 1 día",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
@@ -51666,7 +51684,7 @@
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-11-04",
+       "desde_fecha": "2026-11-05",
        "partidos_sin": 6,
        "partidos_equipo": 14,
        "vuelta": ""
@@ -55154,15 +55172,15 @@
      "forma": "12 pts, 9:3 · 2.40 por partido",
      "goleadores": [
       {
-       "texto": "M. Janssen 4 (19 %)",
+       "texto": "M. Janssen 4 (18 %)",
        "baja": false
       },
       {
-       "texto": "S. Telalovic 4 (19 %)",
+       "texto": "S. Telalovic 4 (18 %)",
        "baja": false
       },
       {
-       "texto": "J. Hofmann 2 (10 %)",
+       "texto": "Janne Sietan 3 (14 %)",
        "baja": false
       }
      ],
@@ -55287,77 +55305,77 @@
       {
        "nombre": "M. Janssen",
        "goles": 4,
-       "parte": 0.1905,
+       "parte": 0.1818,
        "recientes": 2,
-       "parte_reciente": 0.25
+       "parte_reciente": 0.2222
       },
       {
        "nombre": "S. Telalovic",
        "goles": 4,
-       "parte": 0.1905,
+       "parte": 0.1818,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
-       "nombre": "J. Hofmann",
-       "goles": 2,
-       "parte": 0.0952,
+       "nombre": "Janne Sietan",
+       "goles": 3,
+       "parte": 0.1364,
        "recientes": 2,
-       "parte_reciente": 0.25
+       "parte_reciente": 0.2222
       },
       {
-       "nombre": "Janne Sietan",
+       "nombre": "J. Hofmann",
        "goles": 2,
-       "parte": 0.0952,
-       "recientes": 1,
-       "parte_reciente": 0.125
+       "parte": 0.0909,
+       "recientes": 2,
+       "parte_reciente": 0.2222
       },
       {
        "nombre": "L. Brumme",
        "goles": 2,
-       "parte": 0.0952,
+       "parte": 0.0909,
        "recientes": 1,
-       "parte_reciente": 0.125
+       "parte_reciente": 0.1111
       },
       {
        "nombre": "D. Abiama",
        "goles": 2,
-       "parte": 0.0952,
+       "parte": 0.0909,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Jaka Potocnik",
        "goles": 1,
-       "parte": 0.0476,
+       "parte": 0.0455,
        "recientes": 1,
-       "parte_reciente": 0.125
+       "parte_reciente": 0.1111
       },
       {
        "nombre": "M. Obuz",
        "goles": 1,
-       "parte": 0.0476,
+       "parte": 0.0455,
        "recientes": 1,
-       "parte_reciente": 0.125
+       "parte_reciente": 0.1111
       },
       {
        "nombre": "Ben Hüning",
        "goles": 1,
-       "parte": 0.0476,
+       "parte": 0.0455,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "J. Ríos-Alonso",
        "goles": 1,
-       "parte": 0.0476,
+       "parte": 0.0455,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Jaka Cuber Potocnik",
        "goles": 1,
-       "parte": 0.0476,
+       "parte": 0.0455,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -59380,15 +59398,15 @@
      "forma": "7 pts, 7:6 · 1.40 por partido",
      "goleadores": [
       {
-       "texto": "F. Gerezgiher 3 (20 %)",
+       "texto": "F. Gerezgiher 3 (18 %)",
        "baja": false
       },
       {
-       "texto": "J. Hendrix 2 (13 %)",
+       "texto": "F. Schleusener 2 (12 %)",
        "baja": false
       },
       {
-       "texto": "Eric Hottmann 2 (13 %)",
+       "texto": "J. Hendrix 2 (12 %)",
        "baja": false
       }
      ],
@@ -59558,77 +59576,84 @@
       {
        "nombre": "F. Gerezgiher",
        "goles": 3,
-       "parte": 0.2,
+       "parte": 0.1765,
        "recientes": 2,
-       "parte_reciente": 0.4
+       "parte_reciente": 0.2857
+      },
+      {
+       "nombre": "F. Schleusener",
+       "goles": 2,
+       "parte": 0.1176,
+       "recientes": 2,
+       "parte_reciente": 0.2857
       },
       {
        "nombre": "J. Hendrix",
        "goles": 2,
-       "parte": 0.1333,
+       "parte": 0.1176,
        "recientes": 1,
-       "parte_reciente": 0.2
+       "parte_reciente": 0.1429
       },
       {
        "nombre": "Eric Hottmann",
        "goles": 2,
-       "parte": 0.1333,
+       "parte": 0.1176,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Erik Wekesser",
        "goles": 1,
-       "parte": 0.0667,
+       "parte": 0.0588,
        "recientes": 1,
-       "parte_reciente": 0.2
+       "parte_reciente": 0.1429
       },
       {
        "nombre": "H. Anhari",
        "goles": 1,
-       "parte": 0.0667,
+       "parte": 0.0588,
        "recientes": 1,
-       "parte_reciente": 0.2
+       "parte_reciente": 0.1429
       },
       {
        "nombre": "A. Müller",
        "goles": 1,
-       "parte": 0.0667,
+       "parte": 0.0588,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "A. Slimani",
        "goles": 1,
-       "parte": 0.0667,
+       "parte": 0.0588,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "A.Müller",
        "goles": 1,
-       "parte": 0.0667,
+       "parte": 0.0588,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "J. Paulina",
        "goles": 1,
-       "parte": 0.0667,
+       "parte": 0.0588,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "Schleusener",
        "goles": 1,
-       "parte": 0.0667,
+       "parte": 0.0588,
        "recientes": 0,
        "parte_reciente": 0.0
       },
       {
        "nombre": "T. Oberdorf",
        "goles": 1,
-       "parte": 0.0667,
+       "parte": 0.0588,
        "recientes": 0,
        "parte_reciente": 0.0
       }
@@ -99425,105 +99450,6 @@
    "desde": "13-12",
    "desde_ts": 1797120000,
    "partidos": {
-    "BL1|1. FSV Mainz 05|SC Freiburg": [
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
-    ],
-    "BL1|TSG Hoffenheim|FC Bayern München": [
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
-     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 6 % de los goles",
-     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
-    ],
-    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
-     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
-    ],
-    "BL1|FC Bayern München|SV Werder Bremen": [
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
-     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
-    ],
-    "BL1|1. FSV Mainz 05|1. FC Köln": [
-     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
-     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
-    ],
-    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
-    ],
-    "BL1|SV 07 Elversberg|Hamburger SV": [
-     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
-     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
-    ],
-    "BL1|RB Leipzig|Borussia Dortmund": [
-     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
-     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
-     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
-    ],
-    "BL1|SC Freiburg|VfB Stuttgart": [
-     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
-     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
-     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
-     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
-     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
-    ],
-    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
-     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
-     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
-     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
-     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
-     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
-     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
-     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
-     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
-     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
-     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
-     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
-    ],
-    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
-     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
-     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
-     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
-     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
-     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
-     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
-     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
-     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
-    ],
-    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
-     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
-     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
-     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
-    ],
-    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
-     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
-     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
-    ],
-    "BL2|VfL Osnabrück|FC St. Pauli": [
-     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
-    ],
     "E0|Brentford|Newcastle": [
      "🟥 Caoimhín Kelleher (Brentford) · Sancionado · 8 % de los goles",
      "🚑 Nathan Collins (Brentford) · Lesión de rodilla · 8 % de los goles",
@@ -99650,6 +99576,105 @@
      "🚑 Victor Lindelöf (Aston Villa) · Lesión en los isquiotibiales · 8 % de los goles",
      "🚑 Amadou Onana (Aston Villa) · Lesión de rodilla · 8 % de los goles",
      "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 8 % de los goles"
+    ],
+    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
+     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
+     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
+     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
+    ],
+    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
+     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
+     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
+    ],
+    "BL2|VfL Osnabrück|FC St. Pauli": [
+     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
+    ],
+    "BL1|1. FSV Mainz 05|SC Freiburg": [
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
+    ],
+    "BL1|TSG Hoffenheim|FC Bayern München": [
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
+     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 6 % de los goles",
+     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
+    ],
+    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
+     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
+    ],
+    "BL1|FC Bayern München|SV Werder Bremen": [
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
+     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
+    ],
+    "BL1|1. FSV Mainz 05|1. FC Köln": [
+     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
+     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
+    ],
+    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
+    ],
+    "BL1|SV 07 Elversberg|Hamburger SV": [
+     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
+     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
+    ],
+    "BL1|RB Leipzig|Borussia Dortmund": [
+     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
+     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
+     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
+    ],
+    "BL1|SC Freiburg|VfB Stuttgart": [
+     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
+     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
+     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
+     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
+     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
+    ],
+    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
+     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
+     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
+     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
+     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
+     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
+     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
+     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
+     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
+     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
+     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
+     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
+    ],
+    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
+     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
+     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
+     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
+     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
+     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
+     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
+     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
+     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
     ]
    }
   }
