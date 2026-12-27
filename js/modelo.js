@@ -316,10 +316,39 @@ function pasaFiltroMercado(umbrales, cuotas) {
     >= Math.floor(umbrales.umbral_filtro_mercado * 100 + 0.5);
 }
 
+// Las reglas 6 a 9 (modelo.reglas_x_que_saltan del PC): D = |puntos del local - puntos del visitante|
+// (datosBl.puntos). 6: >= umbral_empata_fuera_x empates en sus últimos 8 fuera (datosBl.v_fuera8) y
+// D >= umbral_empata_fuera_dif_min. 7: diferencia de goles por partido del visitante (datosBl.v_dif)
+// <= umbral_visitante_dif y D <= umbral_visitante_dif_pts_max. 8: goles encajados en casa por partido
+// del local >= umbral_local_encaja_mucho y D <= umbral_local_encaja_mucho_pts_max. 9: cada uno
+// >= umbral_racha_puntos en sus últimos 4 (datosBl.l_forma4 / v_forma4) y D >= umbral_racha_pts_min.
+function reglasXQueSaltan(umbrales, casaLocal, datosBl) {
+  const u = umbrales || {};
+  const d = datosBl || {};
+  const salen = [];
+  if (!d.puntos) return salen;
+  const D = Math.abs(d.puntos[0] - d.puntos[1]);
+  if (u.regla_visitante_empata_fuera_activa && d.v_fuera8) {
+    if (d.v_fuera8[1] >= u.umbral_empata_fuera_x && D >= u.umbral_empata_fuera_dif_min) salen.push('visitante_empata_fuera');
+  }
+  if (u.regla_visitante_dif_mala_activa && d.v_dif) {
+    if (d.v_dif[0] >= 1 && d.v_dif[1] / d.v_dif[0] <= u.umbral_visitante_dif
+        && D <= u.umbral_visitante_dif_pts_max) salen.push('visitante_dif_mala');
+  }
+  if (u.regla_local_encaja_mucho_activa && casaLocal) {
+    if (casaLocal[0] >= 1 && casaLocal[1] / casaLocal[0] >= u.umbral_local_encaja_mucho
+        && D <= u.umbral_local_encaja_mucho_pts_max) salen.push('local_encaja_mucho');
+  }
+  if (u.regla_racha_separados_activa && d.l_forma4 && d.v_forma4) {
+    if (d.l_forma4[1] >= u.umbral_racha_puntos && d.v_forma4[1] >= u.umbral_racha_puntos
+        && D >= u.umbral_racha_pts_min) salen.push('racha_separados');
+  }
+  return salen;
+}
+
 function reglasBl(tipo, signos, t, umbrales, jornada, liga, casaLocal, datosBl, cuotas) {
   const sin = { signos, salen: [] };
   if (!umbrales || tipo !== 'doble') return sin;
-  if (signos.length !== 2 || signos.indexOf('1') === -1 || signos.indexOf('X') === -1) return sin;
   const ligas = (umbrales.regla_local_encaja_ligas || []).map(x => String(x).toLowerCase());
   if (!liga || ligas.indexOf(String(liga).toLowerCase()) === -1) return sin;
   const desde = umbrales.regla_x_dobles_desde_jornada;
@@ -327,9 +356,24 @@ function reglasBl(tipo, signos, t, umbrales, jornada, liga, casaLocal, datosBl, 
       && jornada < desde) {
     return sin;
   }
-  const salen = reglasBlQueSaltan(umbrales, casaLocal, datosBl);
-  if (!salen.length || !pasaFiltroMercado(umbrales, cuotas)) return sin;
-  return { signos: orden(t).filter(s => s === '1' || s === '2'), salen };
+  let res = sin;
+  if (signos.length === 2 && signos.indexOf('1') !== -1 && signos.indexOf('X') !== -1) {
+    const salen = reglasBlQueSaltan(umbrales, casaLocal, datosBl);
+    if (salen.length && pasaFiltroMercado(umbrales, cuotas)) {
+      res = { signos: orden(t).filter(s => s === '1' || s === '2'), salen };
+    }
+  }
+  // las reglas 6 a 9, después de las 1 a 5 y del filtro (que no les afecta): un doble 12 pasa a la X
+  // y el signo de más % entre 1 y 2 (a igualdad, el 1)
+  const f = res.signos;
+  if (f.length === 2 && f.indexOf('1') !== -1 && f.indexOf('2') !== -1) {
+    const salenX = reglasXQueSaltan(umbrales, casaLocal, datosBl);
+    if (salenX.length) {
+      const mejor = t[0] >= t[2] ? '1' : '2';
+      res = { signos: orden(t).filter(s => s === 'X' || s === mejor), salen: res.salen.concat(salenX) };
+    }
+  }
+  return res;
 }
 
 // El «🔍 ¿Por qué?» de la propuesta: el mismo texto que vista.texto_regla del PC.
@@ -404,6 +448,34 @@ function porQue(t, propuesta, umbrales, igualdad, mercado, forzada, info) {
       + `(${fijo(bl.v_forma[1] / bl.v_forma[0], 2)} por partido), al menos `
       + `${u.umbral_visitante_forma}: se cambia la X por el 2 (12).`);
   }
+  const dPuntos = bl.puntos ? Math.abs(bl.puntos[0] - bl.puntos[1]) : 0;
+  if (nombreCon('visitante_empata_fuera') && bl.v_fuera8) {
+    textos.push(`<b>Regla del visitante que empata fuera (27-12-2026)</b>: era 12, y ${inf.visitante} ha `
+      + `empatado ${bl.v_fuera8[1]} de sus últimos ${bl.v_fuera8[0]} partidos fuera (al menos `
+      + `${u.umbral_empata_fuera_x}) y los separan ${dPuntos} puntos en la tabla (al menos `
+      + `${u.umbral_empata_fuera_dif_min}): se cambia el 12 por la X y el signo de más %.`);
+  }
+  if (nombreCon('visitante_dif_mala') && bl.v_dif) {
+    const dg = bl.v_dif[1];
+    textos.push(`<b>Regla del visitante con mala diferencia de goles (27-12-2026)</b>: era 12, y `
+      + `${inf.visitante} lleva ${dg >= 0 ? '+' : '-'}${Math.abs(dg)} goles de diferencia en ${bl.v_dif[0]} `
+      + `partidos (${fijo(dg / bl.v_dif[0], 2)} por partido, como mucho ${u.umbral_visitante_dif}) y los `
+      + `separan ${dPuntos} puntos (como mucho ${u.umbral_visitante_dif_pts_max}): se cambia el 12 por `
+      + 'la X y el signo de más %.');
+  }
+  if (nombreCon('local_encaja_mucho') && inf.casaLocal) {
+    const casa = inf.casaLocal;
+    textos.push(`<b>Regla del local que encaja mucho (27-12-2026)</b>: era 12, y ${inf.local} ha encajado `
+      + `${casa[1]} goles en ${casa[0]} partidos en casa (${fijo(casa[1] / casa[0], 2)} por partido, al `
+      + `menos ${u.umbral_local_encaja_mucho}) y los separan ${dPuntos} puntos (como mucho `
+      + `${u.umbral_local_encaja_mucho_pts_max}): se cambia el 12 por la X y el signo de más %.`);
+  }
+  if (nombreCon('racha_separados') && bl.l_forma4 && bl.v_forma4) {
+    textos.push(`<b>Regla de los dos en racha y separados (27-12-2026)</b>: era 12, y ${inf.local} `
+      + `(${bl.l_forma4[1]} puntos) y ${inf.visitante} (${bl.v_forma4[1]} puntos) han sacado al menos `
+      + `${u.umbral_racha_puntos} en sus últimos 4 partidos y los separan ${dPuntos} puntos (al menos `
+      + `${u.umbral_racha_pts_min}): se cambia el 12 por la X y el signo de más %.`);
+  }
   return textos.length ? textos.join('<br>') : 'Ninguna regla ha cambiado la propuesta del modelo.';
 }
 
@@ -453,7 +525,7 @@ function proponer(t, umbrales, signosForzados, opciones) {
       // la última de todas, sobre la propuesta final: el local que encaja poco (1X -> 12)
       const conBl = reglasBl(tipo, signos, t, umbrales, op.jornada, op.liga, op.casaLocal,
         op.datosBl, op.cuotas);
-      if (conBl.signos.join('') !== signos.join('')) {
+      if (conBl.salen.length) {
         signos = conBl.signos;
         conBl.salen.forEach(n => { regla = regla ? `${regla}+${n}` : n; });
       }

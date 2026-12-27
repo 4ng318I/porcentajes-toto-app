@@ -37,7 +37,7 @@ hay cobertura, busca datos nuevos sola y, si los hay, avisa para recargar.
 * **📊 Aciertos** — cómo va el modelo esta temporada: favorito, fijos, dobles y triples, con
   el resumen de todos los partidos y el de los del Toto, y las últimas jornadas ya jugadas.
 
-Las reglas de la propuesta (también las reglas 1 a 5 de BL1 y BL2 y el filtro de mercado, 27-12-2026) se
+Las reglas de la propuesta (también las reglas 1 a 9 de BL1 y BL2 y el filtro de mercado, 27-12-2026) se
 encienden y apagan **en el panel del PC** (pestaña 🧮 Reglas); la app recibe su estado en cada
 publicación y da lo mismo que el PC (paridad: 8 secciones, 29.322 comprobaciones, 0 fallos). Las cuotas
 de datos.json solo sirven al filtro (apagado de serie); nunca entran en los %.
