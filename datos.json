@@ -1,7 +1,7 @@
 {
  "version": 21,
- "generado": "2026-12-27T17:23:33+00:00",
- "actualizado": "2026-12-27T17:20:33+00:00",
+ "generado": "2026-12-27T18:28:05+00:00",
+ "actualizado": "2026-12-27T18:27:49+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Scottish Premiership · jornada 22",
@@ -2483,9 +2483,9 @@
      "del_boleto": false,
      "toto": true,
      "pct": [
-      21.1,
-      18.9,
-      59.9
+      21.2,
+      19.0,
+      59.8
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -2502,7 +2502,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.9 %) está a 2.2 puntos del 1 (21.1 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.0 %) está a 2.3 puntos del 1 (21.2 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -2525,7 +2525,6 @@
        "forma": "5 pts, 10:11 · 1.00 por partido",
        "goleadores": [],
        "bajas": [
-        "Jørgen Strand Larsen (3 goles, 14 % de los goles; Lesión de tobillo, en duda)",
         "Jean-Philippe Mateta (5 goles, 24 % de los goles; Lesión en los isquiotibiales)"
        ],
        "aviso": "",
@@ -2569,9 +2568,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         15.2,
-         19.7,
-         65.0
+         15.4,
+         19.8,
+         64.8
         ]
        },
        {
@@ -2594,7 +2593,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 0.92,
+       "local": 0.93,
        "visitante": 2.12,
        "media": 1.41,
        "sin_bajas": [
@@ -2709,23 +2708,6 @@
       "bajas": {
        "local": [
         {
-         "nombre": "Jørgen Strand Larsen",
-         "parte": 0.1429,
-         "goles": 3,
-         "duda": true,
-         "motivo": "Lesión de tobillo",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": "",
-         "peso_duda": 0.25,
-         "nueva": false
-        },
-        {
          "nombre": "Jean-Philippe Mateta",
          "parte": 0.2381,
          "goles": 5,
@@ -2773,23 +2755,13 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Jørgen Strand Larsen",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": -0.010717,
-        "cuenta": true
-       },
-       {
         "nombre": "Jean-Philippe Mateta",
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.14286,
+        "efecto": -0.142857,
         "cuenta": true
        }
       ],
@@ -2801,14 +2773,14 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "30-12",
-        "efecto": -0.06426,
+        "efecto": -0.064286,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.152046,
-       "visitante": -0.06426
+       "local": -0.142857,
+       "visitante": -0.064286
       }
      },
      "avisos_mercado": [
@@ -3557,243 +3529,6 @@
      "avisos_mercado": [
       "⚠ mercado +7 pp en el 1"
      ]
-    },
-    {
-     "n": null,
-     "liga": "SC0",
-     "liga_nombre": "Scottish Premiership",
-     "jornada": 22,
-     "local": "Kilmarnock",
-     "visitante": "Rangers",
-     "fecha": "sáb 26/12 18:45",
-     "fecha_iso": "2026-12-26T17:45+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      19.1,
-      17.7,
-      63.2
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 2X",
-     "signos": [
-      "2",
-      "X"
-     ],
-     "reparto": [
-      78,
-      22
-     ],
-     "reparto_texto": "2 78 / X 22",
-     "forzada": false,
-     "regla": "x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.7 %) está a 1.5 puntos del 1 (19.1 %), menos de 8: se cambia el 1 por la X.",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Kilmarnock",
-       "sede": "9 PJ · 2-2-5 · 13:22 · 8 pts (casa)",
-       "temporada": "19 PJ · 5-3-11 · 24:38 · 18 pts",
-       "goles": "24:38 (24 a favor, 38 en contra)",
-       "puntos": "18 pts (0.95 por partido)",
-       "ultimos": "9 PJ · 2-2-5 · 13:22 · 8 pts",
-       "racha": [
-        "D 0-1 ✈ Dundee United",
-        "V 3-1 🏠 Dundee",
-        "V 1-0 ✈ Motherwell",
-        "D 1-2 🏠 Hibernian",
-        "V 4-1 ✈ St Mirren"
-       ],
-       "forma": "9 pts, 9:5 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Rangers",
-       "sede": "9 PJ · 6-3-0 · 15:8 · 21 pts (fuera)",
-       "temporada": "18 PJ · 14-3-1 · 37:15 · 45 pts",
-       "goles": "37:15 (37 a favor, 15 en contra)",
-       "puntos": "45 pts (2.50 por partido)",
-       "ultimos": "9 PJ · 6-3-0 · 15:8 · 21 pts",
-       "racha": [
-        "V 4-1 🏠 Hearts",
-        "V 2-1 ✈ Hibernian",
-        "V 3-0 🏠 Dundee United",
-        "V 2-1 🏠 Falkirk",
-        "V 3-2 🏠 Aberdeen"
-       ],
-       "forma": "15 pts, 14:5 · 3.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         22.7,
-         26.4,
-         51.0
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         13.5,
-         18.0,
-         68.5
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         29.1,
-         14.1,
-         56.7
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         37.6,
-         19.4,
-         43.0
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 0.93,
-       "visitante": 2.32,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        23.8,
-        32.7
-       ],
-       "partidos": 111
-      }
-     },
-     "recalculo": {
-      "lam": [
-       0.929977,
-       2.322297
-      ],
-      "fuentes": {
-       "A": [
-        0.22693,
-        0.263544,
-        0.509526
-       ],
-       "D": [
-        0.291272,
-        0.141245,
-        0.567483
-       ],
-       "E": [
-        0.375933,
-        0.194304,
-        0.429763
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 19,
-       "visitante": 18
-      },
-      "igualdad": {
-       "local": [
-        19,
-        5,
-        3
-       ],
-       "visitante": [
-        18,
-        14,
-        3
-       ]
-      },
-      "casa_local": [
-       9,
-       22
-      ],
-      "datos_bl": {
-       "v_fuera": [
-        9,
-        3
-       ],
-       "v_total": [
-        18,
-        3
-       ],
-       "l_dif": [
-        19,
-        -14
-       ],
-       "v_forma": [
-        5,
-        15
-       ],
-       "v_fuera8": [
-        8,
-        2
-       ],
-       "puntos": [
-        18,
-        45
-       ],
-       "v_dif": [
-        18,
-        22
-       ],
-       "l_forma4": [
-        4,
-        6
-       ],
-       "v_forma4": [
-        4,
-        12
-       ]
-      },
-      "cuotas": null,
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": [],
-      "consultado": true,
-      "efecto": {
-       "local": 0.0,
-       "visitante": 0.0
-      }
-     },
-     "avisos_mercado": []
     },
     {
      "n": null,
@@ -16277,7 +16012,7 @@
        "forma": "3 pts, 7:12 · 0.60 por partido",
        "goleadores": [],
        "bajas": [
-        "Matheus Santos Carneiro da Cunha (3 goles, 15 % de los goles; Lesión sin especificar, en duda)"
+        "Matheus Santos Carneiro da Cunha (3 goles, 14 % de los goles; Lesión sin especificar, en duda)"
        ],
        "aviso": "",
        "sede_extrema": "⚠ sede extrema: 9 partidos en fuera, 0 victorias",
@@ -16298,7 +16033,7 @@
         "peso": 60,
         "pct": [
          84.0,
-         10.6,
+         10.7,
          5.4
         ]
        },
@@ -16435,7 +16170,7 @@
        "visitante": [
         {
          "nombre": "Matheus Santos Carneiro da Cunha",
-         "parte": 0.15,
+         "parte": 0.1364,
          "goles": 3,
          "duda": true,
          "motivo": "Lesión sin especificar",
@@ -16465,14 +16200,14 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": 75,
         "vuelta": "",
-        "efecto": -0.0225,
+        "efecto": -0.020455,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.0225
+       "visitante": -0.020455
       }
      },
      "avisos_mercado": []
@@ -18581,243 +18316,6 @@
      "liga": "SC0",
      "liga_nombre": "Scottish Premiership",
      "jornada": 22,
-     "local": "Kilmarnock",
-     "visitante": "Rangers",
-     "fecha": "sáb 26/12 18:45",
-     "fecha_iso": "2026-12-26T17:45+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      19.1,
-      17.7,
-      63.2
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 2X",
-     "signos": [
-      "2",
-      "X"
-     ],
-     "reparto": [
-      78,
-      22
-     ],
-     "reparto_texto": "2 78 / X 22",
-     "forzada": false,
-     "regla": "x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.7 %) está a 1.5 puntos del 1 (19.1 %), menos de 8: se cambia el 1 por la X.",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Kilmarnock",
-       "sede": "9 PJ · 2-2-5 · 13:22 · 8 pts (casa)",
-       "temporada": "19 PJ · 5-3-11 · 24:38 · 18 pts",
-       "goles": "24:38 (24 a favor, 38 en contra)",
-       "puntos": "18 pts (0.95 por partido)",
-       "ultimos": "9 PJ · 2-2-5 · 13:22 · 8 pts",
-       "racha": [
-        "D 0-1 ✈ Dundee United",
-        "V 3-1 🏠 Dundee",
-        "V 1-0 ✈ Motherwell",
-        "D 1-2 🏠 Hibernian",
-        "V 4-1 ✈ St Mirren"
-       ],
-       "forma": "9 pts, 9:5 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Rangers",
-       "sede": "9 PJ · 6-3-0 · 15:8 · 21 pts (fuera)",
-       "temporada": "18 PJ · 14-3-1 · 37:15 · 45 pts",
-       "goles": "37:15 (37 a favor, 15 en contra)",
-       "puntos": "45 pts (2.50 por partido)",
-       "ultimos": "9 PJ · 6-3-0 · 15:8 · 21 pts",
-       "racha": [
-        "V 4-1 🏠 Hearts",
-        "V 2-1 ✈ Hibernian",
-        "V 3-0 🏠 Dundee United",
-        "V 2-1 🏠 Falkirk",
-        "V 3-2 🏠 Aberdeen"
-       ],
-       "forma": "15 pts, 14:5 · 3.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         22.7,
-         26.4,
-         51.0
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         13.5,
-         18.0,
-         68.5
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         29.1,
-         14.1,
-         56.7
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         37.6,
-         19.4,
-         43.0
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 0.93,
-       "visitante": 2.32,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        23.8,
-        32.7
-       ],
-       "partidos": 111
-      }
-     },
-     "recalculo": {
-      "lam": [
-       0.929977,
-       2.322297
-      ],
-      "fuentes": {
-       "A": [
-        0.22693,
-        0.263544,
-        0.509526
-       ],
-       "D": [
-        0.291272,
-        0.141245,
-        0.567483
-       ],
-       "E": [
-        0.375933,
-        0.194304,
-        0.429763
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 19,
-       "visitante": 18
-      },
-      "igualdad": {
-       "local": [
-        19,
-        5,
-        3
-       ],
-       "visitante": [
-        18,
-        14,
-        3
-       ]
-      },
-      "casa_local": [
-       9,
-       22
-      ],
-      "datos_bl": {
-       "v_fuera": [
-        9,
-        3
-       ],
-       "v_total": [
-        18,
-        3
-       ],
-       "l_dif": [
-        19,
-        -14
-       ],
-       "v_forma": [
-        5,
-        15
-       ],
-       "v_fuera8": [
-        8,
-        2
-       ],
-       "puntos": [
-        18,
-        45
-       ],
-       "v_dif": [
-        18,
-        22
-       ],
-       "l_forma4": [
-        4,
-        6
-       ],
-       "v_forma4": [
-        4,
-        12
-       ]
-      },
-      "cuotas": null,
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": [],
-      "consultado": true,
-      "efecto": {
-       "local": 0.0,
-       "visitante": 0.0
-      }
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "SC0",
-     "liga_nombre": "Scottish Premiership",
-     "jornada": 22,
      "local": "Hearts",
      "visitante": "Hibernian",
      "fecha": "dom 27/12 13:00",
@@ -19297,9 +18795,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      21.1,
-      18.9,
-      59.9
+      21.2,
+      19.0,
+      59.8
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -19316,7 +18814,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.9 %) está a 2.2 puntos del 1 (21.1 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.0 %) está a 2.3 puntos del 1 (21.2 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -19339,7 +18837,6 @@
        "forma": "5 pts, 10:11 · 1.00 por partido",
        "goleadores": [],
        "bajas": [
-        "Jørgen Strand Larsen (3 goles, 14 % de los goles; Lesión de tobillo, en duda)",
         "Jean-Philippe Mateta (5 goles, 24 % de los goles; Lesión en los isquiotibiales)"
        ],
        "aviso": "",
@@ -19383,9 +18880,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         15.2,
-         19.7,
-         65.0
+         15.4,
+         19.8,
+         64.8
         ]
        },
        {
@@ -19408,7 +18905,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 0.92,
+       "local": 0.93,
        "visitante": 2.12,
        "media": 1.41,
        "sin_bajas": [
@@ -19519,23 +19016,6 @@
       "bajas": {
        "local": [
         {
-         "nombre": "Jørgen Strand Larsen",
-         "parte": 0.1429,
-         "goles": 3,
-         "duda": true,
-         "motivo": "Lesión de tobillo",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": "",
-         "peso_duda": 0.25,
-         "nueva": false
-        },
-        {
          "nombre": "Jean-Philippe Mateta",
          "parte": 0.2381,
          "goles": 5,
@@ -19579,16 +19059,6 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Jørgen Strand Larsen",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": -0.010717,
-        "cuenta": true
-       },
-       {
         "nombre": "Jean-Philippe Mateta",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -19613,7 +19083,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.152046,
+       "local": -0.14286,
        "visitante": -0.06426
       }
      },
@@ -31661,7 +31131,7 @@
     "bl1": 0.593515,
     "bl2": 0.773531,
     "bl3": 0.530679,
-    "E0": 0.862279,
+    "E0": 0.855279,
     "E1": 0.794672,
     "SP1": 0.71235,
     "I1": 0.5235,
@@ -31687,9 +31157,9 @@
     "campo": "regla_x_dobles_activa",
     "activa": true,
     "decide": {
-     "partidos": 1153,
-     "con": 909,
-     "sin": 908,
+     "partidos": 1154,
+     "con": 910,
+     "sin": 909,
      "neto": 1,
      "afectados": 427,
      "aciertos_afectados": [
@@ -31721,9 +31191,9 @@
     "campo": "regla_x_ampliada",
     "activa": true,
     "decide": {
-     "partidos": 1153,
-     "con": 909,
-     "sin": 907,
+     "partidos": 1154,
+     "con": 910,
+     "sin": 908,
      "neto": 2,
      "afectados": 32,
      "aciertos_afectados": [
@@ -31755,9 +31225,9 @@
     "campo": "triples_igualados_activa",
     "activa": true,
     "decide": {
-     "partidos": 1153,
-     "con": 909,
-     "sin": 951,
+     "partidos": 1154,
+     "con": 910,
+     "sin": 952,
      "neto": -42,
      "afectados": 174,
      "aciertos_afectados": [
@@ -32497,7 +31967,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-27T17:20:03+00:00",
+ "lesionados_cuando": "2026-12-27T18:27:35+00:00",
  "partidos": [
   {
    "n": 1,
@@ -34967,9 +34437,9 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    21.1,
-    18.9,
-    59.9
+    21.2,
+    19.0,
+    59.8
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -34986,7 +34456,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.9 %) está a 2.2 puntos del 1 (21.1 %), menos de 8: se cambia el 1 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (19.0 %) está a 2.3 puntos del 1 (21.2 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -35009,7 +34479,6 @@
      "forma": "5 pts, 10:11 · 1.00 por partido",
      "goleadores": [],
      "bajas": [
-      "Jørgen Strand Larsen (3 goles, 14 % de los goles; Lesión de tobillo, en duda)",
       "Jean-Philippe Mateta (5 goles, 24 % de los goles; Lesión en los isquiotibiales)"
      ],
      "aviso": "",
@@ -35053,9 +34522,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       15.2,
-       19.7,
-       65.0
+       15.4,
+       19.8,
+       64.8
       ]
      },
      {
@@ -35078,7 +34547,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 0.92,
+     "local": 0.93,
      "visitante": 2.12,
      "media": 1.41,
      "sin_bajas": [
@@ -35193,23 +34662,6 @@
     "bajas": {
      "local": [
       {
-       "nombre": "Jørgen Strand Larsen",
-       "parte": 0.1429,
-       "goles": 3,
-       "duda": true,
-       "motivo": "Lesión de tobillo",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": false,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 16,
-       "vuelta": "",
-       "peso_duda": 0.25,
-       "nueva": false
-      },
-      {
        "nombre": "Jean-Philippe Mateta",
        "parte": 0.2381,
        "goles": 5,
@@ -35257,23 +34709,13 @@
    "lesionados": {
     "local": [
      {
-      "nombre": "Jørgen Strand Larsen",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión de tobillo",
-      "duda_pct": 75,
-      "vuelta": "",
-      "efecto": -0.010717,
-      "cuenta": true
-     },
-     {
       "nombre": "Jean-Philippe Mateta",
       "tipo": "lesionado",
       "icono": "🚑",
       "motivo": "Lesión en los isquiotibiales",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.14286,
+      "efecto": -0.142857,
       "cuenta": true
      }
     ],
@@ -35285,14 +34727,14 @@
       "motivo": "Lesión en el muslo",
       "duda_pct": null,
       "vuelta": "30-12",
-      "efecto": -0.06426,
+      "efecto": -0.064286,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.152046,
-     "visitante": -0.06426
+     "local": -0.142857,
+     "visitante": -0.064286
     }
    },
    "avisos_mercado": [
@@ -36041,243 +35483,6 @@
    "avisos_mercado": [
     "⚠ mercado +7 pp en el 1"
    ]
-  },
-  {
-   "n": null,
-   "liga": "SC0",
-   "liga_nombre": "Scottish Premiership",
-   "jornada": 22,
-   "local": "Kilmarnock",
-   "visitante": "Rangers",
-   "fecha": "sáb 26/12 18:45",
-   "fecha_iso": "2026-12-26T17:45+00:00",
-   "del_boleto": false,
-   "toto": false,
-   "pct": [
-    19.1,
-    17.7,
-    63.2
-   ],
-   "favorito": "2",
-   "tipo": "doble",
-   "propuesta": "✌ Doble 2X",
-   "signos": [
-    "2",
-    "X"
-   ],
-   "reparto": [
-    78,
-    22
-   ],
-   "reparto_texto": "2 78 / X 22",
-   "forzada": false,
-   "regla": "x_dobles",
-   "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.7 %) está a 1.5 puntos del 1 (19.1 %), menos de 8: se cambia el 1 por la X.",
-   "signos_a_mano": false,
-   "dudoso": true,
-   "marcador": "",
-   "marca": "",
-   "detalle": {
-    "local": {
-     "nombre": "Kilmarnock",
-     "sede": "9 PJ · 2-2-5 · 13:22 · 8 pts (casa)",
-     "temporada": "19 PJ · 5-3-11 · 24:38 · 18 pts",
-     "goles": "24:38 (24 a favor, 38 en contra)",
-     "puntos": "18 pts (0.95 por partido)",
-     "ultimos": "9 PJ · 2-2-5 · 13:22 · 8 pts",
-     "racha": [
-      "D 0-1 ✈ Dundee United",
-      "V 3-1 🏠 Dundee",
-      "V 1-0 ✈ Motherwell",
-      "D 1-2 🏠 Hibernian",
-      "V 4-1 ✈ St Mirren"
-     ],
-     "forma": "9 pts, 9:5 · 1.80 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "visitante": {
-     "nombre": "Rangers",
-     "sede": "9 PJ · 6-3-0 · 15:8 · 21 pts (fuera)",
-     "temporada": "18 PJ · 14-3-1 · 37:15 · 45 pts",
-     "goles": "37:15 (37 a favor, 15 en contra)",
-     "puntos": "45 pts (2.50 por partido)",
-     "ultimos": "9 PJ · 6-3-0 · 15:8 · 21 pts",
-     "racha": [
-      "V 4-1 🏠 Hearts",
-      "V 2-1 ✈ Hibernian",
-      "V 3-0 🏠 Dundee United",
-      "V 2-1 🏠 Falkirk",
-      "V 3-2 🏠 Aberdeen"
-     ],
-     "forma": "15 pts, 14:5 · 3.00 por partido",
-     "goleadores": [],
-     "bajas": [],
-     "aviso": "",
-     "sede_extrema": "",
-     "cansancio": ""
-    },
-    "fuentes": [
-     {
-      "nombre": "A",
-      "peso": 10,
-      "pct": [
-       22.7,
-       26.4,
-       51.0
-      ]
-     },
-     {
-      "nombre": "C",
-      "peso": 60,
-      "pct": [
-       13.5,
-       18.0,
-       68.5
-      ]
-     },
-     {
-      "nombre": "D",
-      "peso": 30,
-      "pct": [
-       29.1,
-       14.1,
-       56.7
-      ]
-     },
-     {
-      "nombre": "E",
-      "peso": 0,
-      "pct": [
-       37.6,
-       19.4,
-       43.0
-      ]
-     }
-    ],
-    "goles_esperados": {
-     "local": 0.93,
-     "visitante": 2.32,
-     "media": 1.45,
-     "sin_bajas": null
-    },
-    "sin_bajas": null,
-    "recalibracion": null,
-    "base": {
-     "pct": [
-      43.5,
-      23.8,
-      32.7
-     ],
-     "partidos": 111
-    }
-   },
-   "recalculo": {
-    "lam": [
-     0.929977,
-     2.322297
-    ],
-    "fuentes": {
-     "A": [
-      0.22693,
-      0.263544,
-      0.509526
-     ],
-     "D": [
-      0.291272,
-      0.141245,
-      0.567483
-     ],
-     "E": [
-      0.375933,
-      0.194304,
-      0.429763
-     ]
-    },
-    "goleadores": {
-     "local": [],
-     "visitante": []
-    },
-    "partidos": {
-     "local": 19,
-     "visitante": 18
-    },
-    "igualdad": {
-     "local": [
-      19,
-      5,
-      3
-     ],
-     "visitante": [
-      18,
-      14,
-      3
-     ]
-    },
-    "casa_local": [
-     9,
-     22
-    ],
-    "datos_bl": {
-     "v_fuera": [
-      9,
-      3
-     ],
-     "v_total": [
-      18,
-      3
-     ],
-     "l_dif": [
-      19,
-      -14
-     ],
-     "v_forma": [
-      5,
-      15
-     ],
-     "v_fuera8": [
-      8,
-      2
-     ],
-     "puntos": [
-      18,
-      45
-     ],
-     "v_dif": [
-      18,
-      22
-     ],
-     "l_forma4": [
-      4,
-      6
-     ],
-     "v_forma4": [
-      4,
-      12
-     ]
-    },
-    "cuotas": null,
-    "bajas": {
-     "local": [],
-     "visitante": []
-    },
-    "mercado": null
-   },
-   "sugerencias_x": [],
-   "lesionados": {
-    "local": [],
-    "visitante": [],
-    "consultado": true,
-    "efecto": {
-     "local": 0.0,
-     "visitante": 0.0
-    }
-   },
-   "avisos_mercado": []
   },
   {
    "n": null,
@@ -79972,14 +79177,6 @@
      ],
      [
       17,
-      1798306200,
-      10,
-      13,
-      1,
-      1
-     ],
-     [
-      17,
       1798315200,
       16,
       14,
@@ -80033,6 +79230,14 @@
       2,
       1,
       0
+     ],
+     [
+      17,
+      1798306200,
+      10,
+      13,
+      1,
+      1
      ]
     ]
    },
@@ -88241,10 +87446,6 @@
      "🚑 Amadou Onana (Aston Villa) · Lesión de rodilla · 8 % de los goles",
      "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 8 % de los goles"
     ],
-    "E0|Hull|Liverpool": [
-     "🚑 Tim Iroegbunam (Hull) · Lesión en los isquiotibiales · 5 % de los goles",
-     "🚑 Oli McBurnie (Hull) · Lesión en el muslo · 33 % de los goles"
-    ],
     "E0|Newcastle|Man City": [
      "🟥 Yoane Wissa (Newcastle) · Sancionado · 4 % de los goles"
     ],
@@ -88276,6 +87477,10 @@
     "E0|Ipswich|Brentford": [
      "❓ Emersonn Correia da Silva (Ipswich) · Lesión sin especificar · en duda · 17 % de los goles",
      "🚑 Callum Wilson (Brentford) · Lesión en los isquiotibiales · 7 % de los goles"
+    ],
+    "E0|Hull|Liverpool": [
+     "🚑 Tim Iroegbunam (Hull) · Lesión en los isquiotibiales · 5 % de los goles",
+     "🚑 Oli McBurnie (Hull) · Lesión en el muslo · 33 % de los goles"
     ],
     "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
      "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
