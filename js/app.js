@@ -356,6 +356,7 @@ function infoDe(p) {
     jornada: p.jornada,
     liga: p.liga,
     local: p.local,
+    visitante: p.visitante,
     tipoForzado: p.forzada && p.signos_a_mano === false ? p.tipo : null,
     sugerencias: p.sugerencias_x || []
   };

@@ -1,6 +1,6 @@
 {
  "version": 19,
- "generado": "2026-12-27T12:49:54+00:00",
+ "generado": "2026-12-27T13:02:12+00:00",
  "actualizado": "2026-12-27T11:55:04+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
@@ -210,6 +210,29 @@
       "casa_local": [
        8,
        11
+      ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        3
+       ],
+       "v_total": [
+        16,
+        6
+       ],
+       "l_dif": [
+        16,
+        6
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": [
+       45.34,
+       27.32,
+       27.34
       ],
       "bajas": {
        "local": [
@@ -595,6 +618,29 @@
        7,
        8
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        2
+       ],
+       "v_total": [
+        16,
+        5
+       ],
+       "l_dif": [
+        16,
+        -5
+       ],
+       "v_forma": [
+        5,
+        5
+       ]
+      },
+      "cuotas": [
+       50.23,
+       27.91,
+       21.86
+      ],
       "bajas": {
        "local": [],
        "visitante": [
@@ -964,6 +1010,29 @@
       "casa_local": [
        7,
        12
+      ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        2
+       ],
+       "v_total": [
+        16,
+        3
+       ],
+       "l_dif": [
+        16,
+        -8
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": [
+       21.18,
+       25.55,
+       53.27
       ],
       "bajas": {
        "local": [
@@ -1355,6 +1424,29 @@
        7,
        12
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        4
+       ],
+       "v_total": [
+        16,
+        7
+       ],
+       "l_dif": [
+        16,
+        -17
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": [
+       19.82,
+       22.82,
+       57.36
+      ],
       "bajas": {
        "local": [
         {
@@ -1679,6 +1771,29 @@
        8,
        8
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        16,
+        5
+       ],
+       "l_dif": [
+        16,
+        0
+       ],
+       "v_forma": [
+        5,
+        5
+       ]
+      },
+      "cuotas": [
+       42.78,
+       27.23,
+       29.98
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -1975,6 +2090,29 @@
       "casa_local": [
        8,
        6
+      ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        2
+       ],
+       "v_total": [
+        16,
+        5
+       ],
+       "l_dif": [
+        16,
+        6
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": [
+       15.35,
+       18.99,
+       65.66
       ],
       "bajas": {
        "local": [
@@ -2493,6 +2631,29 @@
        8,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        2
+       ],
+       "v_total": [
+        16,
+        4
+       ],
+       "l_dif": [
+        16,
+        4
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": [
+       26.79,
+       24.71,
+       48.49
+      ],
       "bajas": {
        "local": [
         {
@@ -2767,6 +2928,29 @@
       "casa_local": [
        8,
        17
+      ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        16,
+        2
+       ],
+       "l_dif": [
+        16,
+        -17
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": [
+       19.41,
+       22.18,
+       58.41
       ],
       "bajas": {
        "local": [
@@ -3155,6 +3339,29 @@
        7,
        16
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        4
+       ],
+       "v_total": [
+        16,
+        6
+       ],
+       "l_dif": [
+        16,
+        -14
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": [
+       46.66,
+       25.41,
+       27.93
+      ],
       "bajas": {
        "local": [
         {
@@ -3490,6 +3697,29 @@
       "casa_local": [
        7,
        17
+      ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        3
+       ],
+       "v_total": [
+        16,
+        4
+       ],
+       "l_dif": [
+        16,
+        -16
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": [
+       11.32,
+       18.77,
+       69.91
       ],
       "bajas": {
        "local": [
@@ -3874,6 +4104,29 @@
        9,
        18
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        0
+       ],
+       "v_total": [
+        19,
+        3
+       ],
+       "l_dif": [
+        19,
+        -13
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": [
+       37.38,
+       28.0,
+       34.63
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -4080,6 +4333,29 @@
        9,
        9
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        2
+       ],
+       "v_total": [
+        18,
+        5
+       ],
+       "l_dif": [
+        19,
+        5
+       ],
+       "v_forma": [
+        5,
+        6
+       ]
+      },
+      "cuotas": [
+       36.57,
+       26.11,
+       37.32
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -4283,6 +4559,29 @@
       "casa_local": [
        8,
        14
+      ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        2
+       ],
+       "v_total": [
+        19,
+        3
+       ],
+       "l_dif": [
+        18,
+        -6
+       ],
+       "v_forma": [
+        5,
+        4
+       ]
+      },
+      "cuotas": [
+       40.86,
+       27.09,
+       32.04
       ],
       "bajas": {
        "local": [],
@@ -4488,6 +4787,25 @@
        11,
        20
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        11
+       ],
+       "l_dif": [
+        22,
+        -6
+       ],
+       "v_forma": [
+        5,
+        6
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -4686,6 +5004,25 @@
        11,
        9
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        6
+       ],
+       "l_dif": [
+        22,
+        7
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -4882,6 +5219,25 @@
        9,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        4
+       ],
+       "v_total": [
+        19,
+        5
+       ],
+       "l_dif": [
+        18,
+        28
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -5080,6 +5436,25 @@
        11,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        4
+       ],
+       "l_dif": [
+        22,
+        5
+       ],
+       "v_forma": [
+        5,
+        0
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -5278,6 +5653,25 @@
        11,
        16
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        5
+       ],
+       "l_dif": [
+        22,
+        -1
+       ],
+       "v_forma": [
+        5,
+        5
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -5476,6 +5870,25 @@
        11,
        20
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        2
+       ],
+       "v_total": [
+        22,
+        6
+       ],
+       "l_dif": [
+        22,
+        -1
+       ],
+       "v_forma": [
+        5,
+        6
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -5674,6 +6087,25 @@
        11,
        19
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        2
+       ],
+       "v_total": [
+        22,
+        6
+       ],
+       "l_dif": [
+        22,
+        -15
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -5872,6 +6304,25 @@
        11,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        1
+       ],
+       "v_total": [
+        22,
+        5
+       ],
+       "l_dif": [
+        22,
+        14
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -6070,6 +6521,25 @@
        11,
        14
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        5
+       ],
+       "l_dif": [
+        22,
+        16
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -6268,6 +6738,25 @@
        11,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        5
+       ],
+       "v_total": [
+        22,
+        8
+       ],
+       "l_dif": [
+        22,
+        7
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -6466,6 +6955,25 @@
        11,
        18
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        7
+       ],
+       "l_dif": [
+        22,
+        -16
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -6664,6 +7172,25 @@
        11,
        9
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        4
+       ],
+       "v_total": [
+        22,
+        6
+       ],
+       "l_dif": [
+        22,
+        -9
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -6862,6 +7389,25 @@
        11,
        13
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        1
+       ],
+       "v_total": [
+        22,
+        6
+       ],
+       "l_dif": [
+        22,
+        -3
+       ],
+       "v_forma": [
+        5,
+        4
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -7060,6 +7606,25 @@
        9,
        22
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        3
+       ],
+       "v_total": [
+        18,
+        3
+       ],
+       "l_dif": [
+        19,
+        -14
+       ],
+       "v_forma": [
+        5,
+        15
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -7256,6 +7821,25 @@
        9,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        1
+       ],
+       "v_total": [
+        18,
+        3
+       ],
+       "l_dif": [
+        18,
+        22
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -7612,6 +8196,25 @@
        7,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        6,
+        0
+       ],
+       "v_total": [
+        14,
+        2
+       ],
+       "l_dif": [
+        14,
+        10
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -8094,6 +8697,25 @@
        6,
        8
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        14,
+        4
+       ],
+       "l_dif": [
+        14,
+        -6
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -8576,6 +9198,25 @@
        7,
        13
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        14,
+        2
+       ],
+       "l_dif": [
+        14,
+        0
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": [
@@ -9033,6 +9674,25 @@
        7,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        14,
+        1
+       ],
+       "l_dif": [
+        14,
+        -5
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -9474,6 +10134,25 @@
        7,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        6,
+        1
+       ],
+       "v_total": [
+        14,
+        3
+       ],
+       "l_dif": [
+        14,
+        2
+       ],
+       "v_forma": [
+        5,
+        11
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -10008,6 +10687,25 @@
        6,
        8
       ],
+      "datos_bl": {
+       "v_fuera": [
+        6,
+        0
+       ],
+       "v_total": [
+        14,
+        3
+       ],
+       "l_dif": [
+        14,
+        -3
+       ],
+       "v_forma": [
+        5,
+        12
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -10462,6 +11160,25 @@
        6,
        13
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        3
+       ],
+       "v_total": [
+        14,
+        5
+       ],
+       "l_dif": [
+        14,
+        -17
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": [
@@ -10982,6 +11699,25 @@
        7,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        6,
+        1
+       ],
+       "v_total": [
+        14,
+        4
+       ],
+       "l_dif": [
+        14,
+        0
+       ],
+       "v_forma": [
+        5,
+        0
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -11534,6 +12270,25 @@
        6,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        14,
+        1
+       ],
+       "l_dif": [
+        14,
+        -15
+       ],
+       "v_forma": [
+        5,
+        15
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -12022,6 +12777,25 @@
        8,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        1
+       ],
+       "v_total": [
+        16,
+        4
+       ],
+       "l_dif": [
+        16,
+        1
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -12381,6 +13155,25 @@
        7,
        8
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        2
+       ],
+       "v_total": [
+        16,
+        3
+       ],
+       "l_dif": [
+        16,
+        -12
+       ],
+       "v_forma": [
+        5,
+        1
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -12768,6 +13561,25 @@
        9,
        13
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        0
+       ],
+       "v_total": [
+        18,
+        1
+       ],
+       "l_dif": [
+        18,
+        9
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -13188,6 +14000,25 @@
        8,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        1
+       ],
+       "v_total": [
+        16,
+        4
+       ],
+       "l_dif": [
+        16,
+        17
+       ],
+       "v_forma": [
+        5,
+        6
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -13596,6 +14427,25 @@
        8,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        6
+       ],
+       "v_total": [
+        16,
+        7
+       ],
+       "l_dif": [
+        16,
+        -1
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -13948,6 +14798,25 @@
        8,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        0
+       ],
+       "v_total": [
+        16,
+        2
+       ],
+       "l_dif": [
+        16,
+        1
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -14335,6 +15204,25 @@
        9,
        4
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        3
+       ],
+       "v_total": [
+        18,
+        4
+       ],
+       "l_dif": [
+        18,
+        14
+       ],
+       "v_forma": [
+        5,
+        4
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -14736,6 +15624,25 @@
        9,
        16
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        4
+       ],
+       "v_total": [
+        18,
+        5
+       ],
+       "l_dif": [
+        18,
+        8
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -15095,6 +16002,25 @@
        9,
        13
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        2
+       ],
+       "v_total": [
+        18,
+        2
+       ],
+       "l_dif": [
+        18,
+        -6
+       ],
+       "v_forma": [
+        5,
+        3
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -15496,6 +16422,25 @@
        9,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        2
+       ],
+       "v_total": [
+        18,
+        4
+       ],
+       "l_dif": [
+        18,
+        -2
+       ],
+       "v_forma": [
+        5,
+        1
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -15911,6 +16856,25 @@
        9,
        15
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        1
+       ],
+       "v_total": [
+        18,
+        5
+       ],
+       "l_dif": [
+        18,
+        -2
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -16291,6 +17255,25 @@
        8,
        9
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        0
+       ],
+       "v_total": [
+        18,
+        3
+       ],
+       "l_dif": [
+        18,
+        -9
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -16706,6 +17689,25 @@
        7,
        5
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        3
+       ],
+       "v_total": [
+        16,
+        5
+       ],
+       "l_dif": [
+        16,
+        27
+       ],
+       "v_forma": [
+        5,
+        2
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -17065,6 +18067,25 @@
        7,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        3
+       ],
+       "v_total": [
+        16,
+        5
+       ],
+       "l_dif": [
+        16,
+        -1
+       ],
+       "v_forma": [
+        5,
+        6
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -17424,6 +18445,25 @@
        8,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        16,
+        4
+       ],
+       "l_dif": [
+        16,
+        -6
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -17797,6 +18837,25 @@
        9,
        14
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        4
+       ],
+       "v_total": [
+        18,
+        6
+       ],
+       "l_dif": [
+        18,
+        -14
+       ],
+       "v_forma": [
+        5,
+        5
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -18184,6 +19243,25 @@
        7,
        5
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        3
+       ],
+       "v_total": [
+        16,
+        6
+       ],
+       "l_dif": [
+        16,
+        0
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -18571,6 +19649,25 @@
        9,
        21
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        2
+       ],
+       "v_total": [
+        18,
+        5
+       ],
+       "l_dif": [
+        18,
+        -23
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -18993,6 +20090,25 @@
        9,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        1
+       ],
+       "v_total": [
+        18,
+        2
+       ],
+       "l_dif": [
+        18,
+        9
+       ],
+       "v_forma": [
+        5,
+        15
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -19203,6 +20319,25 @@
        9,
        12
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        2
+       ],
+       "v_total": [
+        17,
+        5
+       ],
+       "l_dif": [
+        17,
+        12
+       ],
+       "v_forma": [
+        5,
+        5
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -19473,6 +20608,25 @@
        8,
        3
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        3
+       ],
+       "v_total": [
+        16,
+        5
+       ],
+       "l_dif": [
+        17,
+        25
+       ],
+       "v_forma": [
+        5,
+        3
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -19851,6 +21005,25 @@
        8,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        5
+       ],
+       "v_total": [
+        17,
+        7
+       ],
+       "l_dif": [
+        16,
+        -4
+       ],
+       "v_forma": [
+        5,
+        2
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": [
@@ -20191,6 +21364,25 @@
        8,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        1
+       ],
+       "v_total": [
+        17,
+        7
+       ],
+       "l_dif": [
+        17,
+        -9
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -20650,6 +21842,25 @@
        9,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        3
+       ],
+       "v_total": [
+        17,
+        7
+       ],
+       "l_dif": [
+        17,
+        -1
+       ],
+       "v_forma": [
+        5,
+        13
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": [
@@ -20942,6 +22153,25 @@
        9,
        15
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        1
+       ],
+       "v_total": [
+        17,
+        4
+       ],
+       "l_dif": [
+        16,
+        1
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -21254,6 +22484,25 @@
        7,
        16
       ],
+      "datos_bl": {
+       "v_fuera": [
+        6,
+        1
+       ],
+       "v_total": [
+        14,
+        4
+       ],
+       "l_dif": [
+        14,
+        -7
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -21452,6 +22701,25 @@
        6,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        2
+       ],
+       "v_total": [
+        14,
+        4
+       ],
+       "l_dif": [
+        14,
+        2
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -21650,6 +22918,25 @@
        6,
        6
       ],
+      "datos_bl": {
+       "v_fuera": [
+        6,
+        0
+       ],
+       "v_total": [
+        14,
+        2
+       ],
+       "l_dif": [
+        14,
+        3
+       ],
+       "v_forma": [
+        5,
+        6
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -21848,6 +23135,25 @@
        6,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        14,
+        2
+       ],
+       "l_dif": [
+        14,
+        -7
+       ],
+       "v_forma": [
+        5,
+        6
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -22046,6 +23352,25 @@
        11,
        20
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        11
+       ],
+       "l_dif": [
+        22,
+        -6
+       ],
+       "v_forma": [
+        5,
+        6
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -22244,6 +23569,25 @@
        11,
        9
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        6
+       ],
+       "l_dif": [
+        22,
+        7
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -22440,6 +23784,25 @@
        9,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        4
+       ],
+       "v_total": [
+        19,
+        5
+       ],
+       "l_dif": [
+        18,
+        28
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -22638,6 +24001,25 @@
        11,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        4
+       ],
+       "l_dif": [
+        22,
+        5
+       ],
+       "v_forma": [
+        5,
+        0
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -22836,6 +24218,25 @@
        11,
        16
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        5
+       ],
+       "l_dif": [
+        22,
+        -1
+       ],
+       "v_forma": [
+        5,
+        5
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -23034,6 +24435,25 @@
        11,
        20
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        2
+       ],
+       "v_total": [
+        22,
+        6
+       ],
+       "l_dif": [
+        22,
+        -1
+       ],
+       "v_forma": [
+        5,
+        6
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -23232,6 +24652,25 @@
        11,
        19
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        2
+       ],
+       "v_total": [
+        22,
+        6
+       ],
+       "l_dif": [
+        22,
+        -15
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -23430,6 +24869,25 @@
        11,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        1
+       ],
+       "v_total": [
+        22,
+        5
+       ],
+       "l_dif": [
+        22,
+        14
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -23628,6 +25086,25 @@
        11,
        14
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        5
+       ],
+       "l_dif": [
+        22,
+        16
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -23826,6 +25303,25 @@
        11,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        5
+       ],
+       "v_total": [
+        22,
+        8
+       ],
+       "l_dif": [
+        22,
+        7
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -24024,6 +25520,25 @@
        11,
        18
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        3
+       ],
+       "v_total": [
+        22,
+        7
+       ],
+       "l_dif": [
+        22,
+        -16
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -24222,6 +25737,25 @@
        11,
        9
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        4
+       ],
+       "v_total": [
+        22,
+        6
+       ],
+       "l_dif": [
+        22,
+        -9
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -24420,6 +25954,25 @@
        11,
        13
       ],
+      "datos_bl": {
+       "v_fuera": [
+        11,
+        1
+       ],
+       "v_total": [
+        22,
+        6
+       ],
+       "l_dif": [
+        22,
+        -3
+       ],
+       "v_forma": [
+        5,
+        4
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -24618,6 +26171,25 @@
        9,
        22
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        3
+       ],
+       "v_total": [
+        18,
+        3
+       ],
+       "l_dif": [
+        19,
+        -14
+       ],
+       "v_forma": [
+        5,
+        15
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -24814,6 +26386,25 @@
        9,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        1
+       ],
+       "v_total": [
+        18,
+        3
+       ],
+       "l_dif": [
+        18,
+        22
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -25025,6 +26616,25 @@
        8,
        17
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        16,
+        2
+       ],
+       "l_dif": [
+        16,
+        -17
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -25406,6 +27016,25 @@
        7,
        16
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        4
+       ],
+       "v_total": [
+        16,
+        6
+       ],
+       "l_dif": [
+        16,
+        -14
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -25736,6 +27365,25 @@
        7,
        17
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        3
+       ],
+       "v_total": [
+        16,
+        4
+       ],
+       "l_dif": [
+        16,
+        -16
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -26271,6 +27919,25 @@
        7,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        6,
+        0
+       ],
+       "v_total": [
+        14,
+        2
+       ],
+       "l_dif": [
+        14,
+        10
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -26753,6 +28420,25 @@
        6,
        8
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        14,
+        4
+       ],
+       "l_dif": [
+        14,
+        -6
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -27235,6 +28921,25 @@
        7,
        13
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        14,
+        2
+       ],
+       "l_dif": [
+        14,
+        0
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": [
@@ -27692,6 +29397,25 @@
        7,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        14,
+        1
+       ],
+       "l_dif": [
+        14,
+        -5
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -28133,6 +29857,25 @@
        7,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        6,
+        1
+       ],
+       "v_total": [
+        14,
+        3
+       ],
+       "l_dif": [
+        14,
+        2
+       ],
+       "v_forma": [
+        5,
+        11
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -28667,6 +30410,25 @@
        6,
        8
       ],
+      "datos_bl": {
+       "v_fuera": [
+        6,
+        0
+       ],
+       "v_total": [
+        14,
+        3
+       ],
+       "l_dif": [
+        14,
+        -3
+       ],
+       "v_forma": [
+        5,
+        12
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -29121,6 +30883,25 @@
        6,
        13
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        3
+       ],
+       "v_total": [
+        14,
+        5
+       ],
+       "l_dif": [
+        14,
+        -17
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": [
@@ -29641,6 +31422,25 @@
        7,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        6,
+        1
+       ],
+       "v_total": [
+        14,
+        4
+       ],
+       "l_dif": [
+        14,
+        0
+       ],
+       "v_forma": [
+        5,
+        0
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -30193,6 +31993,25 @@
        6,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        14,
+        1
+       ],
+       "l_dif": [
+        14,
+        -15
+       ],
+       "v_forma": [
+        5,
+        15
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [
         {
@@ -30681,6 +32500,25 @@
        8,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        1
+       ],
+       "v_total": [
+        16,
+        4
+       ],
+       "l_dif": [
+        16,
+        1
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -31040,6 +32878,25 @@
        7,
        8
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        2
+       ],
+       "v_total": [
+        16,
+        3
+       ],
+       "l_dif": [
+        16,
+        -12
+       ],
+       "v_forma": [
+        5,
+        1
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -31427,6 +33284,25 @@
        9,
        13
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        0
+       ],
+       "v_total": [
+        18,
+        1
+       ],
+       "l_dif": [
+        18,
+        9
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -31847,6 +33723,25 @@
        8,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        1
+       ],
+       "v_total": [
+        16,
+        4
+       ],
+       "l_dif": [
+        16,
+        17
+       ],
+       "v_forma": [
+        5,
+        6
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -32255,6 +34150,25 @@
        8,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        6
+       ],
+       "v_total": [
+        16,
+        7
+       ],
+       "l_dif": [
+        16,
+        -1
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -32607,6 +34521,25 @@
        8,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        0
+       ],
+       "v_total": [
+        16,
+        2
+       ],
+       "l_dif": [
+        16,
+        1
+       ],
+       "v_forma": [
+        5,
+        9
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -32994,6 +34927,25 @@
        9,
        4
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        3
+       ],
+       "v_total": [
+        18,
+        4
+       ],
+       "l_dif": [
+        18,
+        14
+       ],
+       "v_forma": [
+        5,
+        4
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -33395,6 +35347,25 @@
        9,
        16
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        4
+       ],
+       "v_total": [
+        18,
+        5
+       ],
+       "l_dif": [
+        18,
+        8
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -33754,6 +35725,25 @@
        9,
        13
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        2
+       ],
+       "v_total": [
+        18,
+        2
+       ],
+       "l_dif": [
+        18,
+        -6
+       ],
+       "v_forma": [
+        5,
+        3
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -34155,6 +36145,25 @@
        9,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        2
+       ],
+       "v_total": [
+        18,
+        4
+       ],
+       "l_dif": [
+        18,
+        -2
+       ],
+       "v_forma": [
+        5,
+        1
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -34570,6 +36579,25 @@
        9,
        15
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        1
+       ],
+       "v_total": [
+        18,
+        5
+       ],
+       "l_dif": [
+        18,
+        -2
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -34950,6 +36978,25 @@
        8,
        9
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        0
+       ],
+       "v_total": [
+        18,
+        3
+       ],
+       "l_dif": [
+        18,
+        -9
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -35365,6 +37412,25 @@
        7,
        5
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        3
+       ],
+       "v_total": [
+        16,
+        5
+       ],
+       "l_dif": [
+        16,
+        27
+       ],
+       "v_forma": [
+        5,
+        2
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -35724,6 +37790,25 @@
        7,
        7
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        3
+       ],
+       "v_total": [
+        16,
+        5
+       ],
+       "l_dif": [
+        16,
+        -1
+       ],
+       "v_forma": [
+        5,
+        6
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -36083,6 +38168,25 @@
        8,
        10
       ],
+      "datos_bl": {
+       "v_fuera": [
+        7,
+        1
+       ],
+       "v_total": [
+        16,
+        4
+       ],
+       "l_dif": [
+        16,
+        -6
+       ],
+       "v_forma": [
+        5,
+        10
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -36456,6 +38560,25 @@
        9,
        14
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        4
+       ],
+       "v_total": [
+        18,
+        6
+       ],
+       "l_dif": [
+        18,
+        -14
+       ],
+       "v_forma": [
+        5,
+        5
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -36843,6 +38966,25 @@
        7,
        5
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        3
+       ],
+       "v_total": [
+        16,
+        6
+       ],
+       "l_dif": [
+        16,
+        0
+       ],
+       "v_forma": [
+        5,
+        8
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -37230,6 +39372,25 @@
        9,
        21
       ],
+      "datos_bl": {
+       "v_fuera": [
+        9,
+        2
+       ],
+       "v_total": [
+        18,
+        5
+       ],
+       "l_dif": [
+        18,
+        -23
+       ],
+       "v_forma": [
+        5,
+        7
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -37652,6 +39813,25 @@
        9,
        11
       ],
+      "datos_bl": {
+       "v_fuera": [
+        8,
+        1
+       ],
+       "v_total": [
+        18,
+        2
+       ],
+       "l_dif": [
+        18,
+        9
+       ],
+       "v_forma": [
+        5,
+        15
+       ]
+      },
+      "cuotas": null,
       "bajas": {
        "local": [],
        "visitante": []
@@ -37741,7 +39921,17 @@
    "regla_local_encaja_ligas": [
     "bl1",
     "bl2"
-   ]
+   ],
+   "regla_visitante_x_fuera_activa": false,
+   "umbral_visitante_x_fuera": 0.25,
+   "regla_visitante_x_total_activa": false,
+   "umbral_visitante_x_total": 0.16666666666666666,
+   "regla_local_dif_activa": false,
+   "umbral_local_dif": 0.5555555555555556,
+   "regla_visitante_forma_activa": false,
+   "umbral_visitante_forma": 1.6,
+   "filtro_mercado_activo": false,
+   "umbral_filtro_mercado": 3.0
   },
   "empates": {
    "sugerencias": true,
@@ -38768,6 +40958,29 @@
      8,
      11
     ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      3
+     ],
+     "v_total": [
+      16,
+      6
+     ],
+     "l_dif": [
+      16,
+      6
+     ],
+     "v_forma": [
+      5,
+      10
+     ]
+    },
+    "cuotas": [
+     45.34,
+     27.32,
+     27.34
+    ],
     "bajas": {
      "local": [
       {
@@ -39152,6 +41365,29 @@
      7,
      8
     ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      2
+     ],
+     "v_total": [
+      16,
+      5
+     ],
+     "l_dif": [
+      16,
+      -5
+     ],
+     "v_forma": [
+      5,
+      5
+     ]
+    },
+    "cuotas": [
+     50.23,
+     27.91,
+     21.86
+    ],
     "bajas": {
      "local": [],
      "visitante": [
@@ -39521,6 +41757,29 @@
     "casa_local": [
      7,
      12
+    ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      2
+     ],
+     "v_total": [
+      16,
+      3
+     ],
+     "l_dif": [
+      16,
+      -8
+     ],
+     "v_forma": [
+      5,
+      8
+     ]
+    },
+    "cuotas": [
+     21.18,
+     25.55,
+     53.27
     ],
     "bajas": {
      "local": [
@@ -39912,6 +42171,29 @@
      7,
      12
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      4
+     ],
+     "v_total": [
+      16,
+      7
+     ],
+     "l_dif": [
+      16,
+      -17
+     ],
+     "v_forma": [
+      5,
+      8
+     ]
+    },
+    "cuotas": [
+     19.82,
+     22.82,
+     57.36
+    ],
     "bajas": {
      "local": [
       {
@@ -40236,6 +42518,29 @@
      8,
      8
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      1
+     ],
+     "v_total": [
+      16,
+      5
+     ],
+     "l_dif": [
+      16,
+      0
+     ],
+     "v_forma": [
+      5,
+      5
+     ]
+    },
+    "cuotas": [
+     42.78,
+     27.23,
+     29.98
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -40532,6 +42837,29 @@
     "casa_local": [
      8,
      6
+    ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      2
+     ],
+     "v_total": [
+      16,
+      5
+     ],
+     "l_dif": [
+      16,
+      6
+     ],
+     "v_forma": [
+      5,
+      8
+     ]
+    },
+    "cuotas": [
+     15.35,
+     18.99,
+     65.66
     ],
     "bajas": {
      "local": [
@@ -41050,6 +43378,29 @@
      8,
      11
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      2
+     ],
+     "v_total": [
+      16,
+      4
+     ],
+     "l_dif": [
+      16,
+      4
+     ],
+     "v_forma": [
+      5,
+      9
+     ]
+    },
+    "cuotas": [
+     26.79,
+     24.71,
+     48.49
+    ],
     "bajas": {
      "local": [
       {
@@ -41324,6 +43675,29 @@
     "casa_local": [
      8,
      17
+    ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      1
+     ],
+     "v_total": [
+      16,
+      2
+     ],
+     "l_dif": [
+      16,
+      -17
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": [
+     19.41,
+     22.18,
+     58.41
     ],
     "bajas": {
      "local": [
@@ -41712,6 +44086,29 @@
      7,
      16
     ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      4
+     ],
+     "v_total": [
+      16,
+      6
+     ],
+     "l_dif": [
+      16,
+      -14
+     ],
+     "v_forma": [
+      5,
+      9
+     ]
+    },
+    "cuotas": [
+     46.66,
+     25.41,
+     27.93
+    ],
     "bajas": {
      "local": [
       {
@@ -42047,6 +44444,29 @@
     "casa_local": [
      7,
      17
+    ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      3
+     ],
+     "v_total": [
+      16,
+      4
+     ],
+     "l_dif": [
+      16,
+      -16
+     ],
+     "v_forma": [
+      5,
+      9
+     ]
+    },
+    "cuotas": [
+     11.32,
+     18.77,
+     69.91
     ],
     "bajas": {
      "local": [
@@ -42431,6 +44851,29 @@
      9,
      18
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      0
+     ],
+     "v_total": [
+      19,
+      3
+     ],
+     "l_dif": [
+      19,
+      -13
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": [
+     37.38,
+     28.0,
+     34.63
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -42637,6 +45080,29 @@
      9,
      9
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      2
+     ],
+     "v_total": [
+      18,
+      5
+     ],
+     "l_dif": [
+      19,
+      5
+     ],
+     "v_forma": [
+      5,
+      6
+     ]
+    },
+    "cuotas": [
+     36.57,
+     26.11,
+     37.32
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -42840,6 +45306,29 @@
     "casa_local": [
      8,
      14
+    ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      2
+     ],
+     "v_total": [
+      19,
+      3
+     ],
+     "l_dif": [
+      18,
+      -6
+     ],
+     "v_forma": [
+      5,
+      4
+     ]
+    },
+    "cuotas": [
+     40.86,
+     27.09,
+     32.04
     ],
     "bajas": {
      "local": [],
@@ -43045,6 +45534,25 @@
      11,
      20
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      3
+     ],
+     "v_total": [
+      22,
+      11
+     ],
+     "l_dif": [
+      22,
+      -6
+     ],
+     "v_forma": [
+      5,
+      6
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -43243,6 +45751,25 @@
      11,
      9
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      3
+     ],
+     "v_total": [
+      22,
+      6
+     ],
+     "l_dif": [
+      22,
+      7
+     ],
+     "v_forma": [
+      5,
+      10
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -43439,6 +45966,25 @@
      9,
      7
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      4
+     ],
+     "v_total": [
+      19,
+      5
+     ],
+     "l_dif": [
+      18,
+      28
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -43637,6 +46183,25 @@
      11,
      11
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      3
+     ],
+     "v_total": [
+      22,
+      4
+     ],
+     "l_dif": [
+      22,
+      5
+     ],
+     "v_forma": [
+      5,
+      0
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -43835,6 +46400,25 @@
      11,
      16
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      3
+     ],
+     "v_total": [
+      22,
+      5
+     ],
+     "l_dif": [
+      22,
+      -1
+     ],
+     "v_forma": [
+      5,
+      5
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -44033,6 +46617,25 @@
      11,
      20
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      2
+     ],
+     "v_total": [
+      22,
+      6
+     ],
+     "l_dif": [
+      22,
+      -1
+     ],
+     "v_forma": [
+      5,
+      6
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -44231,6 +46834,25 @@
      11,
      19
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      2
+     ],
+     "v_total": [
+      22,
+      6
+     ],
+     "l_dif": [
+      22,
+      -15
+     ],
+     "v_forma": [
+      5,
+      10
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -44429,6 +47051,25 @@
      11,
      10
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      1
+     ],
+     "v_total": [
+      22,
+      5
+     ],
+     "l_dif": [
+      22,
+      14
+     ],
+     "v_forma": [
+      5,
+      8
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -44627,6 +47268,25 @@
      11,
      14
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      3
+     ],
+     "v_total": [
+      22,
+      5
+     ],
+     "l_dif": [
+      22,
+      16
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -44825,6 +47485,25 @@
      11,
      7
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      5
+     ],
+     "v_total": [
+      22,
+      8
+     ],
+     "l_dif": [
+      22,
+      7
+     ],
+     "v_forma": [
+      5,
+      10
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -45023,6 +47702,25 @@
      11,
      18
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      3
+     ],
+     "v_total": [
+      22,
+      7
+     ],
+     "l_dif": [
+      22,
+      -16
+     ],
+     "v_forma": [
+      5,
+      9
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -45221,6 +47919,25 @@
      11,
      9
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      4
+     ],
+     "v_total": [
+      22,
+      6
+     ],
+     "l_dif": [
+      22,
+      -9
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -45419,6 +48136,25 @@
      11,
      13
     ],
+    "datos_bl": {
+     "v_fuera": [
+      11,
+      1
+     ],
+     "v_total": [
+      22,
+      6
+     ],
+     "l_dif": [
+      22,
+      -3
+     ],
+     "v_forma": [
+      5,
+      4
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -45617,6 +48353,25 @@
      9,
      22
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      3
+     ],
+     "v_total": [
+      18,
+      3
+     ],
+     "l_dif": [
+      19,
+      -14
+     ],
+     "v_forma": [
+      5,
+      15
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -45813,6 +48568,25 @@
      9,
      11
     ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      1
+     ],
+     "v_total": [
+      18,
+      3
+     ],
+     "l_dif": [
+      18,
+      22
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -46169,6 +48943,25 @@
      7,
      7
     ],
+    "datos_bl": {
+     "v_fuera": [
+      6,
+      0
+     ],
+     "v_total": [
+      14,
+      2
+     ],
+     "l_dif": [
+      14,
+      10
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [
       {
@@ -46651,6 +49444,25 @@
      6,
      8
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      1
+     ],
+     "v_total": [
+      14,
+      4
+     ],
+     "l_dif": [
+      14,
+      -6
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -47133,6 +49945,25 @@
      7,
      13
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      1
+     ],
+     "v_total": [
+      14,
+      2
+     ],
+     "l_dif": [
+      14,
+      0
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": [
@@ -47590,6 +50421,25 @@
      7,
      11
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      1
+     ],
+     "v_total": [
+      14,
+      1
+     ],
+     "l_dif": [
+      14,
+      -5
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [
       {
@@ -48031,6 +50881,25 @@
      7,
      7
     ],
+    "datos_bl": {
+     "v_fuera": [
+      6,
+      1
+     ],
+     "v_total": [
+      14,
+      3
+     ],
+     "l_dif": [
+      14,
+      2
+     ],
+     "v_forma": [
+      5,
+      11
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [
       {
@@ -48565,6 +51434,25 @@
      6,
      8
     ],
+    "datos_bl": {
+     "v_fuera": [
+      6,
+      0
+     ],
+     "v_total": [
+      14,
+      3
+     ],
+     "l_dif": [
+      14,
+      -3
+     ],
+     "v_forma": [
+      5,
+      12
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [
       {
@@ -49019,6 +51907,25 @@
      6,
      13
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      3
+     ],
+     "v_total": [
+      14,
+      5
+     ],
+     "l_dif": [
+      14,
+      -17
+     ],
+     "v_forma": [
+      5,
+      8
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": [
@@ -49539,6 +52446,25 @@
      7,
      11
     ],
+    "datos_bl": {
+     "v_fuera": [
+      6,
+      1
+     ],
+     "v_total": [
+      14,
+      4
+     ],
+     "l_dif": [
+      14,
+      0
+     ],
+     "v_forma": [
+      5,
+      0
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [
       {
@@ -50091,6 +53017,25 @@
      6,
      10
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      1
+     ],
+     "v_total": [
+      14,
+      1
+     ],
+     "l_dif": [
+      14,
+      -15
+     ],
+     "v_forma": [
+      5,
+      15
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [
       {
@@ -50579,6 +53524,25 @@
      8,
      10
     ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      1
+     ],
+     "v_total": [
+      16,
+      4
+     ],
+     "l_dif": [
+      16,
+      1
+     ],
+     "v_forma": [
+      5,
+      10
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -50938,6 +53902,25 @@
      7,
      8
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      2
+     ],
+     "v_total": [
+      16,
+      3
+     ],
+     "l_dif": [
+      16,
+      -12
+     ],
+     "v_forma": [
+      5,
+      1
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -51325,6 +54308,25 @@
      9,
      13
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      0
+     ],
+     "v_total": [
+      18,
+      1
+     ],
+     "l_dif": [
+      18,
+      9
+     ],
+     "v_forma": [
+      5,
+      9
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -51745,6 +54747,25 @@
      8,
      10
     ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      1
+     ],
+     "v_total": [
+      16,
+      4
+     ],
+     "l_dif": [
+      16,
+      17
+     ],
+     "v_forma": [
+      5,
+      6
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -52153,6 +55174,25 @@
      8,
      11
     ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      6
+     ],
+     "v_total": [
+      16,
+      7
+     ],
+     "l_dif": [
+      16,
+      -1
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -52505,6 +55545,25 @@
      8,
      7
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      0
+     ],
+     "v_total": [
+      16,
+      2
+     ],
+     "l_dif": [
+      16,
+      1
+     ],
+     "v_forma": [
+      5,
+      9
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -52892,6 +55951,25 @@
      9,
      4
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      3
+     ],
+     "v_total": [
+      18,
+      4
+     ],
+     "l_dif": [
+      18,
+      14
+     ],
+     "v_forma": [
+      5,
+      4
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -53293,6 +56371,25 @@
      9,
      16
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      4
+     ],
+     "v_total": [
+      18,
+      5
+     ],
+     "l_dif": [
+      18,
+      8
+     ],
+     "v_forma": [
+      5,
+      8
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -53652,6 +56749,25 @@
      9,
      13
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      2
+     ],
+     "v_total": [
+      18,
+      2
+     ],
+     "l_dif": [
+      18,
+      -6
+     ],
+     "v_forma": [
+      5,
+      3
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -54053,6 +57169,25 @@
      9,
      10
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      2
+     ],
+     "v_total": [
+      18,
+      4
+     ],
+     "l_dif": [
+      18,
+      -2
+     ],
+     "v_forma": [
+      5,
+      1
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -54468,6 +57603,25 @@
      9,
      15
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      1
+     ],
+     "v_total": [
+      18,
+      5
+     ],
+     "l_dif": [
+      18,
+      -2
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -54848,6 +58002,25 @@
      8,
      9
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      0
+     ],
+     "v_total": [
+      18,
+      3
+     ],
+     "l_dif": [
+      18,
+      -9
+     ],
+     "v_forma": [
+      5,
+      10
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -55263,6 +58436,25 @@
      7,
      5
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      3
+     ],
+     "v_total": [
+      16,
+      5
+     ],
+     "l_dif": [
+      16,
+      27
+     ],
+     "v_forma": [
+      5,
+      2
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -55622,6 +58814,25 @@
      7,
      7
     ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      3
+     ],
+     "v_total": [
+      16,
+      5
+     ],
+     "l_dif": [
+      16,
+      -1
+     ],
+     "v_forma": [
+      5,
+      6
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -55981,6 +59192,25 @@
      8,
      10
     ],
+    "datos_bl": {
+     "v_fuera": [
+      7,
+      1
+     ],
+     "v_total": [
+      16,
+      4
+     ],
+     "l_dif": [
+      16,
+      -6
+     ],
+     "v_forma": [
+      5,
+      10
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -56354,6 +59584,25 @@
      9,
      14
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      4
+     ],
+     "v_total": [
+      18,
+      6
+     ],
+     "l_dif": [
+      18,
+      -14
+     ],
+     "v_forma": [
+      5,
+      5
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -56741,6 +59990,25 @@
      7,
      5
     ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      3
+     ],
+     "v_total": [
+      16,
+      6
+     ],
+     "l_dif": [
+      16,
+      0
+     ],
+     "v_forma": [
+      5,
+      8
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -57128,6 +60396,25 @@
      9,
      21
     ],
+    "datos_bl": {
+     "v_fuera": [
+      9,
+      2
+     ],
+     "v_total": [
+      18,
+      5
+     ],
+     "l_dif": [
+      18,
+      -23
+     ],
+     "v_forma": [
+      5,
+      7
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []
@@ -57550,6 +60837,25 @@
      9,
      11
     ],
+    "datos_bl": {
+     "v_fuera": [
+      8,
+      1
+     ],
+     "v_total": [
+      18,
+      2
+     ],
+     "l_dif": [
+      18,
+      9
+     ],
+     "v_forma": [
+      5,
+      15
+     ]
+    },
+    "cuotas": null,
     "bajas": {
      "local": [],
      "visitante": []

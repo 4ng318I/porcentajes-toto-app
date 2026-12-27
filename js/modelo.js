@@ -277,26 +277,59 @@ function reglaMercado(tipo, signos, t, umbrales, jornada, igualdad, mercado) {
     motivo: `⚠ mercado: sustituido ${debil} por ${fav} ${dif}` };
 }
 
-// La regla del «local que encaja poco» (modelo._regla_local_encaja del PC, 27-12-2026), la última
-// de todas, sobre la propuesta final: si es exactamente el doble 1X, la liga está en
-// umbrales.regla_local_encaja_ligas (BL1 y BL2), la jornada llega a regla_x_dobles_desde_jornada
-// y el local ha encajado MENOS de umbral_local_encaja goles por partido jugando en casa
-// (`casaLocal` = recalculo.casa_local = [partidos en casa, goles encajados en casa], solo
-// de esta temporada y anteriores a este partido), el 1X pasa a 12. Estricto: justo el umbral no
-// entra. Sin liga o sin casaLocal no hace nada. Interruptor: umbrales.regla_local_encaja_activa.
-function reglaLocalEncaja(tipo, signos, t, umbrales, jornada, liga, casaLocal) {
-  if (!umbrales || !umbrales.regla_local_encaja_activa || tipo !== 'doble') return signos;
-  if (signos.length !== 2 || signos.indexOf('1') === -1 || signos.indexOf('X') === -1) return signos;
+// Las reglas de BL1 y BL2 (modelo._reglas_bl del PC, 27-12-2026), las últimas de todas, sobre la
+// propuesta final: si es exactamente el doble 1X, la liga está en umbrales.regla_local_encaja_ligas
+// (BL1 y BL2), la jornada llega a regla_x_dobles_desde_jornada, salta alguna de las encendidas y
+// pasa el filtro de mercado, el 1X pasa a 12. Datos (de esta temporada y anteriores al partido):
+// `casaLocal` = recalculo.casa_local = [partidos en casa, goles encajados en casa]; `datosBl` =
+// recalculo.datos_bl = { v_fuera: [pj, X], v_total: [pj, X], l_dif: [pj, diferencia de goles],
+// v_forma: [pj, puntos] }; `cuotas` = recalculo.cuotas = [1, X, 2] en % (solo el filtro).
+// Devuelve { signos, salen }. Sin liga o sin datos no hace nada.
+function reglasBlQueSaltan(umbrales, casaLocal, datosBl) {
+  const salen = [];
+  const u = umbrales || {};
+  if (u.regla_local_encaja_activa && casaLocal) {
+    if (casaLocal[0] >= 1 && casaLocal[1] / casaLocal[0] < u.umbral_local_encaja) salen.push('local_encaja');
+  }
+  const d = datosBl || {};
+  if (u.regla_visitante_x_fuera_activa && d.v_fuera) {
+    if (d.v_fuera[0] >= 1 && d.v_fuera[1] / d.v_fuera[0] < u.umbral_visitante_x_fuera) salen.push('visitante_x_fuera');
+  }
+  if (u.regla_visitante_x_total_activa && d.v_total) {
+    if (d.v_total[0] >= 1 && d.v_total[1] / d.v_total[0] < u.umbral_visitante_x_total) salen.push('visitante_x_total');
+  }
+  if (u.regla_local_dif_activa && d.l_dif) {
+    if (d.l_dif[0] >= 1 && d.l_dif[1] / d.l_dif[0] >= u.umbral_local_dif) salen.push('local_dif');
+  }
+  if (u.regla_visitante_forma_activa && d.v_forma) {
+    if (d.v_forma[0] >= 1 && d.v_forma[1] / d.v_forma[0] >= u.umbral_visitante_forma) salen.push('visitante_forma');
+  }
+  return salen;
+}
+
+// El filtro de mercado (apagado: siempre pasa). Encendido: hay probabilidades de mercado del
+// partido y (2 - X) >= umbral_filtro_mercado puntos, comparado en centésimas enteras.
+function pasaFiltroMercado(umbrales, cuotas) {
+  if (!umbrales || !umbrales.filtro_mercado_activo) return true;
+  if (!cuotas || cuotas.length !== 3) return false;
+  return Math.floor((cuotas[2] - cuotas[1]) * 100 + 0.5)
+    >= Math.floor(umbrales.umbral_filtro_mercado * 100 + 0.5);
+}
+
+function reglasBl(tipo, signos, t, umbrales, jornada, liga, casaLocal, datosBl, cuotas) {
+  const sin = { signos, salen: [] };
+  if (!umbrales || tipo !== 'doble') return sin;
+  if (signos.length !== 2 || signos.indexOf('1') === -1 || signos.indexOf('X') === -1) return sin;
   const ligas = (umbrales.regla_local_encaja_ligas || []).map(x => String(x).toLowerCase());
-  if (!liga || !casaLocal || ligas.indexOf(String(liga).toLowerCase()) === -1) return signos;
+  if (!liga || ligas.indexOf(String(liga).toLowerCase()) === -1) return sin;
   const desde = umbrales.regla_x_dobles_desde_jornada;
   if (jornada !== undefined && jornada !== null && desde !== undefined && desde !== null
       && jornada < desde) {
-    return signos;
+    return sin;
   }
-  const pj = casaLocal[0], gc = casaLocal[1];
-  if (!(pj >= 1) || !(gc / pj < umbrales.umbral_local_encaja)) return signos;
-  return orden(t).filter(s => s === '1' || s === '2');
+  const salen = reglasBlQueSaltan(umbrales, casaLocal, datosBl);
+  if (!salen.length || !pasaFiltroMercado(umbrales, cuotas)) return sin;
+  return { signos: orden(t).filter(s => s === '1' || s === '2'), salen };
 }
 
 // El «🔍 ¿Por qué?» de la propuesta: el mismo texto que vista.texto_regla del PC.
@@ -342,6 +375,34 @@ function porQue(t, propuesta, umbrales, igualdad, mercado, forzada, info) {
       + `ha encajado ${casa[1]} goles en ${casa[0]} partidos jugando en casa `
       + `(${fijo(casa[1] / casa[0], 2)} por partido), menos de ${u.umbral_local_encaja}: `
       + 'se cambia la X por el 2 (12).');
+  }
+  const inf = info || {};
+  const bl = inf.datosBl || {};
+  const nombreCon = (nombre) => reglas.indexOf(nombre) !== -1;
+  if (nombreCon('visitante_x_fuera') && bl.v_fuera) {
+    textos.push(`<b>Regla del visitante que empata poco fuera (27-12-2026)</b>: era 1X, y `
+      + `${inf.visitante} ha empatado ${bl.v_fuera[1]} de sus ${bl.v_fuera[0]} partidos fuera `
+      + `(${fijo(bl.v_fuera[1] / bl.v_fuera[0], 2)}), menos de ${u.umbral_visitante_x_fuera}: `
+      + 'se cambia la X por el 2 (12).');
+  }
+  if (nombreCon('visitante_x_total') && bl.v_total) {
+    textos.push(`<b>Regla del visitante que empata poco (27-12-2026)</b>: era 1X, y `
+      + `${inf.visitante} ha empatado ${bl.v_total[1]} de sus ${bl.v_total[0]} partidos `
+      + `(${fijo(bl.v_total[1] / bl.v_total[0], 2)}), menos de ${fijo(u.umbral_visitante_x_total, 3)}: `
+      + 'se cambia la X por el 2 (12).');
+  }
+  if (nombreCon('local_dif') && bl.l_dif) {
+    const dg = bl.l_dif[1];
+    textos.push(`<b>Regla del local con buena diferencia de goles (27-12-2026)</b>: era 1X, y `
+      + `${inf.local} lleva ${dg >= 0 ? '+' : '-'}${Math.abs(dg)} goles de diferencia en ${bl.l_dif[0]} `
+      + `partidos (${fijo(dg / bl.l_dif[0], 2)} por partido), al menos ${fijo(u.umbral_local_dif, 3)}: `
+      + 'se cambia la X por el 2 (12).');
+  }
+  if (nombreCon('visitante_forma') && bl.v_forma) {
+    textos.push(`<b>Regla del visitante en forma (27-12-2026)</b>: era 1X, y ${inf.visitante} ha sacado `
+      + `${bl.v_forma[1]} puntos en sus últimos ${bl.v_forma[0]} partidos `
+      + `(${fijo(bl.v_forma[1] / bl.v_forma[0], 2)} por partido), al menos `
+      + `${u.umbral_visitante_forma}: se cambia la X por el 2 (12).`);
   }
   return textos.length ? textos.join('<br>') : 'Ninguna regla ha cambiado la propuesta del modelo.';
 }
@@ -390,10 +451,11 @@ function proponer(t, umbrales, signosForzados, opciones) {
         motivo = m.motivo;
       }
       // la última de todas, sobre la propuesta final: el local que encaja poco (1X -> 12)
-      const conLocal = reglaLocalEncaja(tipo, signos, t, umbrales, op.jornada, op.liga, op.casaLocal);
-      if (conLocal.join('') !== signos.join('')) {
-        signos = conLocal;
-        regla = regla ? `${regla}+local_encaja` : 'local_encaja';
+      const conBl = reglasBl(tipo, signos, t, umbrales, op.jornada, op.liga, op.casaLocal,
+        op.datosBl, op.cuotas);
+      if (conBl.signos.join('') !== signos.join('')) {
+        signos = conBl.signos;
+        conBl.salen.forEach(n => { regla = regla ? `${regla}+${n}` : n; });
       }
     }
     // al final, en cualquier triple sin signos a mano: la X antes del segundo si está cerca
@@ -602,9 +664,11 @@ function conBajas(recalculo, modelo, bajas, signosForzados, info) {
   const igualdad = recalculo.igualdad;
   const mercado = recalculo.mercado || null;
   const casaLocal = recalculo.casa_local || null;
+  const datosBl = recalculo.datos_bl || null;
+  const cuotas = recalculo.cuotas || null;
   // las 💡X miran la propuesta sin el ⚠ mercado ni el local que encaja poco, como en el PC
   const sinMercado = proponer(t, modelo.umbrales, null, { jornada: datos.jornada, igualdad });
-  const conLocal = { jornada: datos.jornada, igualdad, liga: datos.liga, casaLocal };
+  const conLocal = { jornada: datos.jornada, igualdad, liga: datos.liga, casaLocal, datosBl, cuotas };
   const delModelo = mercado
     ? proponer(t, modelo.umbrales, null, Object.assign({ mercado }, conLocal))
     : proponer(t, modelo.umbrales, null, conLocal);
@@ -619,7 +683,7 @@ function conBajas(recalculo, modelo, bajas, signosForzados, info) {
     factores: [marcaL, marcaV],
     propuesta,
     porQue: porQue(t, propuesta, modelo.umbrales, igualdad, mercado, forzada,
-      { local: datos.local, casaLocal }),
+      { local: datos.local, visitante: datos.visitante, casaLocal, datosBl }),
     dudoso: dudoso(t, propuesta, modelo.aviso_dudoso_puntos),
     sugerencias: sugerenciasX(t, sinMercado.signos, datos.jornada, modelo.empates, datos.sugerencias)
   };
