@@ -571,8 +571,10 @@ function factorDuracion(baja, modelo) {
   if (!modelo.duracion_activa) return 1;
   // fecha de vuelta (datos.json v15, Baja._duracion del PC): con vuelta posterior al partido
   // o sanción, entera; sin fecha de vuelta, peso_sin_fecha. Ya no hay 1 − m/n.
+  // Desde datos.json v21 (27-12-2026) también una baja nueva (el equipo aún no ha jugado sin
+  // él; la marca el PC o la casilla 🆕): entera, como Baja._duracion del PC.
   if (modelo.fecha_vuelta_activa) {
-    if (baja.vuelta || esSancion(baja)) return 1;
+    if (baja.vuelta || esSancion(baja) || baja.nueva) return 1;
     const peso = modelo.peso_sin_fecha === undefined ? 1 : modelo.peso_sin_fecha;
     return Math.min(Math.max(peso, 0), 1);
   }
@@ -586,8 +588,11 @@ function factorDuracion(baja, modelo) {
   return Math.max(0, 1 - m / n);
 }
 
+// Peso de una duda: con el % de jugar de la noticia, 1 − pct/100 (datos.json v21, peso_duda:
+// 75 % de jugar → 0,25); sin él, factor_duda. Igual que Config.efecto_de_baja del PC.
 function pesoDuda(baja, modelo) {
   if (!baja.duda) return 1;
+  if (typeof baja.peso_duda === 'number') return Math.min(Math.max(baja.peso_duda, 0), 1);
   return modelo.factor_duda === undefined ? 0.5 : modelo.factor_duda;
 }
 
@@ -622,9 +627,21 @@ function sinSuplente(bajas, modelo, tercero) {
   return clave.length >= Math.max(modelo.sin_suplente_minimo || 2, 1) ? clave : [];
 }
 
+// bajas.solo_goleadores (datos.json v21, bajas.cuenta_como_goleador del PC): una baja de la
+// web solo cuenta si el jugador lleva >= goleador_minimo_parte de los goles y >=
+// goleador_minimo_goles goles (y no es de la parte por defecto). Las puestas a mano, siempre.
+// El PC ya las manda filtradas; esto deja la cuenta igual aunque llegue alguna.
+function cuentaComoGoleador(baja, modelo) {
+  if (!modelo.solo_goleadores || baja.fuente !== 'web' || baja.a_mano) return true;
+  const parte = modelo.goleador_minimo_parte === undefined ? 0.10 : modelo.goleador_minimo_parte;
+  const goles = modelo.goleador_minimo_goles === undefined ? 3 : modelo.goleador_minimo_goles;
+  return !baja.por_defecto && (baja.goles || 0) >= goles && (baja.parte || 0) >= parte - 1e-4;
+}
+
 // Por cuánto se multiplican los goles de un equipo con esas bajas.
 function factorDeBajas(bajas, modelo, tercero) {
   if (!modelo.bajas_activas) return 1;
+  bajas = (bajas || []).filter(b => cuentaComoGoleador(b, modelo));
   const sin = sinSuplente(bajas, modelo, tercero);
   const modeloSin = Object.assign({}, modelo, { factor_sustitucion: modelo.factor_sin_suplente });
   let marca = 1;
@@ -1024,6 +1041,6 @@ window.Modelo = {
   detallePrevio, jugadoAntes, clasificacion,
   aplicarEstadoReglas, pctBajas, lineaBajas, lineaJugadorBaja, filasReglas, filasUmbralMercado, numeroTexto, netoTexto, ppTexto,
   conBajas, fuenteC, combinar, conFactores, xPorIgualdad, proponer, repartoEnteros, porQue, fijo,
-  factorDeBajas, factorDuracion, sinSuplente, terceroGoleador, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX
+  factorDeBajas, factorDuracion, pesoDuda, cuentaComoGoleador, sinSuplente, terceroGoleador, efectoDeBaja, sabeCuanto, esSancion, sugerenciasX
 };
 })();
