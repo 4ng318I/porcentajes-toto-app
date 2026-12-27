@@ -1,7 +1,7 @@
 {
  "version": 20,
- "generado": "2026-12-27T16:03:46+00:00",
- "actualizado": "2026-12-27T15:16:43+00:00",
+ "generado": "2026-12-27T16:05:08+00:00",
+ "actualizado": "2026-12-27T16:04:11+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Scottish Premiership · jornada 22",
@@ -2888,7 +2888,7 @@
      "del_boleto": false,
      "toto": true,
      "pct": [
-      33.3,
+      33.2,
       21.0,
       45.7
      ],
@@ -2953,8 +2953,8 @@
        "forma": "7 pts, 10:9 · 1.40 por partido",
        "goleadores": [],
        "bajas": [
-        "Levi Samuels Colwill (2 goles, 6 % de los goles; Sancionado)",
-        "Emmanuel Emegha (4 goles, 13 % de los goles; Lesión en los isquiotibiales)"
+        "João Pedro Junqueira de Jesus (8 goles, 24 % de los goles; Lesión sin especificar, en duda)",
+        "Emmanuel Emegha (4 goles, 12 % de los goles; Lesión en los isquiotibiales)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -2976,7 +2976,7 @@
         "pct": [
          27.1,
          20.6,
-         52.3
+         52.4
         ]
        },
        {
@@ -3000,7 +3000,7 @@
       ],
       "goles_esperados": {
        "local": 1.53,
-       "visitante": 2.17,
+       "visitante": 2.18,
        "media": 1.41,
        "sin_bajas": [
         1.54,
@@ -3115,7 +3115,7 @@
        "local": [
         {
          "nombre": "Taiwo Awoniyi",
-         "parte": 0.125,
+         "parte": 0.1176,
          "goles": 2,
          "duda": false,
          "motivo": "Lesión de tobillo",
@@ -3131,11 +3131,11 @@
        ],
        "visitante": [
         {
-         "nombre": "Levi Samuels Colwill",
-         "parte": 0.0645,
-         "goles": 2,
-         "duda": false,
-         "motivo": "Sancionado",
+         "nombre": "João Pedro Junqueira de Jesus",
+         "parte": 0.2424,
+         "goles": 8,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -3143,11 +3143,11 @@
          "desde_fecha": "",
          "partidos_sin": 0,
          "partidos_equipo": 16,
-         "vuelta": "2026-12-30"
+         "vuelta": ""
         },
         {
          "nombre": "Emmanuel Emegha",
-         "parte": 0.129,
+         "parte": 0.1212,
          "goles": 4,
          "duda": false,
          "motivo": "Lesión en los isquiotibiales",
@@ -3208,8 +3208,18 @@
         "motivo": "Lesión de tobillo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003125,
+        "efecto": -0.002941,
         "cuenta": true
+       },
+       {
+        "nombre": "Caleb Yirenkyi",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": 0.0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -3234,13 +3244,13 @@
         "cuenta": false
        },
        {
-        "nombre": "Levi Samuels Colwill",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": -0.003225,
+        "nombre": "João Pedro Junqueira de Jesus",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.002121,
         "cuenta": true
        },
        {
@@ -3250,7 +3260,7 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003225,
+        "efecto": -0.00303,
         "cuenta": true
        },
        {
@@ -3266,8 +3276,8 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.003125,
-       "visitante": -0.00644
+       "local": -0.002941,
+       "visitante": -0.005145
       }
      },
      "avisos_mercado": [
@@ -3603,16 +3613,6 @@
         "icono": "🚑",
         "motivo": "Lesión de rodilla",
         "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "James McAtee",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -19266,16 +19266,6 @@
         "cuenta": false
        },
        {
-        "nombre": "James McAtee",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "Nicolás Domínguez",
         "tipo": "duda",
         "icono": "❓",
@@ -20190,7 +20180,7 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      43.3,
+      43.2,
       23.0,
       33.8
      ],
@@ -20232,7 +20222,8 @@
        "forma": "7 pts, 10:9 · 1.40 por partido",
        "goleadores": [],
        "bajas": [
-        "Emmanuel Emegha (4 goles, 13 % de los goles; Lesión en los isquiotibiales)"
+        "João Pedro Junqueira de Jesus (8 goles, 24 % de los goles; Lesión sin especificar, en duda)",
+        "Emmanuel Emegha (4 goles, 12 % de los goles; Lesión en los isquiotibiales)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -20275,7 +20266,7 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         43.7,
+         43.6,
          22.1,
          34.3
         ]
@@ -20300,7 +20291,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.88,
+       "local": 1.87,
        "visitante": 1.65,
        "media": 1.41,
        "sin_bajas": [
@@ -20411,8 +20402,23 @@
       "bajas": {
        "local": [
         {
+         "nombre": "João Pedro Junqueira de Jesus",
+         "parte": 0.2424,
+         "goles": 8,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        },
+        {
          "nombre": "Emmanuel Emegha",
-         "parte": 0.129,
+         "parte": 0.1212,
          "goles": 4,
          "duda": false,
          "motivo": "Lesión en los isquiotibiales",
@@ -20470,13 +20476,23 @@
         "cuenta": false
        },
        {
+        "nombre": "João Pedro Junqueira de Jesus",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.002121,
+        "cuenta": true
+       },
+       {
         "nombre": "Emmanuel Emegha",
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003225,
+        "efecto": -0.00303,
         "cuenta": true
        },
        {
@@ -20524,7 +20540,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.003225,
+       "local": -0.005145,
        "visitante": -0.00035
       }
      },
@@ -21962,7 +21978,7 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      33.3,
+      33.2,
       21.0,
       45.7
      ],
@@ -22027,8 +22043,8 @@
        "forma": "7 pts, 10:9 · 1.40 por partido",
        "goleadores": [],
        "bajas": [
-        "Levi Samuels Colwill (2 goles, 6 % de los goles; Sancionado)",
-        "Emmanuel Emegha (4 goles, 13 % de los goles; Lesión en los isquiotibiales)"
+        "João Pedro Junqueira de Jesus (8 goles, 24 % de los goles; Lesión sin especificar, en duda)",
+        "Emmanuel Emegha (4 goles, 12 % de los goles; Lesión en los isquiotibiales)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -22050,7 +22066,7 @@
         "pct": [
          27.1,
          20.6,
-         52.3
+         52.4
         ]
        },
        {
@@ -22074,7 +22090,7 @@
       ],
       "goles_esperados": {
        "local": 1.53,
-       "visitante": 2.17,
+       "visitante": 2.18,
        "media": 1.41,
        "sin_bajas": [
         1.54,
@@ -22185,7 +22201,7 @@
        "local": [
         {
          "nombre": "Taiwo Awoniyi",
-         "parte": 0.125,
+         "parte": 0.1176,
          "goles": 2,
          "duda": false,
          "motivo": "Lesión de tobillo",
@@ -22201,11 +22217,11 @@
        ],
        "visitante": [
         {
-         "nombre": "Levi Samuels Colwill",
-         "parte": 0.0645,
-         "goles": 2,
-         "duda": false,
-         "motivo": "Sancionado",
+         "nombre": "João Pedro Junqueira de Jesus",
+         "parte": 0.2424,
+         "goles": 8,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -22213,11 +22229,11 @@
          "desde_fecha": "",
          "partidos_sin": 0,
          "partidos_equipo": 16,
-         "vuelta": "2026-12-30"
+         "vuelta": ""
         },
         {
          "nombre": "Emmanuel Emegha",
-         "parte": 0.129,
+         "parte": 0.1212,
          "goles": 4,
          "duda": false,
          "motivo": "Lesión en los isquiotibiales",
@@ -22274,8 +22290,18 @@
         "motivo": "Lesión de tobillo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003125,
+        "efecto": -0.00294,
         "cuenta": true
+       },
+       {
+        "nombre": "Caleb Yirenkyi",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sancionado",
+        "duda_pct": null,
+        "vuelta": "02-01",
+        "efecto": 0.0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -22300,13 +22326,13 @@
         "cuenta": false
        },
        {
-        "nombre": "Levi Samuels Colwill",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": -0.003225,
+        "nombre": "João Pedro Junqueira de Jesus",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.002121,
         "cuenta": true
        },
        {
@@ -22316,7 +22342,7 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003225,
+        "efecto": -0.00303,
         "cuenta": true
        },
        {
@@ -22332,8 +22358,8 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.003125,
-       "visitante": -0.00644
+       "local": -0.00294,
+       "visitante": -0.005145
       }
      },
      "avisos_mercado": []
@@ -22659,16 +22685,6 @@
         "icono": "🚑",
         "motivo": "Lesión de rodilla",
         "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "James McAtee",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": 75,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -36213,24 +36229,24 @@
     "activa": true,
     "decide": {
      "partidos": 1153,
-     "con": 899,
-     "sin": 891,
-     "neto": 8,
-     "afectados": 467,
+     "con": 909,
+     "sin": 908,
+     "neto": 1,
+     "afectados": 427,
      "aciertos_afectados": [
-      354,
-      362
+      325,
+      326
      ]
     },
     "consulta": {
      "partidos": 3064,
      "con": 2393,
-     "sin": 2343,
-     "neto": 50,
-     "afectados": 1180,
+     "sin": 2345,
+     "neto": 48,
+     "afectados": 1029,
      "aciertos_afectados": [
-      857,
-      907
+      742,
+      790
      ]
     },
     "motivo_decide": "",
@@ -36247,13 +36263,13 @@
     "activa": true,
     "decide": {
      "partidos": 1153,
-     "con": 899,
-     "sin": 896,
-     "neto": 3,
-     "afectados": 36,
+     "con": 909,
+     "sin": 907,
+     "neto": 2,
+     "afectados": 32,
      "aciertos_afectados": [
-      22,
-      25
+      20,
+      22
      ]
     },
     "consulta": {
@@ -36261,10 +36277,10 @@
      "con": 2393,
      "sin": 2409,
      "neto": -16,
-     "afectados": 156,
+     "afectados": 150,
      "aciertos_afectados": [
-      122,
-      106
+      117,
+      101
      ]
     },
     "motivo_decide": "",
@@ -36281,13 +36297,13 @@
     "activa": true,
     "decide": {
      "partidos": 1153,
-     "con": 899,
-     "sin": 943,
-     "neto": -44,
+     "con": 909,
+     "sin": 951,
+     "neto": -42,
      "afectados": 174,
      "aciertos_afectados": [
       174,
-      130
+      132
      ]
     },
     "consulta": {
@@ -36308,27 +36324,27 @@
     "metrica": "jugada",
     "jugada": {
      "n": 11,
-     "media_on": 0.010542647042430449,
-     "media_off": 0.010550098270282712,
-     "diferencia_pp": -0.000745,
+     "media_on": 0.009600695600739723,
+     "media_off": 0.009884668225042796,
+     "diferencia_pp": -0.028397,
      "reales_on": {
       "13": 0,
       "12": 0,
-      "11": 2,
-      "10": 7
+      "11": 5,
+      "10": 5
      },
      "reales_off": {
       "13": 0,
       "12": 0,
-      "11": 0,
-      "10": 16
+      "11": 4,
+      "10": 11
      },
      "config_texto": "sin filtros · 24 filas · dif. mín. 2 · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 100 (boleto 52-001-KI-2026)",
      "aciertos": {
       "partidos": 134,
-      "con": 111,
-      "sin": 115,
-      "neto": -4,
+      "con": 118,
+      "sin": 120,
+      "neto": -2,
       "afectados": 17
      },
      "jornadas": [
@@ -36337,14 +36353,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.0060809659144150765,
+        "p12": 0.006014865217695074,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.006124739751734838,
+        "p12": 0.0059946174336942245,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36375,14 +36391,14 @@
        "cubiertos": 13,
        "cambia": 3,
        "on": {
-        "p12": 0.0061970646932352075,
+        "p12": 0.004801967772217932,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.006354717780843851,
+        "p12": 0.005269023221675405,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36394,14 +36410,14 @@
        "cubiertos": 12,
        "cambia": 2,
        "on": {
-        "p12": 0.009824392186935302,
+        "p12": 0.009308733738862256,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.0098200466614622,
+        "p12": 0.00970318696395619,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36413,7 +36429,7 @@
        "cubiertos": 13,
        "cambia": 4,
        "on": {
-        "p12": 0.004844435772079294,
+        "p12": 0.0036949828157849932,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36432,18 +36448,18 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.01605089818927884,
+        "p12": 0.013755402824381525,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 1,
-        "con_10": 3
+        "con_11": 3,
+        "con_10": 1
        },
        "off": {
-        "p12": 0.01585835085932241,
+        "p12": 0.013770106781812914,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 0,
-        "con_10": 6
+        "con_11": 2,
+        "con_10": 5
        }
       },
       {
@@ -36451,18 +36467,18 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.011779657528204122,
+        "p12": 0.010884080645145334,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 2
+        "con_10": 4
        },
        "off": {
-        "p12": 0.01183778924304921,
+        "p12": 0.010674055326362035,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 0,
-        "con_10": 3
+        "con_11": 1,
+        "con_10": 5
        }
       },
       {
@@ -36470,14 +36486,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.010821051978185493,
+        "p12": 0.010585918604480068,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.010748101955573998,
+        "p12": 0.010526477449837132,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36489,14 +36505,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.01623658120481474,
+        "p12": 0.01511837614735273,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.01621013313463793,
+        "p12": 0.015160292090853102,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36508,14 +36524,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.007563878855033573,
+        "p12": 0.006511388419628797,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.007630148819803639,
+        "p12": 0.006893671461000581,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36527,18 +36543,18 @@
        "cubiertos": 12,
        "cambia": 2,
        "on": {
-        "p12": 0.008667611612873785,
+        "p12": 0.0070293558909087445,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 2,
+        "con_10": 0
+       },
+       "off": {
+        "p12": 0.00799671336644871,
         "con_13": 0,
         "con_12": 0,
         "con_11": 1,
-        "con_10": 2
-       },
-       "off": {
-        "p12": 0.008723846386851291,
-        "con_13": 0,
-        "con_12": 0,
-        "con_11": 0,
-        "con_10": 7
+        "con_10": 1
        }
       }
      ]
@@ -36554,8 +36570,8 @@
     "activa": true,
     "decide": {
      "partidos": 125,
-     "con": 103,
-     "sin": 102,
+     "con": 108,
+     "sin": 107,
      "neto": 1,
      "afectados": 7,
      "aciertos_afectados": [
@@ -36579,8 +36595,8 @@
     "activa": true,
     "decide": {
      "partidos": 134,
-     "con": 112,
-     "sin": 111,
+     "con": 119,
+     "sin": 118,
      "neto": 1,
      "afectados": 6,
      "aciertos_afectados": [
@@ -36596,26 +36612,26 @@
     "metrica": "jugada",
     "jugada": {
      "n": 11,
-     "media_on": 0.010407795444181805,
-     "media_off": 0.010542647042430449,
-     "diferencia_pp": -0.013485,
+     "media_on": 0.009603293890381625,
+     "media_off": 0.009600695600739723,
+     "diferencia_pp": 0.00026,
      "reales_on": {
       "13": 0,
-      "12": 0,
-      "11": 2,
-      "10": 8
+      "12": 1,
+      "11": 3,
+      "10": 9
      },
      "reales_off": {
       "13": 0,
       "12": 0,
-      "11": 2,
-      "10": 7
+      "11": 5,
+      "10": 5
      },
      "config_texto": "sin filtros · 24 filas · dif. mín. 2 · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 100 (boleto 52-001-KI-2026)",
      "aciertos": {
       "partidos": 134,
-      "con": 112,
-      "sin": 111,
+      "con": 119,
+      "sin": 118,
       "neto": 1,
       "afectados": 6
      },
@@ -36625,14 +36641,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.0057593835987501275,
+        "p12": 0.005746469748798571,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.0060809659144150765,
+        "p12": 0.006014865217695074,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36663,14 +36679,14 @@
        "cubiertos": 13,
        "cambia": 0,
        "on": {
-        "p12": 0.0061970646932352075,
+        "p12": 0.004801967772217932,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.0061970646932352075,
+        "p12": 0.004801967772217932,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36682,14 +36698,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.009615825811126202,
+        "p12": 0.009151612745177961,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.009824392186935302,
+        "p12": 0.009308733738862256,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36701,14 +36717,14 @@
        "cubiertos": 13,
        "cambia": 0,
        "on": {
-        "p12": 0.004844435772079294,
+        "p12": 0.0036949828157849932,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.004844435772079294,
+        "p12": 0.0036949828157849932,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36720,18 +36736,18 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.015596669099197137,
+        "p12": 0.014238195861779202,
         "con_13": 0,
-        "con_12": 0,
+        "con_12": 1,
         "con_11": 1,
-        "con_10": 4
+        "con_10": 5
        },
        "off": {
-        "p12": 0.01605089818927884,
+        "p12": 0.013755402824381525,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 1,
-        "con_10": 3
+        "con_11": 3,
+        "con_10": 1
        }
       },
       {
@@ -36739,18 +36755,18 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.011779657528204122,
+        "p12": 0.010884080645145334,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 2
+        "con_10": 4
        },
        "off": {
-        "p12": 0.011779657528204122,
+        "p12": 0.010884080645145334,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 2
+        "con_10": 4
        }
       },
       {
@@ -36758,14 +36774,14 @@
        "cubiertos": 12,
        "cambia": 2,
        "on": {
-        "p12": 0.010255792214236097,
+        "p12": 0.010174940174352321,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.010821051978185493,
+        "p12": 0.010585918604480068,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36777,14 +36793,14 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.01623658120481474,
+        "p12": 0.01511837614735273,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.01623658120481474,
+        "p12": 0.01511837614735273,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36796,14 +36812,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.007630148819803639,
+        "p12": 0.006893671461000581,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.007563878855033573,
+        "p12": 0.006511388419628797,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -36815,18 +36831,18 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.008667611612873785,
+        "p12": 0.0070293558909087445,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 1,
-        "con_10": 2
+        "con_11": 2,
+        "con_10": 0
        },
        "off": {
-        "p12": 0.008667611612873785,
+        "p12": 0.0070293558909087445,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 1,
-        "con_10": 2
+        "con_11": 2,
+        "con_10": 0
        }
       }
      ]
@@ -36866,24 +36882,24 @@
     "activa": true,
     "decide": {
      "partidos": 180,
-     "con": 149,
-     "sin": 150,
-     "neto": -1,
-     "afectados": 7,
+     "con": 159,
+     "sin": 159,
+     "neto": 0,
+     "afectados": 1,
      "aciertos_afectados": [
-      6,
-      5
+      1,
+      1
      ]
     },
     "consulta": {
      "partidos": 522,
      "con": 403,
-     "sin": 398,
-     "neto": 5,
-     "afectados": 11,
+     "sin": 403,
+     "neto": 0,
+     "afectados": 0,
      "aciertos_afectados": [
-      5,
-      10
+      0,
+      0
      ]
     },
     "motivo_decide": "",
@@ -37022,7 +37038,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-27T15:16:30+00:00",
+ "lesionados_cuando": "2026-12-27T16:03:55+00:00",
  "partidos": [
   {
    "n": 1,
@@ -39897,7 +39913,7 @@
    "del_boleto": false,
    "toto": true,
    "pct": [
-    33.3,
+    33.2,
     21.0,
     45.7
    ],
@@ -39962,8 +39978,8 @@
      "forma": "7 pts, 10:9 · 1.40 por partido",
      "goleadores": [],
      "bajas": [
-      "Levi Samuels Colwill (2 goles, 6 % de los goles; Sancionado)",
-      "Emmanuel Emegha (4 goles, 13 % de los goles; Lesión en los isquiotibiales)"
+      "João Pedro Junqueira de Jesus (8 goles, 24 % de los goles; Lesión sin especificar, en duda)",
+      "Emmanuel Emegha (4 goles, 12 % de los goles; Lesión en los isquiotibiales)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -39985,7 +40001,7 @@
       "pct": [
        27.1,
        20.6,
-       52.3
+       52.4
       ]
      },
      {
@@ -40009,7 +40025,7 @@
     ],
     "goles_esperados": {
      "local": 1.53,
-     "visitante": 2.17,
+     "visitante": 2.18,
      "media": 1.41,
      "sin_bajas": [
       1.54,
@@ -40124,7 +40140,7 @@
      "local": [
       {
        "nombre": "Taiwo Awoniyi",
-       "parte": 0.125,
+       "parte": 0.1176,
        "goles": 2,
        "duda": false,
        "motivo": "Lesión de tobillo",
@@ -40140,11 +40156,11 @@
      ],
      "visitante": [
       {
-       "nombre": "Levi Samuels Colwill",
-       "parte": 0.0645,
-       "goles": 2,
-       "duda": false,
-       "motivo": "Sancionado",
+       "nombre": "João Pedro Junqueira de Jesus",
+       "parte": 0.2424,
+       "goles": 8,
+       "duda": true,
+       "motivo": "Lesión sin especificar",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -40152,11 +40168,11 @@
        "desde_fecha": "",
        "partidos_sin": 0,
        "partidos_equipo": 16,
-       "vuelta": "2026-12-30"
+       "vuelta": ""
       },
       {
        "nombre": "Emmanuel Emegha",
-       "parte": 0.129,
+       "parte": 0.1212,
        "goles": 4,
        "duda": false,
        "motivo": "Lesión en los isquiotibiales",
@@ -40217,8 +40233,18 @@
       "motivo": "Lesión de tobillo",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.003125,
+      "efecto": -0.002941,
       "cuenta": true
+     },
+     {
+      "nombre": "Caleb Yirenkyi",
+      "tipo": "sancionado",
+      "icono": "🟥",
+      "motivo": "Sancionado",
+      "duda_pct": null,
+      "vuelta": "02-01",
+      "efecto": 0.0,
+      "cuenta": false
      }
     ],
     "visitante": [
@@ -40243,13 +40269,13 @@
       "cuenta": false
      },
      {
-      "nombre": "Levi Samuels Colwill",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sancionado",
-      "duda_pct": null,
-      "vuelta": "30-12",
-      "efecto": -0.003225,
+      "nombre": "João Pedro Junqueira de Jesus",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": 75,
+      "vuelta": "",
+      "efecto": -0.002121,
       "cuenta": true
      },
      {
@@ -40259,7 +40285,7 @@
       "motivo": "Lesión en los isquiotibiales",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.003225,
+      "efecto": -0.00303,
       "cuenta": true
      },
      {
@@ -40275,8 +40301,8 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.003125,
-     "visitante": -0.00644
+     "local": -0.002941,
+     "visitante": -0.005145
     }
    },
    "avisos_mercado": [
@@ -40612,16 +40638,6 @@
       "icono": "🚑",
       "motivo": "Lesión de rodilla",
       "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "James McAtee",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión en los isquiotibiales",
-      "duda_pct": 75,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
