@@ -1,6 +1,6 @@
 {
- "version": 18,
- "generado": "2026-12-27T11:55:16+00:00",
+ "version": 19,
+ "generado": "2026-12-27T12:49:54+00:00",
  "actualizado": "2026-12-27T11:55:04+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
@@ -207,6 +207,10 @@
         6
        ]
       },
+      "casa_local": [
+       8,
+       11
+      ],
       "bajas": {
        "local": [
         {
@@ -587,6 +591,10 @@
         5
        ]
       },
+      "casa_local": [
+       7,
+       8
+      ],
       "bajas": {
        "local": [],
        "visitante": [
@@ -953,6 +961,10 @@
         3
        ]
       },
+      "casa_local": [
+       7,
+       12
+      ],
       "bajas": {
        "local": [
         {
@@ -1339,6 +1351,10 @@
         7
        ]
       },
+      "casa_local": [
+       7,
+       12
+      ],
       "bajas": {
        "local": [
         {
@@ -1659,6 +1675,10 @@
         5
        ]
       },
+      "casa_local": [
+       8,
+       8
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -1952,6 +1972,10 @@
         5
        ]
       },
+      "casa_local": [
+       8,
+       6
+      ],
       "bajas": {
        "local": [
         {
@@ -2465,6 +2489,10 @@
         4
        ]
       },
+      "casa_local": [
+       8,
+       11
+      ],
       "bajas": {
        "local": [
         {
@@ -2736,6 +2764,10 @@
         2
        ]
       },
+      "casa_local": [
+       8,
+       17
+      ],
       "bajas": {
        "local": [
         {
@@ -3119,6 +3151,10 @@
         6
        ]
       },
+      "casa_local": [
+       7,
+       16
+      ],
       "bajas": {
        "local": [
         {
@@ -3451,6 +3487,10 @@
         4
        ]
       },
+      "casa_local": [
+       7,
+       17
+      ],
       "bajas": {
        "local": [
         {
@@ -3830,6 +3870,10 @@
         3
        ]
       },
+      "casa_local": [
+       9,
+       18
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -4032,6 +4076,10 @@
         5
        ]
       },
+      "casa_local": [
+       9,
+       9
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -4232,6 +4280,10 @@
         3
        ]
       },
+      "casa_local": [
+       8,
+       14
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -4432,6 +4484,10 @@
         11
        ]
       },
+      "casa_local": [
+       11,
+       20
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -4626,6 +4682,10 @@
         6
        ]
       },
+      "casa_local": [
+       11,
+       9
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -4818,6 +4878,10 @@
         5
        ]
       },
+      "casa_local": [
+       9,
+       7
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -5012,6 +5076,10 @@
         4
        ]
       },
+      "casa_local": [
+       11,
+       11
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -5206,6 +5274,10 @@
         5
        ]
       },
+      "casa_local": [
+       11,
+       16
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -5400,6 +5472,10 @@
         6
        ]
       },
+      "casa_local": [
+       11,
+       20
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -5594,6 +5670,10 @@
         6
        ]
       },
+      "casa_local": [
+       11,
+       19
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -5788,6 +5868,10 @@
         5
        ]
       },
+      "casa_local": [
+       11,
+       10
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -5982,6 +6066,10 @@
         5
        ]
       },
+      "casa_local": [
+       11,
+       14
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -6176,6 +6264,10 @@
         8
        ]
       },
+      "casa_local": [
+       11,
+       7
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -6370,6 +6462,10 @@
         7
        ]
       },
+      "casa_local": [
+       11,
+       18
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -6564,6 +6660,10 @@
         6
        ]
       },
+      "casa_local": [
+       11,
+       9
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -6758,6 +6858,10 @@
         6
        ]
       },
+      "casa_local": [
+       11,
+       13
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -6952,6 +7056,10 @@
         3
        ]
       },
+      "casa_local": [
+       9,
+       22
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -7144,6 +7252,10 @@
         3
        ]
       },
+      "casa_local": [
+       9,
+       11
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -7180,20 +7292,20 @@
      ],
      "favorito": "1",
      "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "X"
+      "2"
      ],
      "reparto": [
-      77,
-      23
+      74,
+      26
      ],
-     "reparto_texto": "1 77 / X 23",
+     "reparto_texto": "1 74 / 2 26",
      "forzada": false,
-     "regla": "x_dobles",
+     "regla": "x_dobles+local_encaja",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.2 %) está a 2.9 puntos del 2 (21.0 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.2 %) está a 2.9 puntos del 2 (21.0 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Borussia Dortmund ha encajado 7 goles en 7 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12).",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -7496,6 +7608,10 @@
         2
        ]
       },
+      "casa_local": [
+       7,
+       7
+      ],
       "bajas": {
        "local": [
         {
@@ -7974,6 +8090,10 @@
         4
        ]
       },
+      "casa_local": [
+       6,
+       8
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -8007,7 +8127,7 @@
         "nombre": "Elias Niklas Baum",
         "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Rot-Sperre",
+        "motivo": "Sanción por roja",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -8452,6 +8572,10 @@
         2
        ]
       },
+      "casa_local": [
+       7,
+       13
+      ],
       "bajas": {
        "local": [],
        "visitante": [
@@ -8905,6 +9029,10 @@
         1
        ]
       },
+      "casa_local": [
+       7,
+       11
+      ],
       "bajas": {
        "local": [
         {
@@ -9342,6 +9470,10 @@
         3
        ]
       },
+      "casa_local": [
+       7,
+       7
+      ],
       "bajas": {
        "local": [
         {
@@ -9872,6 +10004,10 @@
         3
        ]
       },
+      "casa_local": [
+       6,
+       8
+      ],
       "bajas": {
        "local": [
         {
@@ -10063,7 +10199,7 @@
         "H. Kane (4 goles, 12 % de los goles; Lesión de tobillo)",
         "I. Saibari (2 goles, 6 % de los goles; Lesión de tobillo)",
         "J. Musiala (1 gol, 3 % de los goles; Lesión muscular)",
-        "K. Laimer (1 gol, 3 % de los goles; Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus)"
+        "K. Laimer (1 gol, 3 % de los goles; Luxación de tendón en el tobillo derecho, operado el 29.11., unos tres meses de baja)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -10322,6 +10458,10 @@
         5
        ]
       },
+      "casa_local": [
+       6,
+       13
+      ],
       "bajas": {
        "local": [],
        "visitante": [
@@ -10390,7 +10530,7 @@
          "parte": 0.0303,
          "goles": 1,
          "duda": false,
-         "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
+         "motivo": "Luxación de tendón en el tobillo derecho, operado el 29.11., unos tres meses de baja",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -10483,7 +10623,7 @@
         "nombre": "K. Laimer",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
+        "motivo": "Luxación de tendón en el tobillo derecho, operado el 29.11., unos tres meses de baja",
         "duda_pct": null,
         "vuelta": "",
         "efecto": -0.000758,
@@ -10838,6 +10978,10 @@
         4
        ]
       },
+      "casa_local": [
+       7,
+       11
+      ],
       "bajas": {
        "local": [
         {
@@ -11386,6 +11530,10 @@
         1
        ]
       },
+      "casa_local": [
+       6,
+       10
+      ],
       "bajas": {
        "local": [
         {
@@ -11870,6 +12018,10 @@
         4
        ]
       },
+      "casa_local": [
+       8,
+       10
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -11906,20 +12058,20 @@
      ],
      "favorito": "1",
      "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "X"
+      "2"
      ],
      "reparto": [
-      66,
-      34
+      63,
+      37
      ],
-     "reparto_texto": "1 66 / X 34",
+     "reparto_texto": "1 63 / 2 37",
      "forzada": false,
-     "regla": "x_dobles",
+     "regla": "x_dobles+local_encaja",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.2 %) está a 3.6 puntos del 2 (27.9 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.2 %) está a 3.6 puntos del 2 (27.9 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y SpVgg Greuther Fürth ha encajado 8 goles en 7 partidos jugando en casa (1.14 por partido), menos de 1.2: se cambia la X por el 2 (12).",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -12225,6 +12377,10 @@
         3
        ]
       },
+      "casa_local": [
+       7,
+       8
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -12608,6 +12764,10 @@
         1
        ]
       },
+      "casa_local": [
+       9,
+       13
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -13024,6 +13184,10 @@
         4
        ]
       },
+      "casa_local": [
+       8,
+       10
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -13428,6 +13592,10 @@
         7
        ]
       },
+      "casa_local": [
+       8,
+       11
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -13464,20 +13632,20 @@
      ],
      "favorito": "1",
      "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "X"
+      "2"
      ],
      "reparto": [
-      62,
-      38
+      58,
+      42
      ],
-     "reparto_texto": "1 62 / X 38",
+     "reparto_texto": "1 58 / 2 42",
      "forzada": false,
-     "regla": "x_dobles",
+     "regla": "x_dobles+local_encaja",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 4.5 puntos del 2 (30.9 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 4.5 puntos del 2 (30.9 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Holstein Kiel ha encajado 7 goles en 8 partidos jugando en casa (0.88 por partido), menos de 1.2: se cambia la X por el 2 (12).",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -13776,6 +13944,10 @@
         2
        ]
       },
+      "casa_local": [
+       8,
+       7
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -14159,6 +14331,10 @@
         4
        ]
       },
+      "casa_local": [
+       9,
+       4
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -14556,6 +14732,10 @@
         5
        ]
       },
+      "casa_local": [
+       9,
+       16
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -14911,6 +15091,10 @@
         2
        ]
       },
+      "casa_local": [
+       9,
+       13
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -15308,6 +15492,10 @@
         4
        ]
       },
+      "casa_local": [
+       9,
+       10
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -15719,6 +15907,10 @@
         5
        ]
       },
+      "casa_local": [
+       9,
+       15
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -16095,6 +16287,10 @@
         3
        ]
       },
+      "casa_local": [
+       8,
+       9
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -16131,20 +16327,20 @@
      ],
      "favorito": "1",
      "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "X"
+      "2"
      ],
      "reparto": [
       78,
       22
      ],
-     "reparto_texto": "1 78 / X 22",
+     "reparto_texto": "1 78 / 2 22",
      "forzada": false,
-     "regla": "",
+     "regla": "local_encaja",
      "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Hertha BSC ha encajado 5 goles en 7 partidos jugando en casa (0.71 por partido), menos de 1.2: se cambia la X por el 2 (12).",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -16506,6 +16702,10 @@
         5
        ]
       },
+      "casa_local": [
+       7,
+       5
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -16542,20 +16742,20 @@
      ],
      "favorito": "1",
      "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "X"
+      "2"
      ],
      "reparto": [
       68,
       32
      ],
-     "reparto_texto": "1 68 / X 32",
+     "reparto_texto": "1 68 / 2 32",
      "forzada": false,
-     "regla": "",
+     "regla": "local_encaja",
      "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y 1. FC Kaiserslautern ha encajado 7 goles en 7 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12).",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -16861,6 +17061,10 @@
         5
        ]
       },
+      "casa_local": [
+       7,
+       7
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -17216,6 +17420,10 @@
         4
        ]
       },
+      "casa_local": [
+       8,
+       10
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -17585,6 +17793,10 @@
         6
        ]
       },
+      "casa_local": [
+       9,
+       14
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -17968,6 +18180,10 @@
         6
        ]
       },
+      "casa_local": [
+       7,
+       5
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -18351,6 +18567,10 @@
         5
        ]
       },
+      "casa_local": [
+       9,
+       21
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -18769,6 +18989,10 @@
         2
        ]
       },
+      "casa_local": [
+       9,
+       11
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -18975,6 +19199,10 @@
         5
        ]
       },
+      "casa_local": [
+       9,
+       12
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -19241,6 +19469,10 @@
         5
        ]
       },
+      "casa_local": [
+       8,
+       3
+      ],
       "bajas": {
        "local": [
         {
@@ -19615,6 +19847,10 @@
         7
        ]
       },
+      "casa_local": [
+       8,
+       7
+      ],
       "bajas": {
        "local": [],
        "visitante": [
@@ -19951,6 +20187,10 @@
         7
        ]
       },
+      "casa_local": [
+       8,
+       10
+      ],
       "bajas": {
        "local": [
         {
@@ -20406,6 +20646,10 @@
         7
        ]
       },
+      "casa_local": [
+       9,
+       7
+      ],
       "bajas": {
        "local": [],
        "visitante": [
@@ -20694,6 +20938,10 @@
         4
        ]
       },
+      "casa_local": [
+       9,
+       15
+      ],
       "bajas": {
        "local": [
         {
@@ -21002,6 +21250,10 @@
         4
        ]
       },
+      "casa_local": [
+       7,
+       16
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -21196,6 +21448,10 @@
         4
        ]
       },
+      "casa_local": [
+       6,
+       7
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -21390,6 +21646,10 @@
         2
        ]
       },
+      "casa_local": [
+       6,
+       6
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -21584,6 +21844,10 @@
         2
        ]
       },
+      "casa_local": [
+       6,
+       10
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -21778,6 +22042,10 @@
         11
        ]
       },
+      "casa_local": [
+       11,
+       20
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -21972,6 +22240,10 @@
         6
        ]
       },
+      "casa_local": [
+       11,
+       9
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -22164,6 +22436,10 @@
         5
        ]
       },
+      "casa_local": [
+       9,
+       7
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -22358,6 +22634,10 @@
         4
        ]
       },
+      "casa_local": [
+       11,
+       11
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -22552,6 +22832,10 @@
         5
        ]
       },
+      "casa_local": [
+       11,
+       16
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -22746,6 +23030,10 @@
         6
        ]
       },
+      "casa_local": [
+       11,
+       20
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -22940,6 +23228,10 @@
         6
        ]
       },
+      "casa_local": [
+       11,
+       19
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -23134,6 +23426,10 @@
         5
        ]
       },
+      "casa_local": [
+       11,
+       10
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -23328,6 +23624,10 @@
         5
        ]
       },
+      "casa_local": [
+       11,
+       14
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -23522,6 +23822,10 @@
         8
        ]
       },
+      "casa_local": [
+       11,
+       7
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -23716,6 +24020,10 @@
         7
        ]
       },
+      "casa_local": [
+       11,
+       18
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -23910,6 +24218,10 @@
         6
        ]
       },
+      "casa_local": [
+       11,
+       9
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -24104,6 +24416,10 @@
         6
        ]
       },
+      "casa_local": [
+       11,
+       13
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -24298,6 +24614,10 @@
         3
        ]
       },
+      "casa_local": [
+       9,
+       22
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -24490,6 +24810,10 @@
         3
        ]
       },
+      "casa_local": [
+       9,
+       11
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -24697,6 +25021,10 @@
         2
        ]
       },
+      "casa_local": [
+       8,
+       17
+      ],
       "bajas": {
        "local": [
         {
@@ -25074,6 +25402,10 @@
         6
        ]
       },
+      "casa_local": [
+       7,
+       16
+      ],
       "bajas": {
        "local": [
         {
@@ -25400,6 +25732,10 @@
         4
        ]
       },
+      "casa_local": [
+       7,
+       17
+      ],
       "bajas": {
        "local": [
         {
@@ -25615,20 +25951,20 @@
      ],
      "favorito": "1",
      "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "X"
+      "2"
      ],
      "reparto": [
-      77,
-      23
+      74,
+      26
      ],
-     "reparto_texto": "1 77 / X 23",
+     "reparto_texto": "1 74 / 2 26",
      "forzada": false,
-     "regla": "x_dobles",
+     "regla": "x_dobles+local_encaja",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.2 %) está a 2.9 puntos del 2 (21.0 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.2 %) está a 2.9 puntos del 2 (21.0 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Borussia Dortmund ha encajado 7 goles en 7 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12).",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -25931,6 +26267,10 @@
         2
        ]
       },
+      "casa_local": [
+       7,
+       7
+      ],
       "bajas": {
        "local": [
         {
@@ -26409,6 +26749,10 @@
         4
        ]
       },
+      "casa_local": [
+       6,
+       8
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -26442,7 +26786,7 @@
         "nombre": "Elias Niklas Baum",
         "tipo": "sancionado",
         "icono": "🟥",
-        "motivo": "Rot-Sperre",
+        "motivo": "Sanción por roja",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -26887,6 +27231,10 @@
         2
        ]
       },
+      "casa_local": [
+       7,
+       13
+      ],
       "bajas": {
        "local": [],
        "visitante": [
@@ -27340,6 +27688,10 @@
         1
        ]
       },
+      "casa_local": [
+       7,
+       11
+      ],
       "bajas": {
        "local": [
         {
@@ -27777,6 +28129,10 @@
         3
        ]
       },
+      "casa_local": [
+       7,
+       7
+      ],
       "bajas": {
        "local": [
         {
@@ -28307,6 +28663,10 @@
         3
        ]
       },
+      "casa_local": [
+       6,
+       8
+      ],
       "bajas": {
        "local": [
         {
@@ -28498,7 +28858,7 @@
         "H. Kane (4 goles, 12 % de los goles; Lesión de tobillo)",
         "I. Saibari (2 goles, 6 % de los goles; Lesión de tobillo)",
         "J. Musiala (1 gol, 3 % de los goles; Lesión muscular)",
-        "K. Laimer (1 gol, 3 % de los goles; Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus)"
+        "K. Laimer (1 gol, 3 % de los goles; Luxación de tendón en el tobillo derecho, operado el 29.11., unos tres meses de baja)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -28757,6 +29117,10 @@
         5
        ]
       },
+      "casa_local": [
+       6,
+       13
+      ],
       "bajas": {
        "local": [],
        "visitante": [
@@ -28825,7 +29189,7 @@
          "parte": 0.0303,
          "goles": 1,
          "duda": false,
-         "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
+         "motivo": "Luxación de tendón en el tobillo derecho, operado el 29.11., unos tres meses de baja",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -28918,7 +29282,7 @@
         "nombre": "K. Laimer",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
+        "motivo": "Luxación de tendón en el tobillo derecho, operado el 29.11., unos tres meses de baja",
         "duda_pct": null,
         "vuelta": "",
         "efecto": -0.000758,
@@ -29273,6 +29637,10 @@
         4
        ]
       },
+      "casa_local": [
+       7,
+       11
+      ],
       "bajas": {
        "local": [
         {
@@ -29821,6 +30189,10 @@
         1
        ]
       },
+      "casa_local": [
+       6,
+       10
+      ],
       "bajas": {
        "local": [
         {
@@ -30305,6 +30677,10 @@
         4
        ]
       },
+      "casa_local": [
+       8,
+       10
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -30341,20 +30717,20 @@
      ],
      "favorito": "1",
      "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "X"
+      "2"
      ],
      "reparto": [
-      66,
-      34
+      63,
+      37
      ],
-     "reparto_texto": "1 66 / X 34",
+     "reparto_texto": "1 63 / 2 37",
      "forzada": false,
-     "regla": "x_dobles",
+     "regla": "x_dobles+local_encaja",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.2 %) está a 3.6 puntos del 2 (27.9 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.2 %) está a 3.6 puntos del 2 (27.9 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y SpVgg Greuther Fürth ha encajado 8 goles en 7 partidos jugando en casa (1.14 por partido), menos de 1.2: se cambia la X por el 2 (12).",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -30660,6 +31036,10 @@
         3
        ]
       },
+      "casa_local": [
+       7,
+       8
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -31043,6 +31423,10 @@
         1
        ]
       },
+      "casa_local": [
+       9,
+       13
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -31459,6 +31843,10 @@
         4
        ]
       },
+      "casa_local": [
+       8,
+       10
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -31863,6 +32251,10 @@
         7
        ]
       },
+      "casa_local": [
+       8,
+       11
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -31899,20 +32291,20 @@
      ],
      "favorito": "1",
      "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "X"
+      "2"
      ],
      "reparto": [
-      62,
-      38
+      58,
+      42
      ],
-     "reparto_texto": "1 62 / X 38",
+     "reparto_texto": "1 58 / 2 42",
      "forzada": false,
-     "regla": "x_dobles",
+     "regla": "x_dobles+local_encaja",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 4.5 puntos del 2 (30.9 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 4.5 puntos del 2 (30.9 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Holstein Kiel ha encajado 7 goles en 8 partidos jugando en casa (0.88 por partido), menos de 1.2: se cambia la X por el 2 (12).",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -32211,6 +32603,10 @@
         2
        ]
       },
+      "casa_local": [
+       8,
+       7
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -32594,6 +32990,10 @@
         4
        ]
       },
+      "casa_local": [
+       9,
+       4
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -32991,6 +33391,10 @@
         5
        ]
       },
+      "casa_local": [
+       9,
+       16
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -33346,6 +33750,10 @@
         2
        ]
       },
+      "casa_local": [
+       9,
+       13
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -33743,6 +34151,10 @@
         4
        ]
       },
+      "casa_local": [
+       9,
+       10
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -34154,6 +34566,10 @@
         5
        ]
       },
+      "casa_local": [
+       9,
+       15
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -34530,6 +34946,10 @@
         3
        ]
       },
+      "casa_local": [
+       8,
+       9
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -34566,20 +34986,20 @@
      ],
      "favorito": "1",
      "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "X"
+      "2"
      ],
      "reparto": [
       78,
       22
      ],
-     "reparto_texto": "1 78 / X 22",
+     "reparto_texto": "1 78 / 2 22",
      "forzada": false,
-     "regla": "",
+     "regla": "local_encaja",
      "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Hertha BSC ha encajado 5 goles en 7 partidos jugando en casa (0.71 por partido), menos de 1.2: se cambia la X por el 2 (12).",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -34941,6 +35361,10 @@
         5
        ]
       },
+      "casa_local": [
+       7,
+       5
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -34977,20 +35401,20 @@
      ],
      "favorito": "1",
      "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
+     "propuesta": "✌ Doble 12",
      "signos": [
       "1",
-      "X"
+      "2"
      ],
      "reparto": [
       68,
       32
      ],
-     "reparto_texto": "1 68 / X 32",
+     "reparto_texto": "1 68 / 2 32",
      "forzada": false,
-     "regla": "",
+     "regla": "local_encaja",
      "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+     "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y 1. FC Kaiserslautern ha encajado 7 goles en 7 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12).",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -35296,6 +35720,10 @@
         5
        ]
       },
+      "casa_local": [
+       7,
+       7
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -35651,6 +36079,10 @@
         4
        ]
       },
+      "casa_local": [
+       8,
+       10
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -36020,6 +36452,10 @@
         6
        ]
       },
+      "casa_local": [
+       9,
+       14
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -36403,6 +36839,10 @@
         6
        ]
       },
+      "casa_local": [
+       7,
+       5
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -36786,6 +37226,10 @@
         5
        ]
       },
+      "casa_local": [
+       9,
+       21
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -37204,6 +37648,10 @@
         2
        ]
       },
+      "casa_local": [
+       9,
+       11
+      ],
       "bajas": {
        "local": [],
        "visitante": []
@@ -37287,7 +37735,13 @@
    "triples_igualados_desde_jornada": 6,
    "regla_mercado_activa": true,
    "umbral_mercado_pp": 6.0,
-   "mercado_triple_x": true
+   "mercado_triple_x": true,
+   "regla_local_encaja_activa": true,
+   "umbral_local_encaja": 1.2,
+   "regla_local_encaja_ligas": [
+    "bl1",
+    "bl2"
+   ]
   },
   "empates": {
    "sugerencias": true,
@@ -37335,24 +37789,24 @@
     "activa": true,
     "decide": {
      "partidos": 1153,
-     "con": 894,
+     "con": 898,
      "sin": 890,
-     "neto": 4,
-     "afectados": 483,
+     "neto": 8,
+     "afectados": 455,
      "aciertos_afectados": [
-      367,
-      371
+      342,
+      350
      ]
     },
     "consulta": {
      "partidos": 3064,
-     "con": 2385,
+     "con": 2390,
      "sin": 2341,
-     "neto": 44,
-     "afectados": 1215,
+     "neto": 49,
+     "afectados": 1129,
      "aciertos_afectados": [
-      885,
-      929
+      817,
+      866
      ]
     },
     "motivo_decide": "",
@@ -37369,24 +37823,24 @@
     "activa": true,
     "decide": {
      "partidos": 1153,
-     "con": 894,
-     "sin": 893,
-     "neto": 1,
-     "afectados": 39,
+     "con": 898,
+     "sin": 896,
+     "neto": 2,
+     "afectados": 35,
      "aciertos_afectados": [
-      25,
-      26
+      22,
+      24
      ]
     },
     "consulta": {
      "partidos": 3064,
-     "con": 2385,
-     "sin": 2402,
-     "neto": -17,
-     "afectados": 160,
+     "con": 2390,
+     "sin": 2406,
+     "neto": -16,
+     "afectados": 156,
      "aciertos_afectados": [
-      126,
-      109
+      122,
+      106
      ]
     },
     "motivo_decide": "",
@@ -37403,24 +37857,24 @@
     "activa": true,
     "decide": {
      "partidos": 1153,
-     "con": 894,
-     "sin": 940,
-     "neto": -46,
+     "con": 898,
+     "sin": 943,
+     "neto": -45,
      "afectados": 174,
      "aciertos_afectados": [
       174,
-      128
+      129
      ]
     },
     "consulta": {
      "partidos": 3064,
-     "con": 2385,
-     "sin": 2528,
-     "neto": -143,
+     "con": 2390,
+     "sin": 2532,
+     "neto": -142,
      "afectados": 489,
      "aciertos_afectados": [
       489,
-      346
+      347
      ]
     },
     "motivo_decide": "",
@@ -37430,26 +37884,26 @@
     "metrica": "jugada",
     "jugada": {
      "n": 11,
-     "media_on": 0.010428853236618773,
-     "media_off": 0.010397418584331096,
-     "diferencia_pp": 0.003143,
+     "media_on": 0.010523984488651533,
+     "media_off": 0.010541257861877764,
+     "diferencia_pp": -0.001727,
      "reales_on": {
       "13": 0,
-      "12": 2,
-      "11": 2,
-      "10": 6
+      "12": 0,
+      "11": 1,
+      "10": 13
      },
      "reales_off": {
       "13": 0,
       "12": 0,
-      "11": 4,
-      "10": 8
+      "11": 1,
+      "10": 14
      },
      "config_texto": "sin filtros · 24 filas · dif. mín. 2 · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 100 (boleto 52-001-KI-2026)",
      "aciertos": {
       "partidos": 134,
-      "con": 109,
-      "sin": 113,
+      "con": 110,
+      "sin": 114,
       "neto": -4,
       "afectados": 17
      },
@@ -37478,14 +37932,14 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.017076483871058194,
+        "p12": 0.017735162355070628,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.017076483871058194,
+        "p12": 0.017735162355070628,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37497,14 +37951,14 @@
        "cubiertos": 13,
        "cambia": 3,
        "on": {
-        "p12": 0.0061970646932352075,
+        "p12": 0.006151092515333253,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.006354717780843851,
+        "p12": 0.0063857795276527065,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37516,14 +37970,14 @@
        "cubiertos": 12,
        "cambia": 2,
        "on": {
-        "p12": 0.009811919579641316,
+        "p12": 0.009740553751491614,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.00976177387249017,
+        "p12": 0.009828674138026194,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37535,14 +37989,14 @@
        "cubiertos": 13,
        "cambia": 4,
        "on": {
-        "p12": 0.004826997563582968,
+        "p12": 0.004809418504416233,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.004829142822609918,
+        "p12": 0.004821432612552115,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37554,18 +38008,18 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.015300196110106811,
-        "con_13": 0,
-        "con_12": 2,
-        "con_11": 0,
-        "con_10": 3
-       },
-       "off": {
-        "p12": 0.015122721934682325,
+        "p12": 0.0158663298511909,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 3,
-        "con_10": 2
+        "con_11": 1,
+        "con_10": 4
+       },
+       "off": {
+        "p12": 0.015657751098237773,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 1,
+        "con_10": 5
        }
       },
       {
@@ -37573,18 +38027,18 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.01182069516323568,
-        "con_13": 0,
-        "con_12": 0,
-        "con_11": 1,
-        "con_10": 1
-       },
-       "off": {
-        "p12": 0.011663575031262575,
+        "p12": 0.011779657528204122,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
-        "con_10": 4
+        "con_10": 2
+       },
+       "off": {
+        "p12": 0.01183778924304921,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 0,
+        "con_10": 3
        }
       },
       {
@@ -37592,14 +38046,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.011045677138348085,
+        "p12": 0.011052595630684085,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.010857531571324665,
+        "p12": 0.01098640349871886,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37611,14 +38065,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.01623658120481474,
+        "p12": 0.016307263573081043,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.01621013313463793,
+        "p12": 0.016351879999815817,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37630,14 +38084,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.007572906649991084,
+        "p12": 0.0074810232949348715,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.007768265192930834,
+        "p12": 0.007575452149790537,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37649,18 +38103,18 @@
        "cubiertos": 12,
        "cambia": 2,
        "on": {
-        "p12": 0.00874789771437734,
+        "p12": 0.008759766456345025,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 1,
-        "con_10": 2
+        "con_11": 0,
+        "con_10": 7
        },
        "off": {
-        "p12": 0.008602519464066753,
+        "p12": 0.008648772106006715,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 1,
-        "con_10": 2
+        "con_11": 0,
+        "con_10": 6
        }
       }
      ]
@@ -37676,12 +38130,12 @@
     "activa": true,
     "decide": {
      "partidos": 125,
-     "con": 103,
-     "sin": 102,
-     "neto": 1,
+     "con": 105,
+     "sin": 103,
+     "neto": 2,
      "afectados": 7,
      "aciertos_afectados": [
-      6,
+      5,
       7
      ],
      "avisos": 75
@@ -37701,12 +38155,12 @@
     "activa": true,
     "decide": {
      "partidos": 134,
-     "con": 110,
-     "sin": 109,
-     "neto": 1,
+     "con": 112,
+     "sin": 110,
+     "neto": 2,
      "afectados": 6,
      "aciertos_afectados": [
-      5,
+      4,
       6
      ]
     },
@@ -37718,27 +38172,27 @@
     "metrica": "jugada",
     "jugada": {
      "n": 11,
-     "media_on": 0.010369507376388894,
-     "media_off": 0.010428853236618773,
-     "diferencia_pp": -0.005935,
+     "media_on": 0.010403362794793387,
+     "media_off": 0.010523984488651533,
+     "diferencia_pp": -0.012062,
      "reales_on": {
       "13": 0,
       "12": 0,
-      "11": 3,
-      "10": 8
+      "11": 2,
+      "10": 13
      },
      "reales_off": {
       "13": 0,
-      "12": 2,
-      "11": 2,
-      "10": 6
+      "12": 0,
+      "11": 1,
+      "10": 13
      },
      "config_texto": "sin filtros · 24 filas · dif. mín. 2 · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 100 (boleto 52-001-KI-2026)",
      "aciertos": {
       "partidos": 134,
-      "con": 110,
-      "sin": 109,
-      "neto": 1,
+      "con": 112,
+      "sin": 110,
+      "neto": 2,
       "afectados": 6
      },
      "jornadas": [
@@ -37766,14 +38220,14 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.017076483871058194,
+        "p12": 0.017735162355070628,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.017076483871058194,
+        "p12": 0.017735162355070628,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37785,14 +38239,14 @@
        "cubiertos": 13,
        "cambia": 0,
        "on": {
-        "p12": 0.0061970646932352075,
+        "p12": 0.006151092515333253,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.0061970646932352075,
+        "p12": 0.006151092515333253,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37804,14 +38258,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.009627621197707709,
+        "p12": 0.009519961060736213,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.009811919579641316,
+        "p12": 0.009740553751491614,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37823,14 +38277,14 @@
        "cubiertos": 13,
        "cambia": 0,
        "on": {
-        "p12": 0.004826997563582968,
+        "p12": 0.004809418504416233,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.004826997563582968,
+        "p12": 0.004809418504416233,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37842,18 +38296,18 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.01557159634928642,
+        "p12": 0.015599913581331032,
+        "con_13": 0,
+        "con_12": 0,
+        "con_11": 2,
+        "con_10": 4
+       },
+       "off": {
+        "p12": 0.0158663298511909,
         "con_13": 0,
         "con_12": 0,
         "con_11": 1,
-        "con_10": 5
-       },
-       "off": {
-        "p12": 0.015300196110106811,
-        "con_13": 0,
-        "con_12": 2,
-        "con_11": 0,
-        "con_10": 3
+        "con_10": 4
        }
       },
       {
@@ -37861,18 +38315,18 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.01182069516323568,
+        "p12": 0.011779657528204122,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 1,
-        "con_10": 1
+        "con_11": 0,
+        "con_10": 2
        },
        "off": {
-        "p12": 0.01182069516323568,
+        "p12": 0.011779657528204122,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 1,
-        "con_10": 1
+        "con_11": 0,
+        "con_10": 2
        }
       },
       {
@@ -37880,14 +38334,14 @@
        "cubiertos": 12,
        "cambia": 2,
        "on": {
-        "p12": 0.010431994591298616,
+        "p12": 0.010439919419669048,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.011045677138348085,
+        "p12": 0.011052595630684085,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37899,14 +38353,14 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.01623658120481474,
+        "p12": 0.016307263573081043,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.01623658120481474,
+        "p12": 0.016307263573081043,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37918,14 +38372,14 @@
        "cubiertos": 12,
        "cambia": 1,
        "on": {
-        "p12": 0.007768265192930834,
+        "p12": 0.007575452149790537,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
         "con_10": 0
        },
        "off": {
-        "p12": 0.007572906649991084,
+        "p12": 0.0074810232949348715,
         "con_13": 0,
         "con_12": 0,
         "con_11": 0,
@@ -37937,18 +38391,18 @@
        "cubiertos": 12,
        "cambia": 0,
        "on": {
-        "p12": 0.00874789771437734,
+        "p12": 0.008759766456345025,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 1,
-        "con_10": 2
+        "con_11": 0,
+        "con_10": 7
        },
        "off": {
-        "p12": 0.00874789771437734,
+        "p12": 0.008759766456345025,
         "con_13": 0,
         "con_12": 0,
-        "con_11": 1,
-        "con_10": 2
+        "con_11": 0,
+        "con_10": 7
        }
       }
      ]
@@ -37976,6 +38430,40 @@
     "consulta": null,
     "motivo_decide": "",
     "motivo_consulta": "no hay bajas guardadas de partidos jugados (J6+)",
+    "tolerancia": 5.0,
+    "fuera": false,
+    "metrica": "aciertos"
+   },
+   {
+    "clave": "local_encaja",
+    "interruptor": "regla_local_encaja",
+    "nombre": "Local que encaja poco (BL1 y BL2)",
+    "campo": "regla_local_encaja_activa",
+    "activa": true,
+    "decide": {
+     "partidos": 180,
+     "con": 148,
+     "sin": 144,
+     "neto": 4,
+     "afectados": 38,
+     "aciertos_afectados": [
+      29,
+      33
+     ]
+    },
+    "consulta": {
+     "partidos": 522,
+     "con": 400,
+     "sin": 395,
+     "neto": 5,
+     "afectados": 116,
+     "aciertos_afectados": [
+      90,
+      95
+     ]
+    },
+    "motivo_decide": "",
+    "motivo_consulta": "",
     "tolerancia": 5.0,
     "fuera": false,
     "metrica": "aciertos"
@@ -38276,6 +38764,10 @@
       6
      ]
     },
+    "casa_local": [
+     8,
+     11
+    ],
     "bajas": {
      "local": [
       {
@@ -38656,6 +39148,10 @@
       5
      ]
     },
+    "casa_local": [
+     7,
+     8
+    ],
     "bajas": {
      "local": [],
      "visitante": [
@@ -39022,6 +39518,10 @@
       3
      ]
     },
+    "casa_local": [
+     7,
+     12
+    ],
     "bajas": {
      "local": [
       {
@@ -39408,6 +39908,10 @@
       7
      ]
     },
+    "casa_local": [
+     7,
+     12
+    ],
     "bajas": {
      "local": [
       {
@@ -39728,6 +40232,10 @@
       5
      ]
     },
+    "casa_local": [
+     8,
+     8
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -40021,6 +40529,10 @@
       5
      ]
     },
+    "casa_local": [
+     8,
+     6
+    ],
     "bajas": {
      "local": [
       {
@@ -40534,6 +41046,10 @@
       4
      ]
     },
+    "casa_local": [
+     8,
+     11
+    ],
     "bajas": {
      "local": [
       {
@@ -40805,6 +41321,10 @@
       2
      ]
     },
+    "casa_local": [
+     8,
+     17
+    ],
     "bajas": {
      "local": [
       {
@@ -41188,6 +41708,10 @@
       6
      ]
     },
+    "casa_local": [
+     7,
+     16
+    ],
     "bajas": {
      "local": [
       {
@@ -41520,6 +42044,10 @@
       4
      ]
     },
+    "casa_local": [
+     7,
+     17
+    ],
     "bajas": {
      "local": [
       {
@@ -41899,6 +42427,10 @@
       3
      ]
     },
+    "casa_local": [
+     9,
+     18
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -42101,6 +42633,10 @@
       5
      ]
     },
+    "casa_local": [
+     9,
+     9
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -42301,6 +42837,10 @@
       3
      ]
     },
+    "casa_local": [
+     8,
+     14
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -42501,6 +43041,10 @@
       11
      ]
     },
+    "casa_local": [
+     11,
+     20
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -42695,6 +43239,10 @@
       6
      ]
     },
+    "casa_local": [
+     11,
+     9
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -42887,6 +43435,10 @@
       5
      ]
     },
+    "casa_local": [
+     9,
+     7
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -43081,6 +43633,10 @@
       4
      ]
     },
+    "casa_local": [
+     11,
+     11
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -43275,6 +43831,10 @@
       5
      ]
     },
+    "casa_local": [
+     11,
+     16
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -43469,6 +44029,10 @@
       6
      ]
     },
+    "casa_local": [
+     11,
+     20
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -43663,6 +44227,10 @@
       6
      ]
     },
+    "casa_local": [
+     11,
+     19
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -43857,6 +44425,10 @@
       5
      ]
     },
+    "casa_local": [
+     11,
+     10
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -44051,6 +44623,10 @@
       5
      ]
     },
+    "casa_local": [
+     11,
+     14
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -44245,6 +44821,10 @@
       8
      ]
     },
+    "casa_local": [
+     11,
+     7
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -44439,6 +45019,10 @@
       7
      ]
     },
+    "casa_local": [
+     11,
+     18
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -44633,6 +45217,10 @@
       6
      ]
     },
+    "casa_local": [
+     11,
+     9
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -44827,6 +45415,10 @@
       6
      ]
     },
+    "casa_local": [
+     11,
+     13
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -45021,6 +45613,10 @@
       3
      ]
     },
+    "casa_local": [
+     9,
+     22
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -45213,6 +45809,10 @@
       3
      ]
     },
+    "casa_local": [
+     9,
+     11
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -45249,20 +45849,20 @@
    ],
    "favorito": "1",
    "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
+   "propuesta": "✌ Doble 12",
    "signos": [
     "1",
-    "X"
+    "2"
    ],
    "reparto": [
-    77,
-    23
+    74,
+    26
    ],
-   "reparto_texto": "1 77 / X 23",
+   "reparto_texto": "1 74 / 2 26",
    "forzada": false,
-   "regla": "x_dobles",
+   "regla": "x_dobles+local_encaja",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.2 %) está a 2.9 puntos del 2 (21.0 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.2 %) está a 2.9 puntos del 2 (21.0 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Borussia Dortmund ha encajado 7 goles en 7 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12).",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -45565,6 +46165,10 @@
       2
      ]
     },
+    "casa_local": [
+     7,
+     7
+    ],
     "bajas": {
      "local": [
       {
@@ -46043,6 +46647,10 @@
       4
      ]
     },
+    "casa_local": [
+     6,
+     8
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -46076,7 +46684,7 @@
       "nombre": "Elias Niklas Baum",
       "tipo": "sancionado",
       "icono": "🟥",
-      "motivo": "Rot-Sperre",
+      "motivo": "Sanción por roja",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -46521,6 +47129,10 @@
       2
      ]
     },
+    "casa_local": [
+     7,
+     13
+    ],
     "bajas": {
      "local": [],
      "visitante": [
@@ -46974,6 +47586,10 @@
       1
      ]
     },
+    "casa_local": [
+     7,
+     11
+    ],
     "bajas": {
      "local": [
       {
@@ -47411,6 +48027,10 @@
       3
      ]
     },
+    "casa_local": [
+     7,
+     7
+    ],
     "bajas": {
      "local": [
       {
@@ -47941,6 +48561,10 @@
       3
      ]
     },
+    "casa_local": [
+     6,
+     8
+    ],
     "bajas": {
      "local": [
       {
@@ -48132,7 +48756,7 @@
       "H. Kane (4 goles, 12 % de los goles; Lesión de tobillo)",
       "I. Saibari (2 goles, 6 % de los goles; Lesión de tobillo)",
       "J. Musiala (1 gol, 3 % de los goles; Lesión muscular)",
-      "K. Laimer (1 gol, 3 % de los goles; Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus)"
+      "K. Laimer (1 gol, 3 % de los goles; Luxación de tendón en el tobillo derecho, operado el 29.11., unos tres meses de baja)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -48391,6 +49015,10 @@
       5
      ]
     },
+    "casa_local": [
+     6,
+     13
+    ],
     "bajas": {
      "local": [],
      "visitante": [
@@ -48459,7 +49087,7 @@
        "parte": 0.0303,
        "goles": 1,
        "duda": false,
-       "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
+       "motivo": "Luxación de tendón en el tobillo derecho, operado el 29.11., unos tres meses de baja",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -48552,7 +49180,7 @@
       "nombre": "K. Laimer",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
+      "motivo": "Luxación de tendón en el tobillo derecho, operado el 29.11., unos tres meses de baja",
       "duda_pct": null,
       "vuelta": "",
       "efecto": -0.000758,
@@ -48907,6 +49535,10 @@
       4
      ]
     },
+    "casa_local": [
+     7,
+     11
+    ],
     "bajas": {
      "local": [
       {
@@ -49455,6 +50087,10 @@
       1
      ]
     },
+    "casa_local": [
+     6,
+     10
+    ],
     "bajas": {
      "local": [
       {
@@ -49939,6 +50575,10 @@
       4
      ]
     },
+    "casa_local": [
+     8,
+     10
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -49975,20 +50615,20 @@
    ],
    "favorito": "1",
    "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
+   "propuesta": "✌ Doble 12",
    "signos": [
     "1",
-    "X"
+    "2"
    ],
    "reparto": [
-    66,
-    34
+    63,
+    37
    ],
-   "reparto_texto": "1 66 / X 34",
+   "reparto_texto": "1 63 / 2 37",
    "forzada": false,
-   "regla": "x_dobles",
+   "regla": "x_dobles+local_encaja",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.2 %) está a 3.6 puntos del 2 (27.9 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.2 %) está a 3.6 puntos del 2 (27.9 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y SpVgg Greuther Fürth ha encajado 8 goles en 7 partidos jugando en casa (1.14 por partido), menos de 1.2: se cambia la X por el 2 (12).",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -50294,6 +50934,10 @@
       3
      ]
     },
+    "casa_local": [
+     7,
+     8
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -50677,6 +51321,10 @@
       1
      ]
     },
+    "casa_local": [
+     9,
+     13
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -51093,6 +51741,10 @@
       4
      ]
     },
+    "casa_local": [
+     8,
+     10
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -51497,6 +52149,10 @@
       7
      ]
     },
+    "casa_local": [
+     8,
+     11
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -51533,20 +52189,20 @@
    ],
    "favorito": "1",
    "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
+   "propuesta": "✌ Doble 12",
    "signos": [
     "1",
-    "X"
+    "2"
    ],
    "reparto": [
-    62,
-    38
+    58,
+    42
    ],
-   "reparto_texto": "1 62 / X 38",
+   "reparto_texto": "1 58 / 2 42",
    "forzada": false,
-   "regla": "x_dobles",
+   "regla": "x_dobles+local_encaja",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 4.5 puntos del 2 (30.9 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 4.5 puntos del 2 (30.9 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Holstein Kiel ha encajado 7 goles en 8 partidos jugando en casa (0.88 por partido), menos de 1.2: se cambia la X por el 2 (12).",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -51845,6 +52501,10 @@
       2
      ]
     },
+    "casa_local": [
+     8,
+     7
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -52228,6 +52888,10 @@
       4
      ]
     },
+    "casa_local": [
+     9,
+     4
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -52625,6 +53289,10 @@
       5
      ]
     },
+    "casa_local": [
+     9,
+     16
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -52980,6 +53648,10 @@
       2
      ]
     },
+    "casa_local": [
+     9,
+     13
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -53377,6 +54049,10 @@
       4
      ]
     },
+    "casa_local": [
+     9,
+     10
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -53788,6 +54464,10 @@
       5
      ]
     },
+    "casa_local": [
+     9,
+     15
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -54164,6 +54844,10 @@
       3
      ]
     },
+    "casa_local": [
+     8,
+     9
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -54200,20 +54884,20 @@
    ],
    "favorito": "1",
    "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
+   "propuesta": "✌ Doble 12",
    "signos": [
     "1",
-    "X"
+    "2"
    ],
    "reparto": [
     78,
     22
    ],
-   "reparto_texto": "1 78 / X 22",
+   "reparto_texto": "1 78 / 2 22",
    "forzada": false,
-   "regla": "",
+   "regla": "local_encaja",
    "motivo": "",
-   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+   "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Hertha BSC ha encajado 5 goles en 7 partidos jugando en casa (0.71 por partido), menos de 1.2: se cambia la X por el 2 (12).",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -54575,6 +55259,10 @@
       5
      ]
     },
+    "casa_local": [
+     7,
+     5
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -54611,20 +55299,20 @@
    ],
    "favorito": "1",
    "tipo": "doble",
-   "propuesta": "✌ Doble 1X",
+   "propuesta": "✌ Doble 12",
    "signos": [
     "1",
-    "X"
+    "2"
    ],
    "reparto": [
     68,
     32
    ],
-   "reparto_texto": "1 68 / X 32",
+   "reparto_texto": "1 68 / 2 32",
    "forzada": false,
-   "regla": "",
+   "regla": "local_encaja",
    "motivo": "",
-   "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
+   "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y 1. FC Kaiserslautern ha encajado 7 goles en 7 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12).",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -54930,6 +55618,10 @@
       5
      ]
     },
+    "casa_local": [
+     7,
+     7
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -55285,6 +55977,10 @@
       4
      ]
     },
+    "casa_local": [
+     8,
+     10
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -55654,6 +56350,10 @@
       6
      ]
     },
+    "casa_local": [
+     9,
+     14
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -56037,6 +56737,10 @@
       6
      ]
     },
+    "casa_local": [
+     7,
+     5
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -56420,6 +57124,10 @@
       5
      ]
     },
+    "casa_local": [
+     9,
+     21
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -56838,6 +57546,10 @@
       2
      ]
     },
+    "casa_local": [
+     9,
+     11
+    ],
     "bajas": {
      "local": [],
      "visitante": []
@@ -56876,8 +57588,8 @@
     },
     "dobles": {
      "propuestos": 1365,
-     "acertados": 1044,
-     "pct": 76.5
+     "acertados": 1048,
+     "pct": 76.8
     },
     "triples": {
      "propuestos": 166,
@@ -56966,8 +57678,8 @@
     },
     "dobles": {
      "propuestos": 128,
-     "acertados": 103,
-     "pct": 80.5
+     "acertados": 104,
+     "pct": 81.2
     },
     "triples": {
      "propuestos": 3,
@@ -57319,11 +58031,11 @@
      24.4,
      30.6
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.4 %) está a 6.3 puntos del 2 (30.6 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.4 %) está a 6.3 puntos del 2 (30.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y FC Schalke 04 ha encajado 4 goles en 6 partidos jugando en casa (0.67 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "SP1",
@@ -57469,11 +58181,11 @@
      18.6,
      19.3
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.6 %) está a 0.7 puntos del 2 (19.3 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.6 %) está a 0.7 puntos del 2 (19.3 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y SC Freiburg ha encajado 8 goles en 7 partidos jugando en casa (1.14 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "SC0",
@@ -57649,11 +58361,11 @@
      26.4,
      28.8
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-0",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 2.4 puntos del 2 (28.8 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.4 %) está a 2.4 puntos del 2 (28.8 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y SV Darmstadt 98 ha encajado 7 goles en 8 partidos jugando en casa (0.88 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL2",
@@ -58179,11 +58891,11 @@
      21.2,
      22.4
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "3-2",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.2 %) está a 1.2 puntos del 2 (22.4 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.2 %) está a 1.2 puntos del 2 (22.4 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y FC Augsburg ha encajado 8 goles en 7 partidos jugando en casa (1.14 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL1",
@@ -58196,11 +58908,11 @@
      18.2,
      19.6
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "4-1",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.2 %) está a 1.4 puntos del 2 (19.6 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.2 %) está a 1.4 puntos del 2 (19.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Bayer 04 Leverkusen ha encajado 6 goles en 6 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL1",
@@ -58533,10 +59245,11 @@
      18.7,
      18.4
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-0",
     "signo": "1",
-    "acierta": true
+    "acierta": true,
+    "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y FC Bayern München ha encajado 5 goles en 6 partidos jugando en casa (0.83 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "N1",
@@ -59157,11 +59870,11 @@
      24.4,
      28.5
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "4-2",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.4 %) está a 4.1 puntos del 2 (28.5 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.4 %) está a 4.1 puntos del 2 (28.5 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y VfL Bochum ha encajado 7 goles en 7 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL2",
@@ -59339,11 +60052,11 @@
      23.0,
      28.4
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "3-0",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.0 %) está a 5.4 puntos del 2 (28.4 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.0 %) está a 5.4 puntos del 2 (28.4 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Dynamo Dresden ha encajado 5 goles en 6 partidos jugando en casa (0.83 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "N1",
@@ -59734,11 +60447,11 @@
      21.8,
      28.9
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "1-4",
     "signo": "2",
-    "acierta": false,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.8 %) está a 7.2 puntos del 2 (28.9 %), menos de 8: se cambia el 2 por la X."
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.8 %) está a 7.2 puntos del 2 (28.9 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y SC Paderborn 07 ha encajado 7 goles en 6 partidos jugando en casa (1.17 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL1",
@@ -59751,11 +60464,11 @@
      20.8,
      24.6
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "4-2",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.8 %) está a 3.8 puntos del 2 (24.6 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.8 %) está a 3.8 puntos del 2 (24.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Borussia Dortmund ha encajado 5 goles en 6 partidos jugando en casa (0.83 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL1",
@@ -59949,11 +60662,11 @@
      26.3,
      29.4
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "4-0",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.3 %) está a 3.1 puntos del 2 (29.4 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.3 %) está a 3.1 puntos del 2 (29.4 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Holstein Kiel ha encajado 7 goles en 7 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL2",
@@ -60094,11 +60807,11 @@
      27.6,
      30.8
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-2",
     "signo": "X",
-    "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (27.6 %) está a 3.2 puntos del 2 (30.8 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 27.6 a 41.6 (13.9 puntos) y los puntos por partido son 1.36 y 1.79 (diferencia 0.43). Sale doble con los dos más probables."
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (27.6 %) está a 3.2 puntos del 2 (30.8 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 27.6 a 41.6 (13.9 puntos) y los puntos por partido son 1.36 y 1.79 (diferencia 0.43). Sale doble con los dos más probables.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y DSC Arminia Bielefeld ha encajado 8 goles en 7 partidos jugando en casa (1.14 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL2",
@@ -60719,11 +61432,11 @@
      22.9,
      30.4
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "0-3",
     "signo": "2",
-    "acierta": false,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.9 %) está a 7.5 puntos del 2 (30.4 %), menos de 8: se cambia el 2 por la X."
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.9 %) está a 7.5 puntos del 2 (30.4 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y VfL Wolfsburg ha encajado 6 goles en 6 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL2",
@@ -61695,10 +62408,11 @@
      26.5,
      22.9
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "3-2",
     "signo": "1",
-    "acierta": true
+    "acierta": true,
+    "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y 1. FC Kaiserslautern ha encajado 5 goles en 6 partidos jugando en casa (0.83 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "SP1",
@@ -62293,11 +63007,11 @@
      21.6,
      24.0
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "1-2",
     "signo": "2",
-    "acierta": false,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.6 %) está a 2.4 puntos del 2 (24.0 %), menos de 8: se cambia el 2 por la X."
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.6 %) está a 2.4 puntos del 2 (24.0 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Borussia Dortmund ha encajado 3 goles en 5 partidos jugando en casa (0.60 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "SP1",
@@ -63531,11 +64245,11 @@
      25.7,
      33.0
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.7 %) está a 7.3 puntos del 2 (33.0 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 25.7 a 41.3 (15.6 puntos) y los puntos por partido son 1.00 y 1.25 (diferencia 0.25). Sale doble con los dos más probables."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.7 %) está a 7.3 puntos del 2 (33.0 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 25.7 a 41.3 (15.6 puntos) y los puntos por partido son 1.00 y 1.25 (diferencia 0.25). Sale doble con los dos más probables.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Dynamo Dresden ha encajado 4 goles en 5 partidos jugando en casa (0.80 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "SP1",
@@ -63681,10 +64395,11 @@
      25.8,
      25.7
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-0",
     "signo": "1",
-    "acierta": true
+    "acierta": true,
+    "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y VfL Bochum ha encajado 7 goles en 6 partidos jugando en casa (1.17 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL2",
@@ -64371,10 +65086,11 @@
      25.2,
      21.3
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-2",
     "signo": "X",
-    "acierta": true
+    "acierta": false,
+    "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y 1. FC Kaiserslautern ha encajado 3 goles en 5 partidos jugando en casa (0.60 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "E1",
@@ -65378,11 +66094,11 @@
      17.6,
      18.3
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "1-2",
     "signo": "2",
-    "acierta": false,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.6 %) está a 0.7 puntos del 2 (18.3 %), menos de 8: se cambia el 2 por la X."
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.6 %) está a 0.7 puntos del 2 (18.3 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y 1. FC Nürnberg ha encajado 7 goles en 6 partidos jugando en casa (1.17 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "SP1",
@@ -66020,11 +66736,11 @@
      27.0,
      27.4
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "3-2",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (27.0 %) está a 0.4 puntos del 2 (27.4 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (27.0 %) está a 0.4 puntos del 2 (27.4 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y VfL Bochum ha encajado 5 goles en 5 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL2",
@@ -66184,11 +66900,11 @@
      20.8,
      23.8
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.8 %) está a 3.0 puntos del 2 (23.8 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.8 %) está a 3.0 puntos del 2 (23.8 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Hertha BSC ha encajado 3 goles en 4 partidos jugando en casa (0.75 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "F1",
@@ -66566,11 +67282,11 @@
      24.2,
      30.8
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-2",
     "signo": "X",
-    "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.2 %) está a 6.6 puntos del 2 (30.8 %), menos de 8: se cambia el 2 por la X."
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.2 %) está a 6.6 puntos del 2 (30.8 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y SC Paderborn 07 ha encajado 4 goles en 4 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL1",
@@ -66583,11 +67299,11 @@
      17.5,
      22.0
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "5-2",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.5 %) está a 4.5 puntos del 2 (22.0 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.5 %) está a 4.5 puntos del 2 (22.0 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y RB Leipzig ha encajado 0 goles en 4 partidos jugando en casa (0.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL1",
@@ -66600,11 +67316,11 @@
      20.6,
      21.0
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.6 %) está a 0.4 puntos del 2 (21.0 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.6 %) está a 0.4 puntos del 2 (21.0 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Borussia Dortmund ha encajado 2 goles en 4 partidos jugando en casa (0.50 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL1",
@@ -66854,11 +67570,11 @@
      26.1,
      33.8
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "1-2",
     "signo": "2",
-    "acierta": false,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.1 %) está a 7.6 puntos del 2 (33.8 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.1 a 40.1 (13.9 puntos) y los puntos por partido son 0.80 y 1.40 (diferencia 0.60). Sale doble con los dos más probables."
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.1 %) está a 7.6 puntos del 2 (33.8 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.1 a 40.1 (13.9 puntos) y los puntos por partido son 0.80 y 1.40 (diferencia 0.60). Sale doble con los dos más probables.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Holstein Kiel ha encajado 5 goles en 5 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL2",
@@ -67932,11 +68648,11 @@
      22.6,
      24.4
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-2",
     "signo": "X",
-    "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.6 %) está a 1.8 puntos del 2 (24.4 %), menos de 8: se cambia el 2 por la X."
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.6 %) está a 1.8 puntos del 2 (24.4 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y FC Bayern München ha encajado 2 goles en 3 partidos jugando en casa (0.67 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "SP1",
@@ -68360,11 +69076,11 @@
      18.3,
      21.9
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-4",
     "signo": "2",
-    "acierta": false,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.3 %) está a 3.6 puntos del 2 (21.9 %), menos de 8: se cambia el 2 por la X."
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.3 %) está a 3.6 puntos del 2 (21.9 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Bayer 04 Leverkusen ha encajado 1 goles en 3 partidos jugando en casa (0.33 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "I1",
@@ -68594,11 +69310,11 @@
      28.0,
      35.5
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "0-3",
     "signo": "2",
-    "acierta": false,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.0 %) está a 7.5 puntos del 2 (35.5 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.0 a 36.5 (8.5 puntos) y los puntos por partido son 2.00 y 2.78 (diferencia 0.78). Sale doble con los dos más probables."
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.0 %) está a 7.5 puntos del 2 (35.5 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.0 a 36.5 (8.5 puntos) y los puntos por partido son 2.00 y 2.78 (diferencia 0.78). Sale doble con los dos más probables.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y 1. FC Kaiserslautern ha encajado 0 goles en 4 partidos jugando en casa (0.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "F1",
@@ -70104,11 +70820,11 @@
      20.1,
      26.5
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "4-0",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.1 %) está a 6.4 puntos del 2 (26.5 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.1 %) está a 6.4 puntos del 2 (26.5 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y RB Leipzig ha encajado 0 goles en 3 partidos jugando en casa (0.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL1",
@@ -70373,11 +71089,11 @@
      18.1,
      19.2
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "1-0",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.1 %) está a 1.1 puntos del 2 (19.2 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.1 %) está a 1.1 puntos del 2 (19.2 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Hertha BSC ha encajado 3 goles en 3 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL2",
@@ -70507,11 +71223,11 @@
      18.0,
      20.8
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-3",
     "signo": "2",
-    "acierta": false,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.0 %) está a 2.8 puntos del 2 (20.8 %), menos de 8: se cambia el 2 por la X."
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (18.0 %) está a 2.8 puntos del 2 (20.8 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y VfB Stuttgart ha encajado 2 goles en 2 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "N1",
@@ -71344,11 +72060,11 @@
      21.0,
      26.8
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "6-1",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.0 %) está a 5.8 puntos del 2 (26.8 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.0 %) está a 5.8 puntos del 2 (26.8 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y FC Bayern München ha encajado 1 goles en 2 partidos jugando en casa (0.50 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "SP1",
@@ -72024,10 +72740,11 @@
      29.7,
      24.4
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-0",
     "signo": "1",
-    "acierta": true
+    "acierta": true,
+    "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y 1. FC Kaiserslautern ha encajado 0 goles en 3 partidos jugando en casa (0.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "SP1",
@@ -72999,11 +73716,11 @@
      25.0,
      30.6
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "0-1",
     "signo": "2",
-    "acierta": false,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.0 %) está a 5.5 puntos del 2 (30.6 %), menos de 8: se cambia el 2 por la X."
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.0 %) está a 5.5 puntos del 2 (30.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y VfL Bochum ha encajado 3 goles en 3 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL2",
@@ -73016,11 +73733,11 @@
      17.5,
      18.0
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-1",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.5 %) está a 0.5 puntos del 2 (18.0 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (17.5 %) está a 0.5 puntos del 2 (18.0 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y Hertha BSC ha encajado 2 goles en 2 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "BL2",
@@ -73033,10 +73750,11 @@
      24.8,
      24.6
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "2-0",
     "signo": "1",
-    "acierta": true
+    "acierta": true,
+    "por_que": "<b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y FC St. Pauli ha encajado 3 goles en 3 partidos jugando en casa (1.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "SC0",
@@ -73232,11 +73950,11 @@
      20.5,
      27.5
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "4-4",
     "signo": "X",
-    "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.5 %) está a 7.0 puntos del 2 (27.5 %), menos de 8: se cambia el 2 por la X."
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (20.5 %) está a 7.0 puntos del 2 (27.5 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y 1. FC Nürnberg ha encajado 2 goles en 3 partidos jugando en casa (0.67 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "N1",
@@ -75470,11 +76188,11 @@
      23.1,
      29.3
     ],
-    "propuesta": "✌ 1X",
+    "propuesta": "✌ 12",
     "marcador": "1-0",
     "signo": "1",
     "acierta": true,
-    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.1 %) está a 6.2 puntos del 2 (29.3 %), menos de 8: se cambia el 2 por la X."
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (23.1 %) está a 6.2 puntos del 2 (29.3 %), menos de 8: se cambia el 2 por la X.<br><b>Regla del local que encaja poco (27-12-2026)</b>: era 1X, y 1. FC Kaiserslautern ha encajado 0 goles en 2 partidos jugando en casa (0.00 por partido), menos de 1.2: se cambia la X por el 2 (12)."
    },
    {
     "liga": "SP1",
@@ -96451,6 +97169,93 @@
    "desde": "13-12",
    "desde_ts": 1797120000,
    "partidos": {
+    "BL1|1. FSV Mainz 05|SC Freiburg": [
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
+    ],
+    "BL1|TSG Hoffenheim|FC Bayern München": [
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
+     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 6 % de los goles",
+     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
+    ],
+    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
+     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
+    ],
+    "BL1|FC Bayern München|SV Werder Bremen": [
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
+     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
+    ],
+    "BL1|1. FSV Mainz 05|1. FC Köln": [
+     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
+     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
+    ],
+    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
+    ],
+    "BL1|SV 07 Elversberg|Hamburger SV": [
+     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
+     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
+    ],
+    "BL1|RB Leipzig|Borussia Dortmund": [
+     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
+     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
+     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
+    ],
+    "BL1|SC Freiburg|VfB Stuttgart": [
+     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
+     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
+     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
+     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
+     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
+    ],
+    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
+     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
+     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
+     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
+     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
+     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
+     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
+     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
+     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
+     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
+     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
+     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
+    ],
+    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
+     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
+     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
+     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
+     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
+     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
+     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
+     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
+     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
+    ],
     "E0|Brentford|Newcastle": [
      "🟥 Caoimhín Kelleher (Brentford) · Sancionado · 8 % de los goles",
      "🚑 Nathan Collins (Brentford) · Lesión de rodilla · 8 % de los goles",
@@ -96611,93 +97416,6 @@
     ],
     "E0|Newcastle|Man City": [
      "❓ Malick Thiaw (Newcastle) · Lesión en la cabeza · en duda · 4 % de los goles"
-    ],
-    "BL1|1. FSV Mainz 05|SC Freiburg": [
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
-    ],
-    "BL1|TSG Hoffenheim|FC Bayern München": [
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
-     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 6 % de los goles",
-     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
-    ],
-    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
-     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
-    ],
-    "BL1|FC Bayern München|SV Werder Bremen": [
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
-     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
-    ],
-    "BL1|1. FSV Mainz 05|1. FC Köln": [
-     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
-     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
-    ],
-    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
-    ],
-    "BL1|SV 07 Elversberg|Hamburger SV": [
-     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
-     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
-    ],
-    "BL1|RB Leipzig|Borussia Dortmund": [
-     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
-     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
-     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
-    ],
-    "BL1|SC Freiburg|VfB Stuttgart": [
-     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
-     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
-     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
-     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
-     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
-    ],
-    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
-     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
-     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
-     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
-     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
-     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
-     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
-     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
-     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
-     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
-     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
-     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
-    ],
-    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
-     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
-     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
-     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
-     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
-     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
-     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
-     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
-     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
     ],
     "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
      "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",

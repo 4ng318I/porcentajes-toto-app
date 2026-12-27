@@ -19,11 +19,11 @@ pone en línea en un minuto). Visión conjunta: `docs/contexto-proyecto.md` del 
 
 ## Ficheros
 - `index.html`, `css/app.css`, `js/app.js` (pinta), `js/modelo.js` (cuentas), `datos.json`.
-- `sw.js`: service worker; `const VERSION` (hoy 28) da nombre a la caché (`toto1x2-v28`).
+- `sw.js`: service worker; `const VERSION` (hoy 29) da nombre a la caché (`toto1x2-v29`).
 - `manifest.webmanifest`, `icons/`, `capturas/`, `.nojekyll` (Pages sirve tal cual).
 
 ## Versiones
-- `datos.json` lleva `version` (hoy 18, `publicar.VERSION_DATOS` en el panel). La app no la
+- `datos.json` lleva `version` (hoy 19, `publicar.VERSION_DATOS` en el panel). La app no la
   comprueba, pero se sube cuando cambia su forma o su contenido.
 - Al cambiar la app (js, css, html) o la forma de datos.json: subir `VERSION` de `sw.js` para que
   el móvil tire la copia vieja, y publicar datos.json.
