@@ -1,6 +1,6 @@
 {
  "version": 19,
- "generado": "2026-12-27T14:45:58+00:00",
+ "generado": "2026-12-27T14:46:04+00:00",
  "actualizado": "2026-12-27T14:45:50+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
@@ -21881,7 +21881,7 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003226,
+        "efecto": -0.003225,
         "cuenta": true
        },
        {
@@ -21929,7 +21929,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.003226,
+       "local": -0.003225,
        "visitante": -0.00035
       }
      },
