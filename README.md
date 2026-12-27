@@ -37,6 +37,11 @@ hay cobertura, busca datos nuevos sola y, si los hay, avisa para recargar.
 * **📊 Aciertos** — cómo va el modelo esta temporada: favorito, fijos, dobles y triples, con
   el resumen de todos los partidos y el de los del Toto, y las últimas jornadas ya jugadas.
 
+Las reglas de la propuesta (también las reglas 1 a 5 de BL1 y BL2 y el filtro de mercado, 27-12-2026) se
+encienden y apagan **en el panel del PC** (pestaña 🧮 Reglas); la app recibe su estado en cada
+publicación y da lo mismo que el PC (paridad: 8 secciones, 29.322 comprobaciones, 0 fallos). Las cuotas
+de datos.json solo sirven al filtro (apagado de serie); nunca entran en los %.
+
 Arriba del todo, la fecha de los datos: hasta cuándo llega lo que estás mirando. Detrás va
 **· PC sáb 12/12 10:15**, que es cuándo el ordenador bajó los resultados por última vez (no
 cuándo se publicó esto). Si eso fue hace **más de un día**, la línea se pone ámbar y avisa:
@@ -107,7 +112,7 @@ con **📥 Importar bajas del móvil** (pegar y listo).
 | `index.html` | la página entera: cabecera, pestañas y listas |
 | `css/app.css` | el tema gris oscuro, pensado para pantalla de móvil |
 | `js/app.js` | lee `datos.json` y pinta la app |
-| `js/modelo.js` | lo único que se calcula aquí: el efecto de las bajas, la propuesta y la 💡X |
+| `js/modelo.js` | lo único que se calcula aquí: el efecto de las bajas, la propuesta con todas sus reglas (incluidas la del local que encaja poco, las reglas 2 a 5 de BL1/BL2 y el filtro de mercado) y la 💡X |
 | `datos.json` | lo que se publica desde el PC (jornada, aciertos y los números del modelo) |
 | `manifest.webmanifest` | nombre, colores e iconos para que se pueda instalar |
 | `sw.js` | el service worker: guarda la app para abrirla sin conexión |
