@@ -1,7 +1,7 @@
 {
  "version": 18,
- "generado": "2026-12-26T20:21:39+00:00",
- "actualizado": "2026-12-26T20:21:06+00:00",
+ "generado": "2026-12-27T10:05:24+00:00",
+ "actualizado": "2026-12-27T10:05:14+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25, Scottish Premiership · jornada 22",
@@ -665,6 +665,16 @@
         "cuenta": false
        },
        {
+        "nombre": "Thomas Meunier",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión muscular",
+        "duda_pct": 25,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Enzo Le Fée",
         "tipo": "duda",
         "icono": "❓",
@@ -1173,7 +1183,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.9 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.8 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -1195,7 +1205,9 @@
        ],
        "forma": "1 pts, 3:13 · 0.20 por partido",
        "goleadores": [],
-       "bajas": [],
+       "bajas": [
+        "Emersonn Correia da Silva (3 goles, 17 % de los goles; Lesión sin especificar, en duda)"
+       ],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -1328,7 +1340,23 @@
        ]
       },
       "bajas": {
-       "local": [],
+       "local": [
+        {
+         "nombre": "Emersonn Correia da Silva",
+         "parte": 0.1667,
+         "goles": 3,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        }
+       ],
        "visitante": [
         {
          "nombre": "Callum Wilson",
@@ -1361,6 +1389,16 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Emersonn Correia da Silva",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.001458,
+        "cuenta": true
        },
        {
         "nombre": "Exequiel Palacios",
@@ -1431,14 +1469,14 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001785,
+        "efecto": -0.001786,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": 0.0,
-       "visitante": -0.001785
+       "local": -0.001458,
+       "visitante": -0.001786
       }
      },
      "avisos_mercado": []
@@ -2026,7 +2064,7 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001136,
+        "efecto": -0.001138,
         "cuenta": true
        },
        {
@@ -2126,7 +2164,7 @@
         "motivo": "Sancionado",
         "duda_pct": null,
         "vuelta": "02-01",
-        "efecto": -0.002273,
+        "efecto": -0.002275,
         "cuenta": true
        },
        {
@@ -2228,13 +2266,13 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": 75,
         "vuelta": "",
-        "efecto": -0.00038,
+        "efecto": -0.000381,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.011727,
+       "local": -0.011731,
        "visitante": -0.001521
       }
      },
@@ -2296,7 +2334,7 @@
        "forma": "12 pts, 10:3 · 2.40 por partido",
        "goleadores": [],
        "bajas": [
-        "Yoane Wissa (1 gol, 4 % de los goles; Sancionado)"
+        "Malick Thiaw (1 gol, 4 % de los goles; Lesión en la cabeza, en duda)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -2339,7 +2377,7 @@
         "pct": [
          38.6,
          23.6,
-         37.9
+         37.8
         ]
        },
        {
@@ -2430,11 +2468,11 @@
       "bajas": {
        "local": [
         {
-         "nombre": "Yoane Wissa",
-         "parte": 0.0417,
+         "nombre": "Malick Thiaw",
+         "parte": 0.04,
          "goles": 1,
-         "duda": false,
-         "motivo": "Sancionado",
+         "duda": true,
+         "motivo": "Lesión en la cabeza",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -2442,7 +2480,7 @@
          "desde_fecha": "",
          "partidos_sin": 0,
          "partidos_equipo": 16,
-         "vuelta": "2026-12-30"
+         "vuelta": ""
         }
        ],
        "visitante": []
@@ -2467,6 +2505,16 @@
         "cuenta": false
        },
        {
+        "nombre": "Malick Thiaw",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión en la cabeza",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.00035,
+        "cuenta": true
+       },
+       {
         "nombre": "Tino Livramento",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -2475,16 +2523,6 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
-       },
-       {
-        "nombre": "Yoane Wissa",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": -0.002085,
-        "cuenta": true
        }
       ],
       "visitante": [
@@ -2501,7 +2539,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.002085,
+       "local": -0.00035,
        "visitante": 0.0
       }
      },
@@ -3125,7 +3163,7 @@
         "tipo": "duda",
         "icono": "❓",
         "motivo": "Lesión sin especificar",
-        "duda_pct": 75,
+        "duda_pct": 25,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -7191,7 +7229,7 @@
         }
        ],
        "bajas": [
-        "Giannis Konstantelias (1 gol, 5 % de los goles; Rotura del ligamento cruzado, lleva 3 meses y 3 semanas)"
+        "G. Konstantelias (1 gol, 5 % de los goles; Lesión (sin detalles))"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -7461,17 +7499,17 @@
       "bajas": {
        "local": [
         {
-         "nombre": "Giannis Konstantelias",
+         "nombre": "G. Konstantelias",
          "parte": 0.0476,
          "goles": 1,
          "duda": false,
-         "motivo": "Rotura del ligamento cruzado",
-         "desde": "3 meses y 3 semanas",
+         "motivo": "Lesión (sin detalles)",
+         "desde": "",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-09-06",
-         "partidos_sin": 12,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14,
          "vuelta": ""
         }
@@ -7500,70 +7538,10 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Julian Ryerson",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por doble amarilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Waldemar Anton",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por roja",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Emre Can",
+        "nombre": "E. Can",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Giannis Konstantelias",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.00119,
-        "cuenta": true
-       },
-       {
-        "nombre": "Samuele Inácio",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de menisco",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Mussa Kaba",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de ligamentos del hombro",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Luca Reggiani",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Fractura de metatarsiano",
+        "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -7578,6 +7556,56 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "G. Konstantelias",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión (sin detalles)",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.00119,
+        "cuenta": true
+       },
+       {
+        "nombre": "L. Reggiani",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión en el pie",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "S. Inacio",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "W. Anton",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sanción",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Julian Ryerson",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sanción por doble amarilla",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -7588,7 +7616,7 @@
         "motivo": "Enfermedad",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003845,
+        "efecto": -0.003846,
         "cuenta": true
        },
        {
@@ -7625,7 +7653,7 @@
       "consultado": true,
       "efecto": {
        "local": -0.00119,
-       "visitante": -0.003845
+       "visitante": -0.003846
       }
      },
      "avisos_mercado": []
@@ -7661,7 +7689,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.1 puntos del 2 (23.9 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.0 puntos del 2 (23.9 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -7696,9 +7724,7 @@
          "baja": false
         }
        ],
-       "bajas": [
-        "Raphael Onyedika (1 gol, 5 % de los goles; Sanción por amarillas)"
-       ],
+       "bajas": [],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -7751,8 +7777,8 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         55.6,
-         22.6,
+         55.7,
+         22.5,
          21.8
         ]
        },
@@ -7776,19 +7802,12 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.86,
+       "local": 1.87,
        "visitante": 1.08,
        "media": 1.51,
-       "sin_bajas": [
-        1.87,
-        1.08
-       ]
+       "sin_bajas": null
       },
-      "sin_bajas": [
-       54.2,
-       21.9,
-       23.9
-      ],
+      "sin_bajas": null,
       "recalibracion": null,
       "base": {
        "pct": [
@@ -7956,23 +7975,7 @@
        ]
       },
       "bajas": {
-       "local": [
-        {
-         "nombre": "Raphael Onyedika",
-         "parte": 0.0476,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Sanción por amarillas",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        }
-       ],
+       "local": [],
        "visitante": []
       },
       "mercado": null
@@ -7980,26 +7983,6 @@
      "sugerencias_x": [],
      "lesionados": {
       "local": [
-       {
-        "nombre": "Raphael Onyedika",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por amarillas",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.00238,
-        "cuenta": true
-       },
-       {
-        "nombre": "Elias Baum",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por roja",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
        {
         "nombre": "M. Gotze",
         "tipo": "lesionado",
@@ -8021,6 +8004,16 @@
         "cuenta": false
        },
        {
+        "nombre": "Elias Niklas Baum",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Rot-Sperre",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Raphael Onyedika Nwadike",
         "tipo": "sancionado",
         "icono": "🟥",
@@ -8033,37 +8026,17 @@
       ],
       "visitante": [
        {
-        "nombre": "Ralf Fährmann",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura de fibras en los aductores",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Junior Dina Ebimbe",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura de un haz muscular en el muslo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Emil Højlund",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el tendón de Aquiles",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "B. Lasme",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "J. Dina Ebimbe",
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión en el muslo",
@@ -8085,7 +8058,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.00238,
+       "local": 0.0,
        "visitante": 0.0
       }
      },
@@ -8505,40 +8478,40 @@
      "lesionados": {
       "local": [
        {
+        "nombre": "A. Hajdari",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión en el pie",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Bernardo",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión muscular en los aductores",
+        "motivo": "Lesión muscular",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
-        "nombre": "Albian Hajdari",
+        "nombre": "N. De Cat",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión de menisco",
+        "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
-        "nombre": "Nathan De Cat",
+        "nombre": "V. Gendrey",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión del menisco externo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Valentin Gendrey",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Fractura de peroné",
+        "motivo": "Lesión de tobillo",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -8546,16 +8519,6 @@
        }
       ],
       "visitante": [
-       {
-        "nombre": "Luca Dürholtz",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Mononucleosis",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
        {
         "nombre": "C. Campbell",
         "tipo": "lesionado",
@@ -8968,40 +8931,10 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Stefano Marino",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por doble amarilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.01316,
-        "cuenta": true
-       },
-       {
-        "nombre": "Dominik Bilogrevic",
+        "nombre": "Curda",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Rotura de ligamentos del tobillo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Laurin Curda",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Fractura de fémur",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Samúel Fridjónsson",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Molestias en la rodilla",
+        "motivo": "Oberschenkelbruch",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -9016,24 +8949,34 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Stefano Marino",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sanción por doble amarilla",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.013158,
+        "cuenta": true
        }
       ],
       "visitante": [
        {
-        "nombre": "Marc Guiu",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión tendinosa en el muslo",
+        "nombre": "A. Ouedraogo",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de hombro",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
-        "nombre": "A. Ouedraogo",
+        "nombre": "M. Guiu",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión de hombro",
+        "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -9052,7 +8995,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.01316,
+       "local": -0.013158,
        "visitante": 0.0
       }
      },
@@ -9070,9 +9013,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      34.5,
+      34.7,
       22.4,
-      43.1
+      43.0
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -9125,8 +9068,7 @@
         }
        ],
        "bajas": [
-        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 1 semana)",
-        "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 3 semanas)"
+        "T. Dallinga (2 goles, 10 % de los goles; Lesión de rodilla)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -9182,9 +9124,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         31.9,
-         24.0,
-         44.2
+         32.0,
+         23.9,
+         44.0
         ]
        },
        {
@@ -9207,7 +9149,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.37,
+       "local": 1.38,
        "visitante": 1.65,
        "media": 1.51,
        "sin_bajas": [
@@ -9403,32 +9345,17 @@
       "bajas": {
        "local": [
         {
-         "nombre": "Ragnar Ache",
-         "parte": 0.1053,
+         "nombre": "T. Dallinga",
+         "parte": 0.0952,
          "goles": 2,
          "duda": false,
-         "motivo": "Lesión muscular",
-         "desde": "1 semana",
+         "motivo": "Lesión de rodilla",
+         "desde": "",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-12-19",
-         "partidos_sin": 1,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Thijs Dallinga",
-         "parte": 0.2,
-         "goles": 2,
-         "duda": false,
-         "motivo": "Rotura del ligamento cruzado",
-         "desde": "2 meses y 3 semanas",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "2026-10-06",
-         "partidos_sin": 10,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14,
          "vuelta": ""
         }
@@ -9456,36 +9383,6 @@
      "sugerencias_x": [],
      "lesionados": {
       "local": [
-       {
-        "nombre": "Timo Hübers",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Ragnar Ache",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión muscular",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.002633,
-        "cuenta": true
-       },
-       {
-        "nombre": "Thijs Dallinga",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.005,
-        "cuenta": true
-       },
        {
         "nombre": "A. Castro-Montes",
         "tipo": "lesionado",
@@ -9547,6 +9444,16 @@
         "cuenta": false
        },
        {
+        "nombre": "T. Dallinga",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.002381,
+        "cuenta": true
+       },
+       {
         "nombre": "T. Hubers",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -9559,30 +9466,20 @@
       ],
       "visitante": [
        {
-        "nombre": "Florent Muslija",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "D. Scherhant",
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión en un dedo del pie",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001785,
+        "efecto": -0.001786,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.007619,
-       "visitante": -0.001785
+       "local": -0.002381,
+       "visitante": -0.001786
       }
      },
      "avisos_mercado": []
@@ -10001,26 +9898,6 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Angelo Stiller",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por doble amarilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Ramon Hendriks",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el pie",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "J. Chabot",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -10039,24 +9916,34 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Angelo Stiller",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sanción por doble amarilla",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
        }
       ],
       "visitante": [
        {
-        "nombre": "Steve Mounié",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión sin especificar",
+        "nombre": "C. Matsima",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión (sin detalles)",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
-        "nombre": "C. Matsima",
+        "nombre": "S. Mounie",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión (sin detalles)",
+        "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -10172,11 +10059,11 @@
         }
        ],
        "bajas": [
-        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 6 días)",
-        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 4 semanas)",
-        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes y 1 día)",
-        "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
-        "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
+        "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)",
+        "H. Kane (4 goles, 12 % de los goles; Lesión de tobillo)",
+        "I. Saibari (2 goles, 6 % de los goles; Lesión de tobillo)",
+        "J. Musiala (1 gol, 3 % de los goles; Lesión muscular)",
+        "K. Laimer (1 gol, 3 % de los goles; Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -10439,71 +10326,71 @@
        "local": [],
        "visitante": [
         {
-         "nombre": "Harry Kane",
-         "parte": 0.1429,
-         "goles": 4,
-         "duda": false,
-         "motivo": "Rotura de la sindesmosis",
-         "desde": "1 mes y 6 días",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "2026-11-20",
-         "partidos_sin": 5,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Konrad Laimer",
-         "parte": 0.0345,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Lesión",
-         "desde": "4 semanas",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "2026-11-28",
-         "partidos_sin": 4,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Jamal Musiala",
-         "parte": 0.0345,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Rotura de fibras en el muslo",
-         "desde": "1 mes y 1 día",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "2026-11-25",
-         "partidos_sin": 4,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Ismael Saibari",
-         "parte": 0.0769,
-         "goles": 2,
-         "duda": true,
-         "motivo": "Rotura de la sindesmosis",
-         "desde": "1 mes y 3 semanas",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "2026-11-05",
-         "partidos_sin": 6,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        },
-        {
          "nombre": "A. Pavlovic",
          "parte": 0.0606,
          "goles": 2,
          "duda": false,
          "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14,
+         "vuelta": ""
+        },
+        {
+         "nombre": "H. Kane",
+         "parte": 0.1212,
+         "goles": 4,
+         "duda": false,
+         "motivo": "Lesión de tobillo",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14,
+         "vuelta": ""
+        },
+        {
+         "nombre": "I. Saibari",
+         "parte": 0.0606,
+         "goles": 2,
+         "duda": false,
+         "motivo": "Lesión de tobillo",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14,
+         "vuelta": ""
+        },
+        {
+         "nombre": "J. Musiala",
+         "parte": 0.0303,
+         "goles": 1,
+         "duda": false,
+         "motivo": "Lesión muscular",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14,
+         "vuelta": ""
+        },
+        {
+         "nombre": "K. Laimer",
+         "parte": 0.0303,
+         "goles": 1,
+         "duda": false,
+         "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -10521,20 +10408,20 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Enzo Leopold",
+        "nombre": "D. Hashioka",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
+        "motivo": "Lesión muscular",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
-        "nombre": "D. Hashioka",
+        "nombre": "E. Leopold",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión muscular",
+        "motivo": "Lesión (sin detalles)",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -10553,46 +10440,6 @@
       ],
       "visitante": [
        {
-        "nombre": "Harry Kane",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura de la sindesmosis",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.003573,
-        "cuenta": true
-       },
-       {
-        "nombre": "Konrad Laimer",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.000863,
-        "cuenta": true
-       },
-       {
-        "nombre": "Jamal Musiala",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura de fibras en el muslo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.000863,
-        "cuenta": true
-       },
-       {
-        "nombre": "Ismael Saibari",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Rotura de la sindesmosis",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.000673,
-        "cuenta": true
-       },
-       {
         "nombre": "A. Pavlovic",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -10600,6 +10447,46 @@
         "duda_pct": null,
         "vuelta": "",
         "efecto": -0.001515,
+        "cuenta": true
+       },
+       {
+        "nombre": "H. Kane",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.00303,
+        "cuenta": true
+       },
+       {
+        "nombre": "I. Saibari",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.001515,
+        "cuenta": true
+       },
+       {
+        "nombre": "J. Musiala",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.000758,
+        "cuenta": true
+       },
+       {
+        "nombre": "K. Laimer",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.000758,
         "cuenta": true
        },
        {
@@ -10616,7 +10503,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.007466
+       "visitante": -0.007555
       }
      },
      "avisos_mercado": []
@@ -10977,40 +10864,10 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Keke Topp",
+        "nombre": "J. Stage",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Salim Musah",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura muscular en el muslo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Moussa Ndiaye",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Problemas musculares en la ingle",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Jens Stage",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Rotura tendinosa en el muslo",
+        "motivo": "Lesión muscular",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -11021,6 +10878,26 @@
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Enfermedad",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "K. Topp",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión (sin detalles)",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. N'Diaye",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión en la ingle",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -11057,6 +10934,16 @@
         "cuenta": false
        },
        {
+        "nombre": "S. Musah",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Y. Regeer",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -11069,20 +10956,10 @@
       ],
       "visitante": [
        {
-        "nombre": "Andrik Markgraf",
+        "nombre": "A. Markgraf",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Josip Juranović",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Enfermedad",
+        "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -11093,6 +10970,16 @@
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión muscular",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "J. Juranovic",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Enfermedad",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -11541,46 +11428,6 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Berkay Özcan",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de la sindesmosis",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Warmed Omari",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura de la sindesmosis",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Nicolai Remberg",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Jairo Samperio",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión de la cápsula articular",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "B. Nadir",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -11599,6 +11446,26 @@
         "vuelta": "",
         "efecto": -0.005358,
         "cuenta": true
+       },
+       {
+        "nombre": "N. Remberg",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión (sin detalles)",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "W. Omari",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -19507,7 +19374,7 @@
         "tipo": "duda",
         "icono": "❓",
         "motivo": "Lesión sin especificar",
-        "duda_pct": 75,
+        "duda_pct": 25,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -20181,6 +20048,16 @@
         "cuenta": false
        },
        {
+        "nombre": "Thomas Meunier",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión muscular",
+        "duda_pct": 25,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Enzo Le Fée",
         "tipo": "duda",
         "icono": "❓",
@@ -20249,7 +20126,7 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001136,
+        "efecto": -0.001138,
         "cuenta": true
        },
        {
@@ -20336,7 +20213,7 @@
       "consultado": true,
       "efecto": {
        "local": -0.00632,
-       "visitante": -0.009476
+       "visitante": -0.009478
       }
      },
      "avisos_mercado": [
@@ -20708,7 +20585,9 @@
        ],
        "forma": "12 pts, 10:3 · 2.40 por partido",
        "goleadores": [],
-       "bajas": [],
+       "bajas": [
+        "Malick Thiaw (1 gol, 4 % de los goles; Lesión en la cabeza, en duda)"
+       ],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -20835,7 +20714,23 @@
          "vuelta": ""
         }
        ],
-       "visitante": []
+       "visitante": [
+        {
+         "nombre": "Malick Thiaw",
+         "parte": 0.04,
+         "goles": 1,
+         "duda": true,
+         "motivo": "Lesión en la cabeza",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        }
+       ]
       },
       "mercado": null
      },
@@ -20905,6 +20800,16 @@
         "cuenta": false
        },
        {
+        "nombre": "Malick Thiaw",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión en la cabeza",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.00035,
+        "cuenta": true
+       },
+       {
         "nombre": "Tino Livramento",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -20917,8 +20822,8 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.003332,
-       "visitante": 0.0
+       "local": -0.003333,
+       "visitante": -0.00035
       }
      },
      "avisos_mercado": []
@@ -23270,7 +23175,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.9 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.8 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -23292,7 +23197,9 @@
        ],
        "forma": "1 pts, 3:13 · 0.20 por partido",
        "goleadores": [],
-       "bajas": [],
+       "bajas": [
+        "Emersonn Correia da Silva (3 goles, 17 % de los goles; Lesión sin especificar, en duda)"
+       ],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -23425,7 +23332,23 @@
        ]
       },
       "bajas": {
-       "local": [],
+       "local": [
+        {
+         "nombre": "Emersonn Correia da Silva",
+         "parte": 0.1667,
+         "goles": 3,
+         "duda": true,
+         "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 16,
+         "vuelta": ""
+        }
+       ],
        "visitante": [
         {
          "nombre": "Callum Wilson",
@@ -23458,6 +23381,16 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Emersonn Correia da Silva",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión sin especificar",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.001459,
+        "cuenta": true
        },
        {
         "nombre": "Exequiel Palacios",
@@ -23534,7 +23467,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": 0.0,
+       "local": -0.001459,
        "visitante": -0.001785
       }
      },
@@ -24770,6 +24703,16 @@
         "icono": "❓",
         "motivo": "Enfermedad",
         "duda_pct": 75,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Thomas Meunier",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión muscular",
+        "duda_pct": 25,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -27260,7 +27203,7 @@
        "forma": "12 pts, 10:3 · 2.40 por partido",
        "goleadores": [],
        "bajas": [
-        "Yoane Wissa (1 gol, 4 % de los goles; Sancionado)"
+        "Malick Thiaw (1 gol, 4 % de los goles; Lesión en la cabeza, en duda)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -27303,7 +27246,7 @@
         "pct": [
          38.6,
          23.6,
-         37.9
+         37.8
         ]
        },
        {
@@ -27394,11 +27337,11 @@
       "bajas": {
        "local": [
         {
-         "nombre": "Yoane Wissa",
-         "parte": 0.0417,
+         "nombre": "Malick Thiaw",
+         "parte": 0.04,
          "goles": 1,
-         "duda": false,
-         "motivo": "Sancionado",
+         "duda": true,
+         "motivo": "Lesión en la cabeza",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -27406,7 +27349,7 @@
          "desde_fecha": "",
          "partidos_sin": 0,
          "partidos_equipo": 16,
-         "vuelta": "2026-12-30"
+         "vuelta": ""
         }
        ],
        "visitante": []
@@ -27427,6 +27370,16 @@
         "cuenta": false
        },
        {
+        "nombre": "Malick Thiaw",
+        "tipo": "duda",
+        "icono": "❓",
+        "motivo": "Lesión en la cabeza",
+        "duda_pct": 75,
+        "vuelta": "",
+        "efecto": -0.00035,
+        "cuenta": true
+       },
+       {
         "nombre": "Tino Livramento",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -27435,16 +27388,6 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
-       },
-       {
-        "nombre": "Yoane Wissa",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "30-12",
-        "efecto": -0.002085,
-        "cuenta": true
        }
       ],
       "visitante": [
@@ -27461,7 +27404,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.002085,
+       "local": -0.00035,
        "visitante": 0.0
       }
      },
@@ -28265,7 +28208,7 @@
         "tipo": "duda",
         "icono": "❓",
         "motivo": "Lesión sin especificar",
-        "duda_pct": 75,
+        "duda_pct": 25,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
@@ -28815,7 +28758,7 @@
         }
        ],
        "bajas": [
-        "Giannis Konstantelias (1 gol, 5 % de los goles; Rotura del ligamento cruzado, lleva 3 meses y 3 semanas)"
+        "G. Konstantelias (1 gol, 5 % de los goles; Lesión (sin detalles))"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -29085,17 +29028,17 @@
       "bajas": {
        "local": [
         {
-         "nombre": "Giannis Konstantelias",
+         "nombre": "G. Konstantelias",
          "parte": 0.0476,
          "goles": 1,
          "duda": false,
-         "motivo": "Rotura del ligamento cruzado",
-         "desde": "3 meses y 3 semanas",
+         "motivo": "Lesión (sin detalles)",
+         "desde": "",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-09-06",
-         "partidos_sin": 12,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14,
          "vuelta": ""
         }
@@ -29124,70 +29067,10 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Julian Ryerson",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por doble amarilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Waldemar Anton",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por roja",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Emre Can",
+        "nombre": "E. Can",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Giannis Konstantelias",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.00119,
-        "cuenta": true
-       },
-       {
-        "nombre": "Samuele Inácio",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de menisco",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Mussa Kaba",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de ligamentos del hombro",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Luca Reggiani",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Fractura de metatarsiano",
+        "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -29198,6 +29081,56 @@
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Artroscopia de rodilla",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "G. Konstantelias",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión (sin detalles)",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.00119,
+        "cuenta": true
+       },
+       {
+        "nombre": "L. Reggiani",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión en el pie",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "S. Inacio",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "W. Anton",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sanción",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "Julian Ryerson",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sanción por doble amarilla",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -29285,7 +29218,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.1 puntos del 2 (23.9 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.0 puntos del 2 (23.9 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -29320,9 +29253,7 @@
          "baja": false
         }
        ],
-       "bajas": [
-        "Raphael Onyedika (1 gol, 5 % de los goles; Sanción por amarillas)"
-       ],
+       "bajas": [],
        "aviso": "",
        "sede_extrema": "",
        "cansancio": ""
@@ -29375,8 +29306,8 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         55.6,
-         22.6,
+         55.7,
+         22.5,
          21.8
         ]
        },
@@ -29400,19 +29331,12 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.86,
+       "local": 1.87,
        "visitante": 1.08,
        "media": 1.51,
-       "sin_bajas": [
-        1.87,
-        1.08
-       ]
+       "sin_bajas": null
       },
-      "sin_bajas": [
-       54.2,
-       21.9,
-       23.9
-      ],
+      "sin_bajas": null,
       "recalibracion": null,
       "base": {
        "pct": [
@@ -29580,23 +29504,7 @@
        ]
       },
       "bajas": {
-       "local": [
-        {
-         "nombre": "Raphael Onyedika",
-         "parte": 0.0476,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Sanción por amarillas",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        }
-       ],
+       "local": [],
        "visitante": []
       },
       "mercado": null
@@ -29604,26 +29512,6 @@
      "sugerencias_x": [],
      "lesionados": {
       "local": [
-       {
-        "nombre": "Raphael Onyedika",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por amarillas",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.00238,
-        "cuenta": true
-       },
-       {
-        "nombre": "Elias Baum",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por roja",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
        {
         "nombre": "M. Gotze",
         "tipo": "lesionado",
@@ -29645,6 +29533,16 @@
         "cuenta": false
        },
        {
+        "nombre": "Elias Niklas Baum",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Rot-Sperre",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Raphael Onyedika Nwadike",
         "tipo": "sancionado",
         "icono": "🟥",
@@ -29657,37 +29555,17 @@
       ],
       "visitante": [
        {
-        "nombre": "Ralf Fährmann",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura de fibras en los aductores",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Junior Dina Ebimbe",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura de un haz muscular en el muslo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Emil Højlund",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el tendón de Aquiles",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "B. Lasme",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión en el muslo",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "J. Dina Ebimbe",
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión en el muslo",
@@ -29709,7 +29587,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.00238,
+       "local": 0.0,
        "visitante": 0.0
       }
      },
@@ -30129,40 +30007,40 @@
      "lesionados": {
       "local": [
        {
+        "nombre": "A. Hajdari",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión en el pie",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Bernardo",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión muscular en los aductores",
+        "motivo": "Lesión muscular",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
-        "nombre": "Albian Hajdari",
+        "nombre": "N. De Cat",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión de menisco",
+        "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
-        "nombre": "Nathan De Cat",
+        "nombre": "V. Gendrey",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión del menisco externo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Valentin Gendrey",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Fractura de peroné",
+        "motivo": "Lesión de tobillo",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -30170,16 +30048,6 @@
        }
       ],
       "visitante": [
-       {
-        "nombre": "Luca Dürholtz",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Mononucleosis",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
        {
         "nombre": "C. Campbell",
         "tipo": "lesionado",
@@ -30592,40 +30460,10 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Stefano Marino",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por doble amarilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.01316,
-        "cuenta": true
-       },
-       {
-        "nombre": "Dominik Bilogrevic",
+        "nombre": "Curda",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Rotura de ligamentos del tobillo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Laurin Curda",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Fractura de fémur",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Samúel Fridjónsson",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Molestias en la rodilla",
+        "motivo": "Oberschenkelbruch",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -30640,24 +30478,34 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Stefano Marino",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sanción por doble amarilla",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.01316,
+        "cuenta": true
        }
       ],
       "visitante": [
        {
-        "nombre": "Marc Guiu",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión tendinosa en el muslo",
+        "nombre": "A. Ouedraogo",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de hombro",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
-        "nombre": "A. Ouedraogo",
+        "nombre": "M. Guiu",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión de hombro",
+        "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -30694,9 +30542,9 @@
      "del_boleto": false,
      "toto": false,
      "pct": [
-      34.5,
+      34.7,
       22.4,
-      43.1
+      43.0
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -30749,8 +30597,7 @@
         }
        ],
        "bajas": [
-        "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 1 semana)",
-        "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 3 semanas)"
+        "T. Dallinga (2 goles, 10 % de los goles; Lesión de rodilla)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -30806,9 +30653,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         31.9,
-         24.0,
-         44.2
+         32.0,
+         23.9,
+         44.0
         ]
        },
        {
@@ -30831,7 +30678,7 @@
        }
       ],
       "goles_esperados": {
-       "local": 1.37,
+       "local": 1.38,
        "visitante": 1.65,
        "media": 1.51,
        "sin_bajas": [
@@ -31027,32 +30874,17 @@
       "bajas": {
        "local": [
         {
-         "nombre": "Ragnar Ache",
-         "parte": 0.1053,
+         "nombre": "T. Dallinga",
+         "parte": 0.0952,
          "goles": 2,
          "duda": false,
-         "motivo": "Lesión muscular",
-         "desde": "1 semana",
+         "motivo": "Lesión de rodilla",
+         "desde": "",
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-12-19",
-         "partidos_sin": 1,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Thijs Dallinga",
-         "parte": 0.2,
-         "goles": 2,
-         "duda": false,
-         "motivo": "Rotura del ligamento cruzado",
-         "desde": "2 meses y 3 semanas",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "2026-10-06",
-         "partidos_sin": 10,
+         "desde_fecha": "",
+         "partidos_sin": 0,
          "partidos_equipo": 14,
          "vuelta": ""
         }
@@ -31080,36 +30912,6 @@
      "sugerencias_x": [],
      "lesionados": {
       "local": [
-       {
-        "nombre": "Timo Hübers",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Ragnar Ache",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión muscular",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.002633,
-        "cuenta": true
-       },
-       {
-        "nombre": "Thijs Dallinga",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.005,
-        "cuenta": true
-       },
        {
         "nombre": "A. Castro-Montes",
         "tipo": "lesionado",
@@ -31171,6 +30973,16 @@
         "cuenta": false
        },
        {
+        "nombre": "T. Dallinga",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de rodilla",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.00238,
+        "cuenta": true
+       },
+       {
         "nombre": "T. Hubers",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -31182,16 +30994,6 @@
        }
       ],
       "visitante": [
-       {
-        "nombre": "Florent Muslija",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
        {
         "nombre": "D. Scherhant",
         "tipo": "lesionado",
@@ -31205,7 +31007,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.007619,
+       "local": -0.00238,
        "visitante": -0.001785
       }
      },
@@ -31625,26 +31427,6 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Angelo Stiller",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sanción por doble amarilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Ramon Hendriks",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el pie",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "J. Chabot",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -31663,24 +31445,34 @@
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
+       },
+       {
+        "nombre": "Angelo Stiller",
+        "tipo": "sancionado",
+        "icono": "🟥",
+        "motivo": "Sanción por doble amarilla",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
        }
       ],
       "visitante": [
        {
-        "nombre": "Steve Mounié",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión sin especificar",
+        "nombre": "C. Matsima",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión (sin detalles)",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
-        "nombre": "C. Matsima",
+        "nombre": "S. Mounie",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión (sin detalles)",
+        "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -31796,11 +31588,11 @@
         }
        ],
        "bajas": [
-        "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 6 días)",
-        "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 4 semanas)",
-        "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes y 1 día)",
-        "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
-        "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
+        "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)",
+        "H. Kane (4 goles, 12 % de los goles; Lesión de tobillo)",
+        "I. Saibari (2 goles, 6 % de los goles; Lesión de tobillo)",
+        "J. Musiala (1 gol, 3 % de los goles; Lesión muscular)",
+        "K. Laimer (1 gol, 3 % de los goles; Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus)"
        ],
        "aviso": "",
        "sede_extrema": "",
@@ -32063,71 +31855,71 @@
        "local": [],
        "visitante": [
         {
-         "nombre": "Harry Kane",
-         "parte": 0.1429,
-         "goles": 4,
-         "duda": false,
-         "motivo": "Rotura de la sindesmosis",
-         "desde": "1 mes y 6 días",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "2026-11-20",
-         "partidos_sin": 5,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Konrad Laimer",
-         "parte": 0.0345,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Lesión",
-         "desde": "4 semanas",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "2026-11-28",
-         "partidos_sin": 4,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Jamal Musiala",
-         "parte": 0.0345,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Rotura de fibras en el muslo",
-         "desde": "1 mes y 1 día",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "2026-11-25",
-         "partidos_sin": 4,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Ismael Saibari",
-         "parte": 0.0769,
-         "goles": 2,
-         "duda": true,
-         "motivo": "Rotura de la sindesmosis",
-         "desde": "1 mes y 3 semanas",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "2026-11-05",
-         "partidos_sin": 6,
-         "partidos_equipo": 14,
-         "vuelta": ""
-        },
-        {
          "nombre": "A. Pavlovic",
          "parte": 0.0606,
          "goles": 2,
          "duda": false,
          "motivo": "Lesión sin especificar",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14,
+         "vuelta": ""
+        },
+        {
+         "nombre": "H. Kane",
+         "parte": 0.1212,
+         "goles": 4,
+         "duda": false,
+         "motivo": "Lesión de tobillo",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14,
+         "vuelta": ""
+        },
+        {
+         "nombre": "I. Saibari",
+         "parte": 0.0606,
+         "goles": 2,
+         "duda": false,
+         "motivo": "Lesión de tobillo",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14,
+         "vuelta": ""
+        },
+        {
+         "nombre": "J. Musiala",
+         "parte": 0.0303,
+         "goles": 1,
+         "duda": false,
+         "motivo": "Lesión muscular",
+         "desde": "",
+         "fuente": "web",
+         "a_mano": false,
+         "por_defecto": false,
+         "desde_fecha": "",
+         "partidos_sin": 0,
+         "partidos_equipo": 14,
+         "vuelta": ""
+        },
+        {
+         "nombre": "K. Laimer",
+         "parte": 0.0303,
+         "goles": 1,
+         "duda": false,
+         "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
          "desde": "",
          "fuente": "web",
          "a_mano": false,
@@ -32145,20 +31937,20 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Enzo Leopold",
+        "nombre": "D. Hashioka",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
+        "motivo": "Lesión muscular",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
         "cuenta": false
        },
        {
-        "nombre": "D. Hashioka",
+        "nombre": "E. Leopold",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Lesión muscular",
+        "motivo": "Lesión (sin detalles)",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -32177,46 +31969,6 @@
       ],
       "visitante": [
        {
-        "nombre": "Harry Kane",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura de la sindesmosis",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.003573,
-        "cuenta": true
-       },
-       {
-        "nombre": "Konrad Laimer",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.000863,
-        "cuenta": true
-       },
-       {
-        "nombre": "Jamal Musiala",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura de fibras en el muslo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.000863,
-        "cuenta": true
-       },
-       {
-        "nombre": "Ismael Saibari",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Rotura de la sindesmosis",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.000673,
-        "cuenta": true
-       },
-       {
         "nombre": "A. Pavlovic",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -32224,6 +31976,46 @@
         "duda_pct": null,
         "vuelta": "",
         "efecto": -0.001515,
+        "cuenta": true
+       },
+       {
+        "nombre": "H. Kane",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.00303,
+        "cuenta": true
+       },
+       {
+        "nombre": "I. Saibari",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.001515,
+        "cuenta": true
+       },
+       {
+        "nombre": "J. Musiala",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.000758,
+        "cuenta": true
+       },
+       {
+        "nombre": "K. Laimer",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": -0.000758,
         "cuenta": true
        },
        {
@@ -32240,7 +32032,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.007466
+       "visitante": -0.007554
       }
      },
      "avisos_mercado": []
@@ -32601,40 +32393,10 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Keke Topp",
+        "nombre": "J. Stage",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Salim Musah",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura muscular en el muslo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Moussa Ndiaye",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Problemas musculares en la ingle",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Jens Stage",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Rotura tendinosa en el muslo",
+        "motivo": "Lesión muscular",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -32645,6 +32407,26 @@
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Enfermedad",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "K. Topp",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión (sin detalles)",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "M. N'Diaye",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión en la ingle",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -32681,6 +32463,16 @@
         "cuenta": false
        },
        {
+        "nombre": "S. Musah",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión muscular",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
         "nombre": "Y. Regeer",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -32693,20 +32485,10 @@
       ],
       "visitante": [
        {
-        "nombre": "Andrik Markgraf",
+        "nombre": "A. Markgraf",
         "tipo": "lesionado",
         "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Josip Juranović",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Enfermedad",
+        "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -32717,6 +32499,16 @@
         "tipo": "lesionado",
         "icono": "🚑",
         "motivo": "Lesión muscular",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "J. Juranovic",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Enfermedad",
         "duda_pct": null,
         "vuelta": "",
         "efecto": 0.0,
@@ -33165,46 +32957,6 @@
      "lesionados": {
       "local": [
        {
-        "nombre": "Berkay Özcan",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de la sindesmosis",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Warmed Omari",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura de la sindesmosis",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Nicolai Remberg",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Rotura del ligamento cruzado",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Jairo Samperio",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión de la cápsula articular",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
         "nombre": "B. Nadir",
         "tipo": "lesionado",
         "icono": "🚑",
@@ -33223,6 +32975,26 @@
         "vuelta": "",
         "efecto": -0.005358,
         "cuenta": true
+       },
+       {
+        "nombre": "N. Remberg",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión (sin detalles)",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
+       },
+       {
+        "nombre": "W. Omari",
+        "tipo": "lesionado",
+        "icono": "🚑",
+        "motivo": "Lesión de tobillo",
+        "duda_pct": null,
+        "vuelta": "",
+        "efecto": 0.0,
+        "cuenta": false
        }
       ],
       "visitante": [
@@ -40641,7 +40413,7 @@
   }
  },
  "estado_reglas": {
-  "fecha": "26-12-2026",
+  "fecha": "27-12-2026",
   "temporada_decide": 2026,
   "temporada_consulta": 2025,
   "tolerancia": {
@@ -41404,7 +41176,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-26T20:20:29+00:00",
+ "lesionados_cuando": "2026-12-27T10:04:57+00:00",
  "partidos": [
   {
    "n": 1,
@@ -42056,6 +41828,16 @@
       "cuenta": false
      },
      {
+      "nombre": "Thomas Meunier",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Lesión muscular",
+      "duda_pct": 25,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
       "nombre": "Enzo Le Fée",
       "tipo": "duda",
       "icono": "❓",
@@ -42564,7 +42346,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.9 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.8 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -42586,7 +42368,9 @@
      ],
      "forma": "1 pts, 3:13 · 0.20 por partido",
      "goleadores": [],
-     "bajas": [],
+     "bajas": [
+      "Emersonn Correia da Silva (3 goles, 17 % de los goles; Lesión sin especificar, en duda)"
+     ],
      "aviso": "",
      "sede_extrema": "",
      "cansancio": ""
@@ -42719,7 +42503,23 @@
      ]
     },
     "bajas": {
-     "local": [],
+     "local": [
+      {
+       "nombre": "Emersonn Correia da Silva",
+       "parte": 0.1667,
+       "goles": 3,
+       "duda": true,
+       "motivo": "Lesión sin especificar",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 16,
+       "vuelta": ""
+      }
+     ],
      "visitante": [
       {
        "nombre": "Callum Wilson",
@@ -42752,6 +42552,16 @@
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
+     },
+     {
+      "nombre": "Emersonn Correia da Silva",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Lesión sin especificar",
+      "duda_pct": 75,
+      "vuelta": "",
+      "efecto": -0.001458,
+      "cuenta": true
      },
      {
       "nombre": "Exequiel Palacios",
@@ -42822,14 +42632,14 @@
       "motivo": "Lesión en los isquiotibiales",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001785,
+      "efecto": -0.001786,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": 0.0,
-     "visitante": -0.001785
+     "local": -0.001458,
+     "visitante": -0.001786
     }
    },
    "avisos_mercado": []
@@ -43417,7 +43227,7 @@
       "motivo": "Lesión en los isquiotibiales",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001136,
+      "efecto": -0.001138,
       "cuenta": true
      },
      {
@@ -43517,7 +43327,7 @@
       "motivo": "Sancionado",
       "duda_pct": null,
       "vuelta": "02-01",
-      "efecto": -0.002273,
+      "efecto": -0.002275,
       "cuenta": true
      },
      {
@@ -43619,13 +43429,13 @@
       "motivo": "Lesión sin especificar",
       "duda_pct": 75,
       "vuelta": "",
-      "efecto": -0.00038,
+      "efecto": -0.000381,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.011727,
+     "local": -0.011731,
      "visitante": -0.001521
     }
    },
@@ -43687,7 +43497,7 @@
      "forma": "12 pts, 10:3 · 2.40 por partido",
      "goleadores": [],
      "bajas": [
-      "Yoane Wissa (1 gol, 4 % de los goles; Sancionado)"
+      "Malick Thiaw (1 gol, 4 % de los goles; Lesión en la cabeza, en duda)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -43730,7 +43540,7 @@
       "pct": [
        38.6,
        23.6,
-       37.9
+       37.8
       ]
      },
      {
@@ -43821,11 +43631,11 @@
     "bajas": {
      "local": [
       {
-       "nombre": "Yoane Wissa",
-       "parte": 0.0417,
+       "nombre": "Malick Thiaw",
+       "parte": 0.04,
        "goles": 1,
-       "duda": false,
-       "motivo": "Sancionado",
+       "duda": true,
+       "motivo": "Lesión en la cabeza",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -43833,7 +43643,7 @@
        "desde_fecha": "",
        "partidos_sin": 0,
        "partidos_equipo": 16,
-       "vuelta": "2026-12-30"
+       "vuelta": ""
       }
      ],
      "visitante": []
@@ -43858,6 +43668,16 @@
       "cuenta": false
      },
      {
+      "nombre": "Malick Thiaw",
+      "tipo": "duda",
+      "icono": "❓",
+      "motivo": "Lesión en la cabeza",
+      "duda_pct": 75,
+      "vuelta": "",
+      "efecto": -0.00035,
+      "cuenta": true
+     },
+     {
       "nombre": "Tino Livramento",
       "tipo": "lesionado",
       "icono": "🚑",
@@ -43866,16 +43686,6 @@
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
-     },
-     {
-      "nombre": "Yoane Wissa",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sancionado",
-      "duda_pct": null,
-      "vuelta": "30-12",
-      "efecto": -0.002085,
-      "cuenta": true
      }
     ],
     "visitante": [
@@ -43892,7 +43702,7 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.002085,
+     "local": -0.00035,
      "visitante": 0.0
     }
    },
@@ -44516,7 +44326,7 @@
       "tipo": "duda",
       "icono": "❓",
       "motivo": "Lesión sin especificar",
-      "duda_pct": 75,
+      "duda_pct": 25,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
@@ -48582,7 +48392,7 @@
       }
      ],
      "bajas": [
-      "Giannis Konstantelias (1 gol, 5 % de los goles; Rotura del ligamento cruzado, lleva 3 meses y 3 semanas)"
+      "G. Konstantelias (1 gol, 5 % de los goles; Lesión (sin detalles))"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -48852,17 +48662,17 @@
     "bajas": {
      "local": [
       {
-       "nombre": "Giannis Konstantelias",
+       "nombre": "G. Konstantelias",
        "parte": 0.0476,
        "goles": 1,
        "duda": false,
-       "motivo": "Rotura del ligamento cruzado",
-       "desde": "3 meses y 3 semanas",
+       "motivo": "Lesión (sin detalles)",
+       "desde": "",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-09-06",
-       "partidos_sin": 12,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14,
        "vuelta": ""
       }
@@ -48891,70 +48701,10 @@
    "lesionados": {
     "local": [
      {
-      "nombre": "Julian Ryerson",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sanción por doble amarilla",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Waldemar Anton",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sanción por roja",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Emre Can",
+      "nombre": "E. Can",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Rotura del ligamento cruzado",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Giannis Konstantelias",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Rotura del ligamento cruzado",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": -0.00119,
-      "cuenta": true
-     },
-     {
-      "nombre": "Samuele Inácio",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Lesión de menisco",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Mussa Kaba",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Lesión de ligamentos del hombro",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Luca Reggiani",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Fractura de metatarsiano",
+      "motivo": "Lesión de rodilla",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -48969,6 +48719,56 @@
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
+     },
+     {
+      "nombre": "G. Konstantelias",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión (sin detalles)",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": -0.00119,
+      "cuenta": true
+     },
+     {
+      "nombre": "L. Reggiani",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión en el pie",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
+      "nombre": "S. Inacio",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
+      "nombre": "W. Anton",
+      "tipo": "sancionado",
+      "icono": "🟥",
+      "motivo": "Sanción",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
+      "nombre": "Julian Ryerson",
+      "tipo": "sancionado",
+      "icono": "🟥",
+      "motivo": "Sanción por doble amarilla",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
      }
     ],
     "visitante": [
@@ -48979,7 +48779,7 @@
       "motivo": "Enfermedad",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.003845,
+      "efecto": -0.003846,
       "cuenta": true
      },
      {
@@ -49016,7 +48816,7 @@
     "consultado": true,
     "efecto": {
      "local": -0.00119,
-     "visitante": -0.003845
+     "visitante": -0.003846
     }
    },
    "avisos_mercado": []
@@ -49052,7 +48852,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.1 puntos del 2 (23.9 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.0 puntos del 2 (23.9 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -49087,9 +48887,7 @@
        "baja": false
       }
      ],
-     "bajas": [
-      "Raphael Onyedika (1 gol, 5 % de los goles; Sanción por amarillas)"
-     ],
+     "bajas": [],
      "aviso": "",
      "sede_extrema": "",
      "cansancio": ""
@@ -49142,8 +48940,8 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       55.6,
-       22.6,
+       55.7,
+       22.5,
        21.8
       ]
      },
@@ -49167,19 +48965,12 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.86,
+     "local": 1.87,
      "visitante": 1.08,
      "media": 1.51,
-     "sin_bajas": [
-      1.87,
-      1.08
-     ]
+     "sin_bajas": null
     },
-    "sin_bajas": [
-     54.2,
-     21.9,
-     23.9
-    ],
+    "sin_bajas": null,
     "recalibracion": null,
     "base": {
      "pct": [
@@ -49347,23 +49138,7 @@
      ]
     },
     "bajas": {
-     "local": [
-      {
-       "nombre": "Raphael Onyedika",
-       "parte": 0.0476,
-       "goles": 1,
-       "duda": false,
-       "motivo": "Sanción por amarillas",
-       "desde": "",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": false,
-       "desde_fecha": "",
-       "partidos_sin": 0,
-       "partidos_equipo": 14,
-       "vuelta": ""
-      }
-     ],
+     "local": [],
      "visitante": []
     },
     "mercado": null
@@ -49371,26 +49146,6 @@
    "sugerencias_x": [],
    "lesionados": {
     "local": [
-     {
-      "nombre": "Raphael Onyedika",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sanción por amarillas",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": -0.00238,
-      "cuenta": true
-     },
-     {
-      "nombre": "Elias Baum",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sanción por roja",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
      {
       "nombre": "M. Gotze",
       "tipo": "lesionado",
@@ -49412,6 +49167,16 @@
       "cuenta": false
      },
      {
+      "nombre": "Elias Niklas Baum",
+      "tipo": "sancionado",
+      "icono": "🟥",
+      "motivo": "Rot-Sperre",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
       "nombre": "Raphael Onyedika Nwadike",
       "tipo": "sancionado",
       "icono": "🟥",
@@ -49424,37 +49189,17 @@
     ],
     "visitante": [
      {
-      "nombre": "Ralf Fährmann",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Rotura de fibras en los aductores",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Junior Dina Ebimbe",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Rotura de un haz muscular en el muslo",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Emil Højlund",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Lesión en el tendón de Aquiles",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
       "nombre": "B. Lasme",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión en el muslo",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
+      "nombre": "J. Dina Ebimbe",
       "tipo": "lesionado",
       "icono": "🚑",
       "motivo": "Lesión en el muslo",
@@ -49476,7 +49221,7 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.00238,
+     "local": 0.0,
      "visitante": 0.0
     }
    },
@@ -49896,40 +49641,40 @@
    "lesionados": {
     "local": [
      {
+      "nombre": "A. Hajdari",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión en el pie",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
       "nombre": "Bernardo",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Lesión muscular en los aductores",
+      "motivo": "Lesión muscular",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
-      "nombre": "Albian Hajdari",
+      "nombre": "N. De Cat",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Lesión de menisco",
+      "motivo": "Lesión de rodilla",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
-      "nombre": "Nathan De Cat",
+      "nombre": "V. Gendrey",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Lesión del menisco externo",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Valentin Gendrey",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Fractura de peroné",
+      "motivo": "Lesión de tobillo",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -49937,16 +49682,6 @@
      }
     ],
     "visitante": [
-     {
-      "nombre": "Luca Dürholtz",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Mononucleosis",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
      {
       "nombre": "C. Campbell",
       "tipo": "lesionado",
@@ -50359,40 +50094,10 @@
    "lesionados": {
     "local": [
      {
-      "nombre": "Stefano Marino",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sanción por doble amarilla",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": -0.01316,
-      "cuenta": true
-     },
-     {
-      "nombre": "Dominik Bilogrevic",
+      "nombre": "Curda",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Rotura de ligamentos del tobillo",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Laurin Curda",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Fractura de fémur",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Samúel Fridjónsson",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Molestias en la rodilla",
+      "motivo": "Oberschenkelbruch",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -50407,24 +50112,34 @@
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
+     },
+     {
+      "nombre": "Stefano Marino",
+      "tipo": "sancionado",
+      "icono": "🟥",
+      "motivo": "Sanción por doble amarilla",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": -0.013158,
+      "cuenta": true
      }
     ],
     "visitante": [
      {
-      "nombre": "Marc Guiu",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión tendinosa en el muslo",
+      "nombre": "A. Ouedraogo",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión de hombro",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
-      "nombre": "A. Ouedraogo",
+      "nombre": "M. Guiu",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Lesión de hombro",
+      "motivo": "Lesión en los isquiotibiales",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -50443,7 +50158,7 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.01316,
+     "local": -0.013158,
      "visitante": 0.0
     }
    },
@@ -50461,9 +50176,9 @@
    "del_boleto": false,
    "toto": false,
    "pct": [
-    34.5,
+    34.7,
     22.4,
-    43.1
+    43.0
    ],
    "favorito": "2",
    "tipo": "doble",
@@ -50516,8 +50231,7 @@
       }
      ],
      "bajas": [
-      "Ragnar Ache (2 goles, 11 % de los goles; Lesión muscular, lleva 1 semana)",
-      "Thijs Dallinga (2 goles, 20 % de los goles; Rotura del ligamento cruzado, lleva 2 meses y 3 semanas)"
+      "T. Dallinga (2 goles, 10 % de los goles; Lesión de rodilla)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -50573,9 +50287,9 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       31.9,
-       24.0,
-       44.2
+       32.0,
+       23.9,
+       44.0
       ]
      },
      {
@@ -50598,7 +50312,7 @@
      }
     ],
     "goles_esperados": {
-     "local": 1.37,
+     "local": 1.38,
      "visitante": 1.65,
      "media": 1.51,
      "sin_bajas": [
@@ -50794,32 +50508,17 @@
     "bajas": {
      "local": [
       {
-       "nombre": "Ragnar Ache",
-       "parte": 0.1053,
+       "nombre": "T. Dallinga",
+       "parte": 0.0952,
        "goles": 2,
        "duda": false,
-       "motivo": "Lesión muscular",
-       "desde": "1 semana",
+       "motivo": "Lesión de rodilla",
+       "desde": "",
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-12-19",
-       "partidos_sin": 1,
-       "partidos_equipo": 14,
-       "vuelta": ""
-      },
-      {
-       "nombre": "Thijs Dallinga",
-       "parte": 0.2,
-       "goles": 2,
-       "duda": false,
-       "motivo": "Rotura del ligamento cruzado",
-       "desde": "2 meses y 3 semanas",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": false,
-       "desde_fecha": "2026-10-06",
-       "partidos_sin": 10,
+       "desde_fecha": "",
+       "partidos_sin": 0,
        "partidos_equipo": 14,
        "vuelta": ""
       }
@@ -50847,36 +50546,6 @@
    "sugerencias_x": [],
    "lesionados": {
     "local": [
-     {
-      "nombre": "Timo Hübers",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Lesión",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Ragnar Ache",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Lesión muscular",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": -0.002633,
-      "cuenta": true
-     },
-     {
-      "nombre": "Thijs Dallinga",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Rotura del ligamento cruzado",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": -0.005,
-      "cuenta": true
-     },
      {
       "nombre": "A. Castro-Montes",
       "tipo": "lesionado",
@@ -50938,6 +50607,16 @@
       "cuenta": false
      },
      {
+      "nombre": "T. Dallinga",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión de rodilla",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": -0.002381,
+      "cuenta": true
+     },
+     {
       "nombre": "T. Hubers",
       "tipo": "lesionado",
       "icono": "🚑",
@@ -50950,30 +50629,20 @@
     ],
     "visitante": [
      {
-      "nombre": "Florent Muslija",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Rotura del ligamento cruzado",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
       "nombre": "D. Scherhant",
       "tipo": "lesionado",
       "icono": "🚑",
       "motivo": "Lesión en un dedo del pie",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001785,
+      "efecto": -0.001786,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.007619,
-     "visitante": -0.001785
+     "local": -0.002381,
+     "visitante": -0.001786
     }
    },
    "avisos_mercado": []
@@ -51392,26 +51061,6 @@
    "lesionados": {
     "local": [
      {
-      "nombre": "Angelo Stiller",
-      "tipo": "sancionado",
-      "icono": "🟥",
-      "motivo": "Sanción por doble amarilla",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Ramon Hendriks",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Lesión en el pie",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
       "nombre": "J. Chabot",
       "tipo": "lesionado",
       "icono": "🚑",
@@ -51430,24 +51079,34 @@
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
+     },
+     {
+      "nombre": "Angelo Stiller",
+      "tipo": "sancionado",
+      "icono": "🟥",
+      "motivo": "Sanción por doble amarilla",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
      }
     ],
     "visitante": [
      {
-      "nombre": "Steve Mounié",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión sin especificar",
+      "nombre": "C. Matsima",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión (sin detalles)",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
-      "nombre": "C. Matsima",
+      "nombre": "S. Mounie",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Lesión (sin detalles)",
+      "motivo": "Lesión sin especificar",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -51563,11 +51222,11 @@
       }
      ],
      "bajas": [
-      "Harry Kane (4 goles, 14 % de los goles; Rotura de la sindesmosis, lleva 1 mes y 6 días)",
-      "Konrad Laimer (1 gol, 3 % de los goles; Lesión, lleva 4 semanas)",
-      "Jamal Musiala (1 gol, 3 % de los goles; Rotura de fibras en el muslo, lleva 1 mes y 1 día)",
-      "Ismael Saibari (2 goles, 8 % de los goles; Rotura de la sindesmosis, en duda, lleva 1 mes y 3 semanas)",
-      "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)"
+      "A. Pavlovic (2 goles, 6 % de los goles; Lesión sin especificar)",
+      "H. Kane (4 goles, 12 % de los goles; Lesión de tobillo)",
+      "I. Saibari (2 goles, 6 % de los goles; Lesión de tobillo)",
+      "J. Musiala (1 gol, 3 % de los goles; Lesión muscular)",
+      "K. Laimer (1 gol, 3 % de los goles; Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus)"
      ],
      "aviso": "",
      "sede_extrema": "",
@@ -51830,71 +51489,71 @@
      "local": [],
      "visitante": [
       {
-       "nombre": "Harry Kane",
-       "parte": 0.1429,
-       "goles": 4,
-       "duda": false,
-       "motivo": "Rotura de la sindesmosis",
-       "desde": "1 mes y 6 días",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": false,
-       "desde_fecha": "2026-11-20",
-       "partidos_sin": 5,
-       "partidos_equipo": 14,
-       "vuelta": ""
-      },
-      {
-       "nombre": "Konrad Laimer",
-       "parte": 0.0345,
-       "goles": 1,
-       "duda": false,
-       "motivo": "Lesión",
-       "desde": "4 semanas",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": false,
-       "desde_fecha": "2026-11-28",
-       "partidos_sin": 4,
-       "partidos_equipo": 14,
-       "vuelta": ""
-      },
-      {
-       "nombre": "Jamal Musiala",
-       "parte": 0.0345,
-       "goles": 1,
-       "duda": false,
-       "motivo": "Rotura de fibras en el muslo",
-       "desde": "1 mes y 1 día",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": false,
-       "desde_fecha": "2026-11-25",
-       "partidos_sin": 4,
-       "partidos_equipo": 14,
-       "vuelta": ""
-      },
-      {
-       "nombre": "Ismael Saibari",
-       "parte": 0.0769,
-       "goles": 2,
-       "duda": true,
-       "motivo": "Rotura de la sindesmosis",
-       "desde": "1 mes y 3 semanas",
-       "fuente": "web",
-       "a_mano": false,
-       "por_defecto": false,
-       "desde_fecha": "2026-11-05",
-       "partidos_sin": 6,
-       "partidos_equipo": 14,
-       "vuelta": ""
-      },
-      {
        "nombre": "A. Pavlovic",
        "parte": 0.0606,
        "goles": 2,
        "duda": false,
        "motivo": "Lesión sin especificar",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14,
+       "vuelta": ""
+      },
+      {
+       "nombre": "H. Kane",
+       "parte": 0.1212,
+       "goles": 4,
+       "duda": false,
+       "motivo": "Lesión de tobillo",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14,
+       "vuelta": ""
+      },
+      {
+       "nombre": "I. Saibari",
+       "parte": 0.0606,
+       "goles": 2,
+       "duda": false,
+       "motivo": "Lesión de tobillo",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14,
+       "vuelta": ""
+      },
+      {
+       "nombre": "J. Musiala",
+       "parte": 0.0303,
+       "goles": 1,
+       "duda": false,
+       "motivo": "Lesión muscular",
+       "desde": "",
+       "fuente": "web",
+       "a_mano": false,
+       "por_defecto": false,
+       "desde_fecha": "",
+       "partidos_sin": 0,
+       "partidos_equipo": 14,
+       "vuelta": ""
+      },
+      {
+       "nombre": "K. Laimer",
+       "parte": 0.0303,
+       "goles": 1,
+       "duda": false,
+       "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
        "desde": "",
        "fuente": "web",
        "a_mano": false,
@@ -51912,20 +51571,20 @@
    "lesionados": {
     "local": [
      {
-      "nombre": "Enzo Leopold",
+      "nombre": "D. Hashioka",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Rotura del ligamento cruzado",
+      "motivo": "Lesión muscular",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
       "cuenta": false
      },
      {
-      "nombre": "D. Hashioka",
+      "nombre": "E. Leopold",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Lesión muscular",
+      "motivo": "Lesión (sin detalles)",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -51944,46 +51603,6 @@
     ],
     "visitante": [
      {
-      "nombre": "Harry Kane",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Rotura de la sindesmosis",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": -0.003573,
-      "cuenta": true
-     },
-     {
-      "nombre": "Konrad Laimer",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Lesión",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": -0.000863,
-      "cuenta": true
-     },
-     {
-      "nombre": "Jamal Musiala",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Rotura de fibras en el muslo",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": -0.000863,
-      "cuenta": true
-     },
-     {
-      "nombre": "Ismael Saibari",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Rotura de la sindesmosis",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": -0.000673,
-      "cuenta": true
-     },
-     {
       "nombre": "A. Pavlovic",
       "tipo": "lesionado",
       "icono": "🚑",
@@ -51991,6 +51610,46 @@
       "duda_pct": null,
       "vuelta": "",
       "efecto": -0.001515,
+      "cuenta": true
+     },
+     {
+      "nombre": "H. Kane",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": -0.00303,
+      "cuenta": true
+     },
+     {
+      "nombre": "I. Saibari",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": -0.001515,
+      "cuenta": true
+     },
+     {
+      "nombre": "J. Musiala",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": -0.000758,
+      "cuenta": true
+     },
+     {
+      "nombre": "K. Laimer",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Sehnenluxation im rechten Sprunggelenk, am 29.11. operiert, ca. drei Monate raus",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": -0.000758,
       "cuenta": true
      },
      {
@@ -52007,7 +51666,7 @@
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.007466
+     "visitante": -0.007555
     }
    },
    "avisos_mercado": []
@@ -52368,40 +52027,10 @@
    "lesionados": {
     "local": [
      {
-      "nombre": "Keke Topp",
+      "nombre": "J. Stage",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Rotura del ligamento cruzado",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Salim Musah",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Rotura muscular en el muslo",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Moussa Ndiaye",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Problemas musculares en la ingle",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Jens Stage",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Rotura tendinosa en el muslo",
+      "motivo": "Lesión muscular",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -52412,6 +52041,26 @@
       "tipo": "lesionado",
       "icono": "🚑",
       "motivo": "Enfermedad",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
+      "nombre": "K. Topp",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión (sin detalles)",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
+      "nombre": "M. N'Diaye",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión en la ingle",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -52448,6 +52097,16 @@
       "cuenta": false
      },
      {
+      "nombre": "S. Musah",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión muscular",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
       "nombre": "Y. Regeer",
       "tipo": "lesionado",
       "icono": "🚑",
@@ -52460,20 +52119,10 @@
     ],
     "visitante": [
      {
-      "nombre": "Andrik Markgraf",
+      "nombre": "A. Markgraf",
       "tipo": "lesionado",
       "icono": "🚑",
-      "motivo": "Rotura del ligamento cruzado",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Josip Juranović",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Enfermedad",
+      "motivo": "Lesión de rodilla",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -52484,6 +52133,16 @@
       "tipo": "lesionado",
       "icono": "🚑",
       "motivo": "Lesión muscular",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
+      "nombre": "J. Juranovic",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Enfermedad",
       "duda_pct": null,
       "vuelta": "",
       "efecto": 0.0,
@@ -52932,46 +52591,6 @@
    "lesionados": {
     "local": [
      {
-      "nombre": "Berkay Özcan",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Lesión de la sindesmosis",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Warmed Omari",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Rotura de la sindesmosis",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Nicolai Remberg",
-      "tipo": "lesionado",
-      "icono": "🚑",
-      "motivo": "Rotura del ligamento cruzado",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
-      "nombre": "Jairo Samperio",
-      "tipo": "duda",
-      "icono": "❓",
-      "motivo": "Lesión de la cápsula articular",
-      "duda_pct": null,
-      "vuelta": "",
-      "efecto": 0.0,
-      "cuenta": false
-     },
-     {
       "nombre": "B. Nadir",
       "tipo": "lesionado",
       "icono": "🚑",
@@ -52990,6 +52609,26 @@
       "vuelta": "",
       "efecto": -0.005358,
       "cuenta": true
+     },
+     {
+      "nombre": "N. Remberg",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión (sin detalles)",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
+     },
+     {
+      "nombre": "W. Omari",
+      "tipo": "lesionado",
+      "icono": "🚑",
+      "motivo": "Lesión de tobillo",
+      "duda_pct": null,
+      "vuelta": "",
+      "efecto": 0.0,
+      "cuenta": false
      }
     ],
     "visitante": [
@@ -99650,105 +99289,6 @@
    "desde": "13-12",
    "desde_ts": 1797120000,
    "partidos": {
-    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
-     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
-     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
-     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
-    ],
-    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
-     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
-     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
-    ],
-    "BL2|VfL Osnabrück|FC St. Pauli": [
-     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
-    ],
-    "BL1|1. FSV Mainz 05|SC Freiburg": [
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
-    ],
-    "BL1|TSG Hoffenheim|FC Bayern München": [
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
-     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 6 % de los goles",
-     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
-    ],
-    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
-     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
-    ],
-    "BL1|FC Bayern München|SV Werder Bremen": [
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
-     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
-    ],
-    "BL1|1. FSV Mainz 05|1. FC Köln": [
-     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
-     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
-    ],
-    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
-    ],
-    "BL1|SV 07 Elversberg|Hamburger SV": [
-     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
-     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
-    ],
-    "BL1|RB Leipzig|Borussia Dortmund": [
-     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
-     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
-     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
-    ],
-    "BL1|SC Freiburg|VfB Stuttgart": [
-     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
-     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
-     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
-     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
-     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
-    ],
-    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
-     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
-     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
-     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
-     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
-     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
-     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
-     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
-     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
-     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
-     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
-     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
-    ],
-    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
-     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
-     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
-     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
-     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
-     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
-     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
-     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
-     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
-    ],
     "E0|Brentford|Newcastle": [
      "🟥 Caoimhín Kelleher (Brentford) · Sancionado · 8 % de los goles",
      "🚑 Nathan Collins (Brentford) · Lesión de rodilla · 8 % de los goles",
@@ -99875,6 +99415,105 @@
      "🚑 Victor Lindelöf (Aston Villa) · Lesión en los isquiotibiales · 8 % de los goles",
      "🚑 Amadou Onana (Aston Villa) · Lesión de rodilla · 8 % de los goles",
      "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 8 % de los goles"
+    ],
+    "BL1|1. FSV Mainz 05|SC Freiburg": [
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
+    ],
+    "BL1|TSG Hoffenheim|FC Bayern München": [
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
+     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 6 % de los goles",
+     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
+    ],
+    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
+     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
+    ],
+    "BL1|FC Bayern München|SV Werder Bremen": [
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
+     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
+    ],
+    "BL1|1. FSV Mainz 05|1. FC Köln": [
+     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
+     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
+    ],
+    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
+    ],
+    "BL1|SV 07 Elversberg|Hamburger SV": [
+     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
+     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
+    ],
+    "BL1|RB Leipzig|Borussia Dortmund": [
+     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
+     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
+     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
+    ],
+    "BL1|SC Freiburg|VfB Stuttgart": [
+     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
+     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
+     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
+     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
+     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
+    ],
+    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
+     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
+     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
+     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
+     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
+     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
+     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
+     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
+     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
+     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
+     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
+     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
+    ],
+    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
+     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
+     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
+     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
+     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
+     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
+     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
+     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
+     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
+    ],
+    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
+     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
+     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
+     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
+    ],
+    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
+     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
+     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
+    ],
+    "BL2|VfL Osnabrück|FC St. Pauli": [
+     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
     ]
    }
   }
