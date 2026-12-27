@@ -1,7 +1,7 @@
 {
  "version": 18,
- "generado": "2026-12-27T10:05:24+00:00",
- "actualizado": "2026-12-27T10:05:14+00:00",
+ "generado": "2026-12-27T11:55:08+00:00",
+ "actualizado": "2026-12-27T11:55:04+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Championship · jornada 25, Scottish Premiership · jornada 22",
@@ -22,10 +22,10 @@
      "jornada": 17,
      "local": "Aston Villa",
      "visitante": "Leeds",
-     "fecha": "sáb 26/12 13:30",
+     "fecha": "sáb 26/12",
      "fecha_iso": "2026-12-26T12:30+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
       37.6,
       27.9,
@@ -51,8 +51,8 @@
      "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "2-0",
+     "marca": "✍",
      "detalle": {
       "local": {
        "nombre": "Aston Villa",
@@ -407,14 +407,14 @@
      "jornada": 17,
      "local": "Everton",
      "visitante": "Sunderland",
-     "fecha": "sáb 26/12 16:00",
+     "fecha": "sáb 26/12",
      "fecha_iso": "2026-12-26T15:00+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
-      48.4,
+      48.5,
       26.8,
-      24.8
+      24.7
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -434,8 +434,8 @@
      "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": true,
-     "marcador": "",
-     "marca": "",
+     "marcador": "0-2",
+     "marca": "✍",
      "detalle": {
       "local": {
        "nombre": "Everton",
@@ -488,7 +488,7 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         49.1,
+         49.2,
          31.0,
          19.9
         ]
@@ -497,8 +497,8 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         49.3,
-         27.0,
+         49.4,
+         26.9,
          23.7
         ]
        },
@@ -506,65 +506,65 @@
         "nombre": "D",
         "peso": 30,
         "pct": [
-         46.4,
-         25.2,
-         28.4
+         46.5,
+         25.1,
+         28.3
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         41.6,
+         41.7,
          25.1,
          33.3
         ]
        }
       ],
       "goles_esperados": {
-       "local": 1.42,
+       "local": 1.43,
        "visitante": 0.9,
        "media": 1.41,
        "sin_bajas": [
-        1.42,
+        1.43,
         0.91
        ]
       },
       "sin_bajas": [
-       48.2,
+       48.3,
        26.8,
        24.9
       ],
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
+        43.6,
         26.9,
         29.6
        ],
-       "partidos": 160
+       "partidos": 161
       }
      },
      "recalculo": {
       "lam": [
-       1.424348,
-       0.910171
+       1.426572,
+       0.909021
       ],
       "fuentes": {
        "A": [
-        0.491457,
-        0.309736,
-        0.198807
+        0.491948,
+        0.309502,
+        0.19855
        ],
        "D": [
-        0.464085,
-        0.252015,
-        0.283899
+        0.465267,
+        0.251469,
+        0.283264
        ],
        "E": [
-        0.415656,
-        0.251161,
-        0.333183
+        0.416799,
+        0.250616,
+        0.332584
        ]
       },
       "goleadores": {
@@ -770,10 +770,10 @@
      "jornada": 17,
      "local": "Fulham",
      "visitante": "Brighton",
-     "fecha": "sáb 26/12 16:00",
+     "fecha": "sáb 26/12",
      "fecha_iso": "2026-12-26T15:00+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
       22.9,
       22.8,
@@ -794,11 +794,11 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 0.0 puntos del 1 (22.9 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 0.1 puntos del 1 (22.9 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
-     "marcador": "",
-     "marca": "",
+     "marcador": "0-4",
+     "marca": "✍",
      "detalle": {
       "local": {
        "nombre": "Fulham",
@@ -854,17 +854,17 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         33.1,
+         33.2,
          26.8,
-         40.1
+         40.0
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         15.1,
-         23.7,
+         15.2,
+         23.8,
          61.1
         ]
        },
@@ -872,18 +872,18 @@
         "nombre": "D",
         "peso": 30,
         "pct": [
-         34.9,
+         35.0,
          19.6,
-         45.5
+         45.4
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         35.0,
+         35.1,
          19.7,
-         45.3
+         45.2
         ]
        }
       ],
@@ -904,33 +904,33 @@
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
+        43.6,
         26.9,
         29.6
        ],
-       "partidos": 160
+       "partidos": 161
       }
      },
      "recalculo": {
       "lam": [
-       0.706436,
-       1.687872
+       0.707445,
+       1.685904
       ],
       "fuentes": {
        "A": [
-        0.331201,
-        0.268069,
-        0.40073
+        0.331692,
+        0.267836,
+        0.400473
        ],
        "D": [
-        0.348915,
-        0.196487,
-        0.454599
+        0.349806,
+        0.19606,
+        0.454134
        ],
        "E": [
-        0.350059,
-        0.197341,
-        0.4526
+        0.350954,
+        0.196913,
+        0.452133
        ]
       },
       "goleadores": {
@@ -1159,10 +1159,10 @@
      "jornada": 17,
      "local": "Ipswich",
      "visitante": "Brentford",
-     "fecha": "sáb 26/12 16:00",
+     "fecha": "sáb 26/12",
      "fecha_iso": "2026-12-26T15:00+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
       24.8,
       21.9,
@@ -1183,11 +1183,11 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.8 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.9 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
-     "marcador": "",
-     "marca": "",
+     "marcador": "0-0",
+     "marca": "✍",
      "detalle": {
       "local": {
        "nombre": "Ipswich",
@@ -1240,26 +1240,26 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         30.6,
+         30.7,
          36.2,
-         33.2
+         33.1
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         17.6,
+         17.7,
          19.8,
-         62.6
+         62.5
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         37.1,
-         21.4,
+         37.2,
+         21.3,
          41.5
         ]
        },
@@ -1267,7 +1267,7 @@
         "nombre": "E",
         "peso": 0,
         "pct": [
-         32.5,
+         32.6,
          17.9,
          49.5
         ]
@@ -1275,7 +1275,7 @@
       ],
       "goles_esperados": {
        "local": 1.07,
-       "visitante": 2.18,
+       "visitante": 2.17,
        "media": 1.41,
        "sin_bajas": [
         1.07,
@@ -1283,40 +1283,40 @@
        ]
       },
       "sin_bajas": [
-       24.7,
+       24.8,
        21.9,
-       53.4
+       53.3
       ],
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
+        43.6,
         26.9,
         29.6
        ],
-       "partidos": 160
+       "partidos": 161
       }
      },
      "recalculo": {
       "lam": [
-       1.068994,
-       2.180187
+       1.070614,
+       2.177718
       ],
       "fuentes": {
        "A": [
-        0.306115,
-        0.362125,
-        0.331759
+        0.306626,
+        0.361882,
+        0.331491
        ],
        "D": [
-        0.371191,
-        0.213572,
-        0.415237
+        0.37216,
+        0.213109,
+        0.414731
        ],
        "E": [
-        0.325349,
-        0.179401,
-        0.495251
+        0.326161,
+        0.179012,
+        0.494828
        ]
       },
       "goleadores": {
@@ -1397,7 +1397,7 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": 75,
         "vuelta": "",
-        "efecto": -0.001458,
+        "efecto": -0.001459,
         "cuenta": true
        },
        {
@@ -1469,14 +1469,14 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001786,
+        "efecto": -0.001785,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.001458,
-       "visitante": -0.001786
+       "local": -0.001459,
+       "visitante": -0.001785
       }
      },
      "avisos_mercado": []
@@ -1488,13 +1488,13 @@
      "jornada": 17,
      "local": "Tottenham",
      "visitante": "Bournemouth",
-     "fecha": "sáb 26/12 16:00",
+     "fecha": "sáb 26/12",
      "fecha_iso": "2026-12-26T15:00+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
-      41.7,
-      27.5,
+      41.8,
+      27.4,
       30.8
      ],
      "favorito": "1",
@@ -1517,8 +1517,8 @@
      "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "1-0",
+     "marca": "✍",
      "detalle": {
       "local": {
        "nombre": "Tottenham",
@@ -1569,23 +1569,23 @@
         "pct": [
          41.5,
          26.5,
-         32.1
+         32.0
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         41.6,
+         41.7,
          28.5,
-         29.9
+         29.8
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         42.1,
+         42.2,
          25.6,
          32.2
         ]
@@ -1594,15 +1594,15 @@
         "nombre": "E",
         "peso": 0,
         "pct": [
-         45.8,
-         25.6,
-         28.7
+         45.9,
+         25.5,
+         28.6
         ]
        }
       ],
       "goles_esperados": {
        "local": 1.24,
-       "visitante": 1.01,
+       "visitante": 1.0,
        "media": 1.41,
        "sin_bajas": null
       },
@@ -1610,33 +1610,33 @@
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
+        43.6,
         26.9,
         29.6
        ],
-       "partidos": 160
+       "partidos": 161
       }
      },
      "recalculo": {
       "lam": [
-       1.239583,
-       1.005205
+       1.241492,
+       1.003956
       ],
       "fuentes": {
        "A": [
-        0.414534,
-        0.264864,
-        0.320602
+        0.415025,
+        0.26463,
+        0.320344
        ],
        "D": [
-        0.421236,
-        0.256287,
-        0.322477
+        0.422403,
+        0.255731,
+        0.321867
        ],
        "E": [
-        0.457762,
-        0.255646,
-        0.286591
+        0.458954,
+        0.255092,
+        0.285954
        ]
       },
       "goleadores": {
@@ -1766,14 +1766,14 @@
      "jornada": 17,
      "local": "Hull",
      "visitante": "Liverpool",
-     "fecha": "sáb 26/12 18:30",
+     "fecha": "sáb 26/12",
      "fecha_iso": "2026-12-26T17:30+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
-      39.6,
+      39.5,
       28.8,
-      31.6
+      31.7
      ],
      "favorito": "1",
      "tipo": "triple",
@@ -1784,19 +1784,19 @@
       "2"
      ],
      "reparto": [
-      40,
+      39,
       29,
-      31
+      32
      ],
-     "reparto_texto": "1 40 / X 29 / 2 31",
+     "reparto_texto": "1 39 / X 29 / 2 32",
      "forzada": false,
      "regla": "triples_igualados+x_dobles+mercado",
      "motivo": "⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.8 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 3.0 puntos del 2 (31.7 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.5 (10.8 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "1-1",
+     "marca": "✍",
      "detalle": {
       "local": {
        "nombre": "Hull",
@@ -1855,25 +1855,25 @@
         "pct": [
          33.1,
          38.3,
-         28.5
+         28.6
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         39.9,
+         39.8,
          29.2,
-         30.9
+         31.0
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         41.2,
-         24.8,
-         34.0
+         41.1,
+         24.7,
+         34.1
         ]
        },
        {
@@ -1881,8 +1881,8 @@
         "peso": 0,
         "pct": [
          48.9,
-         23.8,
-         27.3
+         23.7,
+         27.4
         ]
        }
       ],
@@ -1896,40 +1896,40 @@
        ]
       },
       "sin_bajas": [
-       39.8,
+       39.7,
        28.7,
-       31.4
+       31.6
       ],
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
-        26.9,
-        29.6
+        43.4,
+        26.8,
+        29.7
        ],
-       "partidos": 160
+       "partidos": 165
       }
      },
      "recalculo": {
       "lam": [
-       1.188075,
-       0.996582
+       1.186932,
+       1.00173
       ],
       "fuentes": {
        "A": [
-        0.331201,
-        0.383454,
-        0.285345
+        0.331051,
+        0.383156,
+        0.285792
        ],
        "D": [
-        0.411872,
-        0.247744,
-        0.340384
+        0.411475,
+        0.24706,
+        0.341466
        ],
        "E": [
-        0.489392,
-        0.237706,
-        0.272902
+        0.489062,
+        0.23705,
+        0.273888
        ]
       },
       "goleadores": {
@@ -2287,14 +2287,14 @@
      "jornada": 17,
      "local": "Newcastle",
      "visitante": "Man City",
-     "fecha": "sáb 26/12 21:00",
+     "fecha": "sáb 26/12",
      "fecha_iso": "2026-12-26T20:00+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
-      38.7,
+      38.6,
       24.5,
-      36.8
+      36.9
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -2311,11 +2311,11 @@
      "forzada": false,
      "regla": "triples_igualados",
      "motivo": "",
-     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.5 a 38.7 (14.2 puntos) y los puntos por partido son 1.56 y 1.94 (diferencia 0.38). Sale doble con los dos más probables.",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.5 a 38.6 (14.1 puntos) y los puntos por partido son 1.56 y 1.94 (diferencia 0.38). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "1-2",
+     "marca": "✍",
      "detalle": {
       "local": {
        "nombre": "Newcastle",
@@ -2375,25 +2375,25 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         38.6,
-         23.6,
-         37.8
+         38.4,
+         23.5,
+         38.1
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         40.7,
-         24.3,
-         34.9
+         40.6,
+         24.4,
+         35.0
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         48.9,
+         48.8,
          23.8,
          27.3
         ]
@@ -2401,48 +2401,48 @@
       ],
       "goles_esperados": {
        "local": 1.59,
-       "visitante": 1.58,
+       "visitante": 1.59,
        "media": 1.41,
        "sin_bajas": [
         1.59,
-        1.58
+        1.59
        ]
       },
       "sin_bajas": [
-       38.7,
+       38.6,
        24.5,
-       36.8
+       36.9
       ],
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
-        26.9,
-        29.6
+        43.3,
+        27.0,
+        29.7
        ],
-       "partidos": 160
+       "partidos": 166
       }
      },
      "recalculo": {
       "lam": [
-       1.594819,
-       1.575594
+       1.594067,
+       1.585239
       ],
       "fuentes": {
        "A": [
-        0.334406,
-        0.306531,
-        0.359063
+        0.333883,
+        0.306862,
+        0.359255
        ],
        "D": [
-        0.407069,
-        0.243472,
-        0.349458
+        0.405905,
+        0.244221,
+        0.349874
        ],
        "E": [
-        0.489392,
-        0.237706,
-        0.272902
+        0.488173,
+        0.238437,
+        0.27339
        ]
       },
       "goleadores": {
@@ -3661,10 +3661,10 @@
      "jornada": 22,
      "local": "Dundee",
      "visitante": "St Mirren",
-     "fecha": "sáb 26/12 16:00",
+     "fecha": "sáb 26/12",
      "fecha_iso": "2026-12-26T15:00+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
       44.8,
       22.8,
@@ -3688,8 +3688,8 @@
      "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "3-2",
+     "marca": "✍",
      "detalle": {
       "local": {
        "nombre": "Dundee",
@@ -3861,10 +3861,10 @@
      "jornada": 22,
      "local": "Falkirk",
      "visitante": "Dundee United",
-     "fecha": "sáb 26/12 16:00",
+     "fecha": "sáb 26/12",
      "fecha_iso": "2026-12-26T15:00+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
       47.4,
       24.0,
@@ -3890,8 +3890,8 @@
      "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 4.5 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 10,8 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "0-1",
+     "marca": "✍",
      "detalle": {
       "local": {
        "nombre": "Falkirk",
@@ -4063,10 +4063,10 @@
      "jornada": 22,
      "local": "St Johnstone",
      "visitante": "Aberdeen",
-     "fecha": "sáb 26/12 16:00",
+     "fecha": "sáb 26/12",
      "fecha_iso": "2026-12-26T15:00+00:00",
      "del_boleto": false,
-     "toto": true,
+     "toto": false,
      "pct": [
       47.6,
       22.8,
@@ -4090,8 +4090,8 @@
      "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 6.7 puntos del 2 (29.6 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
-     "marcador": "",
-     "marca": "",
+     "marcador": "2-3",
+     "marca": "✍",
      "detalle": {
       "local": {
        "nombre": "St Johnstone",
@@ -7616,7 +7616,7 @@
         "motivo": "Enfermedad",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.003846,
+        "efecto": -0.003845,
         "cuenta": true
        },
        {
@@ -7653,7 +7653,7 @@
       "consultado": true,
       "efecto": {
        "local": -0.00119,
-       "visitante": -0.003846
+       "visitante": -0.003845
       }
      },
      "avisos_mercado": []
@@ -8957,7 +8957,7 @@
         "motivo": "Sanción por doble amarilla",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.013158,
+        "efecto": -0.01316,
         "cuenta": true
        }
       ],
@@ -8995,7 +8995,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.013158,
+       "local": -0.01316,
        "visitante": 0.0
       }
      },
@@ -9450,7 +9450,7 @@
         "motivo": "Lesión de rodilla",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.002381,
+        "efecto": -0.00238,
         "cuenta": true
        },
        {
@@ -9472,14 +9472,14 @@
         "motivo": "Lesión en un dedo del pie",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001786,
+        "efecto": -0.001785,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.002381,
-       "visitante": -0.001786
+       "local": -0.00238,
+       "visitante": -0.001785
       }
      },
      "avisos_mercado": []
@@ -10503,7 +10503,7 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.007555
+       "visitante": -0.007554
       }
      },
      "avisos_mercado": []
@@ -18803,7 +18803,7 @@
      "n": 1,
      "liga": "E0",
      "liga_nombre": "Premier League",
-     "jornada": 17,
+     "jornada": 18,
      "local": "Man City",
      "visitante": "Tottenham",
      "fecha": "sáb 02/01",
@@ -18811,9 +18811,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      53.0,
-      23.8,
-      23.2
+      51.9,
+      24.3,
+      23.8
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -18823,10 +18823,10 @@
       "X"
      ],
      "reparto": [
-      69,
-      31
+      68,
+      32
      ],
-     "reparto_texto": "1 69 / X 31",
+     "reparto_texto": "1 68 / X 32",
      "forzada": false,
      "regla": "",
      "motivo": "",
@@ -18839,18 +18839,18 @@
       "local": {
        "nombre": "Man City",
        "sede": "9 PJ · 6-2-1 · 19:12 · 20 pts (casa)",
-       "temporada": "16 PJ · 9-4-3 · 32:21 · 31 pts",
-       "goles": "32:21 (32 a favor, 21 en contra)",
-       "puntos": "31 pts (1.94 por partido)",
+       "temporada": "17 PJ · 10-4-3 · 34:22 · 34 pts",
+       "goles": "34:22 (34 a favor, 22 en contra)",
+       "puntos": "34 pts (2.00 por partido)",
        "ultimos": "9 PJ · 6-2-1 · 19:12 · 20 pts",
        "racha": [
+        "V 2-1 ✈ Newcastle",
         "V 2-1 🏠 Hull",
         "E 3-3 🏠 Chelsea",
         "E 1-1 ✈ Brentford",
-        "V 2-0 🏠 Leeds",
-        "E 2-2 ✈ Arsenal"
+        "V 2-0 🏠 Leeds"
        ],
-       "forma": "9 pts, 10:7 · 1.80 por partido",
+       "forma": "11 pts, 10:6 · 2.20 por partido",
        "goleadores": [],
        "bajas": [],
        "aviso": "",
@@ -18860,18 +18860,18 @@
       "visitante": {
        "nombre": "Tottenham",
        "sede": "8 PJ · 2-2-4 · 6:9 · 8 pts (fuera)",
-       "temporada": "16 PJ · 5-5-6 · 17:17 · 20 pts",
-       "goles": "17:17 (17 a favor, 17 en contra)",
-       "puntos": "20 pts (1.25 por partido)",
+       "temporada": "17 PJ · 6-5-6 · 18:17 · 23 pts",
+       "goles": "18:17 (18 a favor, 17 en contra)",
+       "puntos": "23 pts (1.35 por partido)",
        "ultimos": "8 PJ · 2-2-4 · 6:9 · 8 pts",
        "racha": [
+        "V 1-0 🏠 Bournemouth",
         "D 1-2 ✈ Liverpool",
         "D 0-2 ✈ Hull",
         "E 1-1 🏠 Arsenal",
-        "E 1-1 🏠 Fulham",
-        "V 2-0 ✈ Sunderland"
+        "E 1-1 🏠 Fulham"
        ],
-       "forma": "5 pts, 5:6 · 1.00 por partido",
+       "forma": "5 pts, 4:6 · 1.00 por partido",
        "goleadores": [],
        "bajas": [],
        "aviso": "",
@@ -18885,40 +18885,40 @@
         "pct": [
          52.9,
          24.8,
-         22.2
+         22.3
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         53.7,
-         24.4,
-         22.0
+         52.1,
+         25.1,
+         22.8
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         51.8,
-         22.2,
-         26.0
+         51.2,
+         22.4,
+         26.4
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         49.7,
-         23.3,
-         26.9
+         52.8,
+         21.5,
+         25.6
         ]
        }
       ],
       "goles_esperados": {
-       "local": 1.67,
-       "visitante": 0.97,
+       "local": 1.59,
+       "visitante": 0.96,
        "media": 1.41,
        "sin_bajas": null
       },
@@ -18926,33 +18926,33 @@
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
+        43.2,
         26.9,
-        29.6
+        29.8
        ],
-       "partidos": 160
+       "partidos": 167
       }
      },
      "recalculo": {
       "lam": [
-       1.666054,
-       0.970621
+       1.593489,
+       0.960389
       ],
       "fuentes": {
        "A": [
-        0.529344,
-        0.248156,
-        0.2225
+        0.528516,
+        0.248248,
+        0.223236
        ],
        "D": [
-        0.517666,
-        0.222115,
-        0.260219
+        0.511768,
+        0.224458,
+        0.263773
        ],
        "E": [
-        0.49745,
-        0.233221,
-        0.269329
+        0.528366,
+        0.21548,
+        0.256154
        ]
       },
       "goleadores": {
@@ -18960,18 +18960,18 @@
        "visitante": []
       },
       "partidos": {
-       "local": 16,
-       "visitante": 16
+       "local": 17,
+       "visitante": 17
       },
       "igualdad": {
        "local": [
-        16,
-        9,
+        17,
+        10,
         4
        ],
        "visitante": [
-        16,
-        5,
+        17,
+        6,
         5
        ]
       },
@@ -19059,7 +19059,7 @@
      "n": 2,
      "liga": "E0",
      "liga_nombre": "Premier League",
-     "jornada": 17,
+     "jornada": 18,
      "local": "Brighton",
      "visitante": "Man United",
      "fecha": "sáb 02/01",
@@ -19067,9 +19067,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      72.4,
+      72.3,
       15.3,
-      12.3
+      12.4
      ],
      "favorito": "1",
      "tipo": "fijo",
@@ -19142,41 +19142,41 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         60.6,
-         24.5,
-         14.8
+         60.5,
+         24.6,
+         14.9
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         81.5,
+         81.4,
          12.0,
-         6.5
+         6.6
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         58.2,
+         58.0,
          18.8,
-         23.0
+         23.1
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         54.7,
-         20.6,
-         24.7
+         54.5,
+         20.7,
+         24.8
         ]
        }
       ],
       "goles_esperados": {
-       "local": 2.91,
+       "local": 2.9,
        "visitante": 0.73,
        "media": 1.41,
        "sin_bajas": [
@@ -19185,40 +19185,40 @@
        ]
       },
       "sin_bajas": [
-       72.5,
+       72.3,
        15.3,
-       12.3
+       12.4
       ],
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
+        43.2,
         26.9,
-        29.6
+        29.8
        ],
-       "partidos": 160
+       "partidos": 167
       }
      },
      "recalculo": {
       "lam": [
-       2.912164,
-       0.728632
+       2.909523,
+       0.733165
       ],
       "fuentes": {
        "A": [
-        0.606267,
-        0.245408,
-        0.148324
+        0.605439,
+        0.245501,
+        0.14906
        ],
        "D": [
-        0.582199,
-        0.187944,
-        0.229857
+        0.580456,
+        0.188118,
+        0.231426
        ],
        "E": [
-        0.547075,
-        0.206311,
-        0.246614
+        0.545208,
+        0.206502,
+        0.24829
        ]
       },
       "goleadores": {
@@ -19422,7 +19422,7 @@
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.002271,
+       "local": -0.002272,
        "visitante": -0.00125
       }
      },
@@ -19432,7 +19432,7 @@
      "n": 3,
      "liga": "E0",
      "liga_nombre": "Premier League",
-     "jornada": 17,
+     "jornada": 18,
      "local": "Nott'm Forest",
      "visitante": "Fulham",
      "fecha": "sáb 02/01",
@@ -19440,9 +19440,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      45.5,
+      45.3,
       28.2,
-      26.3
+      26.5
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -19516,36 +19516,36 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         38.4,
+         38.3,
          35.5,
-         26.1
+         26.2
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         45.8,
+         45.6,
          28.7,
-         25.5
+         25.7
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         47.2,
+         46.9,
          24.8,
-         28.1
+         28.3
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         55.6,
+         55.4,
          20.2,
-         24.3
+         24.4
         ]
        }
       ],
@@ -19555,44 +19555,44 @@
        "media": 1.41,
        "sin_bajas": [
         1.28,
-        0.89
+        0.9
        ]
       },
       "sin_bajas": [
-       45.3,
-       28.1,
-       26.5
+       45.1,
+       28.2,
+       26.7
       ],
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
+        43.2,
         26.9,
-        29.6
+        29.8
        ],
-       "partidos": 160
+       "partidos": 167
       }
      },
      "recalculo": {
       "lam": [
-       1.28223,
-       0.889958
+       1.280057,
+       0.895774
       ],
       "fuentes": {
        "A": [
-        0.38374,
-        0.355299,
-        0.260962
+        0.382912,
+        0.355391,
+        0.261697
        ],
        "D": [
-        0.471575,
-        0.247744,
-        0.280681
+        0.469456,
+        0.247973,
+        0.282571
        ],
        "E": [
-        0.555558,
-        0.201826,
-        0.242616
+        0.553721,
+        0.202013,
+        0.244267
        ]
       },
       "goleadores": {
@@ -19729,7 +19729,7 @@
         "motivo": "Lesión en la ingle",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.003845,
+        "efecto": -0.003846,
         "cuenta": true
        },
        {
@@ -19739,7 +19739,7 @@
         "motivo": "Lesión de tobillo",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.00769,
+        "efecto": -0.007692,
         "cuenta": true
        },
        {
@@ -19749,14 +19749,14 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001922,
+        "efecto": -0.001923,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.013406
+       "visitante": -0.01341
       }
      },
      "avisos_mercado": []
@@ -19765,7 +19765,7 @@
      "n": 4,
      "liga": "E0",
      "liga_nombre": "Premier League",
-     "jornada": 17,
+     "jornada": 18,
      "local": "Sunderland",
      "visitante": "Hull",
      "fecha": "sáb 02/01",
@@ -19773,9 +19773,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      30.1,
-      26.3,
-      43.6
+      29.9,
+      26.2,
+      43.9
      ],
      "favorito": "2",
      "tipo": "doble",
@@ -19785,14 +19785,14 @@
       "X"
      ],
      "reparto": [
-      62,
-      38
+      63,
+      37
      ],
-     "reparto_texto": "2 62 / X 38",
+     "reparto_texto": "2 63 / X 37",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.3 %) está a 3.8 puntos del 1 (30.1 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (26.2 %) está a 3.6 puntos del 1 (29.9 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -19852,7 +19852,7 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         39.8,
+         39.7,
          25.7,
          34.5
         ]
@@ -19861,74 +19861,74 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         24.1,
-         28.2,
-         47.7
+         23.9,
+         28.1,
+         48.0
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         38.7,
-         22.6,
-         38.7
+         38.5,
+         22.7,
+         38.8
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         37.9,
+         37.7,
          22.0,
-         40.1
+         40.3
         ]
        }
       ],
       "goles_esperados": {
-       "local": 0.86,
-       "visitante": 1.33,
+       "local": 0.85,
+       "visitante": 1.34,
        "media": 1.41,
        "sin_bajas": [
         0.86,
-        1.34
+        1.35
        ]
       },
       "sin_bajas": [
-       30.0,
-       26.2,
-       43.8
+       29.8,
+       26.1,
+       44.0
       ],
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
+        43.2,
         26.9,
-        29.6
+        29.8
        ],
-       "partidos": 160
+       "partidos": 167
       }
      },
      "recalculo": {
       "lam": [
-       0.861075,
-       1.339353
+       0.859189,
+       1.348748
       ],
       "fuentes": {
        "A": [
-        0.397953,
-        0.257347,
-        0.344701
+        0.397094,
+        0.257442,
+        0.345464
        ],
        "D": [
-        0.387051,
-        0.226387,
-        0.386562
+        0.38509,
+        0.226596,
+        0.388314
        ],
        "E": [
-        0.378947,
-        0.219766,
-        0.401287
+        0.377031,
+        0.219969,
+        0.403
        ]
       },
       "goleadores": {
@@ -20126,7 +20126,7 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.001138,
+        "efecto": -0.001136,
         "cuenta": true
        },
        {
@@ -20213,7 +20213,7 @@
       "consultado": true,
       "efecto": {
        "local": -0.00632,
-       "visitante": -0.009478
+       "visitante": -0.009476
       }
      },
      "avisos_mercado": [
@@ -20224,7 +20224,7 @@
      "n": 5,
      "liga": "E0",
      "liga_nombre": "Premier League",
-     "jornada": 17,
+     "jornada": 18,
      "local": "Bournemouth",
      "visitante": "Aston Villa",
      "fecha": "sáb 02/01",
@@ -20232,9 +20232,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      39.3,
+      39.0,
       25.8,
-      34.9
+      35.2
      ],
      "favorito": "1",
      "tipo": "triple",
@@ -20309,83 +20309,83 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         30.7,
+         30.6,
          35.8,
-         33.5
+         33.6
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         39.0,
-         24.1,
-         36.9
+         38.8,
+         24.0,
+         37.2
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         42.6,
+         42.4,
          26.1,
-         31.4
+         31.6
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         33.2,
+         33.0,
          18.4,
-         48.4
+         48.6
         ]
        }
       ],
       "goles_esperados": {
        "local": 1.55,
-       "visitante": 1.5,
+       "visitante": 1.51,
        "media": 1.41,
        "sin_bajas": [
         1.55,
-        1.51
+        1.52
        ]
       },
       "sin_bajas": [
-       39.2,
+       38.9,
        25.8,
-       35.0
+       35.2
       ],
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
+        43.2,
         26.9,
-        29.6
+        29.8
        ],
-       "partidos": 160
+       "partidos": 167
       }
      },
      "recalculo": {
       "lam": [
-       1.548628,
-       1.506427
+       1.546346,
+       1.517157
       ],
       "fuentes": {
        "A": [
-        0.306817,
-        0.358046,
-        0.335137
+        0.305989,
+        0.358138,
+        0.335873
        ],
        "D": [
-        0.425797,
-        0.260558,
-        0.313645
+        0.423616,
+        0.260799,
+        0.315585
        ],
        "E": [
-        0.33166,
-        0.183886,
-        0.484455
+        0.33,
+        0.184056,
+        0.485944
        ]
       },
       "goleadores": {
@@ -20487,7 +20487,7 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": 75,
         "vuelta": "",
-        "efecto": -0.002334,
+        "efecto": -0.002333,
         "cuenta": true
        },
        {
@@ -20497,14 +20497,14 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": null,
         "vuelta": "16-01",
-        "efecto": -0.001665,
+        "efecto": -0.001667,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.003995
+       "visitante": -0.003996
       }
      },
      "avisos_mercado": []
@@ -20513,7 +20513,7 @@
      "n": 6,
      "liga": "E0",
      "liga_nombre": "Premier League",
-     "jornada": 17,
+     "jornada": 18,
      "local": "Chelsea",
      "visitante": "Newcastle",
      "fecha": "sáb 02/01",
@@ -20521,9 +20521,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      42.4,
+      42.2,
       22.9,
-      34.7
+      34.9
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -20597,83 +20597,83 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         41.7,
+         41.6,
          17.4,
-         40.9
+         41.0
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         42.5,
+         42.2,
          22.2,
-         35.3
+         35.6
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         42.6,
+         42.4,
          26.1,
-         31.4
+         31.6
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         37.9,
+         37.7,
          22.0,
-         40.1
+         40.3
         ]
        }
       ],
       "goles_esperados": {
-       "local": 1.84,
-       "visitante": 1.66,
+       "local": 1.83,
+       "visitante": 1.67,
        "media": 1.41,
        "sin_bajas": [
         1.84,
-        1.66
+        1.67
        ]
       },
       "sin_bajas": [
-       42.5,
+       42.3,
        22.9,
-       34.6
+       34.9
       ],
       "recalibracion": null,
       "base": {
        "pct": [
-        43.5,
+        43.2,
         26.9,
-        29.6
+        29.8
        ],
-       "partidos": 160
+       "partidos": 167
       }
      },
      "recalculo": {
       "lam": [
-       1.843496,
-       1.66191
+       1.841069,
+       1.673914
       ],
       "fuentes": {
        "A": [
-        0.416707,
-        0.17398,
-        0.409313
+        0.415879,
+        0.174072,
+        0.410049
        ],
        "D": [
-        0.425797,
-        0.260558,
-        0.313645
+        0.423616,
+        0.260799,
+        0.315585
        ],
        "E": [
-        0.378947,
-        0.219766,
-        0.401287
+        0.377031,
+        0.219969,
+        0.403
        ]
       },
       "goleadores": {
@@ -21800,385 +21800,6 @@
     },
     {
      "n": null,
-     "liga": "E0",
-     "liga_nombre": "Premier League",
-     "jornada": 17,
-     "local": "Aston Villa",
-     "visitante": "Leeds",
-     "fecha": "sáb 26/12 13:30",
-     "fecha_iso": "2026-12-26T12:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      37.6,
-      27.9,
-      34.6
-     ],
-     "favorito": "1",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 1X2",
-     "signos": [
-      "1",
-      "X",
-      "2"
-     ],
-     "reparto": [
-      38,
-      28,
-      34
-     ],
-     "reparto_texto": "1 38 / X 28 / 2 34",
-     "forzada": false,
-     "regla": "",
-     "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Aston Villa",
-       "sede": "8 PJ · 2-4-2 · 11:11 · 10 pts (casa)",
-       "temporada": "16 PJ · 6-7-3 · 29:23 · 25 pts",
-       "goles": "29:23 (29 a favor, 23 en contra)",
-       "puntos": "25 pts (1.56 por partido)",
-       "ultimos": "8 PJ · 2-4-2 · 11:11 · 10 pts",
-       "racha": [
-        "V 2-0 ✈ Chelsea",
-        "V 6-0 ✈ Coventry",
-        "E 3-3 🏠 Crystal Palace",
-        "V 2-1 🏠 Everton",
-        "E 2-2 ✈ Ipswich"
-       ],
-       "forma": "11 pts, 15:6 · 2.20 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Alysson Edward Franco da Rocha dos Santos (8 goles, 27 % de los goles; Lesión sin especificar, en duda)",
-        "Joao Gomes (2 goles, 7 % de los goles; Sancionado)",
-        "Leon Goretzka (1 gol, 3 % de los goles; Lesión sin especificar)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Leeds",
-       "sede": "8 PJ · 2-3-3 · 7:8 · 9 pts (fuera)",
-       "temporada": "16 PJ · 7-6-3 · 22:12 · 27 pts",
-       "goles": "22:12 (22 a favor, 12 en contra)",
-       "puntos": "27 pts (1.69 por partido)",
-       "ultimos": "8 PJ · 2-3-3 · 7:8 · 9 pts",
-       "racha": [
-        "V 3-0 🏠 Fulham",
-        "E 0-0 ✈ Liverpool",
-        "V 2-1 🏠 Ipswich",
-        "D 0-2 ✈ Man City",
-        "V 3-0 🏠 Coventry"
-       ],
-       "forma": "10 pts, 8:3 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Anton Stach (1 gol, 5 % de los goles; Golpe, en duda)",
-        "Brenden Aaronson (1 gol, 5 % de los goles; Lesión en el pie)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         35.9,
-         37.3,
-         26.8
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         35.3,
-         27.2,
-         37.4
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         42.6,
-         26.1,
-         31.4
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         47.3,
-         24.7,
-         28.0
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.21,
-       "visitante": 1.25,
-       "media": 1.41,
-       "sin_bajas": [
-        1.22,
-        1.26
-       ]
-      },
-      "sin_bajas": [
-       37.7,
-       27.8,
-       34.5
-      ],
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.9,
-        29.6
-       ],
-       "partidos": 160
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.218552,
-       1.255816
-      ],
-      "fuentes": {
-       "A": [
-        0.359491,
-        0.372731,
-        0.267778
-       ],
-       "D": [
-        0.425797,
-        0.260558,
-        0.313645
-       ],
-       "E": [
-        0.473456,
-        0.246676,
-        0.279868
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 16
-      },
-      "igualdad": {
-       "local": [
-        16,
-        6,
-        7
-       ],
-       "visitante": [
-        16,
-        7,
-        6
-       ]
-      },
-      "bajas": {
-       "local": [
-        {
-         "nombre": "Alysson Edward Franco da Rocha dos Santos",
-         "parte": 0.2667,
-         "goles": 8,
-         "duda": true,
-         "motivo": "Lesión sin especificar",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Joao Gomes",
-         "parte": 0.0667,
-         "goles": 2,
-         "duda": false,
-         "motivo": "Sancionado",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": "2027-01-02"
-        },
-        {
-         "nombre": "Leon Goretzka",
-         "parte": 0.0333,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Lesión sin especificar",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": "2027-01-16"
-        }
-       ],
-       "visitante": [
-        {
-         "nombre": "Anton Stach",
-         "parte": 0.0476,
-         "goles": 1,
-         "duda": true,
-         "motivo": "Golpe",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Brenden Aaronson",
-         "parte": 0.0476,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Lesión en el pie",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        }
-       ]
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [
-       {
-        "nombre": "Victor Lindelöf",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "02-01",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Amadou Onana",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Alysson Edward Franco da Rocha dos Santos",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión sin especificar",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": -0.002334,
-        "cuenta": true
-       },
-       {
-        "nombre": "Joao Gomes",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "02-01",
-        "efecto": -0.003335,
-        "cuenta": true
-       },
-       {
-        "nombre": "Leon Goretzka",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión sin especificar",
-        "duda_pct": null,
-        "vuelta": "16-01",
-        "efecto": -0.001665,
-        "cuenta": true
-       }
-      ],
-      "visitante": [
-       {
-        "nombre": "Gabriel Gudmundsson",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en la ingle",
-        "duda_pct": 50,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Anton Stach",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Golpe",
-        "duda_pct": 50,
-        "vuelta": "",
-        "efecto": -0.000416,
-        "cuenta": true
-       },
-       {
-        "nombre": "Brenden Aaronson",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el pie",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.00119,
-        "cuenta": true
-       },
-       {
-        "nombre": "Mateo Joseph Fernández-Regatillo",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       }
-      ],
-      "consultado": true,
-      "efecto": {
-       "local": -0.007316,
-       "visitante": -0.001606
-      }
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
      "liga": "E1",
      "liga_nombre": "Championship",
      "jornada": 25,
@@ -22753,722 +22374,6 @@
       "efecto": {
        "local": 0.0,
        "visitante": 0.0
-      }
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E0",
-     "liga_nombre": "Premier League",
-     "jornada": 17,
-     "local": "Fulham",
-     "visitante": "Brighton",
-     "fecha": "sáb 26/12 16:00",
-     "fecha_iso": "2026-12-26T15:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      22.9,
-      22.8,
-      54.3
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 2X",
-     "signos": [
-      "2",
-      "X"
-     ],
-     "reparto": [
-      70,
-      30
-     ],
-     "reparto_texto": "2 70 / X 30",
-     "forzada": false,
-     "regla": "x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 0.0 puntos del 1 (22.9 %), menos de 8: se cambia el 1 por la X.",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Fulham",
-       "sede": "7 PJ · 1-2-4 · 8:12 · 5 pts (casa)",
-       "temporada": "16 PJ · 2-7-7 · 15:23 · 13 pts",
-       "goles": "15:23 (15 a favor, 23 en contra)",
-       "puntos": "13 pts (0.81 por partido)",
-       "ultimos": "7 PJ · 1-2-4 · 8:12 · 5 pts",
-       "racha": [
-        "D 0-3 ✈ Leeds",
-        "D 0-2 🏠 Brentford",
-        "E 2-2 ✈ Everton",
-        "E 1-1 ✈ Tottenham",
-        "D 1-2 🏠 Bournemouth"
-       ],
-       "forma": "2 pts, 4:10 · 0.40 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Oscar Bobb (1 gol, 8 % de los goles; Lesión en la ingle)",
-        "Josh King (2 goles, 15 % de los goles; Lesión de tobillo)",
-        "Ryan Sessegnon (1 gol, 8 % de los goles; Lesión en el muslo)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Brighton",
-       "sede": "8 PJ · 3-2-3 · 11:8 · 11 pts (fuera)",
-       "temporada": "16 PJ · 9-3-4 · 32:11 · 30 pts",
-       "goles": "32:11 (32 a favor, 11 en contra)",
-       "puntos": "30 pts (1.88 por partido)",
-       "ultimos": "8 PJ · 3-2-3 · 11:8 · 11 pts",
-       "racha": [
-        "V 4-0 🏠 Ipswich",
-        "V 2-1 🏠 Everton",
-        "E 0-0 ✈ Nott'm Forest",
-        "E 0-0 ✈ Bournemouth",
-        "D 0-1 🏠 Newcastle"
-       ],
-       "forma": "8 pts, 6:2 · 1.60 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Lewis Dunk (1 gol, 3 % de los goles; Lesión de cadera)",
-        "Malick Yalcouyé (2 goles, 6 % de los goles; Lesión de rodilla)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         33.1,
-         26.8,
-         40.1
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         15.1,
-         23.7,
-         61.1
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         34.9,
-         19.6,
-         45.5
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         35.0,
-         19.7,
-         45.3
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 0.7,
-       "visitante": 1.68,
-       "media": 1.41,
-       "sin_bajas": [
-        0.71,
-        1.69
-       ]
-      },
-      "sin_bajas": [
-       23.0,
-       22.8,
-       54.2
-      ],
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.9,
-        29.6
-       ],
-       "partidos": 160
-      }
-     },
-     "recalculo": {
-      "lam": [
-       0.706436,
-       1.687872
-      ],
-      "fuentes": {
-       "A": [
-        0.331201,
-        0.268069,
-        0.40073
-       ],
-       "D": [
-        0.348915,
-        0.196487,
-        0.454599
-       ],
-       "E": [
-        0.350059,
-        0.197341,
-        0.4526
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 16
-      },
-      "igualdad": {
-       "local": [
-        16,
-        2,
-        7
-       ],
-       "visitante": [
-        16,
-        9,
-        3
-       ]
-      },
-      "bajas": {
-       "local": [
-        {
-         "nombre": "Oscar Bobb",
-         "parte": 0.0769,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Lesión en la ingle",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": "2027-01-16"
-        },
-        {
-         "nombre": "Josh King",
-         "parte": 0.1538,
-         "goles": 2,
-         "duda": false,
-         "motivo": "Lesión de tobillo",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": "2027-01-16"
-        },
-        {
-         "nombre": "Ryan Sessegnon",
-         "parte": 0.0769,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Lesión en el muslo",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        }
-       ],
-       "visitante": [
-        {
-         "nombre": "Lewis Dunk",
-         "parte": 0.0303,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Lesión de cadera",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Malick Yalcouyé",
-         "parte": 0.0606,
-         "goles": 2,
-         "duda": false,
-         "motivo": "Lesión de rodilla",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        }
-       ]
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [
-       {
-        "nombre": "Benjamin Lecomte",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el tendón de Aquiles",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Oscar Bobb",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en la ingle",
-        "duda_pct": null,
-        "vuelta": "16-01",
-        "efecto": -0.003845,
-        "cuenta": true
-       },
-       {
-        "nombre": "Josh King",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": null,
-        "vuelta": "16-01",
-        "efecto": -0.00769,
-        "cuenta": true
-       },
-       {
-        "nombre": "Ryan Sessegnon",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el muslo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.001922,
-        "cuenta": true
-       }
-      ],
-      "visitante": [
-       {
-        "nombre": "Lewis Dunk",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de cadera",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.000758,
-        "cuenta": true
-       },
-       {
-        "nombre": "Mitoma Kaoru",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Zadok Yohanna",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión sin especificar",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Stefanos Tzimas",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Falta de ritmo",
-        "duda_pct": 50,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Evan Ferguson",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Malick Yalcouyé",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.001515,
-        "cuenta": true
-       }
-      ],
-      "consultado": true,
-      "efecto": {
-       "local": -0.013406,
-       "visitante": -0.002271
-      }
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E0",
-     "liga_nombre": "Premier League",
-     "jornada": 17,
-     "local": "Ipswich",
-     "visitante": "Brentford",
-     "fecha": "sáb 26/12 16:00",
-     "fecha_iso": "2026-12-26T15:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      24.8,
-      21.9,
-      53.3
-     ],
-     "favorito": "2",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 2X",
-     "signos": [
-      "2",
-      "X"
-     ],
-     "reparto": [
-      71,
-      29
-     ],
-     "reparto_texto": "2 71 / X 29",
-     "forzada": false,
-     "regla": "x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.8 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Ipswich",
-       "sede": "7 PJ · 2-2-3 · 8:12 · 8 pts (casa)",
-       "temporada": "16 PJ · 3-3-10 · 18:35 · 12 pts",
-       "goles": "18:35 (18 a favor, 35 en contra)",
-       "puntos": "12 pts (0.75 por partido)",
-       "ultimos": "7 PJ · 2-2-3 · 8:12 · 8 pts",
-       "racha": [
-        "D 0-4 ✈ Brighton",
-        "D 0-3 🏠 Newcastle",
-        "D 1-2 ✈ Leeds",
-        "D 0-2 ✈ Coventry",
-        "E 2-2 🏠 Aston Villa"
-       ],
-       "forma": "1 pts, 3:13 · 0.20 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Emersonn Correia da Silva (3 goles, 17 % de los goles; Lesión sin especificar, en duda)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Brentford",
-       "sede": "7 PJ · 2-4-1 · 12:8 · 10 pts (fuera)",
-       "temporada": "16 PJ · 6-7-3 · 29:17 · 25 pts",
-       "goles": "29:17 (29 a favor, 17 en contra)",
-       "puntos": "25 pts (1.56 por partido)",
-       "ultimos": "7 PJ · 2-4-1 · 12:8 · 10 pts",
-       "racha": [
-        "D 1-4 🏠 Newcastle",
-        "V 2-0 ✈ Fulham",
-        "E 1-1 🏠 Man City",
-        "E 1-1 🏠 Arsenal",
-        "V 4-0 ✈ Man United"
-       ],
-       "forma": "8 pts, 9:6 · 1.60 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Callum Wilson (2 goles, 7 % de los goles; Lesión en los isquiotibiales)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         30.6,
-         36.2,
-         33.2
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         17.6,
-         19.8,
-         62.6
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         37.1,
-         21.4,
-         41.5
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         32.5,
-         17.9,
-         49.5
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.07,
-       "visitante": 2.18,
-       "media": 1.41,
-       "sin_bajas": [
-        1.07,
-        2.18
-       ]
-      },
-      "sin_bajas": [
-       24.7,
-       21.9,
-       53.4
-      ],
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.9,
-        29.6
-       ],
-       "partidos": 160
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.068994,
-       2.180187
-      ],
-      "fuentes": {
-       "A": [
-        0.306115,
-        0.362125,
-        0.331759
-       ],
-       "D": [
-        0.371191,
-        0.213572,
-        0.415237
-       ],
-       "E": [
-        0.325349,
-        0.179401,
-        0.495251
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 16
-      },
-      "igualdad": {
-       "local": [
-        16,
-        3,
-        3
-       ],
-       "visitante": [
-        16,
-        6,
-        7
-       ]
-      },
-      "bajas": {
-       "local": [
-        {
-         "nombre": "Emersonn Correia da Silva",
-         "parte": 0.1667,
-         "goles": 3,
-         "duda": true,
-         "motivo": "Lesión sin especificar",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        }
-       ],
-       "visitante": [
-        {
-         "nombre": "Callum Wilson",
-         "parte": 0.0714,
-         "goles": 2,
-         "duda": false,
-         "motivo": "Lesión en los isquiotibiales",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        }
-       ]
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [
-       {
-        "nombre": "Darnell Furlong",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Emersonn Correia da Silva",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión sin especificar",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": -0.001459,
-        "cuenta": true
-       },
-       {
-        "nombre": "Exequiel Palacios",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       }
-      ],
-      "visitante": [
-       {
-        "nombre": "Nathan Collins",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Rico Henry",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de cadera",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Aaron Hickey",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Jannik Schuster",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Kaye Furo",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en el pie",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Callum Wilson",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.001785,
-        "cuenta": true
-       }
-      ],
-      "consultado": true,
-      "efecto": {
-       "local": -0.001459,
-       "visitante": -0.001785
       }
      },
      "avisos_mercado": []
@@ -24445,757 +23350,6 @@
     },
     {
      "n": null,
-     "liga": "E0",
-     "liga_nombre": "Premier League",
-     "jornada": 17,
-     "local": "Everton",
-     "visitante": "Sunderland",
-     "fecha": "sáb 26/12 16:00",
-     "fecha_iso": "2026-12-26T15:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      48.4,
-      26.8,
-      24.8
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      64,
-      36
-     ],
-     "reparto_texto": "1 64 / X 36",
-     "forzada": false,
-     "regla": "",
-     "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Everton",
-       "sede": "7 PJ · 3-3-1 · 11:8 · 12 pts (casa)",
-       "temporada": "16 PJ · 4-6-6 · 18:23 · 18 pts",
-       "goles": "18:23 (18 a favor, 23 en contra)",
-       "puntos": "18 pts (1.12 por partido)",
-       "ultimos": "7 PJ · 3-3-1 · 11:8 · 12 pts",
-       "racha": [
-        "D 1-2 ✈ Nott'm Forest",
-        "D 1-2 ✈ Brighton",
-        "E 2-2 🏠 Fulham",
-        "D 1-2 ✈ Aston Villa",
-        "E 1-1 🏠 Liverpool"
-       ],
-       "forma": "2 pts, 6:9 · 0.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Sunderland",
-       "sede": "8 PJ · 1-2-5 · 8:15 · 5 pts (fuera)",
-       "temporada": "16 PJ · 3-5-8 · 14:25 · 14 pts",
-       "goles": "14:25 (14 a favor, 25 en contra)",
-       "puntos": "14 pts (0.88 por partido)",
-       "ultimos": "8 PJ · 1-2-5 · 8:15 · 5 pts",
-       "racha": [
-        "E 2-2 🏠 Crystal Palace",
-        "E 2-2 🏠 Nott'm Forest",
-        "V 1-0 ✈ Newcastle",
-        "D 1-2 ✈ Liverpool",
-        "D 0-2 🏠 Tottenham"
-       ],
-       "forma": "5 pts, 6:8 · 1.00 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Enzo Le Fée (3 goles, 19 % de los goles; Lesión de rodilla, en duda)",
-        "Nilson Angulo (2 goles, 12 % de los goles; Sancionado)",
-        "Brian Brobbey (3 goles, 19 % de los goles; Lesión sin especificar)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         49.1,
-         31.0,
-         19.9
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         49.3,
-         27.0,
-         23.7
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         46.4,
-         25.2,
-         28.4
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         41.6,
-         25.1,
-         33.3
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.42,
-       "visitante": 0.9,
-       "media": 1.41,
-       "sin_bajas": [
-        1.42,
-        0.91
-       ]
-      },
-      "sin_bajas": [
-       48.2,
-       26.8,
-       24.9
-      ],
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.9,
-        29.6
-       ],
-       "partidos": 160
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.424348,
-       0.910171
-      ],
-      "fuentes": {
-       "A": [
-        0.491457,
-        0.309736,
-        0.198807
-       ],
-       "D": [
-        0.464085,
-        0.252015,
-        0.283899
-       ],
-       "E": [
-        0.415656,
-        0.251161,
-        0.333183
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 16
-      },
-      "igualdad": {
-       "local": [
-        16,
-        4,
-        6
-       ],
-       "visitante": [
-        16,
-        3,
-        5
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": [
-        {
-         "nombre": "Enzo Le Fée",
-         "parte": 0.1875,
-         "goles": 3,
-         "duda": true,
-         "motivo": "Lesión de rodilla",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Nilson Angulo",
-         "parte": 0.125,
-         "goles": 2,
-         "duda": false,
-         "motivo": "Sancionado",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": "2027-01-02"
-        },
-        {
-         "nombre": "Brian Brobbey",
-         "parte": 0.1875,
-         "goles": 3,
-         "duda": false,
-         "motivo": "Lesión sin especificar",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        }
-       ]
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [
-       {
-        "nombre": "Christian Nørgaard",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el tendón de Aquiles",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       }
-      ],
-      "visitante": [
-       {
-        "nombre": "Omar Alderete",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Enfermedad",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Thomas Meunier",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión muscular",
-        "duda_pct": 25,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Enzo Le Fée",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": 50,
-        "vuelta": "",
-        "efecto": -0.001641,
-        "cuenta": true
-       },
-       {
-        "nombre": "Granit Xhaka",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el gemelo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Romaine Mundle",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": null,
-        "vuelta": "02-01",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Chris Rigg",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión sin especificar",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Chemsdine Talbi",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "16-01",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Nilson Angulo",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "02-01",
-        "efecto": -0.00625,
-        "cuenta": true
-       },
-       {
-        "nombre": "Brian Brobbey",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión sin especificar",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.004688,
-        "cuenta": true
-       },
-       {
-        "nombre": "Alan Browne",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       }
-      ],
-      "consultado": true,
-      "efecto": {
-       "local": 0.0,
-       "visitante": -0.012531
-      }
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "SC0",
-     "liga_nombre": "Scottish Premiership",
-     "jornada": 22,
-     "local": "St Johnstone",
-     "visitante": "Aberdeen",
-     "fecha": "sáb 26/12 16:00",
-     "fecha_iso": "2026-12-26T15:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      47.6,
-      22.8,
-      29.6
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      68,
-      32
-     ],
-     "reparto_texto": "1 68 / X 32",
-     "forzada": false,
-     "regla": "x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 6.7 puntos del 2 (29.6 %), menos de 8: se cambia el 2 por la X.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "St Johnstone",
-       "sede": "8 PJ · 3-3-2 · 13:14 · 12 pts (casa)",
-       "temporada": "18 PJ · 5-6-7 · 29:35 · 21 pts",
-       "goles": "29:35 (29 a favor, 35 en contra)",
-       "puntos": "21 pts (1.17 por partido)",
-       "ultimos": "8 PJ · 3-3-2 · 13:14 · 12 pts",
-       "racha": [
-        "E 2-2 ✈ Hibernian",
-        "D 1-5 ✈ Celtic",
-        "D 1-4 🏠 St Mirren",
-        "V 7-2 ✈ Dundee United",
-        "D 1-2 ✈ Falkirk"
-       ],
-       "forma": "4 pts, 12:15 · 0.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Aberdeen",
-       "sede": "9 PJ · 2-2-5 · 14:18 · 8 pts (fuera)",
-       "temporada": "19 PJ · 5-3-11 · 22:32 · 18 pts",
-       "goles": "22:32 (22 a favor, 32 en contra)",
-       "puntos": "18 pts (0.95 por partido)",
-       "ultimos": "9 PJ · 2-2-5 · 14:18 · 8 pts",
-       "racha": [
-        "D 0-3 🏠 Celtic",
-        "E 0-0 ✈ Falkirk",
-        "D 1-2 🏠 Dundee United",
-        "D 1-4 ✈ Hearts",
-        "V 2-0 🏠 Dundee"
-       ],
-       "forma": "4 pts, 4:9 · 0.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         45.5,
-         27.5,
-         27.0
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         48.6,
-         22.3,
-         29.1
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         46.3,
-         22.4,
-         31.3
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         45.1,
-         23.0,
-         31.9
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.9,
-       "visitante": 1.43,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        23.8,
-        32.7
-       ],
-       "partidos": 111
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.902658,
-       1.433449
-      ],
-      "fuentes": {
-       "A": [
-        0.455439,
-        0.275054,
-        0.269507
-       ],
-       "D": [
-        0.462825,
-        0.224001,
-        0.313175
-       ],
-       "E": [
-        0.450938,
-        0.229993,
-        0.319069
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 18,
-       "visitante": 19
-      },
-      "igualdad": {
-       "local": [
-        18,
-        5,
-        6
-       ],
-       "visitante": [
-        19,
-        5,
-        3
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": [],
-      "consultado": true,
-      "efecto": {
-       "local": 0.0,
-       "visitante": 0.0
-      }
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "SC0",
-     "liga_nombre": "Scottish Premiership",
-     "jornada": 22,
-     "local": "Falkirk",
-     "visitante": "Dundee United",
-     "fecha": "sáb 26/12 16:00",
-     "fecha_iso": "2026-12-26T15:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      47.4,
-      24.0,
-      28.6
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      66,
-      34
-     ],
-     "reparto_texto": "1 66 / X 34",
-     "forzada": false,
-     "regla": "x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 4.5 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Falkirk",
-       "sede": "9 PJ · 4-2-3 · 12:9 · 14 pts (casa)",
-       "temporada": "19 PJ · 7-6-6 · 26:21 · 27 pts",
-       "goles": "26:21 (26 a favor, 21 en contra)",
-       "puntos": "27 pts (1.42 por partido)",
-       "ultimos": "9 PJ · 4-2-3 · 12:9 · 14 pts",
-       "racha": [
-        "E 2-2 ✈ St Mirren",
-        "E 0-0 🏠 Aberdeen",
-        "D 0-1 ✈ Dundee",
-        "E 1-1 🏠 Motherwell",
-        "D 1-2 ✈ Rangers"
-       ],
-       "forma": "3 pts, 4:6 · 0.60 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Dundee United",
-       "sede": "9 PJ · 4-2-3 · 16:14 · 14 pts (fuera)",
-       "temporada": "18 PJ · 7-5-6 · 26:30 · 26 pts",
-       "goles": "26:30 (26 a favor, 30 en contra)",
-       "puntos": "26 pts (1.44 por partido)",
-       "ultimos": "9 PJ · 4-2-3 · 16:14 · 14 pts",
-       "racha": [
-        "V 1-0 🏠 Kilmarnock",
-        "D 0-2 🏠 St Mirren",
-        "V 2-1 ✈ Aberdeen",
-        "D 0-3 ✈ Rangers",
-        "D 2-7 🏠 St Johnstone"
-       ],
-       "forma": "6 pts, 5:13 · 1.20 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         40.6,
-         22.8,
-         36.7
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         50.6,
-         24.4,
-         25.0
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         43.4,
-         23.7,
-         33.0
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         45.9,
-         22.6,
-         31.5
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.66,
-       "visitante": 1.09,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        23.8,
-        32.7
-       ],
-       "partidos": 111
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.656319,
-       1.089595
-      ],
-      "fuentes": {
-       "A": [
-        0.405502,
-        0.22783,
-        0.366669
-       ],
-       "D": [
-        0.433609,
-        0.2365,
-        0.329891
-       ],
-       "E": [
-        0.45879,
-        0.226027,
-        0.315183
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 19,
-       "visitante": 18
-      },
-      "igualdad": {
-       "local": [
-        19,
-        7,
-        6
-       ],
-       "visitante": [
-        18,
-        7,
-        5
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": [],
-      "consultado": true,
-      "efecto": {
-       "local": 0.0,
-       "visitante": 0.0
-      }
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
      "liga": "E1",
      "liga_nombre": "Championship",
      "jornada": 25,
@@ -25368,200 +23522,6 @@
         22,
         8,
         8
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [],
-      "visitante": [],
-      "consultado": true,
-      "efecto": {
-       "local": 0.0,
-       "visitante": 0.0
-      }
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "SC0",
-     "liga_nombre": "Scottish Premiership",
-     "jornada": 22,
-     "local": "Dundee",
-     "visitante": "St Mirren",
-     "fecha": "sáb 26/12 16:00",
-     "fecha_iso": "2026-12-26T15:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      44.8,
-      22.8,
-      32.4
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 12",
-     "signos": [
-      "1",
-      "2"
-     ],
-     "reparto": [
-      58,
-      42
-     ],
-     "reparto_texto": "1 58 / 2 42",
-     "forzada": false,
-     "regla": "",
-     "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Dundee",
-       "sede": "9 PJ · 4-2-3 · 13:18 · 14 pts (casa)",
-       "temporada": "19 PJ · 6-2-11 · 22:35 · 20 pts",
-       "goles": "22:35 (22 a favor, 35 en contra)",
-       "puntos": "20 pts (1.05 por partido)",
-       "ultimos": "9 PJ · 4-2-3 · 13:18 · 14 pts",
-       "racha": [
-        "D 0-2 ✈ Motherwell",
-        "D 1-3 ✈ Kilmarnock",
-        "V 1-0 🏠 Falkirk",
-        "D 1-3 🏠 Celtic",
-        "D 0-2 ✈ Aberdeen"
-       ],
-       "forma": "3 pts, 3:10 · 0.60 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "St Mirren",
-       "sede": "9 PJ · 4-0-5 · 11:15 · 12 pts (fuera)",
-       "temporada": "19 PJ · 6-3-10 · 22:38 · 21 pts",
-       "goles": "22:38 (22 a favor, 38 en contra)",
-       "puntos": "21 pts (1.11 por partido)",
-       "ultimos": "9 PJ · 4-0-5 · 11:15 · 12 pts",
-       "racha": [
-        "E 2-2 🏠 Falkirk",
-        "V 2-0 ✈ Dundee United",
-        "D 0-5 🏠 Hearts",
-        "V 4-1 ✈ St Johnstone",
-        "D 1-4 🏠 Kilmarnock"
-       ],
-       "forma": "7 pts, 9:12 · 1.40 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         47.7,
-         15.6,
-         36.7
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         45.2,
-         23.7,
-         31.2
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         43.1,
-         23.5,
-         33.4
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         39.3,
-         20.6,
-         40.1
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.7,
-       "visitante": 1.37,
-       "media": 1.45,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        23.8,
-        32.7
-       ],
-       "partidos": 111
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.696231,
-       1.373722
-      ],
-      "fuentes": {
-       "A": [
-        0.47693,
-        0.156401,
-        0.366669
-       ],
-       "D": [
-        0.431219,
-        0.234619,
-        0.334162
-       ],
-       "E": [
-        0.393059,
-        0.2062,
-        0.400741
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 19,
-       "visitante": 19
-      },
-      "igualdad": {
-       "local": [
-        19,
-        6,
-        2
-       ],
-       "visitante": [
-        19,
-        6,
-        3
        ]
       },
       "bajas": {
@@ -25972,284 +23932,6 @@
     },
     {
      "n": null,
-     "liga": "E0",
-     "liga_nombre": "Premier League",
-     "jornada": 17,
-     "local": "Tottenham",
-     "visitante": "Bournemouth",
-     "fecha": "sáb 26/12 16:00",
-     "fecha_iso": "2026-12-26T15:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      41.7,
-      27.5,
-      30.8
-     ],
-     "favorito": "1",
-     "tipo": "triple",
-     "propuesta": "🎲 Triple 1X2",
-     "signos": [
-      "1",
-      "X",
-      "2"
-     ],
-     "reparto": [
-      42,
-      27,
-      31
-     ],
-     "reparto_texto": "1 42 / X 27 / 2 31",
-     "forzada": false,
-     "regla": "",
-     "motivo": "",
-     "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Tottenham",
-       "sede": "8 PJ · 3-3-2 · 11:8 · 12 pts (casa)",
-       "temporada": "16 PJ · 5-5-6 · 17:17 · 20 pts",
-       "goles": "17:17 (17 a favor, 17 en contra)",
-       "puntos": "20 pts (1.25 por partido)",
-       "ultimos": "8 PJ · 3-3-2 · 11:8 · 12 pts",
-       "racha": [
-        "D 1-2 ✈ Liverpool",
-        "D 0-2 ✈ Hull",
-        "E 1-1 🏠 Arsenal",
-        "E 1-1 🏠 Fulham",
-        "V 2-0 ✈ Sunderland"
-       ],
-       "forma": "5 pts, 5:6 · 1.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Bournemouth",
-       "sede": "7 PJ · 3-1-3 · 12:15 · 10 pts (fuera)",
-       "temporada": "16 PJ · 6-5-5 · 22:22 · 23 pts",
-       "goles": "22:22 (22 a favor, 22 en contra)",
-       "puntos": "23 pts (1.44 por partido)",
-       "ultimos": "7 PJ · 3-1-3 · 12:15 · 10 pts",
-       "racha": [
-        "E 1-1 🏠 Coventry",
-        "D 1-4 ✈ Arsenal",
-        "D 0-2 🏠 Hull",
-        "E 0-0 🏠 Brighton",
-        "V 2-1 ✈ Fulham"
-       ],
-       "forma": "5 pts, 4:8 · 1.00 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         41.5,
-         26.5,
-         32.1
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         41.6,
-         28.5,
-         29.9
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         42.1,
-         25.6,
-         32.2
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         45.8,
-         25.6,
-         28.7
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.24,
-       "visitante": 1.01,
-       "media": 1.41,
-       "sin_bajas": null
-      },
-      "sin_bajas": null,
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.9,
-        29.6
-       ],
-       "partidos": 160
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.239583,
-       1.005205
-      ],
-      "fuentes": {
-       "A": [
-        0.414534,
-        0.264864,
-        0.320602
-       ],
-       "D": [
-        0.421236,
-        0.256287,
-        0.322477
-       ],
-       "E": [
-        0.457762,
-        0.255646,
-        0.286591
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 16
-      },
-      "igualdad": {
-       "local": [
-        16,
-        5,
-        5
-       ],
-       "visitante": [
-        16,
-        6,
-        5
-       ]
-      },
-      "bajas": {
-       "local": [],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [
-       {
-        "nombre": "Tosin Adarabioyo",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el gemelo",
-        "duda_pct": null,
-        "vuelta": "06-01",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Sávio Moreira de Oliveira",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Xavi Simons",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Wilson Odobert",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Mykhailo Mudryk",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       }
-      ],
-      "visitante": [
-       {
-        "nombre": "Adrien Truffert",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "02-01",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Alex Tóth",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Juanlu Sánchez",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       }
-      ],
-      "consultado": true,
-      "efecto": {
-       "local": 0.0,
-       "visitante": 0.0
-      }
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
      "liga": "E1",
      "liga_nombre": "Championship",
      "jornada": 25,
@@ -26444,519 +24126,6 @@
     },
     {
      "n": null,
-     "liga": "E0",
-     "liga_nombre": "Premier League",
-     "jornada": 17,
-     "local": "Hull",
-     "visitante": "Liverpool",
-     "fecha": "sáb 26/12 18:30",
-     "fecha_iso": "2026-12-26T17:30+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      39.6,
-      28.8,
-      31.6
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 1X",
-     "signos": [
-      "1",
-      "X"
-     ],
-     "reparto": [
-      58,
-      42
-     ],
-     "reparto_texto": "1 58 / X 42",
-     "forzada": false,
-     "regla": "triples_igualados+x_dobles",
-     "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.8 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.",
-     "signos_a_mano": false,
-     "dudoso": true,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Hull",
-       "sede": "8 PJ · 3-5-0 · 12:6 · 14 pts (casa)",
-       "temporada": "16 PJ · 6-6-4 · 22:16 · 24 pts",
-       "goles": "22:16 (22 a favor, 16 en contra)",
-       "puntos": "24 pts (1.50 por partido)",
-       "ultimos": "8 PJ · 3-5-0 · 12:6 · 14 pts",
-       "racha": [
-        "D 1-2 ✈ Man City",
-        "V 2-0 🏠 Tottenham",
-        "V 2-0 ✈ Bournemouth",
-        "E 1-1 🏠 Nott'm Forest",
-        "V 3-2 ✈ Crystal Palace"
-       ],
-       "forma": "10 pts, 9:5 · 2.00 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Tim Iroegbunam (1 gol, 5 % de los goles; Lesión en los isquiotibiales)",
-        "Oli McBurnie (7 goles, 32 % de los goles; Lesión en el muslo)",
-        "Nobel Mendy (1 gol, 5 % de los goles; Lesión en el muslo, en duda)",
-        "Lucas Gourna-Douath (1 gol, 5 % de los goles; Sancionado)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Liverpool",
-       "sede": "7 PJ · 4-2-1 · 11:8 · 14 pts (fuera)",
-       "temporada": "16 PJ · 8-5-3 · 23:16 · 29 pts",
-       "goles": "23:16 (23 a favor, 16 en contra)",
-       "puntos": "29 pts (1.81 por partido)",
-       "ultimos": "7 PJ · 4-2-1 · 11:8 · 14 pts",
-       "racha": [
-        "V 2-1 🏠 Tottenham",
-        "E 0-0 🏠 Leeds",
-        "D 0-3 ✈ Chelsea",
-        "V 2-1 🏠 Sunderland",
-        "E 1-1 ✈ Everton"
-       ],
-       "forma": "8 pts, 5:6 · 1.60 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Cody Gakpo (3 goles, 13 % de los goles; Lesión sin especificar, en duda)",
-        "Bradley Barcola (1 gol, 4 % de los goles; Lesión sin especificar, en duda)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         33.1,
-         38.3,
-         28.5
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         39.9,
-         29.2,
-         30.9
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         41.2,
-         24.8,
-         34.0
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         48.9,
-         23.8,
-         27.3
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.17,
-       "visitante": 1.0,
-       "media": 1.41,
-       "sin_bajas": [
-        1.19,
-        1.0
-       ]
-      },
-      "sin_bajas": [
-       39.8,
-       28.7,
-       31.4
-      ],
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.9,
-        29.6
-       ],
-       "partidos": 160
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.188075,
-       0.996582
-      ],
-      "fuentes": {
-       "A": [
-        0.331201,
-        0.383454,
-        0.285345
-       ],
-       "D": [
-        0.411872,
-        0.247744,
-        0.340384
-       ],
-       "E": [
-        0.489392,
-        0.237706,
-        0.272902
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 16
-      },
-      "igualdad": {
-       "local": [
-        16,
-        6,
-        6
-       ],
-       "visitante": [
-        16,
-        8,
-        5
-       ]
-      },
-      "bajas": {
-       "local": [
-        {
-         "nombre": "Tim Iroegbunam",
-         "parte": 0.0455,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Lesión en los isquiotibiales",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Oli McBurnie",
-         "parte": 0.3182,
-         "goles": 7,
-         "duda": false,
-         "motivo": "Lesión en el muslo",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Nobel Mendy",
-         "parte": 0.0455,
-         "goles": 1,
-         "duda": true,
-         "motivo": "Lesión en el muslo",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Lucas Gourna-Douath",
-         "parte": 0.0455,
-         "goles": 1,
-         "duda": false,
-         "motivo": "Sancionado",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": "2027-01-02"
-        }
-       ],
-       "visitante": [
-        {
-         "nombre": "Cody Gakpo",
-         "parte": 0.1304,
-         "goles": 3,
-         "duda": true,
-         "motivo": "Lesión sin especificar",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        },
-        {
-         "nombre": "Bradley Barcola",
-         "parte": 0.0435,
-         "goles": 1,
-         "duda": true,
-         "motivo": "Lesión sin especificar",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        }
-       ]
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [
-       {
-        "nombre": "Tim Iroegbunam",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.001138,
-        "cuenta": true
-       },
-       {
-        "nombre": "Lewie Coyle",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Conmoción cerebral",
-        "duda_pct": null,
-        "vuelta": "29-12",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Ryan Giles",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en el gemelo",
-        "duda_pct": 50,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Eliot Matazo",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Oli McBurnie",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el muslo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": -0.007955,
-        "cuenta": true
-       },
-       {
-        "nombre": "Darko Gyabi",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en el muslo",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Matt Targett",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de tobillo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Hidemasa Morita",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en la ingle",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Elliot Stroud",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el gemelo",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Nobel Mendy",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en el muslo",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": -0.000398,
-        "cuenta": true
-       },
-       {
-        "nombre": "Lucas Gourna-Douath",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "02-01",
-        "efecto": -0.002275,
-        "cuenta": true
-       },
-       {
-        "nombre": "Brooke Norton-Cuffy",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "02-01",
-        "efecto": 0.0,
-        "cuenta": false
-       }
-      ],
-      "visitante": [
-       {
-        "nombre": "Vitezslav Jaros",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Virgil van Dijk",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": 25,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Milos Kerkez",
-        "tipo": "sancionado",
-        "icono": "🟥",
-        "motivo": "Sancionado",
-        "duda_pct": null,
-        "vuelta": "02-01",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Conor Bradley",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión de rodilla",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Cody Gakpo",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión sin especificar",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": -0.001141,
-        "cuenta": true
-       },
-       {
-        "nombre": "Ryan Gravenberch",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el pie",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Endo Wataru",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión muscular",
-        "duda_pct": null,
-        "vuelta": "30-01",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Hugo Ekitiké",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en el tendón de Aquiles",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Bradley Barcola",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión sin especificar",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": -0.000381,
-        "cuenta": true
-       }
-      ],
-      "consultado": true,
-      "efecto": {
-       "local": -0.011731,
-       "visitante": -0.001521
-      }
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
      "liga": "SC0",
      "liga_nombre": "Scottish Premiership",
      "jornada": 22,
@@ -27144,267 +24313,6 @@
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": 0.0
-      }
-     },
-     "avisos_mercado": []
-    },
-    {
-     "n": null,
-     "liga": "E0",
-     "liga_nombre": "Premier League",
-     "jornada": 17,
-     "local": "Newcastle",
-     "visitante": "Man City",
-     "fecha": "sáb 26/12 21:00",
-     "fecha_iso": "2026-12-26T20:00+00:00",
-     "del_boleto": false,
-     "toto": false,
-     "pct": [
-      38.7,
-      24.5,
-      36.8
-     ],
-     "favorito": "1",
-     "tipo": "doble",
-     "propuesta": "✌ Doble 12",
-     "signos": [
-      "1",
-      "2"
-     ],
-     "reparto": [
-      51,
-      49
-     ],
-     "reparto_texto": "1 51 / 2 49",
-     "forzada": false,
-     "regla": "triples_igualados",
-     "motivo": "",
-     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.5 a 38.7 (14.2 puntos) y los puntos por partido son 1.56 y 1.94 (diferencia 0.38). Sale doble con los dos más probables.",
-     "signos_a_mano": false,
-     "dudoso": false,
-     "marcador": "",
-     "marca": "",
-     "detalle": {
-      "local": {
-       "nombre": "Newcastle",
-       "sede": "8 PJ · 2-3-3 · 10:11 · 9 pts (casa)",
-       "temporada": "16 PJ · 7-4-5 · 25:21 · 25 pts",
-       "goles": "25:21 (25 a favor, 21 en contra)",
-       "puntos": "25 pts (1.56 por partido)",
-       "ultimos": "8 PJ · 2-3-3 · 10:11 · 9 pts",
-       "racha": [
-        "V 4-1 ✈ Brentford",
-        "V 3-0 ✈ Ipswich",
-        "D 0-1 🏠 Sunderland",
-        "V 2-1 🏠 Man United",
-        "V 1-0 ✈ Brighton"
-       ],
-       "forma": "12 pts, 10:3 · 2.40 por partido",
-       "goleadores": [],
-       "bajas": [
-        "Malick Thiaw (1 gol, 4 % de los goles; Lesión en la cabeza, en duda)"
-       ],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "visitante": {
-       "nombre": "Man City",
-       "sede": "7 PJ · 3-2-2 · 13:9 · 11 pts (fuera)",
-       "temporada": "16 PJ · 9-4-3 · 32:21 · 31 pts",
-       "goles": "32:21 (32 a favor, 21 en contra)",
-       "puntos": "31 pts (1.94 por partido)",
-       "ultimos": "7 PJ · 3-2-2 · 13:9 · 11 pts",
-       "racha": [
-        "V 2-1 🏠 Hull",
-        "E 3-3 🏠 Chelsea",
-        "E 1-1 ✈ Brentford",
-        "V 2-0 🏠 Leeds",
-        "E 2-2 ✈ Arsenal"
-       ],
-       "forma": "9 pts, 10:7 · 1.80 por partido",
-       "goleadores": [],
-       "bajas": [],
-       "aviso": "",
-       "sede_extrema": "",
-       "cansancio": ""
-      },
-      "fuentes": [
-       {
-        "nombre": "A",
-        "peso": 10,
-        "pct": [
-         33.4,
-         30.7,
-         35.9
-        ]
-       },
-       {
-        "nombre": "C",
-        "peso": 60,
-        "pct": [
-         38.6,
-         23.6,
-         37.8
-        ]
-       },
-       {
-        "nombre": "D",
-        "peso": 30,
-        "pct": [
-         40.7,
-         24.3,
-         34.9
-        ]
-       },
-       {
-        "nombre": "E",
-        "peso": 0,
-        "pct": [
-         48.9,
-         23.8,
-         27.3
-        ]
-       }
-      ],
-      "goles_esperados": {
-       "local": 1.59,
-       "visitante": 1.58,
-       "media": 1.41,
-       "sin_bajas": [
-        1.59,
-        1.58
-       ]
-      },
-      "sin_bajas": [
-       38.7,
-       24.5,
-       36.8
-      ],
-      "recalibracion": null,
-      "base": {
-       "pct": [
-        43.5,
-        26.9,
-        29.6
-       ],
-       "partidos": 160
-      }
-     },
-     "recalculo": {
-      "lam": [
-       1.594819,
-       1.575594
-      ],
-      "fuentes": {
-       "A": [
-        0.334406,
-        0.306531,
-        0.359063
-       ],
-       "D": [
-        0.407069,
-        0.243472,
-        0.349458
-       ],
-       "E": [
-        0.489392,
-        0.237706,
-        0.272902
-       ]
-      },
-      "goleadores": {
-       "local": [],
-       "visitante": []
-      },
-      "partidos": {
-       "local": 16,
-       "visitante": 16
-      },
-      "igualdad": {
-       "local": [
-        16,
-        7,
-        4
-       ],
-       "visitante": [
-        16,
-        9,
-        4
-       ]
-      },
-      "bajas": {
-       "local": [
-        {
-         "nombre": "Malick Thiaw",
-         "parte": 0.04,
-         "goles": 1,
-         "duda": true,
-         "motivo": "Lesión en la cabeza",
-         "desde": "",
-         "fuente": "web",
-         "a_mano": false,
-         "por_defecto": false,
-         "desde_fecha": "",
-         "partidos_sin": 0,
-         "partidos_equipo": 16,
-         "vuelta": ""
-        }
-       ],
-       "visitante": []
-      },
-      "mercado": null
-     },
-     "sugerencias_x": [],
-     "lesionados": {
-      "local": [
-       {
-        "nombre": "Ewen Jaouen",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       },
-       {
-        "nombre": "Malick Thiaw",
-        "tipo": "duda",
-        "icono": "❓",
-        "motivo": "Lesión en la cabeza",
-        "duda_pct": 75,
-        "vuelta": "",
-        "efecto": -0.00035,
-        "cuenta": true
-       },
-       {
-        "nombre": "Tino Livramento",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión en los isquiotibiales",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       }
-      ],
-      "visitante": [
-       {
-        "nombre": "Mateo Kovačić",
-        "tipo": "lesionado",
-        "icono": "🚑",
-        "motivo": "Lesión sin especificar",
-        "duda_pct": null,
-        "vuelta": "",
-        "efecto": 0.0,
-        "cuenta": false
-       }
-      ],
-      "consultado": true,
-      "efecto": {
-       "local": -0.00035,
        "visitante": 0.0
       }
      },
@@ -40402,13 +37310,13 @@
     "bl1": 0.593515,
     "bl2": 0.773531,
     "bl3": 0.530679,
-    "E0": 0.863786,
+    "E0": 0.862279,
     "E1": 0.794672,
     "SP1": 0.71235,
     "I1": 0.5235,
     "F1": 0.553814,
     "N1": 0.745375,
-    "SC0": 0.508925
+    "SC0": 0.493387
    }
   }
  },
@@ -40428,14 +37336,14 @@
     "campo": "regla_x_dobles_activa",
     "activa": true,
     "decide": {
-     "partidos": 1143,
-     "con": 887,
-     "sin": 882,
-     "neto": 5,
-     "afectados": 479,
+     "partidos": 1153,
+     "con": 894,
+     "sin": 890,
+     "neto": 4,
+     "afectados": 483,
      "aciertos_afectados": [
-      364,
-      369
+      367,
+      371
      ]
     },
     "consulta": {
@@ -40462,14 +37370,14 @@
     "campo": "regla_x_ampliada",
     "activa": true,
     "decide": {
-     "partidos": 1143,
-     "con": 887,
-     "sin": 887,
-     "neto": 0,
-     "afectados": 38,
+     "partidos": 1153,
+     "con": 894,
+     "sin": 893,
+     "neto": 1,
+     "afectados": 39,
      "aciertos_afectados": [
       25,
-      25
+      26
      ]
     },
     "consulta": {
@@ -40496,14 +37404,14 @@
     "campo": "triples_igualados_activa",
     "activa": true,
     "decide": {
-     "partidos": 1143,
-     "con": 887,
-     "sin": 933,
+     "partidos": 1153,
+     "con": 894,
+     "sin": 940,
      "neto": -46,
-     "afectados": 172,
+     "afectados": 174,
      "aciertos_afectados": [
-      172,
-      126
+      174,
+      128
      ]
     },
     "consulta": {
@@ -41176,7 +38084,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-27T10:04:57+00:00",
+ "lesionados_cuando": "2026-12-27T11:54:48+00:00",
  "partidos": [
   {
    "n": 1,
@@ -41185,10 +38093,10 @@
    "jornada": 17,
    "local": "Aston Villa",
    "visitante": "Leeds",
-   "fecha": "sáb 26/12 13:30",
+   "fecha": "sáb 26/12",
    "fecha_iso": "2026-12-26T12:30+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
     37.6,
     27.9,
@@ -41214,8 +38122,8 @@
    "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "2-0",
+   "marca": "✍",
    "detalle": {
     "local": {
      "nombre": "Aston Villa",
@@ -41570,14 +38478,14 @@
    "jornada": 17,
    "local": "Everton",
    "visitante": "Sunderland",
-   "fecha": "sáb 26/12 16:00",
+   "fecha": "sáb 26/12",
    "fecha_iso": "2026-12-26T15:00+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
-    48.4,
+    48.5,
     26.8,
-    24.8
+    24.7
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -41597,8 +38505,8 @@
    "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": true,
-   "marcador": "",
-   "marca": "",
+   "marcador": "0-2",
+   "marca": "✍",
    "detalle": {
     "local": {
      "nombre": "Everton",
@@ -41651,7 +38559,7 @@
       "nombre": "A",
       "peso": 10,
       "pct": [
-       49.1,
+       49.2,
        31.0,
        19.9
       ]
@@ -41660,8 +38568,8 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       49.3,
-       27.0,
+       49.4,
+       26.9,
        23.7
       ]
      },
@@ -41669,65 +38577,65 @@
       "nombre": "D",
       "peso": 30,
       "pct": [
-       46.4,
-       25.2,
-       28.4
+       46.5,
+       25.1,
+       28.3
       ]
      },
      {
       "nombre": "E",
       "peso": 0,
       "pct": [
-       41.6,
+       41.7,
        25.1,
        33.3
       ]
      }
     ],
     "goles_esperados": {
-     "local": 1.42,
+     "local": 1.43,
      "visitante": 0.9,
      "media": 1.41,
      "sin_bajas": [
-      1.42,
+      1.43,
       0.91
      ]
     },
     "sin_bajas": [
-     48.2,
+     48.3,
      26.8,
      24.9
     ],
     "recalibracion": null,
     "base": {
      "pct": [
-      43.5,
+      43.6,
       26.9,
       29.6
      ],
-     "partidos": 160
+     "partidos": 161
     }
    },
    "recalculo": {
     "lam": [
-     1.424348,
-     0.910171
+     1.426572,
+     0.909021
     ],
     "fuentes": {
      "A": [
-      0.491457,
-      0.309736,
-      0.198807
+      0.491948,
+      0.309502,
+      0.19855
      ],
      "D": [
-      0.464085,
-      0.252015,
-      0.283899
+      0.465267,
+      0.251469,
+      0.283264
      ],
      "E": [
-      0.415656,
-      0.251161,
-      0.333183
+      0.416799,
+      0.250616,
+      0.332584
      ]
     },
     "goleadores": {
@@ -41933,10 +38841,10 @@
    "jornada": 17,
    "local": "Fulham",
    "visitante": "Brighton",
-   "fecha": "sáb 26/12 16:00",
+   "fecha": "sáb 26/12",
    "fecha_iso": "2026-12-26T15:00+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
     22.9,
     22.8,
@@ -41957,11 +38865,11 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 0.0 puntos del 1 (22.9 %), menos de 8: se cambia el 1 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 0.1 puntos del 1 (22.9 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
-   "marcador": "",
-   "marca": "",
+   "marcador": "0-4",
+   "marca": "✍",
    "detalle": {
     "local": {
      "nombre": "Fulham",
@@ -42017,17 +38925,17 @@
       "nombre": "A",
       "peso": 10,
       "pct": [
-       33.1,
+       33.2,
        26.8,
-       40.1
+       40.0
       ]
      },
      {
       "nombre": "C",
       "peso": 60,
       "pct": [
-       15.1,
-       23.7,
+       15.2,
+       23.8,
        61.1
       ]
      },
@@ -42035,18 +38943,18 @@
       "nombre": "D",
       "peso": 30,
       "pct": [
-       34.9,
+       35.0,
        19.6,
-       45.5
+       45.4
       ]
      },
      {
       "nombre": "E",
       "peso": 0,
       "pct": [
-       35.0,
+       35.1,
        19.7,
-       45.3
+       45.2
       ]
      }
     ],
@@ -42067,33 +38975,33 @@
     "recalibracion": null,
     "base": {
      "pct": [
-      43.5,
+      43.6,
       26.9,
       29.6
      ],
-     "partidos": 160
+     "partidos": 161
     }
    },
    "recalculo": {
     "lam": [
-     0.706436,
-     1.687872
+     0.707445,
+     1.685904
     ],
     "fuentes": {
      "A": [
-      0.331201,
-      0.268069,
-      0.40073
+      0.331692,
+      0.267836,
+      0.400473
      ],
      "D": [
-      0.348915,
-      0.196487,
-      0.454599
+      0.349806,
+      0.19606,
+      0.454134
      ],
      "E": [
-      0.350059,
-      0.197341,
-      0.4526
+      0.350954,
+      0.196913,
+      0.452133
      ]
     },
     "goleadores": {
@@ -42322,10 +39230,10 @@
    "jornada": 17,
    "local": "Ipswich",
    "visitante": "Brentford",
-   "fecha": "sáb 26/12 16:00",
+   "fecha": "sáb 26/12",
    "fecha_iso": "2026-12-26T15:00+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
     24.8,
     21.9,
@@ -42346,11 +39254,11 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.8 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.9 puntos del 1 (24.8 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
-   "marcador": "",
-   "marca": "",
+   "marcador": "0-0",
+   "marca": "✍",
    "detalle": {
     "local": {
      "nombre": "Ipswich",
@@ -42403,26 +39311,26 @@
       "nombre": "A",
       "peso": 10,
       "pct": [
-       30.6,
+       30.7,
        36.2,
-       33.2
+       33.1
       ]
      },
      {
       "nombre": "C",
       "peso": 60,
       "pct": [
-       17.6,
+       17.7,
        19.8,
-       62.6
+       62.5
       ]
      },
      {
       "nombre": "D",
       "peso": 30,
       "pct": [
-       37.1,
-       21.4,
+       37.2,
+       21.3,
        41.5
       ]
      },
@@ -42430,7 +39338,7 @@
       "nombre": "E",
       "peso": 0,
       "pct": [
-       32.5,
+       32.6,
        17.9,
        49.5
       ]
@@ -42438,7 +39346,7 @@
     ],
     "goles_esperados": {
      "local": 1.07,
-     "visitante": 2.18,
+     "visitante": 2.17,
      "media": 1.41,
      "sin_bajas": [
       1.07,
@@ -42446,40 +39354,40 @@
      ]
     },
     "sin_bajas": [
-     24.7,
+     24.8,
      21.9,
-     53.4
+     53.3
     ],
     "recalibracion": null,
     "base": {
      "pct": [
-      43.5,
+      43.6,
       26.9,
       29.6
      ],
-     "partidos": 160
+     "partidos": 161
     }
    },
    "recalculo": {
     "lam": [
-     1.068994,
-     2.180187
+     1.070614,
+     2.177718
     ],
     "fuentes": {
      "A": [
-      0.306115,
-      0.362125,
-      0.331759
+      0.306626,
+      0.361882,
+      0.331491
      ],
      "D": [
-      0.371191,
-      0.213572,
-      0.415237
+      0.37216,
+      0.213109,
+      0.414731
      ],
      "E": [
-      0.325349,
-      0.179401,
-      0.495251
+      0.326161,
+      0.179012,
+      0.494828
      ]
     },
     "goleadores": {
@@ -42560,7 +39468,7 @@
       "motivo": "Lesión sin especificar",
       "duda_pct": 75,
       "vuelta": "",
-      "efecto": -0.001458,
+      "efecto": -0.001459,
       "cuenta": true
      },
      {
@@ -42632,14 +39540,14 @@
       "motivo": "Lesión en los isquiotibiales",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001786,
+      "efecto": -0.001785,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.001458,
-     "visitante": -0.001786
+     "local": -0.001459,
+     "visitante": -0.001785
     }
    },
    "avisos_mercado": []
@@ -42651,13 +39559,13 @@
    "jornada": 17,
    "local": "Tottenham",
    "visitante": "Bournemouth",
-   "fecha": "sáb 26/12 16:00",
+   "fecha": "sáb 26/12",
    "fecha_iso": "2026-12-26T15:00+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
-    41.7,
-    27.5,
+    41.8,
+    27.4,
     30.8
    ],
    "favorito": "1",
@@ -42680,8 +39588,8 @@
    "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "1-0",
+   "marca": "✍",
    "detalle": {
     "local": {
      "nombre": "Tottenham",
@@ -42732,23 +39640,23 @@
       "pct": [
        41.5,
        26.5,
-       32.1
+       32.0
       ]
      },
      {
       "nombre": "C",
       "peso": 60,
       "pct": [
-       41.6,
+       41.7,
        28.5,
-       29.9
+       29.8
       ]
      },
      {
       "nombre": "D",
       "peso": 30,
       "pct": [
-       42.1,
+       42.2,
        25.6,
        32.2
       ]
@@ -42757,15 +39665,15 @@
       "nombre": "E",
       "peso": 0,
       "pct": [
-       45.8,
-       25.6,
-       28.7
+       45.9,
+       25.5,
+       28.6
       ]
      }
     ],
     "goles_esperados": {
      "local": 1.24,
-     "visitante": 1.01,
+     "visitante": 1.0,
      "media": 1.41,
      "sin_bajas": null
     },
@@ -42773,33 +39681,33 @@
     "recalibracion": null,
     "base": {
      "pct": [
-      43.5,
+      43.6,
       26.9,
       29.6
      ],
-     "partidos": 160
+     "partidos": 161
     }
    },
    "recalculo": {
     "lam": [
-     1.239583,
-     1.005205
+     1.241492,
+     1.003956
     ],
     "fuentes": {
      "A": [
-      0.414534,
-      0.264864,
-      0.320602
+      0.415025,
+      0.26463,
+      0.320344
      ],
      "D": [
-      0.421236,
-      0.256287,
-      0.322477
+      0.422403,
+      0.255731,
+      0.321867
      ],
      "E": [
-      0.457762,
-      0.255646,
-      0.286591
+      0.458954,
+      0.255092,
+      0.285954
      ]
     },
     "goleadores": {
@@ -42929,14 +39837,14 @@
    "jornada": 17,
    "local": "Hull",
    "visitante": "Liverpool",
-   "fecha": "sáb 26/12 18:30",
+   "fecha": "sáb 26/12",
    "fecha_iso": "2026-12-26T17:30+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
-    39.6,
+    39.5,
     28.8,
-    31.6
+    31.7
    ],
    "favorito": "1",
    "tipo": "triple",
@@ -42947,19 +39855,19 @@
     "2"
    ],
    "reparto": [
-    40,
+    39,
     29,
-    31
+    32
    ],
-   "reparto_texto": "1 40 / X 29 / 2 31",
+   "reparto_texto": "1 39 / X 29 / 2 32",
    "forzada": false,
    "regla": "triples_igualados+x_dobles+mercado",
    "motivo": "⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 2.8 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.6 (10.8 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.8 %) está a 3.0 puntos del 2 (31.7 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.8 a 39.5 (10.8 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 34,1 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "1-1",
+   "marca": "✍",
    "detalle": {
     "local": {
      "nombre": "Hull",
@@ -43018,25 +39926,25 @@
       "pct": [
        33.1,
        38.3,
-       28.5
+       28.6
       ]
      },
      {
       "nombre": "C",
       "peso": 60,
       "pct": [
-       39.9,
+       39.8,
        29.2,
-       30.9
+       31.0
       ]
      },
      {
       "nombre": "D",
       "peso": 30,
       "pct": [
-       41.2,
-       24.8,
-       34.0
+       41.1,
+       24.7,
+       34.1
       ]
      },
      {
@@ -43044,8 +39952,8 @@
       "peso": 0,
       "pct": [
        48.9,
-       23.8,
-       27.3
+       23.7,
+       27.4
       ]
      }
     ],
@@ -43059,40 +39967,40 @@
      ]
     },
     "sin_bajas": [
-     39.8,
+     39.7,
      28.7,
-     31.4
+     31.6
     ],
     "recalibracion": null,
     "base": {
      "pct": [
-      43.5,
-      26.9,
-      29.6
+      43.4,
+      26.8,
+      29.7
      ],
-     "partidos": 160
+     "partidos": 165
     }
    },
    "recalculo": {
     "lam": [
-     1.188075,
-     0.996582
+     1.186932,
+     1.00173
     ],
     "fuentes": {
      "A": [
-      0.331201,
-      0.383454,
-      0.285345
+      0.331051,
+      0.383156,
+      0.285792
      ],
      "D": [
-      0.411872,
-      0.247744,
-      0.340384
+      0.411475,
+      0.24706,
+      0.341466
      ],
      "E": [
-      0.489392,
-      0.237706,
-      0.272902
+      0.489062,
+      0.23705,
+      0.273888
      ]
     },
     "goleadores": {
@@ -43450,14 +40358,14 @@
    "jornada": 17,
    "local": "Newcastle",
    "visitante": "Man City",
-   "fecha": "sáb 26/12 21:00",
+   "fecha": "sáb 26/12",
    "fecha_iso": "2026-12-26T20:00+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
-    38.7,
+    38.6,
     24.5,
-    36.8
+    36.9
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -43474,11 +40382,11 @@
    "forzada": false,
    "regla": "triples_igualados",
    "motivo": "",
-   "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.5 a 38.7 (14.2 puntos) y los puntos por partido son 1.56 y 1.94 (diferencia 0.38). Sale doble con los dos más probables.",
+   "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.5 a 38.6 (14.1 puntos) y los puntos por partido son 1.56 y 1.94 (diferencia 0.38). Sale doble con los dos más probables.",
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "1-2",
+   "marca": "✍",
    "detalle": {
     "local": {
      "nombre": "Newcastle",
@@ -43538,25 +40446,25 @@
       "nombre": "C",
       "peso": 60,
       "pct": [
-       38.6,
-       23.6,
-       37.8
+       38.4,
+       23.5,
+       38.1
       ]
      },
      {
       "nombre": "D",
       "peso": 30,
       "pct": [
-       40.7,
-       24.3,
-       34.9
+       40.6,
+       24.4,
+       35.0
       ]
      },
      {
       "nombre": "E",
       "peso": 0,
       "pct": [
-       48.9,
+       48.8,
        23.8,
        27.3
       ]
@@ -43564,48 +40472,48 @@
     ],
     "goles_esperados": {
      "local": 1.59,
-     "visitante": 1.58,
+     "visitante": 1.59,
      "media": 1.41,
      "sin_bajas": [
       1.59,
-      1.58
+      1.59
      ]
     },
     "sin_bajas": [
-     38.7,
+     38.6,
      24.5,
-     36.8
+     36.9
     ],
     "recalibracion": null,
     "base": {
      "pct": [
-      43.5,
-      26.9,
-      29.6
+      43.3,
+      27.0,
+      29.7
      ],
-     "partidos": 160
+     "partidos": 166
     }
    },
    "recalculo": {
     "lam": [
-     1.594819,
-     1.575594
+     1.594067,
+     1.585239
     ],
     "fuentes": {
      "A": [
-      0.334406,
-      0.306531,
-      0.359063
+      0.333883,
+      0.306862,
+      0.359255
      ],
      "D": [
-      0.407069,
-      0.243472,
-      0.349458
+      0.405905,
+      0.244221,
+      0.349874
      ],
      "E": [
-      0.489392,
-      0.237706,
-      0.272902
+      0.488173,
+      0.238437,
+      0.27339
      ]
     },
     "goleadores": {
@@ -44824,10 +41732,10 @@
    "jornada": 22,
    "local": "Dundee",
    "visitante": "St Mirren",
-   "fecha": "sáb 26/12 16:00",
+   "fecha": "sáb 26/12",
    "fecha_iso": "2026-12-26T15:00+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
     44.8,
     22.8,
@@ -44851,8 +41759,8 @@
    "por_que": "Ninguna regla ha cambiado la propuesta del modelo.",
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "3-2",
+   "marca": "✍",
    "detalle": {
     "local": {
      "nombre": "Dundee",
@@ -45024,10 +41932,10 @@
    "jornada": 22,
    "local": "Falkirk",
    "visitante": "Dundee United",
-   "fecha": "sáb 26/12 16:00",
+   "fecha": "sáb 26/12",
    "fecha_iso": "2026-12-26T15:00+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
     47.4,
     24.0,
@@ -45053,8 +41961,8 @@
    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 4.5 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X.<br><b>⚠ mercado: añadido 2, triple por mercado (diferencia 10,8 pp)</b>: el favorito del consenso de cierre de las casas (2) no estaba en la propuesta. Mis % no cambian.",
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "0-1",
+   "marca": "✍",
    "detalle": {
     "local": {
      "nombre": "Falkirk",
@@ -45226,10 +42134,10 @@
    "jornada": 22,
    "local": "St Johnstone",
    "visitante": "Aberdeen",
-   "fecha": "sáb 26/12 16:00",
+   "fecha": "sáb 26/12",
    "fecha_iso": "2026-12-26T15:00+00:00",
    "del_boleto": false,
-   "toto": true,
+   "toto": false,
    "pct": [
     47.6,
     22.8,
@@ -45253,8 +42161,8 @@
    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 6.7 puntos del 2 (29.6 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
-   "marcador": "",
-   "marca": "",
+   "marcador": "2-3",
+   "marca": "✍",
    "detalle": {
     "local": {
      "nombre": "St Johnstone",
@@ -48779,7 +45687,7 @@
       "motivo": "Enfermedad",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.003846,
+      "efecto": -0.003845,
       "cuenta": true
      },
      {
@@ -48816,7 +45724,7 @@
     "consultado": true,
     "efecto": {
      "local": -0.00119,
-     "visitante": -0.003846
+     "visitante": -0.003845
     }
    },
    "avisos_mercado": []
@@ -50120,7 +47028,7 @@
       "motivo": "Sanción por doble amarilla",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.013158,
+      "efecto": -0.01316,
       "cuenta": true
      }
     ],
@@ -50158,7 +47066,7 @@
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.013158,
+     "local": -0.01316,
      "visitante": 0.0
     }
    },
@@ -50613,7 +47521,7 @@
       "motivo": "Lesión de rodilla",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.002381,
+      "efecto": -0.00238,
       "cuenta": true
      },
      {
@@ -50635,14 +47543,14 @@
       "motivo": "Lesión en un dedo del pie",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.001786,
+      "efecto": -0.001785,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.002381,
-     "visitante": -0.001786
+     "local": -0.00238,
+     "visitante": -0.001785
     }
    },
    "avisos_mercado": []
@@ -51666,7 +48574,7 @@
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.007555
+     "visitante": -0.007554
     }
    },
    "avisos_mercado": []
@@ -59953,14 +56861,14 @@
  ],
  "aciertos": {
   "temporada": 2026,
-  "jornadas": 178,
+  "jornadas": 180,
   "resumenes": [
    {
     "etiqueta": "Todos los partidos",
-    "n": 1594,
+    "n": 1604,
     "favorito": {
-     "propuestos": 1594,
-     "acertados": 780,
+     "propuestos": 1604,
+     "acertados": 784,
      "pct": 48.9
     },
     "fijos": {
@@ -59969,18 +56877,18 @@
      "pct": 67.1
     },
     "dobles": {
-     "propuestos": 1357,
-     "acertados": 1039,
-     "pct": 76.6
+     "propuestos": 1365,
+     "acertados": 1044,
+     "pct": 76.5
     },
     "triples": {
-     "propuestos": 164,
-     "acertados": 164,
+     "propuestos": 166,
+     "acertados": 166,
      "pct": 100.0
     },
     "triples_detalle": {
-     "n": 164,
-     "con_doble": 128,
+     "n": 166,
+     "con_doble": 130,
      "boletos": [
       {
        "jornada": "19-09",
@@ -60036,17 +56944,22 @@
        "jornada": "19-12",
        "triples": 0,
        "con_doble": 0
+      },
+      {
+       "jornada": "26-12",
+       "triples": 0,
+       "con_doble": 0
       }
      ]
     }
    },
    {
     "etiqueta": "Solo los del Toto",
-    "n": 134,
+    "n": 138,
     "favorito": {
-     "propuestos": 134,
-     "acertados": 73,
-     "pct": 54.5
+     "propuestos": 138,
+     "acertados": 74,
+     "pct": 53.6
     },
     "fijos": {
      "propuestos": 7,
@@ -60054,9 +56967,9 @@
      "pct": 57.1
     },
     "dobles": {
-     "propuestos": 124,
-     "acertados": 102,
-     "pct": 82.3
+     "propuestos": 128,
+     "acertados": 103,
+     "pct": 80.5
     },
     "triples": {
      "propuestos": 3,
@@ -60121,12 +57034,183 @@
        "jornada": "19-12",
        "triples": 0,
        "con_doble": 0
+      },
+      {
+       "jornada": "26-12",
+       "triples": 0,
+       "con_doble": 0
       }
      ]
     }
    }
   ],
   "lineas": [
+   {
+    "liga": "E0",
+    "jornada": 17,
+    "fecha": "sáb 26/12",
+    "local": "Newcastle",
+    "visitante": "Man City",
+    "pct": [
+     38.7,
+     24.5,
+     36.8
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "1-2",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 24.5 a 38.7 (14.2 puntos) y los puntos por partido son 1.56 y 1.94 (diferencia 0.38). Sale doble con los dos más probables."
+   },
+   {
+    "liga": "E0",
+    "jornada": 17,
+    "fecha": "sáb 26/12",
+    "local": "Hull",
+    "visitante": "Liverpool",
+    "pct": [
+     39.8,
+     28.7,
+     31.4
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "1-1",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (28.7 %) está a 2.7 puntos del 2 (31.4 %), menos de 8: se cambia el 2 por la X.<br><b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 28.7 a 39.8 (11.1 puntos) y los puntos por partido son 1.50 y 1.81 (diferencia 0.31). Sale doble con los dos más probables."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 22,
+    "fecha": "sáb 26/12",
+    "local": "St Johnstone",
+    "visitante": "Aberdeen",
+    "pct": [
+     47.6,
+     22.8,
+     29.6
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "2-3",
+    "signo": "2",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 6.7 puntos del 2 (29.6 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 22,
+    "fecha": "sáb 26/12",
+    "local": "Falkirk",
+    "visitante": "Dundee United",
+    "pct": [
+     47.4,
+     24.0,
+     28.6
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "0-1",
+    "signo": "2",
+    "acierta": false,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (24.0 %) está a 4.5 puntos del 2 (28.6 %), menos de 8: se cambia el 2 por la X."
+   },
+   {
+    "liga": "SC0",
+    "jornada": 22,
+    "fecha": "sáb 26/12",
+    "local": "Dundee",
+    "visitante": "St Mirren",
+    "pct": [
+     44.8,
+     22.8,
+     32.4
+    ],
+    "propuesta": "✌ 12",
+    "marcador": "3-2",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "E0",
+    "jornada": 17,
+    "fecha": "sáb 26/12",
+    "local": "Tottenham",
+    "visitante": "Bournemouth",
+    "pct": [
+     41.7,
+     27.5,
+     30.8
+    ],
+    "propuesta": "🎲 1X2",
+    "marcador": "1-0",
+    "signo": "1",
+    "acierta": true
+   },
+   {
+    "liga": "E0",
+    "jornada": 17,
+    "fecha": "sáb 26/12",
+    "local": "Ipswich",
+    "visitante": "Brentford",
+    "pct": [
+     24.7,
+     21.9,
+     53.4
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "0-0",
+    "signo": "X",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (21.9 %) está a 2.9 puntos del 1 (24.7 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
+    "liga": "E0",
+    "jornada": 17,
+    "fecha": "sáb 26/12",
+    "local": "Fulham",
+    "visitante": "Brighton",
+    "pct": [
+     23.0,
+     22.8,
+     54.2
+    ],
+    "propuesta": "✌ 2X",
+    "marcador": "0-4",
+    "signo": "2",
+    "acierta": true,
+    "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (22.8 %) está a 0.2 puntos del 1 (23.0 %), menos de 8: se cambia el 1 por la X."
+   },
+   {
+    "liga": "E0",
+    "jornada": 17,
+    "fecha": "sáb 26/12",
+    "local": "Everton",
+    "visitante": "Sunderland",
+    "pct": [
+     48.2,
+     26.8,
+     24.9
+    ],
+    "propuesta": "✌ 1X",
+    "marcador": "0-2",
+    "signo": "2",
+    "acierta": false
+   },
+   {
+    "liga": "E0",
+    "jornada": 17,
+    "fecha": "sáb 26/12",
+    "local": "Aston Villa",
+    "visitante": "Leeds",
+    "pct": [
+     37.7,
+     27.8,
+     34.5
+    ],
+    "propuesta": "🎲 1X2",
+    "marcador": "2-0",
+    "signo": "1",
+    "acierta": true
+   },
    {
     "liga": "SP1",
     "jornada": 21,
@@ -91261,6 +88345,62 @@
       1,
       0,
       2
+     ],
+     [
+      17,
+      1798288200,
+      1,
+      12,
+      2,
+      0
+     ],
+     [
+      17,
+      1798297200,
+      8,
+      18,
+      0,
+      2
+     ],
+     [
+      17,
+      1798297200,
+      9,
+      4,
+      0,
+      4
+     ],
+     [
+      17,
+      1798297200,
+      11,
+      3,
+      0,
+      0
+     ],
+     [
+      17,
+      1798297200,
+      19,
+      2,
+      1,
+      0
+     ],
+     [
+      17,
+      1798306200,
+      10,
+      13,
+      1,
+      1
+     ],
+     [
+      17,
+      1798315200,
+      16,
+      14,
+      1,
+      2
      ]
     ]
    },
@@ -99281,6 +96421,30 @@
       5,
       4,
       1
+     ],
+     [
+      22,
+      1798297200,
+      2,
+      11,
+      3,
+      2
+     ],
+     [
+      22,
+      1798297200,
+      4,
+      3,
+      0,
+      1
+     ],
+     [
+      22,
+      1798297200,
+      10,
+      0,
+      2,
+      3
      ]
     ]
    }
@@ -99415,6 +96579,40 @@
      "🚑 Victor Lindelöf (Aston Villa) · Lesión en los isquiotibiales · 8 % de los goles",
      "🚑 Amadou Onana (Aston Villa) · Lesión de rodilla · 8 % de los goles",
      "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 8 % de los goles"
+    ],
+    "E0|Aston Villa|Leeds": [
+     "❓ Alysson Edward Franco da Rocha dos Santos (Aston Villa) · Lesión sin especificar · en duda · 27 % de los goles",
+     "🟥 Joao Gomes (Aston Villa) · Sancionado · 7 % de los goles",
+     "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 3 % de los goles",
+     "❓ Anton Stach (Leeds) · Golpe · en duda · 5 % de los goles",
+     "🚑 Brenden Aaronson (Leeds) · Lesión en el pie · 5 % de los goles"
+    ],
+    "E0|Everton|Sunderland": [
+     "❓ Enzo Le Fée (Sunderland) · Lesión de rodilla · en duda · 19 % de los goles",
+     "🟥 Nilson Angulo (Sunderland) · Sancionado · 12 % de los goles",
+     "🚑 Brian Brobbey (Sunderland) · Lesión sin especificar · 19 % de los goles"
+    ],
+    "E0|Fulham|Brighton": [
+     "🚑 Oscar Bobb (Fulham) · Lesión en la ingle · 8 % de los goles",
+     "🚑 Josh King (Fulham) · Lesión de tobillo · 15 % de los goles",
+     "🚑 Ryan Sessegnon (Fulham) · Lesión en el muslo · 8 % de los goles",
+     "🚑 Lewis Dunk (Brighton) · Lesión de cadera · 3 % de los goles",
+     "🚑 Malick Yalcouyé (Brighton) · Lesión de rodilla · 6 % de los goles"
+    ],
+    "E0|Ipswich|Brentford": [
+     "❓ Emersonn Correia da Silva (Ipswich) · Lesión sin especificar · en duda · 17 % de los goles",
+     "🚑 Callum Wilson (Brentford) · Lesión en los isquiotibiales · 7 % de los goles"
+    ],
+    "E0|Hull|Liverpool": [
+     "🚑 Tim Iroegbunam (Hull) · Lesión en los isquiotibiales · 5 % de los goles",
+     "🚑 Oli McBurnie (Hull) · Lesión en el muslo · 32 % de los goles",
+     "❓ Nobel Mendy (Hull) · Lesión en el muslo · en duda · 5 % de los goles",
+     "🟥 Lucas Gourna-Douath (Hull) · Sancionado · 5 % de los goles",
+     "❓ Cody Gakpo (Liverpool) · Lesión sin especificar · en duda · 13 % de los goles",
+     "❓ Bradley Barcola (Liverpool) · Lesión sin especificar · en duda · 4 % de los goles"
+    ],
+    "E0|Newcastle|Man City": [
+     "❓ Malick Thiaw (Newcastle) · Lesión en la cabeza · en duda · 4 % de los goles"
     ],
     "BL1|1. FSV Mainz 05|SC Freiburg": [
      "🚑 Derry Scherhant (SC Freiburg) · Lesión · 8 % de los goles"
