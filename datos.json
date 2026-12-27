@@ -1,7 +1,7 @@
 {
  "version": 21,
- "generado": "2026-12-27T17:03:53+00:00",
- "actualizado": "2026-12-27T17:03:32+00:00",
+ "generado": "2026-12-27T17:20:53+00:00",
+ "actualizado": "2026-12-27T17:20:33+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 17, Scottish Premiership · jornada 22",
@@ -2779,7 +2779,7 @@
         "motivo": "Lesión de tobillo",
         "duda_pct": 75,
         "vuelta": "",
-        "efecto": -0.010714,
+        "efecto": -0.010717,
         "cuenta": true
        },
        {
@@ -2789,7 +2789,7 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.142857,
+        "efecto": -0.14286,
         "cuenta": true
        }
       ],
@@ -2801,14 +2801,14 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "30-12",
-        "efecto": -0.064286,
+        "efecto": -0.06426,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
-       "local": -0.152041,
-       "visitante": -0.064286
+       "local": -0.152046,
+       "visitante": -0.06426
       }
      },
      "avisos_mercado": [
@@ -17036,14 +17036,14 @@
         "motivo": "Lesión en el muslo",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.095455,
+        "efecto": -0.09546,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": -0.082793,
-       "visitante": -0.095455
+       "visitante": -0.09546
       }
      },
      "avisos_mercado": [
@@ -17313,14 +17313,14 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": 75,
         "vuelta": "",
-        "efecto": -0.04,
+        "efecto": -0.040005,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.04
+       "visitante": -0.040005
       }
      },
      "avisos_mercado": []
@@ -17605,7 +17605,7 @@
         "motivo": "Lesión de rodilla",
         "duda_pct": 75,
         "vuelta": "",
-        "efecto": -0.036364,
+        "efecto": -0.03636,
         "cuenta": true
        },
        {
@@ -17615,14 +17615,14 @@
         "motivo": "Lesión en los isquiotibiales",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.036364,
+        "efecto": -0.03636,
         "cuenta": true
        }
       ],
       "visitante": [],
       "consultado": true,
       "efecto": {
-       "local": -0.071405,
+       "local": -0.071398,
        "visitante": 0.0
       }
      },
@@ -32803,7 +32803,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-27T17:03:24+00:00",
+ "lesionados_cuando": "2026-12-27T17:20:03+00:00",
  "partidos": [
   {
    "n": 1,
@@ -35569,7 +35569,7 @@
       "motivo": "Lesión de tobillo",
       "duda_pct": 75,
       "vuelta": "",
-      "efecto": -0.010714,
+      "efecto": -0.010717,
       "cuenta": true
      },
      {
@@ -35579,7 +35579,7 @@
       "motivo": "Lesión en los isquiotibiales",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.142857,
+      "efecto": -0.14286,
       "cuenta": true
      }
     ],
@@ -35591,14 +35591,14 @@
       "motivo": "Lesión en el muslo",
       "duda_pct": null,
       "vuelta": "30-12",
-      "efecto": -0.064286,
+      "efecto": -0.06426,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
-     "local": -0.152041,
-     "visitante": -0.064286
+     "local": -0.152046,
+     "visitante": -0.06426
     }
    },
    "avisos_mercado": [
@@ -88367,105 +88367,6 @@
    "desde": "12-12",
    "desde_ts": 1797033600,
    "partidos": {
-    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
-     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
-     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
-     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
-    ],
-    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
-     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
-     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
-    ],
-    "BL2|VfL Osnabrück|FC St. Pauli": [
-     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
-    ],
-    "E0|Brighton|Ipswich": [
-     "🚑 Lewis Dunk (Brighton) · Lesión de cadera · 8 % de los goles",
-     "🚑 Mitoma Kaoru (Brighton) · Lesión en los isquiotibiales · 8 % de los goles",
-     "🚑 Zadok Yohanna (Brighton) · Lesión sin especificar · 8 % de los goles",
-     "❓ Stefanos Tzimas (Brighton) · Falta de ritmo · en duda · 8 % de los goles",
-     "🚑 Evan Ferguson (Brighton) · Lesión de tobillo · 8 % de los goles",
-     "🚑 Malick Yalcouyé (Brighton) · Lesión de rodilla · 8 % de los goles",
-     "🚑 Darnell Furlong (Ipswich) · Lesión de rodilla · 8 % de los goles",
-     "🚑 Exequiel Palacios (Ipswich) · Lesión en los isquiotibiales · 8 % de los goles"
-    ],
-    "E0|Nott'm Forest|Everton": [
-     "🟥 Murillo Costa dos Santos (Nott'm Forest) · Sancionado · 8 % de los goles",
-     "🚑 Nicolò Savona (Nott'm Forest) · Lesión de rodilla · 8 % de los goles",
-     "🚑 James McAtee (Nott'm Forest) · Lesión en los isquiotibiales · 8 % de los goles",
-     "🚑 Nicolás Domínguez (Nott'm Forest) · Lesión muscular · 8 % de los goles",
-     "🚑 Chris Wood (Nott'm Forest) · Lesión en los isquiotibiales · 8 % de los goles",
-     "🚑 Christian Nørgaard (Everton) · Lesión en el tendón de Aquiles · 8 % de los goles"
-    ],
-    "E0|Sunderland|Crystal Palace": [
-     "🚑 Daniel Ballard (Sunderland) · Lesión en los isquiotibiales · 8 % de los goles",
-     "❓ Omar Alderete (Sunderland) · Enfermedad · en duda · 8 % de los goles",
-     "❓ Enzo Le Fée (Sunderland) · Lesión de rodilla · en duda · 8 % de los goles",
-     "🚑 Granit Xhaka (Sunderland) · Lesión en el gemelo · 8 % de los goles",
-     "🚑 Romaine Mundle (Sunderland) · Lesión de rodilla · 8 % de los goles",
-     "❓ Chris Rigg (Sunderland) · Lesión sin especificar · en duda · 8 % de los goles",
-     "🚑 Chemsdine Talbi (Sunderland) · Lesión en los isquiotibiales · 8 % de los goles",
-     "❓ Brian Brobbey (Sunderland) · Lesión en los isquiotibiales · en duda · 8 % de los goles",
-     "❓ Wilson Isidor (Sunderland) · Lesión en los isquiotibiales · en duda · 8 % de los goles",
-     "🚑 Alan Browne (Sunderland) · Lesión de tobillo · 8 % de los goles",
-     "❓ Tyrick Mitchell (Crystal Palace) · Lesión de rodilla · en duda · 8 % de los goles",
-     "🚑 Chadi Riad Dnanou (Crystal Palace) · Lesión de rodilla · 8 % de los goles",
-     "🚑 Ismaïla Sarr (Crystal Palace) · Lesión en la ingle · 8 % de los goles",
-     "❓ Cheick Doucouré (Crystal Palace) · Lesión sin especificar · en duda · 8 % de los goles",
-     "🚑 Honest Ahanor (Crystal Palace) · Lesión en los isquiotibiales · 8 % de los goles",
-     "🚑 Quinten Timber (Crystal Palace) · Lesión de tobillo · 8 % de los goles"
-    ],
-    "E0|Arsenal|Man United": [
-     "🚑 Bukayo Saka (Arsenal) · Lesión en el muslo · 8 % de los goles",
-     "❓ Martín Zubimendi Ibáñez (Arsenal) · Lesión en los isquiotibiales · en duda · 8 % de los goles",
-     "🚑 Carlos Baleba (Man United) · Lesión en los isquiotibiales · 8 % de los goles",
-     "❓ Matthijs de Ligt (Man United) · Lesión sin especificar · en duda · 8 % de los goles",
-     "❓ Lisandro Martínez (Man United) · Lesión sin especificar · en duda · 8 % de los goles",
-     "🚑 Leny Yoro (Man United) · Lesión en los isquiotibiales · 8 % de los goles",
-     "❓ Matheus Santos Carneiro da Cunha (Man United) · Lesión sin especificar · en duda · 8 % de los goles",
-     "🚑 Manuel Ugarte Ribeiro (Man United) · Lesión de rodilla · 8 % de los goles",
-     "🚑 Benjamin Sesko (Man United) · Lesión en la espinilla · 8 % de los goles"
-    ],
-    "E0|Chelsea|Aston Villa": [
-     "🚑 Reece James (Chelsea) · Lesión de rodilla · 8 % de los goles",
-     "🚑 Jorrel Hato (Chelsea) · Lesión de espalda · 8 % de los goles",
-     "❓ Jamie Bynoe-Gittens (Chelsea) · Lesión sin especificar · en duda · 8 % de los goles",
-     "🚑 Emmanuel Emegha (Chelsea) · Lesión en los isquiotibiales · 8 % de los goles",
-     "🚑 Aaron Anselmino (Chelsea) · Lesión en el muslo · 8 % de los goles",
-     "🚑 Victor Lindelöf (Aston Villa) · Lesión en los isquiotibiales · 8 % de los goles",
-     "🚑 Amadou Onana (Aston Villa) · Lesión de rodilla · 8 % de los goles",
-     "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 8 % de los goles"
-    ],
-    "E0|Hull|Liverpool": [
-     "🚑 Tim Iroegbunam (Hull) · Lesión en los isquiotibiales · 5 % de los goles",
-     "🚑 Oli McBurnie (Hull) · Lesión en el muslo · 33 % de los goles"
-    ],
-    "E0|Newcastle|Man City": [
-     "🟥 Yoane Wissa (Newcastle) · Sancionado · 4 % de los goles"
-    ],
-    "E0|Aston Villa|Leeds": [
-     "❓ Alysson Edward Franco da Rocha dos Santos (Aston Villa) · Lesión sin especificar · en duda · 27 % de los goles",
-     "🟥 Joao Gomes (Aston Villa) · Sancionado · 7 % de los goles",
-     "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 3 % de los goles",
-     "❓ Anton Stach (Leeds) · Golpe · en duda · 5 % de los goles",
-     "🚑 Brenden Aaronson (Leeds) · Lesión en el pie · 5 % de los goles"
-    ],
-    "E0|Everton|Sunderland": [
-     "❓ Enzo Le Fée (Sunderland) · Lesión de rodilla · en duda · 19 % de los goles",
-     "🟥 Nilson Angulo (Sunderland) · Sancionado · 12 % de los goles",
-     "🚑 Brian Brobbey (Sunderland) · Lesión sin especificar · 19 % de los goles"
-    ],
-    "E0|Fulham|Brighton": [
-     "🚑 Oscar Bobb (Fulham) · Lesión en la ingle · 8 % de los goles",
-     "🚑 Josh King (Fulham) · Lesión de tobillo · 15 % de los goles",
-     "🚑 Ryan Sessegnon (Fulham) · Lesión en el muslo · 8 % de los goles",
-     "🚑 Lewis Dunk (Brighton) · Lesión de cadera · 3 % de los goles",
-     "🚑 Malick Yalcouyé (Brighton) · Lesión de rodilla · 6 % de los goles"
-    ],
-    "E0|Ipswich|Brentford": [
-     "❓ Emersonn Correia da Silva (Ipswich) · Lesión sin especificar · en duda · 17 % de los goles",
-     "🚑 Callum Wilson (Brentford) · Lesión en los isquiotibiales · 7 % de los goles"
-    ],
     "BL1|1. FC Köln|RB Leipzig": [
      "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 13 % de los goles"
     ],
@@ -88564,6 +88465,105 @@
      "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
      "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
      "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
+    ],
+    "E0|Brighton|Ipswich": [
+     "🚑 Lewis Dunk (Brighton) · Lesión de cadera · 8 % de los goles",
+     "🚑 Mitoma Kaoru (Brighton) · Lesión en los isquiotibiales · 8 % de los goles",
+     "🚑 Zadok Yohanna (Brighton) · Lesión sin especificar · 8 % de los goles",
+     "❓ Stefanos Tzimas (Brighton) · Falta de ritmo · en duda · 8 % de los goles",
+     "🚑 Evan Ferguson (Brighton) · Lesión de tobillo · 8 % de los goles",
+     "🚑 Malick Yalcouyé (Brighton) · Lesión de rodilla · 8 % de los goles",
+     "🚑 Darnell Furlong (Ipswich) · Lesión de rodilla · 8 % de los goles",
+     "🚑 Exequiel Palacios (Ipswich) · Lesión en los isquiotibiales · 8 % de los goles"
+    ],
+    "E0|Nott'm Forest|Everton": [
+     "🟥 Murillo Costa dos Santos (Nott'm Forest) · Sancionado · 8 % de los goles",
+     "🚑 Nicolò Savona (Nott'm Forest) · Lesión de rodilla · 8 % de los goles",
+     "🚑 James McAtee (Nott'm Forest) · Lesión en los isquiotibiales · 8 % de los goles",
+     "🚑 Nicolás Domínguez (Nott'm Forest) · Lesión muscular · 8 % de los goles",
+     "🚑 Chris Wood (Nott'm Forest) · Lesión en los isquiotibiales · 8 % de los goles",
+     "🚑 Christian Nørgaard (Everton) · Lesión en el tendón de Aquiles · 8 % de los goles"
+    ],
+    "E0|Sunderland|Crystal Palace": [
+     "🚑 Daniel Ballard (Sunderland) · Lesión en los isquiotibiales · 8 % de los goles",
+     "❓ Omar Alderete (Sunderland) · Enfermedad · en duda · 8 % de los goles",
+     "❓ Enzo Le Fée (Sunderland) · Lesión de rodilla · en duda · 8 % de los goles",
+     "🚑 Granit Xhaka (Sunderland) · Lesión en el gemelo · 8 % de los goles",
+     "🚑 Romaine Mundle (Sunderland) · Lesión de rodilla · 8 % de los goles",
+     "❓ Chris Rigg (Sunderland) · Lesión sin especificar · en duda · 8 % de los goles",
+     "🚑 Chemsdine Talbi (Sunderland) · Lesión en los isquiotibiales · 8 % de los goles",
+     "❓ Brian Brobbey (Sunderland) · Lesión en los isquiotibiales · en duda · 8 % de los goles",
+     "❓ Wilson Isidor (Sunderland) · Lesión en los isquiotibiales · en duda · 8 % de los goles",
+     "🚑 Alan Browne (Sunderland) · Lesión de tobillo · 8 % de los goles",
+     "❓ Tyrick Mitchell (Crystal Palace) · Lesión de rodilla · en duda · 8 % de los goles",
+     "🚑 Chadi Riad Dnanou (Crystal Palace) · Lesión de rodilla · 8 % de los goles",
+     "🚑 Ismaïla Sarr (Crystal Palace) · Lesión en la ingle · 8 % de los goles",
+     "❓ Cheick Doucouré (Crystal Palace) · Lesión sin especificar · en duda · 8 % de los goles",
+     "🚑 Honest Ahanor (Crystal Palace) · Lesión en los isquiotibiales · 8 % de los goles",
+     "🚑 Quinten Timber (Crystal Palace) · Lesión de tobillo · 8 % de los goles"
+    ],
+    "E0|Arsenal|Man United": [
+     "🚑 Bukayo Saka (Arsenal) · Lesión en el muslo · 8 % de los goles",
+     "❓ Martín Zubimendi Ibáñez (Arsenal) · Lesión en los isquiotibiales · en duda · 8 % de los goles",
+     "🚑 Carlos Baleba (Man United) · Lesión en los isquiotibiales · 8 % de los goles",
+     "❓ Matthijs de Ligt (Man United) · Lesión sin especificar · en duda · 8 % de los goles",
+     "❓ Lisandro Martínez (Man United) · Lesión sin especificar · en duda · 8 % de los goles",
+     "🚑 Leny Yoro (Man United) · Lesión en los isquiotibiales · 8 % de los goles",
+     "❓ Matheus Santos Carneiro da Cunha (Man United) · Lesión sin especificar · en duda · 8 % de los goles",
+     "🚑 Manuel Ugarte Ribeiro (Man United) · Lesión de rodilla · 8 % de los goles",
+     "🚑 Benjamin Sesko (Man United) · Lesión en la espinilla · 8 % de los goles"
+    ],
+    "E0|Chelsea|Aston Villa": [
+     "🚑 Reece James (Chelsea) · Lesión de rodilla · 8 % de los goles",
+     "🚑 Jorrel Hato (Chelsea) · Lesión de espalda · 8 % de los goles",
+     "❓ Jamie Bynoe-Gittens (Chelsea) · Lesión sin especificar · en duda · 8 % de los goles",
+     "🚑 Emmanuel Emegha (Chelsea) · Lesión en los isquiotibiales · 8 % de los goles",
+     "🚑 Aaron Anselmino (Chelsea) · Lesión en el muslo · 8 % de los goles",
+     "🚑 Victor Lindelöf (Aston Villa) · Lesión en los isquiotibiales · 8 % de los goles",
+     "🚑 Amadou Onana (Aston Villa) · Lesión de rodilla · 8 % de los goles",
+     "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 8 % de los goles"
+    ],
+    "E0|Hull|Liverpool": [
+     "🚑 Tim Iroegbunam (Hull) · Lesión en los isquiotibiales · 5 % de los goles",
+     "🚑 Oli McBurnie (Hull) · Lesión en el muslo · 33 % de los goles"
+    ],
+    "E0|Newcastle|Man City": [
+     "🟥 Yoane Wissa (Newcastle) · Sancionado · 4 % de los goles"
+    ],
+    "E0|Aston Villa|Leeds": [
+     "❓ Alysson Edward Franco da Rocha dos Santos (Aston Villa) · Lesión sin especificar · en duda · 27 % de los goles",
+     "🟥 Joao Gomes (Aston Villa) · Sancionado · 7 % de los goles",
+     "🚑 Leon Goretzka (Aston Villa) · Lesión sin especificar · 3 % de los goles",
+     "❓ Anton Stach (Leeds) · Golpe · en duda · 5 % de los goles",
+     "🚑 Brenden Aaronson (Leeds) · Lesión en el pie · 5 % de los goles"
+    ],
+    "E0|Everton|Sunderland": [
+     "❓ Enzo Le Fée (Sunderland) · Lesión de rodilla · en duda · 19 % de los goles",
+     "🟥 Nilson Angulo (Sunderland) · Sancionado · 12 % de los goles",
+     "🚑 Brian Brobbey (Sunderland) · Lesión sin especificar · 19 % de los goles"
+    ],
+    "E0|Fulham|Brighton": [
+     "🚑 Oscar Bobb (Fulham) · Lesión en la ingle · 8 % de los goles",
+     "🚑 Josh King (Fulham) · Lesión de tobillo · 15 % de los goles",
+     "🚑 Ryan Sessegnon (Fulham) · Lesión en el muslo · 8 % de los goles",
+     "🚑 Lewis Dunk (Brighton) · Lesión de cadera · 3 % de los goles",
+     "🚑 Malick Yalcouyé (Brighton) · Lesión de rodilla · 6 % de los goles"
+    ],
+    "E0|Ipswich|Brentford": [
+     "❓ Emersonn Correia da Silva (Ipswich) · Lesión sin especificar · en duda · 17 % de los goles",
+     "🚑 Callum Wilson (Brentford) · Lesión en los isquiotibiales · 7 % de los goles"
+    ],
+    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
+     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
+     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
+     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
+    ],
+    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
+     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
+     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
+    ],
+    "BL2|VfL Osnabrück|FC St. Pauli": [
+     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
     ]
    }
   }
