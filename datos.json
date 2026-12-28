@@ -1,6 +1,6 @@
 {
  "version": 21,
- "generado": "2026-12-28T19:58:28+00:00",
+ "generado": "2026-12-28T20:12:01+00:00",
  "actualizado": "2026-12-28T19:51:20+00:00",
  "temporada": "2026/27",
  "jornada": "2027-01-02_2027-01-03",
@@ -1692,9 +1692,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      45.6,
-      25.6,
-      28.8
+      42.6,
+      25.7,
+      31.6
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -1704,14 +1704,14 @@
       "X"
      ],
      "reparto": [
-      64,
-      36
+      62,
+      38
      ],
-     "reparto_texto": "1 64 / X 36",
+     "reparto_texto": "1 62 / X 38",
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.6 %) está a 3.2 puntos del 2 (28.8 %), menos de 8: se cambia el 2 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.7 %) está a 5.9 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -1719,19 +1719,19 @@
      "detalle": {
       "local": {
        "nombre": "Levante",
-       "sede": "7 PJ · 2-2-3 · 15:16 · 8 pts (casa)",
-       "temporada": "14 PJ · 2-6-6 · 18:25 · 12 pts",
-       "goles": "18:25 (18 a favor, 25 en contra)",
-       "puntos": "12 pts (0.86 por partido)",
-       "ultimos": "7 PJ · 2-2-3 · 15:16 · 8 pts",
+       "sede": "8 PJ · 2-3-3 · 18:19 · 9 pts (casa)",
+       "temporada": "17 PJ · 2-7-8 · 22:31 · 13 pts",
+       "goles": "22:31 (22 a favor, 31 en contra)",
+       "puntos": "13 pts (0.76 por partido)",
+       "ultimos": "8 PJ · 2-3-3 · 18:19 · 9 pts",
        "racha": [
+        "D 0-1 ✈ Getafe",
+        "E 3-3 🏠 Alaves",
+        "D 1-2 ✈ Vallecano",
         "D 1-3 🏠 Santander",
-        "E 1-1 🏠 Elche",
-        "E 0-0 ✈ Celta",
-        "D 0-2 🏠 Ath Madrid",
-        "D 1-2 ✈ Sociedad"
+        "E 1-1 🏠 Elche"
        ],
-       "forma": "2 pts, 3:8 · 0.40 por partido",
+       "forma": "2 pts, 6:10 · 0.40 por partido",
        "goleadores": [],
        "bajas": [],
        "aviso": "",
@@ -1740,19 +1740,19 @@
       },
       "visitante": {
        "nombre": "Valencia",
-       "sede": "6 PJ · 3-1-2 · 6:6 · 10 pts (fuera)",
-       "temporada": "14 PJ · 3-4-7 · 10:21 · 13 pts",
-       "goles": "10:21 (10 a favor, 21 en contra)",
-       "puntos": "13 pts (0.93 por partido)",
-       "ultimos": "6 PJ · 3-1-2 · 6:6 · 10 pts",
+       "sede": "8 PJ · 4-2-2 · 11:8 · 14 pts (fuera)",
+       "temporada": "17 PJ · 4-5-8 · 15:25 · 17 pts",
+       "goles": "15:25 (15 a favor, 25 en contra)",
+       "puntos": "17 pts (1.00 por partido)",
+       "ultimos": "8 PJ · 4-2-2 · 11:8 · 14 pts",
        "racha": [
+        "D 0-2 🏠 Espanol",
+        "E 2-2 ✈ Ath Madrid",
+        "V 3-0 ✈ Getafe",
         "E 1-1 🏠 Osasuna",
-        "V 1-0 ✈ Vallecano",
-        "D 0-3 🏠 Real Madrid",
-        "V 1-0 ✈ Elche",
-        "D 1-2 🏠 Villarreal"
+        "V 1-0 ✈ Vallecano"
        ],
-       "forma": "7 pts, 4:6 · 1.40 por partido",
+       "forma": "8 pts, 7:5 · 1.60 por partido",
        "goleadores": [],
        "bajas": [],
        "aviso": "",
@@ -1764,76 +1764,76 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         36.0,
-         23.9,
-         40.0
+         31.9,
+         29.0,
+         39.1
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         49.0,
-         26.2,
-         24.9
+         45.1,
+         26.1,
+         28.8
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         42.2,
-         25.0,
-         32.8
+         41.2,
+         23.8,
+         34.9
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         38.7,
-         22.0,
-         39.3
+         36.7,
+         20.3,
+         43.0
         ]
        }
       ],
       "goles_esperados": {
-       "local": 1.49,
-       "visitante": 0.98,
-       "media": 1.43,
+       "local": 1.46,
+       "visitante": 1.11,
+       "media": 1.45,
        "sin_bajas": null
       },
       "sin_bajas": null,
       "recalibracion": null,
       "base": {
        "pct": [
-        42.7,
+        43.0,
         25.4,
-        31.9
+        31.6
        ],
-       "partidos": 140
+       "partidos": 172
       }
      },
      "recalculo": {
       "lam": [
-       1.48556,
-       0.977954
+       1.45726,
+       1.108506
       ],
       "fuentes": {
        "A": [
-        0.360317,
-        0.239458,
-        0.400225
+        0.319224,
+        0.289917,
+        0.390859
        ],
        "D": [
-        0.422176,
-        0.249603,
-        0.328221
+        0.412248,
+        0.238404,
+        0.349348
        ],
        "E": [
-        0.387019,
-        0.220186,
-        0.392795
+        0.367383,
+        0.203028,
+        0.429589
        ]
       },
       "goleadores": {
@@ -1841,61 +1841,61 @@
        "visitante": []
       },
       "partidos": {
-       "local": 14,
-       "visitante": 14
+       "local": 17,
+       "visitante": 17
       },
       "igualdad": {
        "local": [
-        14,
+        17,
         2,
-        6
+        7
        ],
        "visitante": [
-        14,
-        3,
-        4
+        17,
+        4,
+        5
        ]
       },
       "casa_local": [
-       7,
-       16
+       8,
+       19
       ],
       "datos_bl": {
        "v_fuera": [
-        6,
-        1
+        8,
+        2
        ],
        "v_total": [
-        14,
-        4
+        17,
+        5
        ],
        "l_dif": [
-        14,
-        -7
+        17,
+        -9
        ],
        "v_forma": [
         5,
-        7
+        8
        ],
        "v_fuera8": [
-        6,
-        1
+        8,
+        2
        ],
        "puntos": [
-        12,
-        13
+        13,
+        17
        ],
        "v_dif": [
-        14,
-        -11
+        17,
+        -10
        ],
        "l_forma4": [
         4,
-        2
+        1
        ],
        "v_forma4": [
         4,
-        7
+        5
        ]
       },
       "cuotas": null,
@@ -1929,9 +1929,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      43.5,
-      23.6,
-      32.9
+      42.8,
+      24.0,
+      33.2
      ],
      "favorito": "1",
      "tipo": "doble",
@@ -1941,10 +1941,10 @@
       "2"
      ],
      "reparto": [
-      57,
-      43
+      56,
+      44
      ],
-     "reparto_texto": "1 57 / 2 43",
+     "reparto_texto": "1 56 / 2 44",
      "forzada": false,
      "regla": "",
      "motivo": "",
@@ -1956,19 +1956,19 @@
      "detalle": {
       "local": {
        "nombre": "Villarreal",
-       "sede": "6 PJ · 2-1-3 · 8:7 · 7 pts (casa)",
-       "temporada": "14 PJ · 5-3-6 · 21:19 · 18 pts",
-       "goles": "21:19 (21 a favor, 19 en contra)",
-       "puntos": "18 pts (1.29 por partido)",
-       "ultimos": "6 PJ · 2-1-3 · 8:7 · 7 pts",
+       "sede": "8 PJ · 4-1-3 · 13:8 · 13 pts (casa)",
+       "temporada": "17 PJ · 8-3-6 · 29:21 · 27 pts",
+       "goles": "29:21 (29 a favor, 21 en contra)",
+       "puntos": "27 pts (1.59 por partido)",
+       "ultimos": "8 PJ · 4-1-3 · 13:8 · 13 pts",
        "racha": [
+        "V 3-1 ✈ Osasuna",
+        "V 2-0 🏠 Vallecano",
+        "V 3-1 🏠 Sociedad",
         "V 2-1 ✈ Celta",
-        "D 2-3 ✈ Barcelona",
-        "V 2-0 🏠 Getafe",
-        "D 0-1 🏠 Espanol",
-        "V 2-1 ✈ Valencia"
+        "D 2-3 ✈ Barcelona"
        ],
-       "forma": "9 pts, 8:6 · 1.80 por partido",
+       "forma": "12 pts, 12:6 · 2.40 por partido",
        "goleadores": [],
        "bajas": [],
        "aviso": "",
@@ -1977,19 +1977,19 @@
       },
       "visitante": {
        "nombre": "Sevilla",
-       "sede": "7 PJ · 3-2-2 · 14:14 · 11 pts (fuera)",
-       "temporada": "14 PJ · 6-4-4 · 22:22 · 22 pts",
-       "goles": "22:22 (22 a favor, 22 en contra)",
-       "puntos": "22 pts (1.57 por partido)",
-       "ultimos": "7 PJ · 3-2-2 · 14:14 · 11 pts",
+       "sede": "8 PJ · 3-3-2 · 14:14 · 12 pts (fuera)",
+       "temporada": "17 PJ · 8-5-4 · 32:23 · 29 pts",
+       "goles": "32:23 (32 a favor, 23 en contra)",
+       "puntos": "29 pts (1.71 por partido)",
+       "ultimos": "8 PJ · 3-3-2 · 14:14 · 12 pts",
        "racha": [
+        "V 4-0 🏠 Santander",
+        "E 0-0 ✈ Elche",
+        "V 6-1 🏠 Malaga",
         "V 4-2 ✈ Sociedad",
-        "E 1-1 🏠 Betis",
-        "E 0-0 🏠 Alaves",
-        "D 1-3 ✈ Getafe",
-        "V 2-0 🏠 Osasuna"
+        "E 1-1 🏠 Betis"
        ],
-       "forma": "8 pts, 8:6 · 1.60 por partido",
+       "forma": "11 pts, 15:4 · 2.20 por partido",
        "goleadores": [],
        "bajas": [],
        "aviso": "",
@@ -2001,76 +2001,76 @@
         "nombre": "A",
         "peso": 10,
         "pct": [
-         36.0,
-         23.9,
-         40.0
+         39.6,
+         25.1,
+         35.2
         ]
        },
        {
         "nombre": "C",
         "peso": 60,
         "pct": [
-         46.2,
+         43.6,
          23.5,
-         30.2
+         32.9
         ]
        },
        {
         "nombre": "D",
         "peso": 30,
         "pct": [
-         40.7,
-         23.6,
-         35.7
+         42.1,
+         24.6,
+         33.3
         ]
        },
        {
         "nombre": "E",
         "peso": 0,
         "pct": [
-         43.5,
-         25.0,
-         31.5
+         41.0,
+         23.7,
+         35.3
         ]
        }
       ],
       "goles_esperados": {
-       "local": 1.72,
-       "visitante": 1.35,
-       "media": 1.43,
+       "local": 1.69,
+       "visitante": 1.44,
+       "media": 1.45,
        "sin_bajas": null
       },
       "sin_bajas": null,
       "recalibracion": null,
       "base": {
        "pct": [
-        42.7,
+        43.0,
         25.4,
-        31.9
+        31.6
        ],
-       "partidos": 140
+       "partidos": 172
       }
      },
      "recalculo": {
       "lam": [
-       1.721738,
-       1.351794
+       1.69391,
+       1.444041
       ],
       "fuentes": {
        "A": [
-        0.360317,
-        0.239458,
-        0.400225
+        0.396147,
+        0.251456,
+        0.352397
        ],
        "D": [
-        0.406679,
-        0.236231,
-        0.35709
+        0.421249,
+        0.246095,
+        0.332657
        ],
        "E": [
-        0.43493,
-        0.249826,
-        0.315244
+        0.410415,
+        0.236866,
+        0.352719
        ]
       },
       "goleadores": {
@@ -2078,61 +2078,61 @@
        "visitante": []
       },
       "partidos": {
-       "local": 14,
-       "visitante": 14
+       "local": 17,
+       "visitante": 17
       },
       "igualdad": {
        "local": [
-        14,
-        5,
+        17,
+        8,
         3
        ],
        "visitante": [
-        14,
-        6,
-        4
+        17,
+        8,
+        5
        ]
       },
       "casa_local": [
-       6,
-       7
+       8,
+       8
       ],
       "datos_bl": {
        "v_fuera": [
-        7,
-        2
+        8,
+        3
        ],
        "v_total": [
-        14,
-        4
+        17,
+        5
        ],
        "l_dif": [
-        14,
-        2
+        17,
+        8
        ],
        "v_forma": [
         5,
-        8
+        11
        ],
        "v_fuera8": [
-        7,
-        2
+        8,
+        3
        ],
        "puntos": [
-        18,
-        22
+        27,
+        29
        ],
        "v_dif": [
-        14,
-        0
+        17,
+        9
        ],
        "l_forma4": [
         4,
-        6
+        12
        ],
        "v_forma4": [
         4,
-        5
+        10
        ]
       },
       "cuotas": null,
@@ -17934,9 +17934,9 @@
    "del_boleto": true,
    "toto": true,
    "pct": [
-    45.6,
-    25.6,
-    28.8
+    42.6,
+    25.7,
+    31.6
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -17946,14 +17946,14 @@
     "X"
    ],
    "reparto": [
-    64,
-    36
+    62,
+    38
    ],
-   "reparto_texto": "1 64 / X 36",
+   "reparto_texto": "1 62 / X 38",
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.6 %) está a 3.2 puntos del 2 (28.8 %), menos de 8: se cambia el 2 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (25.7 %) está a 5.9 puntos del 2 (31.6 %), menos de 8: se cambia el 2 por la X.",
    "signos_a_mano": false,
    "dudoso": false,
    "marcador": "",
@@ -17961,19 +17961,19 @@
    "detalle": {
     "local": {
      "nombre": "Levante",
-     "sede": "7 PJ · 2-2-3 · 15:16 · 8 pts (casa)",
-     "temporada": "14 PJ · 2-6-6 · 18:25 · 12 pts",
-     "goles": "18:25 (18 a favor, 25 en contra)",
-     "puntos": "12 pts (0.86 por partido)",
-     "ultimos": "7 PJ · 2-2-3 · 15:16 · 8 pts",
+     "sede": "8 PJ · 2-3-3 · 18:19 · 9 pts (casa)",
+     "temporada": "17 PJ · 2-7-8 · 22:31 · 13 pts",
+     "goles": "22:31 (22 a favor, 31 en contra)",
+     "puntos": "13 pts (0.76 por partido)",
+     "ultimos": "8 PJ · 2-3-3 · 18:19 · 9 pts",
      "racha": [
+      "D 0-1 ✈ Getafe",
+      "E 3-3 🏠 Alaves",
+      "D 1-2 ✈ Vallecano",
       "D 1-3 🏠 Santander",
-      "E 1-1 🏠 Elche",
-      "E 0-0 ✈ Celta",
-      "D 0-2 🏠 Ath Madrid",
-      "D 1-2 ✈ Sociedad"
+      "E 1-1 🏠 Elche"
      ],
-     "forma": "2 pts, 3:8 · 0.40 por partido",
+     "forma": "2 pts, 6:10 · 0.40 por partido",
      "goleadores": [],
      "bajas": [],
      "aviso": "",
@@ -17982,19 +17982,19 @@
     },
     "visitante": {
      "nombre": "Valencia",
-     "sede": "6 PJ · 3-1-2 · 6:6 · 10 pts (fuera)",
-     "temporada": "14 PJ · 3-4-7 · 10:21 · 13 pts",
-     "goles": "10:21 (10 a favor, 21 en contra)",
-     "puntos": "13 pts (0.93 por partido)",
-     "ultimos": "6 PJ · 3-1-2 · 6:6 · 10 pts",
+     "sede": "8 PJ · 4-2-2 · 11:8 · 14 pts (fuera)",
+     "temporada": "17 PJ · 4-5-8 · 15:25 · 17 pts",
+     "goles": "15:25 (15 a favor, 25 en contra)",
+     "puntos": "17 pts (1.00 por partido)",
+     "ultimos": "8 PJ · 4-2-2 · 11:8 · 14 pts",
      "racha": [
+      "D 0-2 🏠 Espanol",
+      "E 2-2 ✈ Ath Madrid",
+      "V 3-0 ✈ Getafe",
       "E 1-1 🏠 Osasuna",
-      "V 1-0 ✈ Vallecano",
-      "D 0-3 🏠 Real Madrid",
-      "V 1-0 ✈ Elche",
-      "D 1-2 🏠 Villarreal"
+      "V 1-0 ✈ Vallecano"
      ],
-     "forma": "7 pts, 4:6 · 1.40 por partido",
+     "forma": "8 pts, 7:5 · 1.60 por partido",
      "goleadores": [],
      "bajas": [],
      "aviso": "",
@@ -18006,76 +18006,76 @@
       "nombre": "A",
       "peso": 10,
       "pct": [
-       36.0,
-       23.9,
-       40.0
+       31.9,
+       29.0,
+       39.1
       ]
      },
      {
       "nombre": "C",
       "peso": 60,
       "pct": [
-       49.0,
-       26.2,
-       24.9
+       45.1,
+       26.1,
+       28.8
       ]
      },
      {
       "nombre": "D",
       "peso": 30,
       "pct": [
-       42.2,
-       25.0,
-       32.8
+       41.2,
+       23.8,
+       34.9
       ]
      },
      {
       "nombre": "E",
       "peso": 0,
       "pct": [
-       38.7,
-       22.0,
-       39.3
+       36.7,
+       20.3,
+       43.0
       ]
      }
     ],
     "goles_esperados": {
-     "local": 1.49,
-     "visitante": 0.98,
-     "media": 1.43,
+     "local": 1.46,
+     "visitante": 1.11,
+     "media": 1.45,
      "sin_bajas": null
     },
     "sin_bajas": null,
     "recalibracion": null,
     "base": {
      "pct": [
-      42.7,
+      43.0,
       25.4,
-      31.9
+      31.6
      ],
-     "partidos": 140
+     "partidos": 172
     }
    },
    "recalculo": {
     "lam": [
-     1.48556,
-     0.977954
+     1.45726,
+     1.108506
     ],
     "fuentes": {
      "A": [
-      0.360317,
-      0.239458,
-      0.400225
+      0.319224,
+      0.289917,
+      0.390859
      ],
      "D": [
-      0.422176,
-      0.249603,
-      0.328221
+      0.412248,
+      0.238404,
+      0.349348
      ],
      "E": [
-      0.387019,
-      0.220186,
-      0.392795
+      0.367383,
+      0.203028,
+      0.429589
      ]
     },
     "goleadores": {
@@ -18083,61 +18083,61 @@
      "visitante": []
     },
     "partidos": {
-     "local": 14,
-     "visitante": 14
+     "local": 17,
+     "visitante": 17
     },
     "igualdad": {
      "local": [
-      14,
+      17,
       2,
-      6
+      7
      ],
      "visitante": [
-      14,
-      3,
-      4
+      17,
+      4,
+      5
      ]
     },
     "casa_local": [
-     7,
-     16
+     8,
+     19
     ],
     "datos_bl": {
      "v_fuera": [
-      6,
-      1
+      8,
+      2
      ],
      "v_total": [
-      14,
-      4
+      17,
+      5
      ],
      "l_dif": [
-      14,
-      -7
+      17,
+      -9
      ],
      "v_forma": [
       5,
-      7
+      8
      ],
      "v_fuera8": [
-      6,
-      1
+      8,
+      2
      ],
      "puntos": [
-      12,
-      13
+      13,
+      17
      ],
      "v_dif": [
-      14,
-      -11
+      17,
+      -10
      ],
      "l_forma4": [
       4,
-      2
+      1
      ],
      "v_forma4": [
       4,
-      7
+      5
      ]
     },
     "cuotas": null,
@@ -18171,9 +18171,9 @@
    "del_boleto": true,
    "toto": true,
    "pct": [
-    43.5,
-    23.6,
-    32.9
+    42.8,
+    24.0,
+    33.2
    ],
    "favorito": "1",
    "tipo": "doble",
@@ -18183,10 +18183,10 @@
     "2"
    ],
    "reparto": [
-    57,
-    43
+    56,
+    44
    ],
-   "reparto_texto": "1 57 / 2 43",
+   "reparto_texto": "1 56 / 2 44",
    "forzada": false,
    "regla": "",
    "motivo": "",
@@ -18198,19 +18198,19 @@
    "detalle": {
     "local": {
      "nombre": "Villarreal",
-     "sede": "6 PJ · 2-1-3 · 8:7 · 7 pts (casa)",
-     "temporada": "14 PJ · 5-3-6 · 21:19 · 18 pts",
-     "goles": "21:19 (21 a favor, 19 en contra)",
-     "puntos": "18 pts (1.29 por partido)",
-     "ultimos": "6 PJ · 2-1-3 · 8:7 · 7 pts",
+     "sede": "8 PJ · 4-1-3 · 13:8 · 13 pts (casa)",
+     "temporada": "17 PJ · 8-3-6 · 29:21 · 27 pts",
+     "goles": "29:21 (29 a favor, 21 en contra)",
+     "puntos": "27 pts (1.59 por partido)",
+     "ultimos": "8 PJ · 4-1-3 · 13:8 · 13 pts",
      "racha": [
+      "V 3-1 ✈ Osasuna",
+      "V 2-0 🏠 Vallecano",
+      "V 3-1 🏠 Sociedad",
       "V 2-1 ✈ Celta",
-      "D 2-3 ✈ Barcelona",
-      "V 2-0 🏠 Getafe",
-      "D 0-1 🏠 Espanol",
-      "V 2-1 ✈ Valencia"
+      "D 2-3 ✈ Barcelona"
      ],
-     "forma": "9 pts, 8:6 · 1.80 por partido",
+     "forma": "12 pts, 12:6 · 2.40 por partido",
      "goleadores": [],
      "bajas": [],
      "aviso": "",
@@ -18219,19 +18219,19 @@
     },
     "visitante": {
      "nombre": "Sevilla",
-     "sede": "7 PJ · 3-2-2 · 14:14 · 11 pts (fuera)",
-     "temporada": "14 PJ · 6-4-4 · 22:22 · 22 pts",
-     "goles": "22:22 (22 a favor, 22 en contra)",
-     "puntos": "22 pts (1.57 por partido)",
-     "ultimos": "7 PJ · 3-2-2 · 14:14 · 11 pts",
+     "sede": "8 PJ · 3-3-2 · 14:14 · 12 pts (fuera)",
+     "temporada": "17 PJ · 8-5-4 · 32:23 · 29 pts",
+     "goles": "32:23 (32 a favor, 23 en contra)",
+     "puntos": "29 pts (1.71 por partido)",
+     "ultimos": "8 PJ · 3-3-2 · 14:14 · 12 pts",
      "racha": [
+      "V 4-0 🏠 Santander",
+      "E 0-0 ✈ Elche",
+      "V 6-1 🏠 Malaga",
       "V 4-2 ✈ Sociedad",
-      "E 1-1 🏠 Betis",
-      "E 0-0 🏠 Alaves",
-      "D 1-3 ✈ Getafe",
-      "V 2-0 🏠 Osasuna"
+      "E 1-1 🏠 Betis"
      ],
-     "forma": "8 pts, 8:6 · 1.60 por partido",
+     "forma": "11 pts, 15:4 · 2.20 por partido",
      "goleadores": [],
      "bajas": [],
      "aviso": "",
@@ -18243,76 +18243,76 @@
       "nombre": "A",
       "peso": 10,
       "pct": [
-       36.0,
-       23.9,
-       40.0
+       39.6,
+       25.1,
+       35.2
       ]
      },
      {
       "nombre": "C",
       "peso": 60,
       "pct": [
-       46.2,
+       43.6,
        23.5,
-       30.2
+       32.9
       ]
      },
      {
       "nombre": "D",
       "peso": 30,
       "pct": [
-       40.7,
-       23.6,
-       35.7
+       42.1,
+       24.6,
+       33.3
       ]
      },
      {
       "nombre": "E",
       "peso": 0,
       "pct": [
-       43.5,
-       25.0,
-       31.5
+       41.0,
+       23.7,
+       35.3
       ]
      }
     ],
     "goles_esperados": {
-     "local": 1.72,
-     "visitante": 1.35,
-     "media": 1.43,
+     "local": 1.69,
+     "visitante": 1.44,
+     "media": 1.45,
      "sin_bajas": null
     },
     "sin_bajas": null,
     "recalibracion": null,
     "base": {
      "pct": [
-      42.7,
+      43.0,
       25.4,
-      31.9
+      31.6
      ],
-     "partidos": 140
+     "partidos": 172
     }
    },
    "recalculo": {
     "lam": [
-     1.721738,
-     1.351794
+     1.69391,
+     1.444041
     ],
     "fuentes": {
      "A": [
-      0.360317,
-      0.239458,
-      0.400225
+      0.396147,
+      0.251456,
+      0.352397
      ],
      "D": [
-      0.406679,
-      0.236231,
-      0.35709
+      0.421249,
+      0.246095,
+      0.332657
      ],
      "E": [
-      0.43493,
-      0.249826,
-      0.315244
+      0.410415,
+      0.236866,
+      0.352719
      ]
     },
     "goleadores": {
@@ -18320,61 +18320,61 @@
      "visitante": []
     },
     "partidos": {
-     "local": 14,
-     "visitante": 14
+     "local": 17,
+     "visitante": 17
     },
     "igualdad": {
      "local": [
-      14,
-      5,
+      17,
+      8,
       3
      ],
      "visitante": [
-      14,
-      6,
-      4
+      17,
+      8,
+      5
      ]
     },
     "casa_local": [
-     6,
-     7
+     8,
+     8
     ],
     "datos_bl": {
      "v_fuera": [
-      7,
-      2
+      8,
+      3
      ],
      "v_total": [
-      14,
-      4
+      17,
+      5
      ],
      "l_dif": [
-      14,
-      2
+      17,
+      8
      ],
      "v_forma": [
       5,
-      8
+      11
      ],
      "v_fuera8": [
-      7,
-      2
+      8,
+      3
      ],
      "puntos": [
-      18,
-      22
+      27,
+      29
      ],
      "v_dif": [
-      14,
-      0
+      17,
+      9
      ],
      "l_forma4": [
       4,
-      6
+      12
      ],
      "v_forma4": [
       4,
-      5
+      10
      ]
     },
     "cuotas": null,
@@ -71572,105 +71572,6 @@
    "desde": "12-12",
    "desde_ts": 1797033600,
    "partidos": {
-    "BL1|1. FC Köln|RB Leipzig": [
-     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 13 % de los goles"
-    ],
-    "BL1|Borussia Dortmund|FC Augsburg": [
-     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 6 % de los goles"
-    ],
-    "BL1|SC Paderborn 07|SV 07 Elversberg": [
-     "❓ Cole Campbell (SV 07 Elversberg) · Tocado · en duda · 9 % de los goles"
-    ],
-    "BL1|VfB Stuttgart|1. FC Union Berlin": [
-     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 5 % de los goles"
-    ],
-    "BL1|1. FSV Mainz 05|SC Freiburg": [
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 9 % de los goles"
-    ],
-    "BL1|TSG Hoffenheim|FC Bayern München": [
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 6 % de los goles",
-     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 7 % de los goles",
-     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
-    ],
-    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
-    ],
-    "BL1|FC Bayern München|SV Werder Bremen": [
-     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
-     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
-     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
-     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
-     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
-     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
-     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
-    ],
-    "BL1|1. FSV Mainz 05|1. FC Köln": [
-     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
-     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
-    ],
-    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
-     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
-     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
-    ],
-    "BL1|SV 07 Elversberg|Hamburger SV": [
-     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
-     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
-    ],
-    "BL1|RB Leipzig|Borussia Dortmund": [
-     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
-     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
-     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
-    ],
-    "BL1|SC Freiburg|VfB Stuttgart": [
-     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
-     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
-     "❓ Igor Matanović (SC Freiburg) · Schlag auf den Fuß · en duda · 31 % de los goles",
-     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
-     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
-     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
-     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
-    ],
-    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
-     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
-     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
-     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
-     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
-     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
-     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
-     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
-     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
-     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
-     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
-     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
-     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
-     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
-    ],
-    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
-     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
-     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
-     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
-     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
-     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
-     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
-     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
-     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
-     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
-     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
-    ],
     "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
      "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
      "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
@@ -71792,6 +71693,105 @@
      "🚑 Jean-Philippe Mateta (Crystal Palace) · Lesión en los isquiotibiales · 24 % de los goles",
      "🚑 Ben Chilwell (Crystal Palace) · Lesión en el gemelo · 5 % de los goles",
      "🚑 Bukayo Saka (Arsenal) · Lesión en el muslo · 11 % de los goles"
+    ],
+    "BL1|1. FC Köln|RB Leipzig": [
+     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 13 % de los goles"
+    ],
+    "BL1|Borussia Dortmund|FC Augsburg": [
+     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 6 % de los goles"
+    ],
+    "BL1|SC Paderborn 07|SV 07 Elversberg": [
+     "❓ Cole Campbell (SV 07 Elversberg) · Tocado · en duda · 9 % de los goles"
+    ],
+    "BL1|VfB Stuttgart|1. FC Union Berlin": [
+     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 5 % de los goles"
+    ],
+    "BL1|1. FSV Mainz 05|SC Freiburg": [
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 9 % de los goles"
+    ],
+    "BL1|TSG Hoffenheim|FC Bayern München": [
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 6 % de los goles",
+     "🚑 H. Kane (FC Bayern München) · Sin especificar · 13 % de los goles",
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "🚑 Ismael Saibari (FC Bayern München) · Lesión · 7 % de los goles",
+     "❓ Michael Olise (FC Bayern München) · Tocado · en duda · 23 % de los goles"
+    ],
+    "BL1|SV Werder Bremen|Bayer 04 Leverkusen": [
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles",
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 3 % de los goles"
+    ],
+    "BL1|FC Bayern München|SV Werder Bremen": [
+     "🟥 Joshua Kimmich (FC Bayern München) · Sanción por roja · 3 % de los goles",
+     "🚑 Harry Kane (FC Bayern München) · Lesión · 14 % de los goles",
+     "🚑 Konrad Laimer (FC Bayern München) · Lesión · 3 % de los goles",
+     "🚑 Jamal Musiala (FC Bayern München) · Rotura de fibras en el muslo · 3 % de los goles",
+     "❓ Ismael Saibari (FC Bayern München) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Aleksandar Pavlović (FC Bayern München) · Tocado · en duda · 6 % de los goles",
+     "🟥 Marco Friedl (SV Werder Bremen) · Sanción por doble amarilla · 4 % de los goles",
+     "🚑 Mitchell Weiser (SV Werder Bremen) · Lesión · 4 % de los goles"
+    ],
+    "BL1|1. FSV Mainz 05|1. FC Köln": [
+     "❓ Anthony Caci (1. FSV Mainz 05) · Infección gripal · en duda · 17 % de los goles",
+     "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 20 % de los goles"
+    ],
+    "BL1|Bayer 04 Leverkusen|Eintracht Frankfurt": [
+     "🟥 Facundo Medina (Bayer 04 Leverkusen) · Sanción por roja · 3 % de los goles",
+     "🚑 Robert Andrich (Bayer 04 Leverkusen) · Lesión muscular en el gemelo · 4 % de los goles"
+    ],
+    "BL1|SV 07 Elversberg|Hamburger SV": [
+     "❓ Miro Muheim (Hamburger SV) · Entrenando aparte · en duda · 30 % de los goles",
+     "❓ Y. Poulsen (Hamburger SV) · Readaptación tras lesión en el gemelo · en duda · 15 % de los goles"
+    ],
+    "BL1|RB Leipzig|Borussia Dortmund": [
+     "🟥 Felix Nmecha (Borussia Dortmund) · Sanción por amarillas · 33 % de los goles",
+     "🚑 Giannis Konstantelias (Borussia Dortmund) · Lesión · 5 % de los goles",
+     "❓ D. Svensson (Borussia Dortmund) · Contusión · en duda · 5 % de los goles"
+    ],
+    "BL1|SC Freiburg|VfB Stuttgart": [
+     "🚑 Florent Muslija (SC Freiburg) · Rotura del ligamento cruzado · 8 % de los goles",
+     "🚑 Derry Scherhant (SC Freiburg) · Lesión · 10 % de los goles",
+     "❓ Igor Matanović (SC Freiburg) · Schlag auf den Fuß · en duda · 31 % de los goles",
+     "🚑 Julian Chabot (VfB Stuttgart) · Lesión · 6 % de los goles",
+     "🚑 Yanik Spalt (VfB Stuttgart) · Lesión muscular en el flexor de la cadera · 8 % de los goles",
+     "🚑 Justin Diehl (VfB Stuttgart) · No convocado · 8 % de los goles",
+     "🚑 R. Hendriks (VfB Stuttgart) · Lesión en el pie · 8 % de los goles"
+    ],
+    "BL1|1. FC Union Berlin|TSG Hoffenheim": [
+     "🟥 Derrick Köhn (1. FC Union Berlin) · Sanción por doble amarilla · 8 % de los goles",
+     "🚑 Andrik Markgraf (1. FC Union Berlin) · Rotura del ligamento cruzado · 8 % de los goles",
+     "❓ Rani Khedira (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Felix Uduokhai (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Stanley Nsoki (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Josip Juranović (1. FC Union Berlin) · Entrenando aparte · en duda · 8 % de los goles",
+     "🚑 R. Skov (1. FC Union Berlin) · Lesión sin especificar · 8 % de los goles",
+     "🟥 Wouter Burger (TSG Hoffenheim) · Sanción por amarillas · 8 % de los goles",
+     "🟥 Ozan Kabak (TSG Hoffenheim) · Sanción por roja · 5 % de los goles",
+     "🚑 Bernardo (TSG Hoffenheim) · Lesión muscular en los aductores · 8 % de los goles",
+     "🚑 Albian Hajdari (TSG Hoffenheim) · Lesión · 8 % de los goles",
+     "🚑 Nathan De Cat (TSG Hoffenheim) · Lesión del menisco externo · 8 % de los goles",
+     "❓ Valentin Gendrey (TSG Hoffenheim) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ A. Prass (TSG Hoffenheim) · Lesión leve · en duda · 11 % de los goles",
+     "❓ B. Conté (TSG Hoffenheim) · Ligeramente tocado · en duda · 11 % de los goles",
+     "❓ V. Coufal (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles",
+     "❓ K. Machida (TSG Hoffenheim) · Lesión leve · en duda · 8 % de los goles"
+    ],
+    "BL1|FC Schalke 04|Borussia Mönchengladbach": [
+     "🚑 Junior Dina Ebimbe (FC Schalke 04) · Lesión · 8 % de los goles",
+     "🚑 Emil Højlund (FC Schalke 04) · Lesión en el tendón de Aquiles · 8 % de los goles",
+     "❓ Maximilian Wöber (FC Schalke 04) · Entrenando aparte · en duda · 11 % de los goles",
+     "❓ Bryan Lasme (FC Schalke 04) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Vozar (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "🚑 M. Wober (FC Schalke 04) · Lesión muscular · 8 % de los goles",
+     "❓ Schallenberg (FC Schalke 04) · De vuelta en el entrenamiento con el grupo · en duda · 8 % de los goles",
+     "❓ Tanaka (FC Schalke 04) · Tras una enfermedad · en duda · 8 % de los goles",
+     "🚑 Enzo Leopold (Borussia Mönchengladbach) · Lesión · 8 % de los goles",
+     "❓ Lukas Ullrich (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
+     "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
+     "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
     ]
    }
   }
