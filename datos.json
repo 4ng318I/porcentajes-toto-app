@@ -1,7 +1,7 @@
 {
  "version": 21,
- "generado": "2026-12-27T22:15:21+00:00",
- "actualizado": "2026-12-27T20:58:24+00:00",
+ "generado": "2026-12-28T09:03:08+00:00",
+ "actualizado": "2026-12-28T09:02:08+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 18, Scottish Premiership · jornada 22",
@@ -3858,14 +3858,14 @@
         "motivo": "Enfermedad",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.04614,
+        "efecto": -0.046154,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.04614
+       "visitante": -0.046154
       }
      },
      "avisos_mercado": []
@@ -5998,7 +5998,7 @@
      "toto": false,
      "pct": [
       19.4,
-      16.9,
+      16.8,
       63.8
      ],
      "favorito": "2",
@@ -6016,7 +6016,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.9 %) está a 2.5 puntos del 1 (19.4 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.8 %) está a 2.5 puntos del 1 (19.4 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -6107,8 +6107,8 @@
         "peso": 60,
         "pct": [
          12.9,
-         15.5,
-         71.6
+         15.4,
+         71.7
         ]
        },
        {
@@ -6393,7 +6393,7 @@
        "visitante": [
         {
          "nombre": "Harry Kane",
-         "parte": 0.1429,
+         "parte": 0.1379,
          "goles": 4,
          "duda": false,
          "motivo": "Rotura de la sindesmosis",
@@ -6401,8 +6401,8 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-11-20",
-         "partidos_sin": 5,
+         "desde_fecha": "2026-11-21",
+         "partidos_sin": 4,
          "partidos_equipo": 14,
          "vuelta": "",
          "peso_duda": null,
@@ -6423,14 +6423,14 @@
         "motivo": "Rotura de la sindesmosis",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.04287,
+        "efecto": -0.041379,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.04287
+       "visitante": -0.041379
       }
      },
      "avisos_mercado": []
@@ -20780,7 +20780,7 @@
      "toto": false,
      "pct": [
       19.4,
-      16.9,
+      16.8,
       63.8
      ],
      "favorito": "2",
@@ -20798,7 +20798,7 @@
      "forzada": false,
      "regla": "x_dobles",
      "motivo": "",
-     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.9 %) está a 2.5 puntos del 1 (19.4 %), menos de 8: se cambia el 1 por la X.",
+     "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.8 %) está a 2.5 puntos del 1 (19.4 %), menos de 8: se cambia el 1 por la X.",
      "signos_a_mano": false,
      "dudoso": true,
      "marcador": "",
@@ -20889,8 +20889,8 @@
         "peso": 60,
         "pct": [
          12.9,
-         15.5,
-         71.6
+         15.4,
+         71.7
         ]
        },
        {
@@ -21175,7 +21175,7 @@
        "visitante": [
         {
          "nombre": "Harry Kane",
-         "parte": 0.1429,
+         "parte": 0.1379,
          "goles": 4,
          "duda": false,
          "motivo": "Rotura de la sindesmosis",
@@ -21183,8 +21183,8 @@
          "fuente": "web",
          "a_mano": false,
          "por_defecto": false,
-         "desde_fecha": "2026-11-20",
-         "partidos_sin": 5,
+         "desde_fecha": "2026-11-21",
+         "partidos_sin": 4,
          "partidos_equipo": 14,
          "vuelta": "",
          "peso_duda": null,
@@ -21205,14 +21205,14 @@
         "motivo": "Rotura de la sindesmosis",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.04287,
+        "efecto": -0.04137,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.04287
+       "visitante": -0.04137
       }
      },
      "avisos_mercado": []
@@ -30273,7 +30273,7 @@
     "bl1": 0.593515,
     "bl2": 0.773531,
     "bl3": 0.530679,
-    "E0": 0.848326,
+    "E0": 0.865134,
     "E1": 0.794672,
     "SP1": 0.71235,
     "I1": 0.5235,
@@ -30284,7 +30284,7 @@
   }
  },
  "estado_reglas": {
-  "fecha": "27-12-2026",
+  "fecha": "28-12-2026",
   "temporada_decide": 2026,
   "temporada_consulta": 2025,
   "tolerancia": {
@@ -30299,14 +30299,14 @@
     "campo": "regla_x_dobles_activa",
     "activa": true,
     "decide": {
-     "partidos": 1155,
-     "con": 911,
+     "partidos": 1156,
+     "con": 912,
      "sin": 910,
-     "neto": 1,
-     "afectados": 427,
+     "neto": 2,
+     "afectados": 428,
      "aciertos_afectados": [
       325,
-      326
+      327
      ]
     },
     "consulta": {
@@ -30333,9 +30333,9 @@
     "campo": "regla_x_ampliada",
     "activa": true,
     "decide": {
-     "partidos": 1155,
-     "con": 911,
-     "sin": 909,
+     "partidos": 1156,
+     "con": 912,
+     "sin": 910,
      "neto": 2,
      "afectados": 32,
      "aciertos_afectados": [
@@ -30367,9 +30367,9 @@
     "campo": "triples_igualados_activa",
     "activa": true,
     "decide": {
-     "partidos": 1155,
-     "con": 911,
-     "sin": 953,
+     "partidos": 1156,
+     "con": 912,
+     "sin": 954,
      "neto": -42,
      "afectados": 175,
      "aciertos_afectados": [
@@ -30410,7 +30410,7 @@
       "11": 4,
       "10": 11
      },
-     "config_texto": "sin filtros · 24 filas · dif. mín. 2 · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 100 (boleto 52-001-KI-2026)",
+     "config_texto": "sin filtros · 24 filas · dif. mín. 2 · desvío ±2 · semilla 0 · reparto exacto · puntos 12 = 1, 13 = 100 (boleto 52-001-KI-2026)",
      "aciertos": {
       "partidos": 134,
       "con": 118,
@@ -30640,16 +30640,16 @@
     "campo": "regla_mercado_activa",
     "activa": true,
     "decide": {
-     "partidos": 125,
-     "con": 108,
-     "sin": 107,
-     "neto": 1,
-     "afectados": 7,
+     "partidos": 138,
+     "con": 119,
+     "sin": 117,
+     "neto": 2,
+     "afectados": 9,
      "aciertos_afectados": [
-      6,
-      7
+      7,
+      9
      ],
-     "avisos": 75
+     "avisos": 84
     },
     "consulta": null,
     "motivo_decide": "",
@@ -30698,7 +30698,7 @@
       "11": 5,
       "10": 5
      },
-     "config_texto": "sin filtros · 24 filas · dif. mín. 2 · desvío ±2 · semilla 0 · puntos 12 = 1, 13 = 100 (boleto 52-001-KI-2026)",
+     "config_texto": "sin filtros · 24 filas · dif. mín. 2 · desvío ±2 · semilla 0 · reparto exacto · puntos 12 = 1, 13 = 100 (boleto 52-001-KI-2026)",
      "aciertos": {
       "partidos": 134,
       "con": 119,
@@ -31109,7 +31109,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-27T20:58:13+00:00",
+ "lesionados_cuando": "2026-12-28T09:01:56+00:00",
  "partidos": [
   {
    "n": 1,
@@ -34953,14 +34953,14 @@
       "motivo": "Enfermedad",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.04614,
+      "efecto": -0.046154,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.04614
+     "visitante": -0.046154
     }
    },
    "avisos_mercado": []
@@ -37093,7 +37093,7 @@
    "toto": false,
    "pct": [
     19.4,
-    16.9,
+    16.8,
     63.8
    ],
    "favorito": "2",
@@ -37111,7 +37111,7 @@
    "forzada": false,
    "regla": "x_dobles",
    "motivo": "",
-   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.9 %) está a 2.5 puntos del 1 (19.4 %), menos de 8: se cambia el 1 por la X.",
+   "por_que": "<b>Regla de la X (20-12-2026)</b>: era 12, y la X (16.8 %) está a 2.5 puntos del 1 (19.4 %), menos de 8: se cambia el 1 por la X.",
    "signos_a_mano": false,
    "dudoso": true,
    "marcador": "",
@@ -37202,8 +37202,8 @@
       "peso": 60,
       "pct": [
        12.9,
-       15.5,
-       71.6
+       15.4,
+       71.7
       ]
      },
      {
@@ -37488,7 +37488,7 @@
      "visitante": [
       {
        "nombre": "Harry Kane",
-       "parte": 0.1429,
+       "parte": 0.1379,
        "goles": 4,
        "duda": false,
        "motivo": "Rotura de la sindesmosis",
@@ -37496,8 +37496,8 @@
        "fuente": "web",
        "a_mano": false,
        "por_defecto": false,
-       "desde_fecha": "2026-11-20",
-       "partidos_sin": 5,
+       "desde_fecha": "2026-11-21",
+       "partidos_sin": 4,
        "partidos_equipo": 14,
        "vuelta": "",
        "peso_duda": null,
@@ -37518,14 +37518,14 @@
       "motivo": "Rotura de la sindesmosis",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.04287,
+      "efecto": -0.041379,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.04287
+     "visitante": -0.041379
     }
    },
    "avisos_mercado": []
