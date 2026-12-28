@@ -1,7 +1,7 @@
 {
  "version": 21,
- "generado": "2026-12-28T09:28:32+00:00",
- "actualizado": "2026-12-28T09:26:08+00:00",
+ "generado": "2026-12-28T09:51:41+00:00",
+ "actualizado": "2026-12-28T09:35:04+00:00",
  "temporada": "2026/27",
  "jornada": "2026-12-26_2026-12-27",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19",
@@ -15719,9 +15719,9 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      72.6,
-      15.2,
-      12.2
+      72.5,
+      15.3,
+      12.3
      ],
      "favorito": "1",
      "tipo": "fijo",
@@ -15800,9 +15800,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         82.2,
+         82.1,
          11.7,
-         6.1
+         6.2
         ]
        },
        {
@@ -15826,7 +15826,7 @@
       ],
       "goles_esperados": {
        "local": 2.92,
-       "visitante": 0.7,
+       "visitante": 0.71,
        "media": 1.41,
        "sin_bajas": [
         2.92,
@@ -15951,7 +15951,7 @@
          "partidos_equipo": 17,
          "vuelta": "",
          "peso_duda": 0.25,
-         "nueva": true
+         "nueva": false
         }
        ]
       },
@@ -15968,14 +15968,14 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": 75,
         "vuelta": "",
-        "efecto": -0.02046,
+        "efecto": -0.010227,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.02046
+       "visitante": -0.010227
       }
      },
      "avisos_mercado": []
@@ -16565,26 +16565,26 @@
      "del_boleto": true,
      "toto": true,
      "pct": [
-      37.3,
+      37.0,
       26.0,
-      36.6
+      37.1
      ],
-     "favorito": "1",
+     "favorito": "2",
      "tipo": "doble",
-     "propuesta": "✌ Doble 12",
+     "propuesta": "✌ Doble 21",
      "signos": [
-      "1",
-      "2"
+      "2",
+      "1"
      ],
      "reparto": [
       50,
       50
      ],
-     "reparto_texto": "1 50 / 2 50",
+     "reparto_texto": "2 50 / 1 50",
      "forzada": false,
      "regla": "triples_igualados",
      "motivo": "",
-     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.0 a 37.3 (11.3 puntos) y los puntos por partido son 1.35 y 1.65 (diferencia 0.29). Sale doble con los dos más probables.",
+     "por_que": "<b>Regla de los triples (20-12-2026)</b>: un triple solo se queda si los tres % caben en 15 puntos y los puntos por partido no se separan más de 0.25. Aquí: los % van de 26.0 a 37.1 (11.1 puntos) y los puntos por partido son 1.35 y 1.65 (diferencia 0.29). Sale doble con los dos más probables.",
      "signos_a_mano": false,
      "dudoso": false,
      "marcador": "",
@@ -16648,9 +16648,9 @@
         "nombre": "C",
         "peso": 60,
         "pct": [
-         36.6,
-         25.0,
-         38.5
+         36.0,
+         24.8,
+         39.2
         ]
        },
        {
@@ -16674,7 +16674,7 @@
       ],
       "goles_esperados": {
        "local": 1.41,
-       "visitante": 1.45,
+       "visitante": 1.48,
        "media": 1.41,
        "sin_bajas": [
         1.41,
@@ -16799,7 +16799,7 @@
          "partidos_equipo": 17,
          "vuelta": "",
          "peso_duda": 0.25,
-         "nueva": true
+         "nueva": false
         }
        ]
       },
@@ -16816,14 +16816,14 @@
         "motivo": "Lesión sin especificar",
         "duda_pct": 75,
         "vuelta": "",
-        "efecto": -0.040005,
+        "efecto": -0.02,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.040005
+       "visitante": -0.02
       }
      },
      "avisos_mercado": []
@@ -31668,7 +31668,7 @@
    ]
   }
  },
- "lesionados_cuando": "2026-12-28T09:01:56+00:00",
+ "lesionados_cuando": "2026-12-28T09:32:40+00:00",
  "partidos": [
   {
    "n": 1,
@@ -87176,6 +87176,18 @@
    "desde": "12-12",
    "desde_ts": 1797033600,
    "partidos": {
+    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
+     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
+     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
+     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
+    ],
+    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
+     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
+     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
+    ],
+    "BL2|VfL Osnabrück|FC St. Pauli": [
+     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
+    ],
     "BL1|1. FC Köln|RB Leipzig": [
      "🚑 Thijs Dallinga (1. FC Köln) · Lesión · 13 % de los goles"
     ],
@@ -87274,18 +87286,6 @@
      "❓ Daiki Hashioka (Borussia Mönchengladbach) · Entrenando aparte · en duda · 8 % de los goles",
      "❓ Fleck (Borussia Mönchengladbach) · Últimamente fuera de la convocatoria · en duda · 8 % de los goles",
      "❓ P. Sander (Borussia Mönchengladbach) · Enfermedad · en duda · 8 % de los goles"
-    ],
-    "BL2|SpVgg Greuther Fürth|VfL Wolfsburg": [
-     "🚑 R. Glatzel (VfL Wolfsburg) · Sin especificar · 21 % de los goles",
-     "🚑 K. Shiogai (VfL Wolfsburg) · Sin especificar · 3 % de los goles",
-     "🚑 M. Svanberg (VfL Wolfsburg) · Sin especificar · 3 % de los goles"
-    ],
-    "BL2|VfL Bochum|1. FC Heidenheim 1846": [
-     "🚑 O. Mhamdi (1. FC Heidenheim 1846) · Sin especificar · 8 % de los goles",
-     "🚑 J. Föhrenbach (1. FC Heidenheim 1846) · Sin especificar · 4 % de los goles"
-    ],
-    "BL2|VfL Osnabrück|FC St. Pauli": [
-     "🚑 R. Fabinski (VfL Osnabrück) · Sin especificar · 7 % de los goles"
     ],
     "E0|Brighton|Ipswich": [
      "🚑 Lewis Dunk (Brighton) · Lesión de cadera · 8 % de los goles",
