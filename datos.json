@@ -1,7 +1,7 @@
 {
  "version": 21,
- "generado": "2027-01-02T11:20:07+00:00",
- "actualizado": "2027-01-02T11:18:34+00:00",
+ "generado": "2027-01-02T11:32:49+00:00",
+ "actualizado": "2027-01-02T11:32:37+00:00",
  "temporada": "2026/27",
  "jornada": "2027-01-02_2027-01-03",
  "titulo": "1. Bundesliga · jornada 15, 2. Bundesliga · jornada 17, 3. Liga · jornada 19, Premier League · jornada 19, LaLiga · jornada 22, Serie A · jornada 17, Ligue 1 · jornada 15, Scottish Premiership · jornada 24",
@@ -13659,14 +13659,14 @@
         "motivo": "Rotura de la sindesmosis",
         "duda_pct": null,
         "vuelta": "",
-        "efecto": -0.041379,
+        "efecto": -0.04137,
         "cuenta": true
        }
       ],
       "consultado": true,
       "efecto": {
        "local": 0.0,
-       "visitante": -0.041379
+       "visitante": -0.04137
       }
      },
      "avisos_mercado": []
@@ -23562,7 +23562,7 @@
    ]
   }
  },
- "lesionados_cuando": "2027-01-02T11:16:17+00:00",
+ "lesionados_cuando": "2027-01-02T11:32:21+00:00",
  "partidos": [
   {
    "n": 1,
@@ -37208,14 +37208,14 @@
       "motivo": "Rotura de la sindesmosis",
       "duda_pct": null,
       "vuelta": "",
-      "efecto": -0.041379,
+      "efecto": -0.04137,
       "cuenta": true
      }
     ],
     "consultado": true,
     "efecto": {
      "local": 0.0,
-     "visitante": -0.041379
+     "visitante": -0.04137
     }
    },
    "avisos_mercado": []
